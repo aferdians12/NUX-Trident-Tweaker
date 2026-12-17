@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { AudioWaveform, Check, Search } from "lucide-react";
 import { clonePreset, createDefaultBlockState } from "@core/index";
+import { getPlatformFlags } from "@config/platform.android";
 import { useEditorStore } from "@ui/store/useEditorStore";
 import { recordExtraLoadCost } from "@ui/store/perfMetrics";
 import {
@@ -80,6 +81,7 @@ interface LightMatchTonePanelProps {
 export const LightMatchTonePanel: React.FC<LightMatchTonePanelProps> = ({
   guitarGateEnabled = true,
 }) => {
+  const isAndroid = getPlatformFlags().target === "android";
   const { activePreset, applyGeneratedPreset } = useEditorStore();
   const [entries, setEntries] = useState<LiteToneEntry[]>(cachedLitePack ?? []);
   const [loading, setLoading] = useState(!cachedLitePack);
@@ -145,7 +147,7 @@ export const LightMatchTonePanel: React.FC<LightMatchTonePanelProps> = ({
           <AudioWaveform className="w-4 h-4 text-sky-300" />
           <h2 className="text-sm font-semibold text-[#F8FAFC]">Match Tone (Beta)</h2>
         </div>
-        {loadInfo && <span className="text-[10px] font-mono text-[#64748B]">{loadInfo}</span>}
+        {!isAndroid && loadInfo && <span className="text-[10px] font-mono text-[#64748B]">{loadInfo}</span>}
       </div>
 
       {guitarGateEnabled &&
