@@ -43,6 +43,8 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
     toggleSimpleView,
     lowPowerMode,
     toggleLowPowerMode,
+    orientationLock,
+    setOrientationLock,
     lightExtrasEnabled,
     toggleLightExtra,
     toggleProtocolLog,
@@ -154,23 +156,23 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
       aria-modal="true"
       aria-label="Settings"
       data-testid="settings-popover"
-      className="fixed inset-0 z-50 bg-black/65 backdrop-blur-sm flex items-center justify-center p-4"
+      className="fixed inset-0 z-50 bg-black/65 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4"
     >
-      <div className="w-full max-w-[600px] rounded-xl bg-[#1A1E26] border border-white/[0.12] shadow-[0_28px_70px_rgba(0,0,0,0.75)] overflow-hidden text-xs text-[#E2E8F0]">
+      <div className="w-full max-w-[600px] max-h-[88dvh] flex flex-col rounded-xl bg-[#1A1E26] border border-white/[0.12] shadow-[0_28px_70px_rgba(0,0,0,0.75)] overflow-hidden text-xs text-[#E2E8F0]">
         {/* Header */}
-        <div className="px-5 py-3.5 border-b border-white/[0.08] flex items-center justify-between bg-[#212630]">
+        <div className="px-4 sm:px-5 py-3 border-b border-white/[0.08] flex items-center justify-between bg-[#212630] shrink-0">
           <h2 className="text-sm font-semibold text-[#F8FAFC]">Settings</h2>
           <button
             type="button"
             aria-label="Close Settings"
             onClick={onClose}
-            className="p-1 rounded text-[#94A3B8] hover:text-white hover:bg-white/[0.08]"
+            className="min-w-[36px] min-h-[36px] rounded flex items-center justify-center text-[#94A3B8] hover:text-white hover:bg-white/[0.08]"
           >
             <X className="w-4 h-4" />
           </button>
         </div>
 
-        <div className="p-5 space-y-5 max-h-[78vh] overflow-y-auto">
+        <div className="p-4 sm:p-5 space-y-5 flex-1 min-h-0 overflow-y-auto">
           {/* 0. Web MIDI Connection Check (Phase 1 PWA Diagnostics) */}
           <section
             data-testid="connection-check-section"
@@ -825,11 +827,9 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
                 <select
                   id="settings-orientation"
                   data-testid="settings-orientation-select"
-                  value={useEditorStore((s) => s.orientationLock)}
+                  value={orientationLock}
                   onChange={(e) =>
-                    useEditorStore
-                      .getState()
-                      .setOrientationLock(e.target.value as "portrait" | "landscape" | "auto")
+                    setOrientationLock(e.target.value as "portrait" | "landscape" | "auto")
                   }
                   className="px-2.5 py-1 rounded bg-[#13161C] border border-white/[0.1] text-xs text-[#F1F5F9]"
                 >
