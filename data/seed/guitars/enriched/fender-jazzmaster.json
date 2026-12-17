@@ -1,0 +1,31 @@
+{
+  "id": "fender-jazzmaster",
+  "brand": "Fender",
+  "model": "Jazzmaster",
+  "series": "Standard",
+  "bodyType": "solid",
+  "scaleLengthMm": 647.7,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "Jazzmaster Wide Single-Coil (Lead 1M Pots)", "mode": "full" },
+    { "slot": "bridge", "pickupType": "single-coil", "outputClass": "medium", "voicing": "bright", "pickupModel": "Jazzmaster Wide Single-Coil (Lead 1M Pots)", "mode": "full" }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "Upper Rhythm Circuit (Neck Only, 50k Dark Tone)",
+      "positions": [
+        { "slot": "neck", "pickupType": "single-coil", "outputClass": "low", "voicing": "dark", "pickupModel": "Jazzmaster Wide Single-Coil (Rhythm Circuit)", "mode": "other" }
+      ]
+    }
+  ],
+  "selector": "Dual circuit: Lead 3-way toggle (1M pots) + Rhythm neck-only slide switch (50k dark tone)",
+  "variants": [
+    { "yearFrom": 1958, "yearTo": null, "differences": "Vintage/Original spec: 25.5\" scale, 21 frets, 7.25\" radius, dual Lead/Rhythm circuit, floating tremolo." },
+    { "yearFrom": null, "yearTo": 2025, "differences": "Modern specs often use 9.5\" radius and 21–22 medium-jumbo frets (some modern variants omit Rhythm circuit)." }
+  ],
+  "evidence": [
+    { "field": "scaleLengthMm / frets / selector", "snippet": "25.5\" (647.7 mm) scale, 21–22 frets, Lead 3-way toggle and upper Rhythm circuit toggle.", "sourceUrl": "https://www.fender.com/" },
+    { "field": "voicing / rhythmCircuit", "snippet": "Lead circuit uses 1M pots for bright snap; Rhythm circuit engages neck pickup via warm 50k tone.", "sourceUrl": "https://www.homeoftone.co.uk/" }
+  ],
+  "confidence": "CONFIRMED"
+}

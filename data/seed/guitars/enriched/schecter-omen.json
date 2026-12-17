@@ -1,0 +1,71 @@
+{
+  "id": "schecter-omen",
+  "brand": "Schecter",
+  "model": "Omen Extreme",
+  "series": "Omen",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    {
+      "slot": "neck",
+      "pickupType": "humbucker",
+      "outputClass": "high",
+      "voicing": "balanced",
+      "pickupModel": "Schecter Diamond Plus",
+      "mode": "full"
+    },
+    {
+      "slot": "bridge",
+      "pickupType": "humbucker",
+      "outputClass": "high",
+      "voicing": "bright",
+      "pickupModel": "Schecter Diamond Plus",
+      "mode": "full"
+    }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "Master Tone Push/Pull Coil-Split",
+      "positions": [
+        {
+          "slot": "neck",
+          "pickupType": "humbucker",
+          "outputClass": "low",
+          "voicing": "bright",
+          "pickupModel": "Schecter Diamond Plus (Split)",
+          "mode": "coil-split"
+        },
+        {
+          "slot": "bridge",
+          "pickupType": "humbucker",
+          "outputClass": "medium",
+          "voicing": "bright",
+          "pickupModel": "Schecter Diamond Plus (Split)",
+          "mode": "coil-split"
+        }
+      ]
+    }
+  ],
+  "selector": "3-way toggle + push/pull tone coil-split",
+  "variants": [
+    {
+      "yearFrom": 2012,
+      "yearTo": 2025,
+      "differences": "Omen Extreme-6: bolt-on maple neck, mahogany + quilted maple veneer, Diamond Plus, TOM string-thru or FR Special."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "scaleLengthMm",
+      "snippet": "25.5-inch scale bolt-on maple neck on mahogany body with quilted maple top and 24 X-Jumbo frets.",
+      "sourceUrl": "https://www.schecterguitars.com/Omen-Extreme-6"
+    },
+    {
+      "field": "defaultPickupConfig",
+      "snippet": "Dual passive Schecter Diamond Plus humbuckers with 2 volumes and push-pull master tone coil split.",
+      "sourceUrl": "https://www.sweetwater.com/store/detail/OMEX6BCH--schecter-omen-extreme-6-black-cherry"
+    }
+  ],
+  "confidence": "CONFIRMED"
+}

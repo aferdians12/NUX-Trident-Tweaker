@@ -1,0 +1,303 @@
+{
+  "band": "Green Day",
+  "guitarists": [
+    {
+      "name": "Billie Joe Armstrong",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "first electric guitar, a Fernandes The Revival RST-50 Stratocaster that he named \"Blue\", when he was"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "Fender guitars. Twenty of his Gibson guitars are Les Paul Junior models from the mid- to"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "consist of a pair of Marshall 100-watt 1959 Super Lead reissues he acquired sometime before Green"
+        },
+        {
+          "type": "cab",
+          "name": "Mesa/Boogie Rectifier 4x12 V30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "a pair of Marshall 1960B cabinets with Celestion Vintage 30 speakers. In 2019, MXR released Armstrong's"
+        },
+        {
+          "type": "pedal",
+          "name": "Ibanez Tube Screamer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "30 speakers. In 2019, MXR released Armstrong's signature overdrive pedal, the Dookie Drive, which aimed to"
+        }
+      ],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain centered on Marshall 1959 Super Lead Plexi with Ibanez Tube Screamer.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Tired of Waiting for You (outtake)",
+      "album": "Dookie",
+      "year": 2023,
+      "guitarist": "Billie Joe Armstrong",
+      "toneNotes": "Green Day studio track (2023); Classic rock dynamic breakup and singing midrange sustain centered on Marshall 1959 Super Lead Plexi with Ibanez Tube Screamer.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "first electric guitar, a Fernandes The Revival RST-50 Stratocaster that he named \"Blue\", when he was"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "Fender guitars. Twenty of his Gibson guitars are Les Paul Junior models from the mid- to"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "consist of a pair of Marshall 100-watt 1959 Super Lead reissues he acquired sometime before Green"
+        }
+      ]
+    },
+    {
+      "title": "On the Wagon (outtake)",
+      "album": "Dookie",
+      "year": 2023,
+      "guitarist": "Billie Joe Armstrong",
+      "toneNotes": "Green Day studio track (2023); Classic rock dynamic breakup and singing midrange sustain centered on Marshall 1959 Super Lead Plexi with Ibanez Tube Screamer.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "first electric guitar, a Fernandes The Revival RST-50 Stratocaster that he named \"Blue\", when he was"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "Fender guitars. Twenty of his Gibson guitars are Les Paul Junior models from the mid- to"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "consist of a pair of Marshall 100-watt 1959 Super Lead reissues he acquired sometime before Green"
+        }
+      ]
+    },
+    {
+      "title": "409 Your Coffeemaker",
+      "album": "Radio Daze",
+      "year": 1995,
+      "guitarist": "Billie Joe Armstrong",
+      "toneNotes": "Green Day studio track (1995); Classic rock dynamic breakup and singing midrange sustain centered on Marshall 1959 Super Lead Plexi with Ibanez Tube Screamer.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "first electric guitar, a Fernandes The Revival RST-50 Stratocaster that he named \"Blue\", when he was"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "Fender guitars. Twenty of his Gibson guitars are Les Paul Junior models from the mid- to"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "consist of a pair of Marshall 100-watt 1959 Super Lead reissues he acquired sometime before Green"
+        }
+      ]
+    },
+    {
+      "title": "C Yo Yus",
+      "album": "Radio Daze",
+      "year": 1995,
+      "guitarist": "Billie Joe Armstrong",
+      "toneNotes": "Green Day studio track (1995); Classic rock dynamic breakup and singing midrange sustain centered on Marshall 1959 Super Lead Plexi with Ibanez Tube Screamer.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "first electric guitar, a Fernandes The Revival RST-50 Stratocaster that he named \"Blue\", when he was"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "Fender guitars. Twenty of his Gibson guitars are Les Paul Junior models from the mid- to"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "consist of a pair of Marshall 100-watt 1959 Super Lead reissues he acquired sometime before Green"
+        }
+      ]
+    },
+    {
+      "title": "Dominated Love Slave",
+      "album": "Radio Daze",
+      "year": 1995,
+      "guitarist": "Billie Joe Armstrong",
+      "toneNotes": "Green Day studio track (1995); Classic rock dynamic breakup and singing midrange sustain centered on Marshall 1959 Super Lead Plexi with Ibanez Tube Screamer.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "first electric guitar, a Fernandes The Revival RST-50 Stratocaster that he named \"Blue\", when he was"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "Fender guitars. Twenty of his Gibson guitars are Les Paul Junior models from the mid- to"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "consist of a pair of Marshall 100-watt 1959 Super Lead reissues he acquired sometime before Green"
+        }
+      ]
+    },
+    {
+      "title": "Paper Lanterns",
+      "album": "Dookie",
+      "year": 2023,
+      "guitarist": "Billie Joe Armstrong",
+      "toneNotes": "Green Day studio track (2023); Classic rock dynamic breakup and singing midrange sustain centered on Marshall 1959 Super Lead Plexi with Ibanez Tube Screamer.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "first electric guitar, a Fernandes The Revival RST-50 Stratocaster that he named \"Blue\", when he was"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "Fender guitars. Twenty of his Gibson guitars are Les Paul Junior models from the mid- to"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "consist of a pair of Marshall 100-watt 1959 Super Lead reissues he acquired sometime before Green"
+        }
+      ]
+    },
+    {
+      "title": "Best Thing In Town",
+      "album": "Kerplunk!",
+      "year": 2006,
+      "guitarist": "Billie Joe Armstrong",
+      "toneNotes": "Green Day studio track (2006); Classic rock dynamic breakup and singing midrange sustain centered on Marshall 1959 Super Lead Plexi with Ibanez Tube Screamer.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "first electric guitar, a Fernandes The Revival RST-50 Stratocaster that he named \"Blue\", when he was"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "Fender guitars. Twenty of his Gibson guitars are Les Paul Junior models from the mid- to"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "consist of a pair of Marshall 100-watt 1959 Super Lead reissues he acquired sometime before Green"
+        }
+      ]
+    },
+    {
+      "title": "Warning",
+      "album": "Warning",
+      "year": 2000,
+      "guitarist": "Billie Joe Armstrong",
+      "toneNotes": "Green Day studio track (2000); Classic rock dynamic breakup and singing midrange sustain centered on Marshall 1959 Super Lead Plexi with Ibanez Tube Screamer.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "first electric guitar, a Fernandes The Revival RST-50 Stratocaster that he named \"Blue\", when he was"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "Fender guitars. Twenty of his Gibson guitars are Les Paul Junior models from the mid- to"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+          "evidence": "consist of a pair of Marshall 100-watt 1959 Super Lead reissues he acquired sometime before Green"
+        }
+      ]
+    }
+  ]
+}

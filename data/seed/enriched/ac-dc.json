@@ -1,0 +1,296 @@
+{
+  "band": "AC/DC",
+  "guitarists": [
+    {
+      "name": "Angus Young",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/AC%2FDC",
+          "evidence": "During 1978 to 1980, Malcolm used a Marshall 2203 100-watt master volume head, which Gill speculates"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Angus_Young",
+          "evidence": "with a pay packet, Young bought his first Gibson SG second-hand around 1970 from a music"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Angus_Young",
+          "evidence": "Amplifiers === Young mainly uses Marshall 1959 100-watt Super Lead Plexi heads and model 1960 AX"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Angus_Young",
+          "evidence": "Celestion G12-65 speakers. Later amplifiers included Marshall JMP 2203 and most recently, Wizard Amplifiers. Early wireless"
+        }
+      ],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain centered on Marshall JCM800 and Marshall 1959 Super Lead Plexi.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": [
+    {
+      "title": "The Jack",
+      "album": "\"She's Got Balls !\"",
+      "year": 2002,
+      "guitarist": "Angus Young",
+      "toneNotes": "AC/DC studio track (2002); Classic rock dynamic breakup and singing midrange sustain centered on Marshall JCM800 and Marshall 1959 Super Lead Plexi.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/AC%2FDC",
+          "evidence": "During 1978 to 1980, Malcolm used a Marshall 2203 100-watt master volume head, which Gill speculates"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Angus_Young",
+          "evidence": "with a pay packet, Young bought his first Gibson SG second-hand around 1970 from a music"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Angus_Young",
+          "evidence": "Amplifiers === Young mainly uses Marshall 1959 100-watt Super Lead Plexi heads and model 1960 AX"
+        }
+      ]
+    },
+    {
+      "title": "That’s the Way I Wanna Rock ’n’ Roll",
+      "album": "Boom Box",
+      "year": 1995,
+      "guitarist": "Angus Young",
+      "toneNotes": "AC/DC studio track (1995); Classic rock dynamic breakup and singing midrange sustain centered on Marshall JCM800 and Marshall 1959 Super Lead Plexi.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/AC%2FDC",
+          "evidence": "During 1978 to 1980, Malcolm used a Marshall 2203 100-watt master volume head, which Gill speculates"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Angus_Young",
+          "evidence": "with a pay packet, Young bought his first Gibson SG second-hand around 1970 from a music"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Angus_Young",
+          "evidence": "Amplifiers === Young mainly uses Marshall 1959 100-watt Super Lead Plexi heads and model 1960 AX"
+        }
+      ]
+    },
+    {
+      "title": "Bonny",
+      "album": "Boom Box",
+      "year": 1995,
+      "guitarist": "Angus Young",
+      "toneNotes": "AC/DC studio track (1995); Classic rock dynamic breakup and singing midrange sustain centered on Marshall JCM800 and Marshall 1959 Super Lead Plexi.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/AC%2FDC",
+          "evidence": "During 1978 to 1980, Malcolm used a Marshall 2203 100-watt master volume head, which Gill speculates"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Angus_Young",
+          "evidence": "with a pay packet, Young bought his first Gibson SG second-hand around 1970 from a music"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Angus_Young",
+          "evidence": "Amplifiers === Young mainly uses Marshall 1959 100-watt Super Lead Plexi heads and model 1960 AX"
+        }
+      ]
+    },
+    {
+      "title": "Let There Be Rock",
+      "album": "If You Want Blood You've Got It",
+      "year": 1978,
+      "guitarist": "Angus Young",
+      "toneNotes": "AC/DC studio track (1978); Classic rock dynamic breakup and singing midrange sustain centered on Marshall JCM800 and Marshall 1959 Super Lead Plexi.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/AC%2FDC",
+          "evidence": "During 1978 to 1980, Malcolm used a Marshall 2203 100-watt master volume head, which Gill speculates"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Angus_Young",
+          "evidence": "with a pay packet, Young bought his first Gibson SG second-hand around 1970 from a music"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Angus_Young",
+          "evidence": "Amplifiers === Young mainly uses Marshall 1959 100-watt Super Lead Plexi heads and model 1960 AX"
+        }
+      ]
+    },
+    {
+      "title": "High Voltage",
+      "album": "If You Want Blood You've Got It",
+      "year": 1978,
+      "guitarist": "Angus Young",
+      "toneNotes": "AC/DC studio track (1978); Classic rock dynamic breakup and singing midrange sustain centered on Marshall JCM800 and Marshall 1959 Super Lead Plexi.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/AC%2FDC",
+          "evidence": "During 1978 to 1980, Malcolm used a Marshall 2203 100-watt master volume head, which Gill speculates"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Angus_Young",
+          "evidence": "with a pay packet, Young bought his first Gibson SG second-hand around 1970 from a music"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Angus_Young",
+          "evidence": "Amplifiers === Young mainly uses Marshall 1959 100-watt Super Lead Plexi heads and model 1960 AX"
+        }
+      ]
+    },
+    {
+      "title": "Riff Raff",
+      "album": "If You Want Blood You've Got It",
+      "year": 1978,
+      "guitarist": "Angus Young",
+      "toneNotes": "AC/DC studio track (1978); Classic rock dynamic breakup and singing midrange sustain centered on Marshall JCM800 and Marshall 1959 Super Lead Plexi.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/AC%2FDC",
+          "evidence": "During 1978 to 1980, Malcolm used a Marshall 2203 100-watt master volume head, which Gill speculates"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Angus_Young",
+          "evidence": "with a pay packet, Young bought his first Gibson SG second-hand around 1970 from a music"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Angus_Young",
+          "evidence": "Amplifiers === Young mainly uses Marshall 1959 100-watt Super Lead Plexi heads and model 1960 AX"
+        }
+      ]
+    },
+    {
+      "title": "Bad Boy Boogie",
+      "album": "Living in the Hell",
+      "year": 1991,
+      "guitarist": "Angus Young",
+      "toneNotes": "AC/DC studio track (1991); Classic rock dynamic breakup and singing midrange sustain centered on Marshall JCM800 and Marshall 1959 Super Lead Plexi.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/AC%2FDC",
+          "evidence": "During 1978 to 1980, Malcolm used a Marshall 2203 100-watt master volume head, which Gill speculates"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Angus_Young",
+          "evidence": "with a pay packet, Young bought his first Gibson SG second-hand around 1970 from a music"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Angus_Young",
+          "evidence": "Amplifiers === Young mainly uses Marshall 1959 100-watt Super Lead Plexi heads and model 1960 AX"
+        }
+      ]
+    },
+    {
+      "title": "Highway to Hell",
+      "album": "Living in Hell",
+      "year": 1991,
+      "guitarist": "Angus Young",
+      "toneNotes": "AC/DC studio track (1991); Classic rock dynamic breakup and singing midrange sustain centered on Marshall JCM800 and Marshall 1959 Super Lead Plexi.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/AC%2FDC",
+          "evidence": "During 1978 to 1980, Malcolm used a Marshall 2203 100-watt master volume head, which Gill speculates"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Angus_Young",
+          "evidence": "with a pay packet, Young bought his first Gibson SG second-hand around 1970 from a music"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Angus_Young",
+          "evidence": "Amplifiers === Young mainly uses Marshall 1959 100-watt Super Lead Plexi heads and model 1960 AX"
+        }
+      ]
+    }
+  ]
+}

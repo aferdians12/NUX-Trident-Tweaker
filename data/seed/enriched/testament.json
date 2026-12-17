@@ -1,0 +1,86 @@
+{
+  "band": "Testament",
+  "guitarists": [],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Rapid Fire",
+      "album": "A Tribute to Judas Priest: Legends of Metal, Volume I",
+      "year": 1996,
+      "guitarist": "",
+      "toneNotes": "Testament studio track (1996); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "John Doe",
+      "album": "Radio Kerrang! Volume 2",
+      "year": 1997,
+      "guitarist": "",
+      "toneNotes": "Testament studio track (1997); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Ten Thousand Thrones",
+      "album": "Demonic",
+      "year": 1997,
+      "guitarist": "",
+      "toneNotes": "Testament studio track (1997); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Together as One",
+      "album": "Demonic",
+      "year": 1997,
+      "guitarist": "",
+      "toneNotes": "Testament studio track (1997); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Burnt Offerings",
+      "album": "Crzd",
+      "year": 1995,
+      "guitarist": "",
+      "toneNotes": "Testament studio track (1995); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "P.C.",
+      "album": "Low",
+      "year": 1994,
+      "guitarist": "",
+      "toneNotes": "Testament studio track (1994); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "We Need Love (Mimosa Saxsoul mix)",
+      "album": "House Party Special",
+      "year": 2002,
+      "guitarist": "",
+      "toneNotes": "Testament studio track (2002); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Electric Crown",
+      "album": "Doubleshot: Metal",
+      "year": 2000,
+      "guitarist": "",
+      "toneNotes": "Testament studio track (2000); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    }
+  ]
+}

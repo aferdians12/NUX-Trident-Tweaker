@@ -1,0 +1,317 @@
+{
+  "band": "Nirvana",
+  "guitarists": [
+    {
+      "name": "Kurt Cobain",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "$600,000. In May 2023, a smashed 1990 Fender Stratocaster that Cobain had signed and gifted to"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Twin Reverb",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "of Bleach, Cobain needed to borrow a Fender Twin Reverb due to his main amplifier, a"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "He also used a Vox AC30 and a Fender Bassman. Producer Butch Vig preferred to avoid"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "amp, and Marshall cabinets. He also used a Vox AC30 and a Fender Bassman. Producer Butch"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "album, Cobain used a rackmount system featuring a Mesa/Boogie Studio preamp, a Crown power amp, and"
+        },
+        {
+          "type": "pedal",
+          "name": "Electro-Harmonix Big Muff / Fuzz",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "of his sound, as well as an Electro-Harmonix Big Muff fuzz pedal and a Small Clone"
+        },
+        {
+          "type": "pedal",
+          "name": "Boss CE-1 / CE-2 Chorus",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "an Electro-Harmonix Big Muff fuzz pedal and a Small Clone chorus, which can be heard on"
+        }
+      ],
+      "toneSummary": "Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion centered on Fender Twin Reverb and Fender Bassman with Electro-Harmonix Big Muff / Fuzz / Boss CE-1 / CE-2 Chorus.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Plateau",
+      "album": "All Acoustically",
+      "year": 1994,
+      "guitarist": "Kurt Cobain",
+      "toneNotes": "Nirvana studio track (1994); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion centered on Fender Twin Reverb and Fender Bassman with Electro-Harmonix Big Muff / Fuzz / Boss CE-1 / CE-2 Chorus.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "$600,000. In May 2023, a smashed 1990 Fender Stratocaster that Cobain had signed and gifted to"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Twin Reverb",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "of Bleach, Cobain needed to borrow a Fender Twin Reverb due to his main amplifier, a"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "He also used a Vox AC30 and a Fender Bassman. Producer Butch Vig preferred to avoid"
+        }
+      ]
+    },
+    {
+      "title": "Pennyroyal Tea",
+      "album": "All Acoustically",
+      "year": 1994,
+      "guitarist": "Kurt Cobain",
+      "toneNotes": "Nirvana studio track (1994); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion centered on Fender Twin Reverb and Fender Bassman with Electro-Harmonix Big Muff / Fuzz / Boss CE-1 / CE-2 Chorus.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "$600,000. In May 2023, a smashed 1990 Fender Stratocaster that Cobain had signed and gifted to"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Twin Reverb",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "of Bleach, Cobain needed to borrow a Fender Twin Reverb due to his main amplifier, a"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "He also used a Vox AC30 and a Fender Bassman. Producer Butch Vig preferred to avoid"
+        }
+      ]
+    },
+    {
+      "title": "All Apologies",
+      "album": "All Acoustically",
+      "year": 1994,
+      "guitarist": "Kurt Cobain",
+      "toneNotes": "Nirvana studio track (1994); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion centered on Fender Twin Reverb and Fender Bassman with Electro-Harmonix Big Muff / Fuzz / Boss CE-1 / CE-2 Chorus.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "$600,000. In May 2023, a smashed 1990 Fender Stratocaster that Cobain had signed and gifted to"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Twin Reverb",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "of Bleach, Cobain needed to borrow a Fender Twin Reverb due to his main amplifier, a"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "He also used a Vox AC30 and a Fender Bassman. Producer Butch Vig preferred to avoid"
+        }
+      ]
+    },
+    {
+      "title": "Lithium",
+      "album": "All Acoustically",
+      "year": 1994,
+      "guitarist": "Kurt Cobain",
+      "toneNotes": "Nirvana studio track (1994); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion centered on Fender Twin Reverb and Fender Bassman with Electro-Harmonix Big Muff / Fuzz / Boss CE-1 / CE-2 Chorus.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "$600,000. In May 2023, a smashed 1990 Fender Stratocaster that Cobain had signed and gifted to"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Twin Reverb",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "of Bleach, Cobain needed to borrow a Fender Twin Reverb due to his main amplifier, a"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "He also used a Vox AC30 and a Fender Bassman. Producer Butch Vig preferred to avoid"
+        }
+      ]
+    },
+    {
+      "title": "Floyd the Barber",
+      "album": "The Very Best",
+      "year": 1994,
+      "guitarist": "Kurt Cobain",
+      "toneNotes": "Nirvana studio track (1994); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion centered on Fender Twin Reverb and Fender Bassman with Electro-Harmonix Big Muff / Fuzz / Boss CE-1 / CE-2 Chorus.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "$600,000. In May 2023, a smashed 1990 Fender Stratocaster that Cobain had signed and gifted to"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Twin Reverb",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "of Bleach, Cobain needed to borrow a Fender Twin Reverb due to his main amplifier, a"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "He also used a Vox AC30 and a Fender Bassman. Producer Butch Vig preferred to avoid"
+        }
+      ]
+    },
+    {
+      "title": "Rape Me / Lithium",
+      "album": "Outcesticide, Volume 3",
+      "year": 1995,
+      "guitarist": "Kurt Cobain",
+      "toneNotes": "Nirvana studio track (1995); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion centered on Fender Twin Reverb and Fender Bassman with Electro-Harmonix Big Muff / Fuzz / Boss CE-1 / CE-2 Chorus.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "$600,000. In May 2023, a smashed 1990 Fender Stratocaster that Cobain had signed and gifted to"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Twin Reverb",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "of Bleach, Cobain needed to borrow a Fender Twin Reverb due to his main amplifier, a"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "He also used a Vox AC30 and a Fender Bassman. Producer Butch Vig preferred to avoid"
+        }
+      ]
+    },
+    {
+      "title": "Jesus Doesn't Want Me for a Sunbeam",
+      "album": "All Acoustically",
+      "year": 1994,
+      "guitarist": "Kurt Cobain",
+      "toneNotes": "Nirvana studio track (1994); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion centered on Fender Twin Reverb and Fender Bassman with Electro-Harmonix Big Muff / Fuzz / Boss CE-1 / CE-2 Chorus.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "$600,000. In May 2023, a smashed 1990 Fender Stratocaster that Cobain had signed and gifted to"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Twin Reverb",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "of Bleach, Cobain needed to borrow a Fender Twin Reverb due to his main amplifier, a"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "He also used a Vox AC30 and a Fender Bassman. Producer Butch Vig preferred to avoid"
+        }
+      ]
+    },
+    {
+      "title": "Dumb",
+      "album": "Almost Everything - The BBC Sessions",
+      "year": 2012,
+      "guitarist": "Kurt Cobain",
+      "toneNotes": "Nirvana studio track (2012); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion centered on Fender Twin Reverb and Fender Bassman with Electro-Harmonix Big Muff / Fuzz / Boss CE-1 / CE-2 Chorus.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "$600,000. In May 2023, a smashed 1990 Fender Stratocaster that Cobain had signed and gifted to"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Twin Reverb",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "of Bleach, Cobain needed to borrow a Fender Twin Reverb due to his main amplifier, a"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+          "evidence": "He also used a Vox AC30 and a Fender Bassman. Producer Butch Vig preferred to avoid"
+        }
+      ]
+    }
+  ]
+}

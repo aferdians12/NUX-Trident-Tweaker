@@ -1,0 +1,91 @@
+{
+  "band": "Bullet for My Valentine",
+  "guitarists": [
+    {
+      "name": "Matt Tuck",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Pleasure and Pain",
+      "album": "Fever",
+      "year": 2010,
+      "guitarist": "Matt Tuck",
+      "toneNotes": "Bullet for My Valentine studio track (2010); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "A Place Where You Belong",
+      "album": "Fever",
+      "year": 2010,
+      "guitarist": "Matt Tuck",
+      "toneNotes": "Bullet for My Valentine studio track (2010); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Hand of Blood",
+      "album": "Need for Speed: Most Wanted",
+      "year": 2005,
+      "guitarist": "Matt Tuck",
+      "toneNotes": "Bullet for My Valentine studio track (2005); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Hearts Burst Into Fire",
+      "album": "Promo Only: Modern Rock Radio, August 2008",
+      "year": 2008,
+      "guitarist": "Matt Tuck",
+      "toneNotes": "Bullet for My Valentine studio track (2008); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Her Voice Resides",
+      "album": "Metal Hammer Presents… Golden Gods 2007",
+      "year": 2007,
+      "guitarist": "Matt Tuck",
+      "toneNotes": "Bullet for My Valentine studio track (2007); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "The Harder the Heart (The Harder It Breaks)",
+      "album": "Venom",
+      "year": 2015,
+      "guitarist": "Matt Tuck",
+      "toneNotes": "Bullet for My Valentine studio track (2015); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "The End",
+      "album": "The Poison",
+      "year": 2005,
+      "guitarist": "Matt Tuck",
+      "toneNotes": "Bullet for My Valentine studio track (2005); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Scream Aim Fire: The Comics",
+      "album": "Scream Aim Fire",
+      "year": 2008,
+      "guitarist": "Matt Tuck",
+      "toneNotes": "Bullet for My Valentine studio track (2008); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    }
+  ]
+}

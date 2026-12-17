@@ -1,0 +1,31 @@
+{
+  "id": "prs-mccarty",
+  "brand": "PRS",
+  "model": "PRS McCarty",
+  "series": "Core",
+  "bodyType": "solid",
+  "scaleLengthMm": 624.69,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "humbucker", "outputClass": "low", "voicing": "balanced", "pickupModel": "PRS 58/15 LT Bass", "mode": "full" },
+    { "slot": "bridge", "pickupType": "humbucker", "outputClass": "low", "voicing": "balanced", "pickupModel": "PRS 58/15 LT Treble", "mode": "full" }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "Push-Pull Coil-Split Mode",
+      "positions": [
+        { "slot": "neck", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "PRS 58/15 LT Bass", "mode": "coil-split" },
+        { "slot": "bridge", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "PRS 58/15 LT Treble", "mode": "coil-split" }
+      ]
+    }
+  ],
+  "selector": "3-way toggle + push-pull tone coil-split",
+  "variants": [
+    { "yearFrom": 2016, "yearTo": 2025, "differences": "58/15 LT low-turn TCI pickups, thicker mahogany back, stoptail bridge, push-pull coil-split." }
+  ],
+  "evidence": [
+    { "field": "defaultPickupConfig / controls", "snippet": "58/15 LT lower-output vintage-inspired humbuckers with 3-way toggle and push-pull tone coil-split.", "sourceUrl": "https://prsguitars.com/" },
+    { "field": "pickupSpecs", "snippet": "58/15 LT TCI pickups voiced for clarity, open dynamics, and focused midrange.", "sourceUrl": "https://us.prsaccessories.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

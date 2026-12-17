@@ -1,0 +1,56 @@
+{
+  "id": "squier-sonic-stratocaster",
+  "brand": "Squier",
+  "model": "Sonic Stratocaster",
+  "series": "Sonic / Bullet",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    {
+      "slot": "neck",
+      "pickupType": "single-coil",
+      "outputClass": "medium",
+      "voicing": "bright",
+      "pickupModel": "Squier Ceramic Single-Coil",
+      "mode": "full"
+    },
+    {
+      "slot": "middle",
+      "pickupType": "single-coil",
+      "outputClass": "medium",
+      "voicing": "bright",
+      "pickupModel": "Squier Ceramic Single-Coil",
+      "mode": "full"
+    },
+    {
+      "slot": "bridge",
+      "pickupType": "single-coil",
+      "outputClass": "medium",
+      "voicing": "bright",
+      "pickupModel": "Squier Ceramic Single-Coil",
+      "mode": "full"
+    }
+  ],
+  "selector": "5-way blade",
+  "variants": [
+    {
+      "yearFrom": 2023,
+      "yearTo": 2025,
+      "differences": "Sonic Stratocaster: thin lightweight poplar body, 25.5-inch scale, 3x ceramic single-coil pickups."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "scaleLengthMm",
+      "snippet": "25.5-inch (648 mm) scale lightweight poplar body with 5-position blade pickup switch.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1200hqlj9js7a2kgLQ-RCHKHknJgMqaDztepZpcL9rmlQy4SMwcJRh3bQa-n3jgdjDO1dYcQr5ItBdSCbmgPbj4VepGgbVtjb_MLNFUhlo6cD4ljxeUGRkakKI_zXpVCZ25df9W8JgIjodY4JBmo="
+    },
+    {
+      "field": "defaultPickupConfig",
+      "snippet": "Trio of flat-pole ceramic single-coil pickups offering bright, clear, and punchy tone.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiM95oeZQip_6hLW8RBJ1opEZRWWJv_sv77sPUXE_CEJ-mKj5NrgsClvQrXiNdY75CHxpHburBSQHSAAMcvvT3aoi_DdaCRhYNy3mT5eKBXe6CUsRKHaul5y7ZsNN-Q7El7-oUoobbr43_n-JFoQ=="
+    }
+  ],
+  "confidence": "CONFIRMED"
+}

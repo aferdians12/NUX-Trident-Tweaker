@@ -1,0 +1,76 @@
+{
+  "id": "harley-benton-sc-450",
+  "brand": "Harley Benton",
+  "model": "SC-450",
+  "series": "Vintage Series",
+  "bodyType": "solid",
+  "scaleLengthMm": 628,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    {
+      "slot": "neck",
+      "pickupType": "humbucker",
+      "outputClass": "medium",
+      "voicing": "balanced",
+      "pickupModel": "Roswell LAF Alnico-5",
+      "mode": "full"
+    },
+    {
+      "slot": "bridge",
+      "pickupType": "humbucker",
+      "outputClass": "medium",
+      "voicing": "balanced",
+      "pickupModel": "Roswell LAF Alnico-5",
+      "mode": "full"
+    }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "SC-450Plus Push/Pull Coil-Split",
+      "positions": [
+        {
+          "slot": "neck",
+          "pickupType": "humbucker",
+          "outputClass": "low",
+          "voicing": "bright",
+          "pickupModel": "Roswell LAF Alnico-5 (Split)",
+          "mode": "coil-split"
+        },
+        {
+          "slot": "bridge",
+          "pickupType": "humbucker",
+          "outputClass": "low",
+          "voicing": "bright",
+          "pickupModel": "Roswell LAF Alnico-5 (Split)",
+          "mode": "coil-split"
+        }
+      ]
+    }
+  ],
+  "selector": "3-way toggle (+ push/pull volume coil-split on SC-450Plus)",
+  "variants": [
+    {
+      "yearFrom": 2016,
+      "yearTo": 2025,
+      "differences": "SC-450Plus: mahogany/okoume body, set-in neck, Roswell LAF Alnico-5 humbuckers with push/pull coil-split."
+    },
+    {
+      "yearFrom": 2012,
+      "yearTo": 2019,
+      "differences": "Standard SC-450 (non-Plus): shipped with generic ceramic or Wilkinson humbuckers without coil-splitting."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "scaleLengthMm",
+      "snippet": "628 mm (24.72 inch) scale length, mahogany or okoume set-in neck, 22 medium jumbo frets.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3werllBB3MJbunFS4b6nRp14WNGfMoPQLh_0axzkgs5mQFra6vM-CX4XW3eskQG1LbADW8G7oGZmUNVto2582zZYoz08aqzH9NXGPyuoUudq35P0vnbeGKG7ng1FkSrY70g_fkg=="
+    },
+    {
+      "field": "defaultPickupConfig",
+      "snippet": "2 Roswell LAF Alnico-5 vintage-style covered humbuckers with push/pull volume coil-splitting.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZs4DuPRGtLTFRL5AkaORDgGzXqt-nRUwhb-yezUIwQXiXuvVKYZAb5hINbrO8IjKs7LQ56wmBc_1rfRxeHYUVV9W232q-KkyGaqg5iGseXQDUTB7OyztN0rKwVCnhLXFKcXv5yV-VemwkN7S_N6mhTL1bQWPIXpM1WpSXm5OJ2aLL-XDigjaBS5-HGEI463aheWQpSAQ="
+    }
+  ],
+  "confidence": "CONFIRMED"
+}

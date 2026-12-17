@@ -1,0 +1,815 @@
+{
+  "_meta": {
+    "device": "NUX Trident (internal model code: NUX NME-5)",
+    "sourceBinary": "Trident.exe v2.0.1 (Cherub Technology, 2024-06-27)",
+    "evidence": "Trident.exe:.rdata VA 0x901504-0x901ab4 (model name string tables) & VA 0x3715a90 (embedded_config_0.json)",
+    "idEncodingNote": "In the 182-byte on-device preset blob, block type bytes store modelId in bits 0..5 (value & 0x3F) and bypass flag in bit 6 (0x40: 0=ON, 1=BYPASSED). Model IDs are 1-based in UI names; exact 0-based vs 1-based wire values for each block should be confirmed via hardware capture (see UNKNOWNS.md)."
+  },
+  "blocks": {
+    "NG": {
+      "blockIndex": 0,
+      "bypassConfigId": 50,
+      "ccTableRowType": 16,
+      "confidence": "CONFIRMED",
+      "evidence": "Trident.exe:VA=0x901504; NuxMidiSettingPanel@0x4ab060",
+      "models": [
+        {
+          "id": 1,
+          "name": "NOISE GATE",
+          "configKey": "1. NOISE GATE",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901504"
+        }
+      ]
+    },
+    "BST": {
+      "blockIndex": 1,
+      "bypassConfigId": 51,
+      "ccTableRowType": 19,
+      "confidence": "CONFIRMED",
+      "evidence": "Trident.exe:VA=0x9015b4-0x90160c; NuxMidiSettingPanel@0x4ab060",
+      "models": [
+        {
+          "id": 1,
+          "name": "KATANA",
+          "configKey": "1. KATANA",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9015b4"
+        },
+        {
+          "id": 2,
+          "name": "RC BST",
+          "configKey": "2. RC BST",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9015c0"
+        },
+        {
+          "id": 3,
+          "name": "AC BST",
+          "configKey": "3. AC BST",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9015cc"
+        },
+        {
+          "id": 4,
+          "name": "T SCREAMER",
+          "configKey": "4. T SCREAMER",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9015d8"
+        },
+        {
+          "id": 5,
+          "name": "BLUES DRIVE",
+          "configKey": "5. BLUES DRIVE",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9015e8"
+        },
+        {
+          "id": 6,
+          "name": "MORNING DRIVE",
+          "configKey": "6. MORNING DRIVE",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9015f8"
+        },
+        {
+          "id": 7,
+          "name": "RED DIRT",
+          "configKey": "7. RED DIRT",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x90160c"
+        }
+      ]
+    },
+    "FX": {
+      "blockIndex": 2,
+      "bypassConfigId": 52,
+      "ccTableRowType": 24,
+      "confidence": "CONFIRMED",
+      "evidence": "Trident.exe:VA=0x90151c-0x901564; UserData::applyMidiCC@0x447c53 (sub-groups: 1-3=Comp, 4-5=Filter/Wah, 6-7=Pitch/Harmony)",
+      "models": [
+        {
+          "id": 1,
+          "name": "RED COMP",
+          "configKey": "1. RED COMP",
+          "subGroup": 0,
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x90151c"
+        },
+        {
+          "id": 2,
+          "name": "K COMP",
+          "configKey": "2. K COMP",
+          "subGroup": 0,
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901528"
+        },
+        {
+          "id": 3,
+          "name": "STUDIO COMP",
+          "configKey": "3. STUDIO COMP",
+          "subGroup": 0,
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901534"
+        },
+        {
+          "id": 4,
+          "name": "DR.Q",
+          "configKey": "4. DR.Q",
+          "subGroup": 1,
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901544"
+        },
+        {
+          "id": 5,
+          "name": "WAH",
+          "configKey": "5. WAH",
+          "subGroup": 1,
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x90154c"
+        },
+        {
+          "id": 6,
+          "name": "PITCH BENDER",
+          "configKey": "6. PITCH BENDER",
+          "subGroup": 2,
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901554"
+        },
+        {
+          "id": 7,
+          "name": "HARMONY",
+          "configKey": "7. HARMONY",
+          "subGroup": 2,
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901564"
+        }
+      ]
+    },
+    "SR": {
+      "blockIndex": 3,
+      "bypassConfigId": 53,
+      "ccTableRowType": 31,
+      "confidence": "CONFIRMED",
+      "evidence": "Trident.exe:VA=0x901578; NuxSendReturnComponent@0x89e7e0",
+      "models": [
+        {
+          "id": 1,
+          "name": "SEND RETURN",
+          "configKey": "SEND RETURN",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901578"
+        }
+      ]
+    },
+    "AMP": {
+      "blockIndex": 4,
+      "bypassConfigId": 54,
+      "ccTableRowType": 36,
+      "confidence": "CONFIRMED",
+      "evidence": "Trident.exe:VA=0x901620-0x9017ac; UserData_ctor@0x4468a6 (count=0x1c=28)",
+      "models": [
+        {
+          "id": 1,
+          "name": "JAZZ CLEAN",
+          "configKey": "1. JAZZ CLEAN",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901620..0x9017ac (index 1)"
+        },
+        {
+          "id": 2,
+          "name": "DELUXE RVB",
+          "configKey": "2. DELUXE RVB",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901620..0x9017ac (index 2)"
+        },
+        {
+          "id": 3,
+          "name": "BASS MATE",
+          "configKey": "3. BASS MATE",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901620..0x9017ac (index 3)"
+        },
+        {
+          "id": 4,
+          "name": "TWEEDY",
+          "configKey": "4. TWEEDY",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901620..0x9017ac (index 4)"
+        },
+        {
+          "id": 5,
+          "name": "TWIN RVB",
+          "configKey": "5. TWIN RVB",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901620..0x9017ac (index 5)"
+        },
+        {
+          "id": 6,
+          "name": "HIWIRE",
+          "configKey": "6. HIWIRE",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901620..0x9017ac (index 6)"
+        },
+        {
+          "id": 7,
+          "name": "CALI. CRUNCH",
+          "configKey": "7. CALI. CRUNCH",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901620..0x9017ac (index 7)"
+        },
+        {
+          "id": 8,
+          "name": "CLASS A 15",
+          "configKey": "8. CLASS A 15",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901620..0x9017ac (index 8)"
+        },
+        {
+          "id": 9,
+          "name": "CLASS A 30",
+          "configKey": "9. CLASS A 30",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901620..0x9017ac (index 9)"
+        },
+        {
+          "id": 10,
+          "name": "PLEXI 100W",
+          "configKey": "10. PLEXI 100W",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901620..0x9017ac (index 10)"
+        },
+        {
+          "id": 11,
+          "name": "PLEXI 45",
+          "configKey": "11. PLEXI 45",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901620..0x9017ac (index 11)"
+        },
+        {
+          "id": 12,
+          "name": "BRIT 800",
+          "configKey": "12. BRIT 800",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901620..0x9017ac (index 12)"
+        },
+        {
+          "id": 13,
+          "name": "1987X 50W",
+          "configKey": "13. 1987X 50W",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901620..0x9017ac (index 13)"
+        },
+        {
+          "id": 14,
+          "name": "SLO 100",
+          "configKey": "14. SLO 100",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901620..0x9017ac (index 14)"
+        },
+        {
+          "id": 15,
+          "name": "FIREMAN",
+          "configKey": "15. FIREMAN",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901620..0x9017ac (index 15)"
+        },
+        {
+          "id": 16,
+          "name": "DUAL RECT",
+          "configKey": "16. DUAL RECT",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901620..0x9017ac (index 16)"
+        },
+        {
+          "id": 17,
+          "name": "DIE VH4",
+          "configKey": "17. DIE VH4",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901620..0x9017ac (index 17)"
+        },
+        {
+          "id": 18,
+          "name": "VIBRO KING",
+          "configKey": "18. VIBRO KING",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901620..0x9017ac (index 18)"
+        },
+        {
+          "id": 19,
+          "name": "BUDDA",
+          "configKey": "19. BUDDA",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901620..0x9017ac (index 19)"
+        },
+        {
+          "id": 20,
+          "name": "MR.Z 38",
+          "configKey": "20. MR.Z 38",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901620..0x9017ac (index 20)"
+        },
+        {
+          "id": 21,
+          "name": "PRINCETONE",
+          "configKey": "21. PRINCETONE",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901620..0x9017ac (index 21)"
+        },
+        {
+          "id": 22,
+          "name": "BRIT BLUES",
+          "configKey": "22. BRIT BLUES",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901620..0x9017ac (index 22)"
+        },
+        {
+          "id": 23,
+          "name": "MATCH D30",
+          "configKey": "23. MATCH D30",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901620..0x9017ac (index 23)"
+        },
+        {
+          "id": 24,
+          "name": "BRIT 2000",
+          "configKey": "24. BRIT 2000",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901620..0x9017ac (index 24)"
+        },
+        {
+          "id": 25,
+          "name": "UBER HIGAIN",
+          "configKey": "25. UBER HIGAIN",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901620..0x9017ac (index 25)"
+        },
+        {
+          "id": 26,
+          "name": "VIVO",
+          "configKey": "26. VIVO",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901620..0x9017ac (index 26)"
+        },
+        {
+          "id": 27,
+          "name": "LIONSTAR",
+          "configKey": "27. LIONSTAR",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901620..0x9017ac (index 27)"
+        },
+        {
+          "id": 28,
+          "name": "STAGEMAN",
+          "configKey": "28. STAGEMAN",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901620..0x9017ac (index 28)"
+        }
+      ]
+    },
+    "CAB": {
+      "blockIndex": 5,
+      "bypassConfigId": 55,
+      "ccTableRowType": 48,
+      "confidence": "CONFIRMED",
+      "evidence": "Trident.exe:VA=0x9017c4-0x90194c; UserData_ctor@0x4468ad (count=0x1d=29 incl. USER)",
+      "models": [
+        {
+          "id": 1,
+          "name": "JAZZ 212",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9017c4..0x901940 (index 1)"
+        },
+        {
+          "id": 2,
+          "name": "BLACK 112",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9017c4..0x901940 (index 2)"
+        },
+        {
+          "id": 3,
+          "name": "TWEED 410",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9017c4..0x901940 (index 3)"
+        },
+        {
+          "id": 4,
+          "name": "TWEED 112",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9017c4..0x901940 (index 4)"
+        },
+        {
+          "id": 5,
+          "name": "TWIN 212",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9017c4..0x901940 (index 5)"
+        },
+        {
+          "id": 6,
+          "name": "CUSTOM 412",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9017c4..0x901940 (index 6)"
+        },
+        {
+          "id": 7,
+          "name": "CALI 112",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9017c4..0x901940 (index 7)"
+        },
+        {
+          "id": 8,
+          "name": "BLUE 112",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9017c4..0x901940 (index 8)"
+        },
+        {
+          "id": 9,
+          "name": "BLUE 212",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9017c4..0x901940 (index 9)"
+        },
+        {
+          "id": 10,
+          "name": "GREEN 412",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9017c4..0x901940 (index 10)"
+        },
+        {
+          "id": 11,
+          "name": "G12L 412",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9017c4..0x901940 (index 11)"
+        },
+        {
+          "id": 12,
+          "name": "T75 412",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9017c4..0x901940 (index 12)"
+        },
+        {
+          "id": 13,
+          "name": "V30 412",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9017c4..0x901940 (index 13)"
+        },
+        {
+          "id": 14,
+          "name": "SLO 412",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9017c4..0x901940 (index 14)"
+        },
+        {
+          "id": 15,
+          "name": "HBE 412",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9017c4..0x901940 (index 15)"
+        },
+        {
+          "id": 16,
+          "name": "RECT 412",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9017c4..0x901940 (index 16)"
+        },
+        {
+          "id": 17,
+          "name": "BOTM 412",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9017c4..0x901940 (index 17)"
+        },
+        {
+          "id": 18,
+          "name": "VIBRO 212",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9017c4..0x901940 (index 18)"
+        },
+        {
+          "id": 19,
+          "name": "EVL 112",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9017c4..0x901940 (index 19)"
+        },
+        {
+          "id": 20,
+          "name": "BUTQ 212",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9017c4..0x901940 (index 20)"
+        },
+        {
+          "id": 21,
+          "name": "PRINCE 112",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9017c4..0x901940 (index 21)"
+        },
+        {
+          "id": 22,
+          "name": "BRIT 212",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9017c4..0x901940 (index 22)"
+        },
+        {
+          "id": 23,
+          "name": "DC 212",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9017c4..0x901940 (index 23)"
+        },
+        {
+          "id": 24,
+          "name": "G12M 412",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9017c4..0x901940 (index 24)"
+        },
+        {
+          "id": 25,
+          "name": "UBER 412",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9017c4..0x901940 (index 25)"
+        },
+        {
+          "id": 26,
+          "name": "PV 412",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9017c4..0x901940 (index 26)"
+        },
+        {
+          "id": 27,
+          "name": "LS 112",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9017c4..0x901940 (index 27)"
+        },
+        {
+          "id": 28,
+          "name": "M-D45",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9017c4..0x901940 (index 28)"
+        },
+        {
+          "id": 29,
+          "name": "USER",
+          "confidence": "INFERRED",
+          "evidence": "Trident.exe:VA=0x90194c; UserData_ctor@0x4468ad (total=29); exact USER IR slot IDs (>28) require hardware verification"
+        }
+      ]
+    },
+    "EQ": {
+      "blockIndex": 6,
+      "bypassConfigId": 56,
+      "ccTableRowType": 55,
+      "confidence": "CONFIRMED",
+      "evidence": "Trident.exe:VA=0x901590-0x9015a0",
+      "models": [
+        {
+          "id": 1,
+          "name": "7-BAND EQ",
+          "configKey": "1. 7-BAND EQ",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901590"
+        },
+        {
+          "id": 2,
+          "name": "PARA EQ",
+          "configKey": "2. PARA EQ",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x9015a0"
+        }
+      ]
+    },
+    "MOD": {
+      "blockIndex": 7,
+      "bypassConfigId": 57,
+      "ccTableRowType": 80,
+      "confidence": "CONFIRMED",
+      "evidence": "Trident.exe:VA=0x901964-0x9019fc; UserData::applyMidiCC@0x447c98 (sub-groups: 1-9, 10, 11-13)",
+      "models": [
+        {
+          "id": 1,
+          "name": "CE-1",
+          "configKey": "1. CE-1",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901964..0x9019fc (index 1)"
+        },
+        {
+          "id": 2,
+          "name": "ST CHORUS",
+          "configKey": "2. ST CHORUS",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901964..0x9019fc (index 2)"
+        },
+        {
+          "id": 3,
+          "name": "FLANGER",
+          "configKey": "3. FLANGER",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901964..0x9019fc (index 3)"
+        },
+        {
+          "id": 4,
+          "name": "CHORUS+",
+          "configKey": "4. CHORUS+",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901964..0x9019fc (index 4)"
+        },
+        {
+          "id": 5,
+          "name": "ROTARY SPK",
+          "configKey": "5. ROTARY SPK",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901964..0x9019fc (index 5)"
+        },
+        {
+          "id": 6,
+          "name": "VIBRATO",
+          "configKey": "6. VIBRATO",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901964..0x9019fc (index 6)"
+        },
+        {
+          "id": 7,
+          "name": "DETUNE",
+          "configKey": "7. DETUNE",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901964..0x9019fc (index 7)"
+        },
+        {
+          "id": 8,
+          "name": "CE-2",
+          "configKey": "8. CE-2",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901964..0x9019fc (index 8)"
+        },
+        {
+          "id": 9,
+          "name": "SCH-1",
+          "configKey": "9. SCH-1",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901964..0x9019fc (index 9)"
+        },
+        {
+          "id": 10,
+          "name": "TREMOLO",
+          "configKey": "10. TREMOLO",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901964..0x9019fc (index 10)"
+        },
+        {
+          "id": 11,
+          "name": "PHASE 90",
+          "configKey": "11. PHASE 90",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901964..0x9019fc (index 11)"
+        },
+        {
+          "id": 12,
+          "name": "PHASE 100",
+          "configKey": "12. PHASE 100",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901964..0x9019fc (index 12)"
+        },
+        {
+          "id": 13,
+          "name": "U-VIBE",
+          "configKey": "13. U-VIBE",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901964..0x9019fc (index 13)"
+        }
+      ]
+    },
+    "DLY": {
+      "blockIndex": 8,
+      "bypassConfigId": 58,
+      "ccTableRowType": 87,
+      "confidence": "CONFIRMED",
+      "evidence": "Trident.exe:VA=0x901a10-0x901a50; UserData::applyMidiCC@0x447cd8",
+      "models": [
+        {
+          "id": 1,
+          "name": "ANALOG DELAY",
+          "configKey": "1. ANALOG DELAY",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901a10..0x901a50 (index 1)"
+        },
+        {
+          "id": 2,
+          "name": "MODULATION",
+          "configKey": "2. MODULATION",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901a10..0x901a50 (index 2)"
+        },
+        {
+          "id": 3,
+          "name": "TAPE ECHO",
+          "configKey": "3. TAPE ECHO",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901a10..0x901a50 (index 3)"
+        },
+        {
+          "id": 4,
+          "name": "DIGI DELAY",
+          "configKey": "4. DIGI DELAY",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901a10..0x901a50 (index 4)"
+        },
+        {
+          "id": 5,
+          "name": "PAN DELAY",
+          "configKey": "5. PAN DELAY",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901a10..0x901a50 (index 5)"
+        }
+      ]
+    },
+    "RVB": {
+      "blockIndex": 9,
+      "bypassConfigId": 59,
+      "ccTableRowType": 93,
+      "confidence": "CONFIRMED",
+      "evidence": "Trident.exe:VA=0x901a68-0x901a94; UserData::applyMidiCC@0x447d17",
+      "models": [
+        {
+          "id": 1,
+          "name": "SPRING",
+          "configKey": "1. SPRING",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901a68..0x901a94 (index 1)"
+        },
+        {
+          "id": 2,
+          "name": "PLATE",
+          "configKey": "2. PLATE",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901a68..0x901a94 (index 2)"
+        },
+        {
+          "id": 3,
+          "name": "SHIMMER",
+          "configKey": "3. SHIMMER",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901a68..0x901a94 (index 3)"
+        },
+        {
+          "id": 4,
+          "name": "ROOM",
+          "configKey": "4. ROOM",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901a68..0x901a94 (index 4)"
+        },
+        {
+          "id": 5,
+          "name": "HALL",
+          "configKey": "5. HALL",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901a68..0x901a94 (index 5)"
+        }
+      ]
+    },
+    "MIC": {
+      "blockIndex": null,
+      "confidence": "CONFIRMED",
+      "evidence": "Trident.exe:VA=0x901a9c-0x901ab4; Cab mic position strings at VA=0x8fb64c-0x8fb664 (MIC EDGE, MIC MIDDLE, MIC CENTER)",
+      "models": [
+        {
+          "id": 1,
+          "name": "SM57",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901a9c"
+        },
+        {
+          "id": 2,
+          "name": "E906",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901aa4"
+        },
+        {
+          "id": 3,
+          "name": "U87",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901aac"
+        },
+        {
+          "id": 4,
+          "name": "C414",
+          "confidence": "CONFIRMED",
+          "evidence": "Trident.exe:VA=0x901ab4"
+        }
+      ],
+      "micPositions": [
+        {
+          "id": 0,
+          "name": "MIC EDGE",
+          "confidence": "INFERRED",
+          "evidence": "Trident.exe:VA=0x8fb64c"
+        },
+        {
+          "id": 1,
+          "name": "MIC MIDDLE",
+          "confidence": "INFERRED",
+          "evidence": "Trident.exe:VA=0x8fb658"
+        },
+        {
+          "id": 2,
+          "name": "MIC CENTER",
+          "confidence": "INFERRED",
+          "evidence": "Trident.exe:VA=0x8fb664"
+        }
+      ]
+    }
+  }
+}

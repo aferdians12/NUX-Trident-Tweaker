@@ -1,0 +1,338 @@
+{
+  "band": "The Jimi Hendrix Experience",
+  "guitarists": [
+    {
+      "name": "Jimi Hendrix",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "guitars but is most associated with the Fender Stratocaster. He acquired his first in 1966, when"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "Duosonics, two different Gibson Flying Vs, a Gibson Les Paul, three Gibson SGs, a Gretsch Corvette,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "fferent Gibson Flying Vs, a Gibson Les Paul, three Gibson SGs, a Gretsch Corvette, and a"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Jaguar / Mustang",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "three Gibson SGs, a Gretsch Corvette, and a Fender Jaguar. He used a white Gibson SG"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "1941, after moving to Seattle, Washington, Al met Lucille Jeter at a dance; they married on"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Twin Reverb",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "in the US, he used an 85-watt Fender Twin Reverb amplifier. When Chandler brought Hendrix to"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "Hendrix bought four speaker cabinets and three 100-watt Super Lead amplifiers; he grew accustomed to using"
+        },
+        {
+          "type": "pedal",
+          "name": "Electro-Harmonix Big Muff / Fuzz",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "Raining, Still Dreaming\". Hendrix used a Dallas Arbiter Fuzz Face and a Vox wah pedal during"
+        },
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "in mainstream rock, such as fuzz distortion, Octavia, wah-wah, and Uni-Vibe. He was the first musician"
+        },
+        {
+          "type": "pedal",
+          "name": "Shin-ei Uni-Vibe",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "rock, such as fuzz distortion, Octavia, wah-wah, and Uni-Vibe. He was the first musician to use"
+        }
+      ],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain centered on Fender Twin Reverb and Marshall 1959 Super Lead Plexi with Electro-Harmonix Big Muff / Fuzz / Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Introduction & Tune‐Up",
+      "album": "The Last Experience",
+      "year": 2002,
+      "guitarist": "Jimi Hendrix",
+      "toneNotes": "The Jimi Hendrix Experience studio track (2002); Classic rock dynamic breakup and singing midrange sustain centered on Fender Twin Reverb and Marshall 1959 Super Lead Plexi with Electro-Harmonix Big Muff / Fuzz / Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "guitars but is most associated with the Fender Stratocaster. He acquired his first in 1966, when"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "Duosonics, two different Gibson Flying Vs, a Gibson Les Paul, three Gibson SGs, a Gretsch Corvette,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "fferent Gibson Flying Vs, a Gibson Les Paul, three Gibson SGs, a Gretsch Corvette, and a"
+        }
+      ]
+    },
+    {
+      "title": "Getting My Heart Back Together Again",
+      "album": "The Last Experience",
+      "year": 2002,
+      "guitarist": "Jimi Hendrix",
+      "toneNotes": "The Jimi Hendrix Experience studio track (2002); Classic rock dynamic breakup and singing midrange sustain centered on Fender Twin Reverb and Marshall 1959 Super Lead Plexi with Electro-Harmonix Big Muff / Fuzz / Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "guitars but is most associated with the Fender Stratocaster. He acquired his first in 1966, when"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "Duosonics, two different Gibson Flying Vs, a Gibson Les Paul, three Gibson SGs, a Gretsch Corvette,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "fferent Gibson Flying Vs, a Gibson Les Paul, three Gibson SGs, a Gretsch Corvette, and a"
+        }
+      ]
+    },
+    {
+      "title": "Voodoo Chile (slight return)",
+      "album": "The Last Experience",
+      "year": 2002,
+      "guitarist": "Jimi Hendrix",
+      "toneNotes": "The Jimi Hendrix Experience studio track (2002); Classic rock dynamic breakup and singing midrange sustain centered on Fender Twin Reverb and Marshall 1959 Super Lead Plexi with Electro-Harmonix Big Muff / Fuzz / Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "guitars but is most associated with the Fender Stratocaster. He acquired his first in 1966, when"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "Duosonics, two different Gibson Flying Vs, a Gibson Les Paul, three Gibson SGs, a Gretsch Corvette,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "fferent Gibson Flying Vs, a Gibson Les Paul, three Gibson SGs, a Gretsch Corvette, and a"
+        }
+      ]
+    },
+    {
+      "title": "Red House",
+      "album": "The Last Experience",
+      "year": 2002,
+      "guitarist": "Jimi Hendrix",
+      "toneNotes": "The Jimi Hendrix Experience studio track (2002); Classic rock dynamic breakup and singing midrange sustain centered on Fender Twin Reverb and Marshall 1959 Super Lead Plexi with Electro-Harmonix Big Muff / Fuzz / Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "guitars but is most associated with the Fender Stratocaster. He acquired his first in 1966, when"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "Duosonics, two different Gibson Flying Vs, a Gibson Les Paul, three Gibson SGs, a Gretsch Corvette,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "fferent Gibson Flying Vs, a Gibson Les Paul, three Gibson SGs, a Gretsch Corvette, and a"
+        }
+      ]
+    },
+    {
+      "title": "Stone Free",
+      "album": "The Last Experience",
+      "year": 2002,
+      "guitarist": "Jimi Hendrix",
+      "toneNotes": "The Jimi Hendrix Experience studio track (2002); Classic rock dynamic breakup and singing midrange sustain centered on Fender Twin Reverb and Marshall 1959 Super Lead Plexi with Electro-Harmonix Big Muff / Fuzz / Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "guitars but is most associated with the Fender Stratocaster. He acquired his first in 1966, when"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "Duosonics, two different Gibson Flying Vs, a Gibson Les Paul, three Gibson SGs, a Gretsch Corvette,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "fferent Gibson Flying Vs, a Gibson Les Paul, three Gibson SGs, a Gretsch Corvette, and a"
+        }
+      ]
+    },
+    {
+      "title": "Little Miss Lover",
+      "album": "50,000,000 Soulwax Fans Can’t Be Wrong",
+      "year": 2005,
+      "guitarist": "Jimi Hendrix",
+      "toneNotes": "The Jimi Hendrix Experience studio track (2005); Classic rock dynamic breakup and singing midrange sustain centered on Fender Twin Reverb and Marshall 1959 Super Lead Plexi with Electro-Harmonix Big Muff / Fuzz / Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "guitars but is most associated with the Fender Stratocaster. He acquired his first in 1966, when"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "Duosonics, two different Gibson Flying Vs, a Gibson Les Paul, three Gibson SGs, a Gretsch Corvette,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "fferent Gibson Flying Vs, a Gibson Les Paul, three Gibson SGs, a Gretsch Corvette, and a"
+        }
+      ]
+    },
+    {
+      "title": "Foxey Lady (1968‐10‐12 2nd show)",
+      "album": "Winterland",
+      "year": 2011,
+      "guitarist": "Jimi Hendrix",
+      "toneNotes": "The Jimi Hendrix Experience studio track (2011); Classic rock dynamic breakup and singing midrange sustain centered on Fender Twin Reverb and Marshall 1959 Super Lead Plexi with Electro-Harmonix Big Muff / Fuzz / Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "guitars but is most associated with the Fender Stratocaster. He acquired his first in 1966, when"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "Duosonics, two different Gibson Flying Vs, a Gibson Les Paul, three Gibson SGs, a Gretsch Corvette,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "fferent Gibson Flying Vs, a Gibson Les Paul, three Gibson SGs, a Gretsch Corvette, and a"
+        }
+      ]
+    },
+    {
+      "title": "Purple Haze",
+      "album": "Wild CD 03",
+      "year": 1995,
+      "guitarist": "Jimi Hendrix",
+      "toneNotes": "The Jimi Hendrix Experience studio track (1995); Classic rock dynamic breakup and singing midrange sustain centered on Fender Twin Reverb and Marshall 1959 Super Lead Plexi with Electro-Harmonix Big Muff / Fuzz / Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "guitars but is most associated with the Fender Stratocaster. He acquired his first in 1966, when"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "Duosonics, two different Gibson Flying Vs, a Gibson Les Paul, three Gibson SGs, a Gretsch Corvette,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+          "evidence": "fferent Gibson Flying Vs, a Gibson Les Paul, three Gibson SGs, a Gretsch Corvette, and a"
+        }
+      ]
+    }
+  ]
+}

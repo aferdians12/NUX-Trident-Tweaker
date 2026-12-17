@@ -1,0 +1,35 @@
+{
+  "version": "1.0.0",
+  "ownerGuitars": [
+    {
+      "id": "owner-prs-se-mark-tremonti",
+      "name": "PRS SE Mark Tremonti Signature (2021 MIK)",
+      "guitar_model_id": "prs-se-mark-tremonti-signature",
+      "variant_id": "prs-se-tremonti-trem-up-2021",
+      "custom_config_json": null,
+      "pickups_stock": true,
+      "swapped_pickups_json": null,
+      "default_selector_position": "bridge",
+      "tuning": "E Standard",
+      "string_gauge": ".010-.046",
+      "is_default": true,
+      "active": true,
+      "notes": "2021 Made in Korea, stock Tremonti 'S' pickups, .010 gauge, bridge preferred."
+    },
+    {
+      "id": "owner-prs-se-nf3",
+      "name": "PRS SE NF3 (2025)",
+      "guitar_model_id": "prs-se-nf3",
+      "variant_id": "prs-se-nf3-2024-2025",
+      "custom_config_json": null,
+      "pickups_stock": true,
+      "swapped_pickups_json": null,
+      "default_selector_position": "neck+bridge",
+      "tuning": "E Standard",
+      "string_gauge": ".010-.046",
+      "is_default": false,
+      "active": true,
+      "notes": "2025 PRS SE NF3, stock Narrowfield DD 'S' pickups, .010 gauge, neck and bridge preferred."
+    }
+  ]
+}

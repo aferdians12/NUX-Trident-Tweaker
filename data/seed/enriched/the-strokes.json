@@ -1,0 +1,279 @@
+{
+  "band": "The Strokes",
+  "guitarists": [
+    {
+      "name": "Nick Valensi",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nick_Valensi",
+          "evidence": "Hammond, Jr.'s backup guitars, which include a Gibson Les Paul Jr. and a Les Paul Special."
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nick_Valensi",
+          "evidence": "a Les Paul Custom in black, a Fender Telecaster Custom (which he can be seen using"
+        },
+        {
+          "type": "cab",
+          "name": "Fender Twin 2x12 Open Back",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nick_Valensi",
+          "evidence": "Man, and Boss Blues Driver. He uses a Fender Super-Sonic 100-watt head into two Fender 2x12\""
+        },
+        {
+          "type": "pedal",
+          "name": "Ibanez Tube Screamer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nick_Valensi",
+          "evidence": "included the Visual Sound Jekyll & Hyde Ultimate overdrive pedal, Boss TR-2 Tremolo, Vox Cooltron Bulldog"
+        },
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nick_Valensi",
+          "evidence": "his part he played a rousing rendition of \"Wah-Wah\". == Instruments and influences == Valensi's main"
+        },
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nick_Valensi",
+          "evidence": "MXR Micro Amp, Boss TU-2 Chromatic Tuner, Electro-Harmonix Memory Man, and Boss Blues Driver. He uses"
+        }
+      ],
+      "toneSummary": "Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification with Ibanez Tube Screamer / Dunlop Cry Baby Wah, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Barely Legal (version 2)",
+      "album": "Lost Treasures",
+      "year": 2002,
+      "guitarist": "Nick Valensi",
+      "toneNotes": "The Strokes studio track (2002); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification with Ibanez Tube Screamer / Dunlop Cry Baby Wah, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nick_Valensi",
+          "evidence": "Hammond, Jr.'s backup guitars, which include a Gibson Les Paul Jr. and a Les Paul Special."
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nick_Valensi",
+          "evidence": "a Les Paul Custom in black, a Fender Telecaster Custom (which he can be seen using"
+        },
+        {
+          "type": "cab",
+          "name": "Fender Twin 2x12 Open Back",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nick_Valensi",
+          "evidence": "Man, and Boss Blues Driver. He uses a Fender Super-Sonic 100-watt head into two Fender 2x12\""
+        }
+      ]
+    },
+    {
+      "title": "This Life",
+      "album": "Lost Treasures",
+      "year": 2002,
+      "guitarist": "Nick Valensi",
+      "toneNotes": "The Strokes studio track (2002); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification with Ibanez Tube Screamer / Dunlop Cry Baby Wah, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nick_Valensi",
+          "evidence": "Hammond, Jr.'s backup guitars, which include a Gibson Les Paul Jr. and a Les Paul Special."
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nick_Valensi",
+          "evidence": "a Les Paul Custom in black, a Fender Telecaster Custom (which he can be seen using"
+        },
+        {
+          "type": "cab",
+          "name": "Fender Twin 2x12 Open Back",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nick_Valensi",
+          "evidence": "Man, and Boss Blues Driver. He uses a Fender Super-Sonic 100-watt head into two Fender 2x12\""
+        }
+      ]
+    },
+    {
+      "title": "Last Night (version 2)",
+      "album": "Lost Treasures",
+      "year": 2002,
+      "guitarist": "Nick Valensi",
+      "toneNotes": "The Strokes studio track (2002); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification with Ibanez Tube Screamer / Dunlop Cry Baby Wah, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nick_Valensi",
+          "evidence": "Hammond, Jr.'s backup guitars, which include a Gibson Les Paul Jr. and a Les Paul Special."
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nick_Valensi",
+          "evidence": "a Les Paul Custom in black, a Fender Telecaster Custom (which he can be seen using"
+        },
+        {
+          "type": "cab",
+          "name": "Fender Twin 2x12 Open Back",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nick_Valensi",
+          "evidence": "Man, and Boss Blues Driver. He uses a Fender Super-Sonic 100-watt head into two Fender 2x12\""
+        }
+      ]
+    },
+    {
+      "title": "Hard to Explain (version 2)",
+      "album": "Lost Treasures",
+      "year": 2002,
+      "guitarist": "Nick Valensi",
+      "toneNotes": "The Strokes studio track (2002); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification with Ibanez Tube Screamer / Dunlop Cry Baby Wah, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nick_Valensi",
+          "evidence": "Hammond, Jr.'s backup guitars, which include a Gibson Les Paul Jr. and a Les Paul Special."
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nick_Valensi",
+          "evidence": "a Les Paul Custom in black, a Fender Telecaster Custom (which he can be seen using"
+        },
+        {
+          "type": "cab",
+          "name": "Fender Twin 2x12 Open Back",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nick_Valensi",
+          "evidence": "Man, and Boss Blues Driver. He uses a Fender Super-Sonic 100-watt head into two Fender 2x12\""
+        }
+      ]
+    },
+    {
+      "title": "Last Nite",
+      "album": "This CD Is on Fire",
+      "year": 2004,
+      "guitarist": "Nick Valensi",
+      "toneNotes": "The Strokes studio track (2004); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification with Ibanez Tube Screamer / Dunlop Cry Baby Wah, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nick_Valensi",
+          "evidence": "Hammond, Jr.'s backup guitars, which include a Gibson Les Paul Jr. and a Les Paul Special."
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nick_Valensi",
+          "evidence": "a Les Paul Custom in black, a Fender Telecaster Custom (which he can be seen using"
+        },
+        {
+          "type": "cab",
+          "name": "Fender Twin 2x12 Open Back",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nick_Valensi",
+          "evidence": "Man, and Boss Blues Driver. He uses a Fender Super-Sonic 100-watt head into two Fender 2x12\""
+        }
+      ]
+    },
+    {
+      "title": "The Rhythm Song",
+      "album": "This CD Is on Fire",
+      "year": 2004,
+      "guitarist": "Nick Valensi",
+      "toneNotes": "The Strokes studio track (2004); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification with Ibanez Tube Screamer / Dunlop Cry Baby Wah, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nick_Valensi",
+          "evidence": "Hammond, Jr.'s backup guitars, which include a Gibson Les Paul Jr. and a Les Paul Special."
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nick_Valensi",
+          "evidence": "a Les Paul Custom in black, a Fender Telecaster Custom (which he can be seen using"
+        },
+        {
+          "type": "cab",
+          "name": "Fender Twin 2x12 Open Back",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nick_Valensi",
+          "evidence": "Man, and Boss Blues Driver. He uses a Fender Super-Sonic 100-watt head into two Fender 2x12\""
+        }
+      ]
+    },
+    {
+      "title": "Reptilia",
+      "album": "Brits 25",
+      "year": 2005,
+      "guitarist": "Nick Valensi",
+      "toneNotes": "The Strokes studio track (2005); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification with Ibanez Tube Screamer / Dunlop Cry Baby Wah, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nick_Valensi",
+          "evidence": "Hammond, Jr.'s backup guitars, which include a Gibson Les Paul Jr. and a Les Paul Special."
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nick_Valensi",
+          "evidence": "a Les Paul Custom in black, a Fender Telecaster Custom (which he can be seen using"
+        },
+        {
+          "type": "cab",
+          "name": "Fender Twin 2x12 Open Back",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nick_Valensi",
+          "evidence": "Man, and Boss Blues Driver. He uses a Fender Super-Sonic 100-watt head into two Fender 2x12\""
+        }
+      ]
+    }
+  ]
+}

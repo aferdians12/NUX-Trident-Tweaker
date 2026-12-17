@@ -1,0 +1,296 @@
+{
+  "band": "Journey",
+  "guitarists": [
+    {
+      "name": "Neal Schon",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Schon",
+          "evidence": "was stolen, he replaced it with a '56 Les Paul Goldtop reissue that he used for"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Schon",
+          "evidence": "album Beyond the Thunder, and more recently uses Paul Reed Smith guitars. In the late 1980s,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Schon",
+          "evidence": "Stella, followed two years later by a Gibson ES-335. When the 335 was stolen, he replaced"
+        },
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Schon",
+          "evidence": "Satriani model and occasionally uses a Buddy Guy wah pedal. == Personal life == Schon's first"
+        }
+      ],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification with Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Stone in Love",
+      "album": "Stage Journey",
+      "year": 1991,
+      "guitarist": "Neal Schon",
+      "toneNotes": "Journey studio track (1991); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification with Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Schon",
+          "evidence": "was stolen, he replaced it with a '56 Les Paul Goldtop reissue that he used for"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Schon",
+          "evidence": "album Beyond the Thunder, and more recently uses Paul Reed Smith guitars. In the late 1980s,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Schon",
+          "evidence": "Stella, followed two years later by a Gibson ES-335. When the 335 was stolen, he replaced"
+        }
+      ]
+    },
+    {
+      "title": "Open Arms",
+      "album": "Stage Journey",
+      "year": 1991,
+      "guitarist": "Neal Schon",
+      "toneNotes": "Journey studio track (1991); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification with Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Schon",
+          "evidence": "was stolen, he replaced it with a '56 Les Paul Goldtop reissue that he used for"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Schon",
+          "evidence": "album Beyond the Thunder, and more recently uses Paul Reed Smith guitars. In the late 1980s,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Schon",
+          "evidence": "Stella, followed two years later by a Gibson ES-335. When the 335 was stolen, he replaced"
+        }
+      ]
+    },
+    {
+      "title": "Any Way You Want It",
+      "album": "Revelation",
+      "year": 2008,
+      "guitarist": "Neal Schon",
+      "toneNotes": "Journey studio track (2008); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification with Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Schon",
+          "evidence": "was stolen, he replaced it with a '56 Les Paul Goldtop reissue that he used for"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Schon",
+          "evidence": "album Beyond the Thunder, and more recently uses Paul Reed Smith guitars. In the late 1980s,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Schon",
+          "evidence": "Stella, followed two years later by a Gibson ES-335. When the 335 was stolen, he replaced"
+        }
+      ]
+    },
+    {
+      "title": "Lights",
+      "album": "Stage Journey",
+      "year": 1991,
+      "guitarist": "Neal Schon",
+      "toneNotes": "Journey studio track (1991); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification with Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Schon",
+          "evidence": "was stolen, he replaced it with a '56 Les Paul Goldtop reissue that he used for"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Schon",
+          "evidence": "album Beyond the Thunder, and more recently uses Paul Reed Smith guitars. In the late 1980s,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Schon",
+          "evidence": "Stella, followed two years later by a Gibson ES-335. When the 335 was stolen, he replaced"
+        }
+      ]
+    },
+    {
+      "title": "Wheel in the Sky",
+      "album": "Eternal Hits 2000, Vol. 1",
+      "year": 1999,
+      "guitarist": "Neal Schon",
+      "toneNotes": "Journey studio track (1999); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification with Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Schon",
+          "evidence": "was stolen, he replaced it with a '56 Les Paul Goldtop reissue that he used for"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Schon",
+          "evidence": "album Beyond the Thunder, and more recently uses Paul Reed Smith guitars. In the late 1980s,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Schon",
+          "evidence": "Stella, followed two years later by a Gibson ES-335. When the 335 was stolen, he replaced"
+        }
+      ]
+    },
+    {
+      "title": "When You Love a Woman (radio edit)",
+      "album": "Kuschelrock 11",
+      "year": 1997,
+      "guitarist": "Neal Schon",
+      "toneNotes": "Journey studio track (1997); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification with Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Schon",
+          "evidence": "was stolen, he replaced it with a '56 Les Paul Goldtop reissue that he used for"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Schon",
+          "evidence": "album Beyond the Thunder, and more recently uses Paul Reed Smith guitars. In the late 1980s,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Schon",
+          "evidence": "Stella, followed two years later by a Gibson ES-335. When the 335 was stolen, he replaced"
+        }
+      ]
+    },
+    {
+      "title": "Edge of the Moment",
+      "album": "Eclipse",
+      "year": 2011,
+      "guitarist": "Neal Schon",
+      "toneNotes": "Journey studio track (2011); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification with Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Schon",
+          "evidence": "was stolen, he replaced it with a '56 Les Paul Goldtop reissue that he used for"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Schon",
+          "evidence": "album Beyond the Thunder, and more recently uses Paul Reed Smith guitars. In the late 1980s,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Schon",
+          "evidence": "Stella, followed two years later by a Gibson ES-335. When the 335 was stolen, he replaced"
+        }
+      ]
+    },
+    {
+      "title": "City of Hope",
+      "album": "Eclipse",
+      "year": 2011,
+      "guitarist": "Neal Schon",
+      "toneNotes": "Journey studio track (2011); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification with Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Schon",
+          "evidence": "was stolen, he replaced it with a '56 Les Paul Goldtop reissue that he used for"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Schon",
+          "evidence": "album Beyond the Thunder, and more recently uses Paul Reed Smith guitars. In the late 1980s,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Schon",
+          "evidence": "Stella, followed two years later by a Gibson ES-335. When the 335 was stolen, he replaced"
+        }
+      ]
+    }
+  ]
+}

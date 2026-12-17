@@ -1,0 +1,86 @@
+{
+  "band": "Fall Out Boy",
+  "guitarists": [],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Dance Dance (Tommie Sunshine's Brooklyn Fire retouch)",
+      "album": "Tommie Sunshine Presents: Ultra.Rock Remixed",
+      "year": 2007,
+      "guitarist": "",
+      "toneNotes": "Fall Out Boy studio track (2007); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Miss Missing You",
+      "album": "Save Rock and Roll",
+      "year": 2013,
+      "guitarist": "",
+      "toneNotes": "Fall Out Boy studio track (2013); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Death Valley",
+      "album": "Save Rock and Roll",
+      "year": 2013,
+      "guitarist": "",
+      "toneNotes": "Fall Out Boy studio track (2013); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Young and Menace",
+      "album": "Promo Only: Modern Rock Radio, June 2017",
+      "year": 2017,
+      "guitarist": "",
+      "toneNotes": "Fall Out Boy studio track (2017); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Sugar, We’re Goin Down (instrumental)",
+      "album": "From Under the Cork Tree (20th Anniversary Deluxe)",
+      "year": 2025,
+      "guitarist": "",
+      "toneNotes": "Fall Out Boy studio track (2025); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Heaven, Iowa",
+      "album": "So Much (for) Stardust",
+      "year": 2023,
+      "guitarist": "",
+      "toneNotes": "Fall Out Boy studio track (2023); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Thnks fr th Mmrs",
+      "album": "Fit: The Soundtrack to Your Fitness",
+      "year": 2011,
+      "guitarist": "",
+      "toneNotes": "Fall Out Boy studio track (2011); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Snitches and Talkers Get Stitches and Walkers",
+      "album": "FUCT: The Lost Songs",
+      "year": 2026,
+      "guitarist": "",
+      "toneNotes": "Fall Out Boy studio track (2026); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    }
+  ]
+}

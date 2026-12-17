@@ -1,0 +1,262 @@
+{
+  "band": "U2",
+  "guitarists": [
+    {
+      "name": "The Edge",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/U2",
+          "evidence": "days, the Edge's only guitar was his 1976 Gibson Explorer Limited Edition, which became a signature"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/U2",
+          "evidence": "would play in a normal way\". His 1964 Vox AC30 \"Top Boost\" amplifier (housed in a"
+        },
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/U2",
+          "evidence": "r sound is frequently modulated with a delay set to a dotted eighth note for rhythmic"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_Edge",
+          "evidence": "in collaboration with the Edge: the Edge Signature Stratocaster and the Fender Edge Deluxe, respectively. =="
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_Edge",
+          "evidence": "Music Festival, the Edge was honoured with the Les Paul Spirit Award by the Les Paul"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_Edge",
+          "evidence": "days, the Edge's only guitar was his 1976 Gibson Explorer Limited Edition, which became a signature"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_Edge",
+          "evidence": "contribute to the Edge's unique sound. His 1964 Vox AC30 \"Top Boost\" amplifier (housed in a"
+        },
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_Edge",
+          "evidence": "r sound is frequently modulated with a delay set to a dotted eighth note for rhythmic"
+        }
+      ],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Vox AC30 with Roland / Boss Tape Echo / Delay / Roland / Boss Tape Echo / Delay.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": [
+    {
+      "title": "紅夜",
+      "album": "東方萃夢想 〜 Immaterial and Missing Power",
+      "year": 2004,
+      "guitarist": "The Edge",
+      "toneNotes": "U2 studio track (2004); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Vox AC30 with Roland / Boss Tape Echo / Delay / Roland / Boss Tape Echo / Delay.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/U2",
+          "evidence": "days, the Edge's only guitar was his 1976 Gibson Explorer Limited Edition, which became a signature"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/U2",
+          "evidence": "would play in a normal way\". His 1964 Vox AC30 \"Top Boost\" amplifier (housed in a"
+        },
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/U2",
+          "evidence": "r sound is frequently modulated with a delay set to a dotted eighth note for rhythmic"
+        }
+      ]
+    },
+    {
+      "title": "砕月",
+      "album": "東方萃夢想 〜 Immaterial and Missing Power",
+      "year": 2004,
+      "guitarist": "The Edge",
+      "toneNotes": "U2 studio track (2004); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Vox AC30 with Roland / Boss Tape Echo / Delay / Roland / Boss Tape Echo / Delay.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/U2",
+          "evidence": "days, the Edge's only guitar was his 1976 Gibson Explorer Limited Edition, which became a signature"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/U2",
+          "evidence": "would play in a normal way\". His 1964 Vox AC30 \"Top Boost\" amplifier (housed in a"
+        },
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/U2",
+          "evidence": "r sound is frequently modulated with a delay set to a dotted eighth note for rhythmic"
+        }
+      ]
+    },
+    {
+      "title": "An Cat Dubh",
+      "album": "Boy",
+      "year": 1980,
+      "guitarist": "The Edge",
+      "toneNotes": "U2 studio track (1980); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Vox AC30 with Roland / Boss Tape Echo / Delay / Roland / Boss Tape Echo / Delay.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/U2",
+          "evidence": "days, the Edge's only guitar was his 1976 Gibson Explorer Limited Edition, which became a signature"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/U2",
+          "evidence": "would play in a normal way\". His 1964 Vox AC30 \"Top Boost\" amplifier (housed in a"
+        },
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/U2",
+          "evidence": "r sound is frequently modulated with a delay set to a dotted eighth note for rhythmic"
+        }
+      ]
+    },
+    {
+      "title": "Mysterious Ways (Rock 2000 mix)",
+      "album": "Strawberry: Remixes for Next Generation",
+      "year": 2001,
+      "guitarist": "The Edge",
+      "toneNotes": "U2 studio track (2001); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Vox AC30 with Roland / Boss Tape Echo / Delay / Roland / Boss Tape Echo / Delay.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/U2",
+          "evidence": "days, the Edge's only guitar was his 1976 Gibson Explorer Limited Edition, which became a signature"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/U2",
+          "evidence": "would play in a normal way\". His 1964 Vox AC30 \"Top Boost\" amplifier (housed in a"
+        },
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/U2",
+          "evidence": "r sound is frequently modulated with a delay set to a dotted eighth note for rhythmic"
+        }
+      ]
+    },
+    {
+      "title": "Where the Streets Have No Name",
+      "album": "M.L.K.",
+      "year": 1992,
+      "guitarist": "The Edge",
+      "toneNotes": "U2 studio track (1992); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Vox AC30 with Roland / Boss Tape Echo / Delay / Roland / Boss Tape Echo / Delay.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/U2",
+          "evidence": "days, the Edge's only guitar was his 1976 Gibson Explorer Limited Edition, which became a signature"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/U2",
+          "evidence": "would play in a normal way\". His 1964 Vox AC30 \"Top Boost\" amplifier (housed in a"
+        },
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/U2",
+          "evidence": "r sound is frequently modulated with a delay set to a dotted eighth note for rhythmic"
+        }
+      ]
+    },
+    {
+      "title": "Sunday Bloody Sunday",
+      "album": "Stop the Traffic: Rock & Roll",
+      "year": 1991,
+      "guitarist": "The Edge",
+      "toneNotes": "U2 studio track (1991); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Vox AC30 with Roland / Boss Tape Echo / Delay / Roland / Boss Tape Echo / Delay.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/U2",
+          "evidence": "days, the Edge's only guitar was his 1976 Gibson Explorer Limited Edition, which became a signature"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/U2",
+          "evidence": "would play in a normal way\". His 1964 Vox AC30 \"Top Boost\" amplifier (housed in a"
+        },
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/U2",
+          "evidence": "r sound is frequently modulated with a delay set to a dotted eighth note for rhythmic"
+        }
+      ]
+    }
+  ]
+}

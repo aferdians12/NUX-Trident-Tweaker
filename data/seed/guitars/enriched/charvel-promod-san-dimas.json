@@ -1,0 +1,71 @@
+{
+  "id": "charvel-promod-san-dimas",
+  "brand": "Charvel",
+  "model": "Pro-Mod San Dimas",
+  "series": "Pro-Mod",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    {
+      "slot": "neck",
+      "pickupType": "humbucker",
+      "outputClass": "medium",
+      "voicing": "balanced",
+      "pickupModel": "Seymour Duncan '59 SH-1N",
+      "mode": "full"
+    },
+    {
+      "slot": "bridge",
+      "pickupType": "humbucker",
+      "outputClass": "high",
+      "voicing": "bright",
+      "pickupModel": "Seymour Duncan JB TB-4",
+      "mode": "full"
+    }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "Volume Push/Pull Coil-Split",
+      "positions": [
+        {
+          "slot": "neck",
+          "pickupType": "humbucker",
+          "outputClass": "low",
+          "voicing": "bright",
+          "pickupModel": "Seymour Duncan '59 SH-1N (Split)",
+          "mode": "coil-split"
+        },
+        {
+          "slot": "bridge",
+          "pickupType": "humbucker",
+          "outputClass": "medium",
+          "voicing": "bright",
+          "pickupModel": "Seymour Duncan JB TB-4 (Split)",
+          "mode": "coil-split"
+        }
+      ]
+    }
+  ],
+  "selector": "3-way blade + push/pull volume coil-split + No-Load tone",
+  "variants": [
+    {
+      "yearFrom": 2016,
+      "yearTo": 2025,
+      "differences": "San Dimas Style 1 HH FR: alder body, bolt-on Speed Neck, Floyd Rose 1000, direct-mount JB/'59."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "scaleLengthMm",
+      "snippet": "25.5-inch scale alder body with bolt-on maple Speed Neck, graphite rods, and 22 jumbo frets.",
+      "sourceUrl": "https://www.charvel.com/gear/series/pro-mod/pro-mod-san-dimas-style-1-hh-fr-e/2965801503"
+    },
+    {
+      "field": "defaultPickupConfig",
+      "snippet": "Direct-mount Seymour Duncan JB TB-4 and '59 SH-1N humbuckers with push/pull coil split and No-Load tone.",
+      "sourceUrl": "https://www.nafiriguitar.com/products/charvel-pro-mod-san-dimas-style-1-hh-fr-e-satin-black"
+    }
+  ],
+  "confidence": "CONFIRMED"
+}

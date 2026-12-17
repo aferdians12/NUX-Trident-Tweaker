@@ -1,0 +1,179 @@
+{
+  "band": "Slipknot",
+  "guitarists": [
+    {
+      "name": "Jim Root",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jim_Root",
+          "evidence": "In January 2010, a Jim Root Signature Fender Stratocaster was unveiled on the Fender website, similar"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jim_Root",
+          "evidence": "proponent of Fender guitars, most notably the Fender Telecaster. He credits John 5 for inspiring him"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jim_Root",
+          "evidence": "the studio, including a modified Bogner Uberschall and Mesa Boogie Mark IIC, the later of which"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Mark Series",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jim_Root",
+          "evidence": "studio, including a modified Bogner Uberschall and Mesa Boogie Mark IIC, the later of which has"
+        },
+        {
+          "type": "amp",
+          "name": "Bogner Uberschall",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jim_Root",
+          "evidence": "amplifiers in the studio, including a modified Bogner Uberschall and Mesa Boogie Mark IIC, the later"
+        }
+      ],
+      "toneSummary": "High-gain metal rhythm and lead voicings centered on Mesa/Boogie Dual Rectifier and Mesa/Boogie Mark Series, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Surfacing",
+      "album": "Tattoo the Earth: The First Crusade",
+      "year": 2000,
+      "guitarist": "Jim Root",
+      "toneNotes": "Slipknot studio track (2000); High-gain metal rhythm and lead voicings centered on Mesa/Boogie Dual Rectifier and Mesa/Boogie Mark Series, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jim_Root",
+          "evidence": "In January 2010, a Jim Root Signature Fender Stratocaster was unveiled on the Fender website, similar"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jim_Root",
+          "evidence": "proponent of Fender guitars, most notably the Fender Telecaster. He credits John 5 for inspiring him"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jim_Root",
+          "evidence": "the studio, including a modified Bogner Uberschall and Mesa Boogie Mark IIC, the later of which"
+        }
+      ]
+    },
+    {
+      "title": "Disasterpiece",
+      "album": "Disasterpieces",
+      "year": 2002,
+      "guitarist": "Jim Root",
+      "toneNotes": "Slipknot studio track (2002); High-gain metal rhythm and lead voicings centered on Mesa/Boogie Dual Rectifier and Mesa/Boogie Mark Series, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jim_Root",
+          "evidence": "In January 2010, a Jim Root Signature Fender Stratocaster was unveiled on the Fender website, similar"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jim_Root",
+          "evidence": "proponent of Fender guitars, most notably the Fender Telecaster. He credits John 5 for inspiring him"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jim_Root",
+          "evidence": "the studio, including a modified Bogner Uberschall and Mesa Boogie Mark IIC, the later of which"
+        }
+      ]
+    },
+    {
+      "title": "Liberate",
+      "album": "Disasterpieces",
+      "year": 2002,
+      "guitarist": "Jim Root",
+      "toneNotes": "Slipknot studio track (2002); High-gain metal rhythm and lead voicings centered on Mesa/Boogie Dual Rectifier and Mesa/Boogie Mark Series, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jim_Root",
+          "evidence": "In January 2010, a Jim Root Signature Fender Stratocaster was unveiled on the Fender website, similar"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jim_Root",
+          "evidence": "proponent of Fender guitars, most notably the Fender Telecaster. He credits John 5 for inspiring him"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jim_Root",
+          "evidence": "the studio, including a modified Bogner Uberschall and Mesa Boogie Mark IIC, the later of which"
+        }
+      ]
+    },
+    {
+      "title": "Vermilion, Pt. 2",
+      "album": "Voliminal: Inside the Nine",
+      "year": 2007,
+      "guitarist": "Jim Root",
+      "toneNotes": "Slipknot studio track (2007); High-gain metal rhythm and lead voicings centered on Mesa/Boogie Dual Rectifier and Mesa/Boogie Mark Series, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jim_Root",
+          "evidence": "In January 2010, a Jim Root Signature Fender Stratocaster was unveiled on the Fender website, similar"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jim_Root",
+          "evidence": "proponent of Fender guitars, most notably the Fender Telecaster. He credits John 5 for inspiring him"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jim_Root",
+          "evidence": "the studio, including a modified Bogner Uberschall and Mesa Boogie Mark IIC, the later of which"
+        }
+      ]
+    }
+  ]
+}

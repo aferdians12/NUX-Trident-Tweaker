@@ -1,0 +1,293 @@
+{
+  "band": "Megadeth",
+  "guitarists": [
+    {
+      "name": "Dave Mustaine",
+      "role": "both"
+    },
+    {
+      "name": "Marty Friedman",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Mustaine",
+          "evidence": "a unique new shape for Mustaine, resembling the Gibson Explorer with sharper points. Mustaine has made"
+        },
+        {
+          "type": "amp",
+          "name": "Bogner Uberschall",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Marty_Friedman",
+          "evidence": "in studio for both guitar and bass tracks) Bogner Triple Giant #11/25 (Rust in Peace album"
+        },
+        {
+          "type": "amp",
+          "name": "Soldano SLO-100",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Marty_Friedman",
+          "evidence": "3+ preamp (Countdown, Youthanasia albums and tours) (former) Soldano SLO-100 (custom rackmount with slave out and"
+        }
+      ],
+      "toneSummary": "High-gain metal rhythm and lead voicings centered on Bogner Uberschall and Soldano SLO-100, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Never Say Die",
+      "album": "Nativity in Black II: A Tribute to Black Sabbath",
+      "year": 2000,
+      "guitarist": "Dave Mustaine",
+      "toneNotes": "Megadeth studio track (2000); High-gain metal rhythm and lead voicings centered on Bogner Uberschall and Soldano SLO-100, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Mustaine",
+          "evidence": "a unique new shape for Mustaine, resembling the Gibson Explorer with sharper points. Mustaine has made"
+        },
+        {
+          "type": "amp",
+          "name": "Bogner Uberschall",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Marty_Friedman",
+          "evidence": "in studio for both guitar and bass tracks) Bogner Triple Giant #11/25 (Rust in Peace album"
+        },
+        {
+          "type": "amp",
+          "name": "Soldano SLO-100",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Marty_Friedman",
+          "evidence": "3+ preamp (Countdown, Youthanasia albums and tours) (former) Soldano SLO-100 (custom rackmount with slave out and"
+        }
+      ]
+    },
+    {
+      "title": "Sweating Bullets",
+      "album": "Rude Awakening",
+      "year": 2003,
+      "guitarist": "Dave Mustaine",
+      "toneNotes": "Megadeth studio track (2003); High-gain metal rhythm and lead voicings centered on Bogner Uberschall and Soldano SLO-100, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Mustaine",
+          "evidence": "a unique new shape for Mustaine, resembling the Gibson Explorer with sharper points. Mustaine has made"
+        },
+        {
+          "type": "amp",
+          "name": "Bogner Uberschall",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Marty_Friedman",
+          "evidence": "in studio for both guitar and bass tracks) Bogner Triple Giant #11/25 (Rust in Peace album"
+        },
+        {
+          "type": "amp",
+          "name": "Soldano SLO-100",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Marty_Friedman",
+          "evidence": "3+ preamp (Countdown, Youthanasia albums and tours) (former) Soldano SLO-100 (custom rackmount with slave out and"
+        }
+      ]
+    },
+    {
+      "title": "Angry Again",
+      "album": "Ferro 1997",
+      "year": 1998,
+      "guitarist": "Dave Mustaine",
+      "toneNotes": "Megadeth studio track (1998); High-gain metal rhythm and lead voicings centered on Bogner Uberschall and Soldano SLO-100, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Mustaine",
+          "evidence": "a unique new shape for Mustaine, resembling the Gibson Explorer with sharper points. Mustaine has made"
+        },
+        {
+          "type": "amp",
+          "name": "Bogner Uberschall",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Marty_Friedman",
+          "evidence": "in studio for both guitar and bass tracks) Bogner Triple Giant #11/25 (Rust in Peace album"
+        },
+        {
+          "type": "amp",
+          "name": "Soldano SLO-100",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Marty_Friedman",
+          "evidence": "3+ preamp (Countdown, Youthanasia albums and tours) (former) Soldano SLO-100 (custom rackmount with slave out and"
+        }
+      ]
+    },
+    {
+      "title": "Peace Sells",
+      "album": "Rude Awakening",
+      "year": 2002,
+      "guitarist": "Dave Mustaine",
+      "toneNotes": "Megadeth studio track (2002); High-gain metal rhythm and lead voicings centered on Bogner Uberschall and Soldano SLO-100, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Mustaine",
+          "evidence": "a unique new shape for Mustaine, resembling the Gibson Explorer with sharper points. Mustaine has made"
+        },
+        {
+          "type": "amp",
+          "name": "Bogner Uberschall",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Marty_Friedman",
+          "evidence": "in studio for both guitar and bass tracks) Bogner Triple Giant #11/25 (Rust in Peace album"
+        },
+        {
+          "type": "amp",
+          "name": "Soldano SLO-100",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Marty_Friedman",
+          "evidence": "3+ preamp (Countdown, Youthanasia albums and tours) (former) Soldano SLO-100 (custom rackmount with slave out and"
+        }
+      ]
+    },
+    {
+      "title": "Holy Wars... The Punishment Due",
+      "album": "Rude Awakening",
+      "year": 2002,
+      "guitarist": "Dave Mustaine",
+      "toneNotes": "Megadeth studio track (2002); High-gain metal rhythm and lead voicings centered on Bogner Uberschall and Soldano SLO-100, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Mustaine",
+          "evidence": "a unique new shape for Mustaine, resembling the Gibson Explorer with sharper points. Mustaine has made"
+        },
+        {
+          "type": "amp",
+          "name": "Bogner Uberschall",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Marty_Friedman",
+          "evidence": "in studio for both guitar and bass tracks) Bogner Triple Giant #11/25 (Rust in Peace album"
+        },
+        {
+          "type": "amp",
+          "name": "Soldano SLO-100",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Marty_Friedman",
+          "evidence": "3+ preamp (Countdown, Youthanasia albums and tours) (former) Soldano SLO-100 (custom rackmount with slave out and"
+        }
+      ]
+    },
+    {
+      "title": "Die Dead Enough",
+      "album": "Concrete Corner: September Sampler 2004",
+      "year": 2004,
+      "guitarist": "Dave Mustaine",
+      "toneNotes": "Megadeth studio track (2004); High-gain metal rhythm and lead voicings centered on Bogner Uberschall and Soldano SLO-100, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Mustaine",
+          "evidence": "a unique new shape for Mustaine, resembling the Gibson Explorer with sharper points. Mustaine has made"
+        },
+        {
+          "type": "amp",
+          "name": "Bogner Uberschall",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Marty_Friedman",
+          "evidence": "in studio for both guitar and bass tracks) Bogner Triple Giant #11/25 (Rust in Peace album"
+        },
+        {
+          "type": "amp",
+          "name": "Soldano SLO-100",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Marty_Friedman",
+          "evidence": "3+ preamp (Countdown, Youthanasia albums and tours) (former) Soldano SLO-100 (custom rackmount with slave out and"
+        }
+      ]
+    },
+    {
+      "title": "Mechanix",
+      "album": "Smegma Breath",
+      "year": 1992,
+      "guitarist": "Dave Mustaine",
+      "toneNotes": "Megadeth studio track (1992); High-gain metal rhythm and lead voicings centered on Bogner Uberschall and Soldano SLO-100, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Mustaine",
+          "evidence": "a unique new shape for Mustaine, resembling the Gibson Explorer with sharper points. Mustaine has made"
+        },
+        {
+          "type": "amp",
+          "name": "Bogner Uberschall",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Marty_Friedman",
+          "evidence": "in studio for both guitar and bass tracks) Bogner Triple Giant #11/25 (Rust in Peace album"
+        },
+        {
+          "type": "amp",
+          "name": "Soldano SLO-100",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Marty_Friedman",
+          "evidence": "3+ preamp (Countdown, Youthanasia albums and tours) (former) Soldano SLO-100 (custom rackmount with slave out and"
+        }
+      ]
+    },
+    {
+      "title": "Black Friday",
+      "album": "Smegma Breath",
+      "year": 1992,
+      "guitarist": "Dave Mustaine",
+      "toneNotes": "Megadeth studio track (1992); High-gain metal rhythm and lead voicings centered on Bogner Uberschall and Soldano SLO-100, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Mustaine",
+          "evidence": "a unique new shape for Mustaine, resembling the Gibson Explorer with sharper points. Mustaine has made"
+        },
+        {
+          "type": "amp",
+          "name": "Bogner Uberschall",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Marty_Friedman",
+          "evidence": "in studio for both guitar and bass tracks) Bogner Triple Giant #11/25 (Rust in Peace album"
+        },
+        {
+          "type": "amp",
+          "name": "Soldano SLO-100",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Marty_Friedman",
+          "evidence": "3+ preamp (Countdown, Youthanasia albums and tours) (former) Soldano SLO-100 (custom rackmount with slave out and"
+        }
+      ]
+    }
+  ]
+}

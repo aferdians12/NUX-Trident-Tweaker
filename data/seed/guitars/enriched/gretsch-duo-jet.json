@@ -1,0 +1,76 @@
+{
+  "id": "gretsch-duo-jet",
+  "brand": "Gretsch",
+  "model": "Duo Jet",
+  "series": "Professional Collection",
+  "bodyType": "semi-hollow",
+  "scaleLengthMm": 625,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    {
+      "slot": "neck",
+      "pickupType": "humbucker",
+      "outputClass": "low",
+      "voicing": "bright",
+      "pickupModel": "TV Jones / Gretsch Filter'Tron",
+      "mode": "full"
+    },
+    {
+      "slot": "bridge",
+      "pickupType": "humbucker",
+      "outputClass": "medium",
+      "voicing": "bright",
+      "pickupModel": "TV Jones / Gretsch Filter'Tron",
+      "mode": "full"
+    }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "G6128T-DS DynaSonic Single-Coil",
+      "positions": [
+        {
+          "slot": "neck",
+          "pickupType": "single-coil",
+          "outputClass": "low",
+          "voicing": "bright",
+          "pickupModel": "Gretsch DynaSonic / TV Jones T-Armond",
+          "mode": "full"
+        },
+        {
+          "slot": "bridge",
+          "pickupType": "single-coil",
+          "outputClass": "medium",
+          "voicing": "bright",
+          "pickupModel": "Gretsch DynaSonic / TV Jones T-Armond",
+          "mode": "full"
+        }
+      ]
+    }
+  ],
+  "selector": "3-way toggle",
+  "variants": [
+    {
+      "yearFrom": 2005,
+      "yearTo": 2025,
+      "differences": "G6128T Filter'Tron: chambered mahogany body with arched maple top, 24.6-inch scale, Bigsby B3CB."
+    },
+    {
+      "yearFrom": 2005,
+      "yearTo": 2025,
+      "differences": "G6128T-DS / Jet DS: chambered mahogany body with dual DynaSonic single-coil pickups."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "bodyType",
+      "snippet": "Chambered mahogany body mated to an arched laminated maple top for added acoustic resonance.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEf2PcBVTlsbTuaWF9y796tANFhjnSxAMOFgFUe0zo2mdT4i-tnLDz4gsUpPZy510GpOlFr0N6C87mXYvfLnHmuZ7-ZAsBzDC3yB_c7uTFrTb9LflbDI3QzO_4JpY5cutg0Huf_87p911RD-PHesNjwBKUgGR-4tHlBtzvyCO1iGMjJ0m0HLoJ_iOsuXaW-MBLM8atAK2_jI7d2udjgn1WiP_sqWrWu5Ox5nNwg6Tse"
+    },
+    {
+      "field": "scaleLengthMm",
+      "snippet": "24.6-inch (625 mm) scale with Filter'Tron humbuckers or DynaSonic single-coils on DS variants.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFi7dXGztxHdBv9qz7aUMYZYVm1SA0M6BXuYftafVF_oGwcno7rEDP-v33oLRY8JlB7BAKmAg9kcqt-44lMBe9RdeVFCF-gC-ETkfErNXoaHDSw0lxxdB7ZjYsdyWo1gunqcXC7w2ogTRPMvYLGxvCdzqByeo2Q9uEg"
+    }
+  ],
+  "confidence": "CONFIRMED"
+}

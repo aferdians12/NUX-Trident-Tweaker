@@ -1,0 +1,31 @@
+node_modules/
+dist/
+.env
+.env.local
+*.local
+.DS_Store
+test-results/
+playwright-report/
+reports/tmp/
+
+# Secrets, local databases and opt-in logs (NEVER commit)
+data/.localkey
+data/secrets.enc.json
+data/*.db
+data/models/
+training/*.jsonl
+
+# Data builder raw fetch cache
+tools/databuilder/cache/
+tools/databuilder/work.sqlite
+
+# Tauri / Android build output and local config
+src-tauri/target/
+src-tauri/gen/android/.gradle/
+src-tauri/gen/android/build/
+src-tauri/gen/android/app/build/
+src-tauri/gen/android/local.properties
+src-tauri/gen/android/keystore.properties
+*.jks
+*.keystore
+release/

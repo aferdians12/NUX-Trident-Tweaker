@@ -1,0 +1,89 @@
+{
+  "band": "Alice in Chains",
+  "guitarists": [
+    {
+      "name": "Jerry Cantrell",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jerry_Cantrell",
+          "evidence": "guitar from a swap meet, a Korean-made Fender Stratocaster. Cantrell and his mother moved back to"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jerry_Cantrell",
+          "evidence": "is known to use a selection of Gibson Les Paul models, most notably an Alpine White-finished"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jerry_Cantrell",
+          "evidence": "occasions, he has been seen with a Fender Telecaster, a Gibson SG and Explorer, an Ernie"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jerry_Cantrell",
+          "evidence": "has been seen with a Fender Telecaster, a Gibson SG and Explorer, an Ernie Ball Music"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jerry_Cantrell",
+          "evidence": "om Gibson Custom Shop Jerry Cantrell SG G&L Jerry Cantrell signature Rampage prototype Gibson Flying V"
+        },
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jerry_Cantrell",
+          "evidence": "a Gibson SG and Explorer, an Ernie Ball Music Man EVH (a gift from Eddie Van"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jerry_Cantrell",
+          "evidence": "used a variety of amplifiers made by Bogner, Mesa Boogie and Marshall throughout his career. Most"
+        },
+        {
+          "type": "amp",
+          "name": "Bogner Uberschall",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jerry_Cantrell",
+          "evidence": "has used a variety of amplifiers made by Bogner, Mesa Boogie and Marshall throughout his career."
+        },
+        {
+          "type": "pedal",
+          "name": "Ibanez Tube Screamer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jerry_Cantrell",
+          "evidence": "CH-1 Super Chorus Boss CE-3 Chorus Ibanez TS808HW Tube Screamer == Legacy == Cantrell is widely"
+        },
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jerry_Cantrell",
+          "evidence": "2010, Jim Dunlop introduced the \"JC95 Cantrell Signature Cry Baby\", Cantrell's signature Cry Baby wah pedal,"
+        }
+      ],
+      "toneSummary": "Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion centered on Mesa/Boogie Dual Rectifier and Bogner Uberschall with Ibanez Tube Screamer / Dunlop Cry Baby Wah.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": []
+}

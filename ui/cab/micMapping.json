@@ -1,0 +1,849 @@
+{
+  "_meta": {
+    "description": "Data-driven 1D radial mic position mapping per NUX Trident CAB model (derived from docs/protocol/parameters.json rows 49-50).",
+    "notes": "No vertical/distance axis exists on Trident hardware; dragging maps horizontally from speaker center (2) to edge (0)."
+  },
+  "models": [
+    {
+      "modelId": 1,
+      "nuxName": "JAZZ 212",
+      "layout": "2x12",
+      "speakerCount": 2,
+      "cols": 2,
+      "rows": 1,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    },
+    {
+      "modelId": 2,
+      "nuxName": "BLACK 112",
+      "layout": "1x12",
+      "speakerCount": 1,
+      "cols": 1,
+      "rows": 1,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    },
+    {
+      "modelId": 3,
+      "nuxName": "TWEED 410",
+      "layout": "4x10",
+      "speakerCount": 4,
+      "cols": 2,
+      "rows": 2,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    },
+    {
+      "modelId": 4,
+      "nuxName": "TWEED 112",
+      "layout": "1x12",
+      "speakerCount": 1,
+      "cols": 1,
+      "rows": 1,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    },
+    {
+      "modelId": 5,
+      "nuxName": "TWIN 212",
+      "layout": "2x12",
+      "speakerCount": 2,
+      "cols": 2,
+      "rows": 1,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    },
+    {
+      "modelId": 6,
+      "nuxName": "CUSTOM 412",
+      "layout": "4x12",
+      "speakerCount": 4,
+      "cols": 2,
+      "rows": 2,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    },
+    {
+      "modelId": 7,
+      "nuxName": "CALI 112",
+      "layout": "1x12",
+      "speakerCount": 1,
+      "cols": 1,
+      "rows": 1,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    },
+    {
+      "modelId": 8,
+      "nuxName": "BLUE 112",
+      "layout": "1x12",
+      "speakerCount": 1,
+      "cols": 1,
+      "rows": 1,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    },
+    {
+      "modelId": 9,
+      "nuxName": "BLUE 212",
+      "layout": "2x12",
+      "speakerCount": 2,
+      "cols": 2,
+      "rows": 1,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    },
+    {
+      "modelId": 10,
+      "nuxName": "GREEN 412",
+      "layout": "4x12",
+      "speakerCount": 4,
+      "cols": 2,
+      "rows": 2,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    },
+    {
+      "modelId": 11,
+      "nuxName": "G12L 412",
+      "layout": "4x12",
+      "speakerCount": 4,
+      "cols": 2,
+      "rows": 2,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    },
+    {
+      "modelId": 12,
+      "nuxName": "T75 412",
+      "layout": "4x12",
+      "speakerCount": 4,
+      "cols": 2,
+      "rows": 2,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    },
+    {
+      "modelId": 13,
+      "nuxName": "V30 412",
+      "layout": "4x12",
+      "speakerCount": 4,
+      "cols": 2,
+      "rows": 2,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    },
+    {
+      "modelId": 14,
+      "nuxName": "SLO 412",
+      "layout": "4x12",
+      "speakerCount": 4,
+      "cols": 2,
+      "rows": 2,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    },
+    {
+      "modelId": 15,
+      "nuxName": "HBE 412",
+      "layout": "4x12",
+      "speakerCount": 4,
+      "cols": 2,
+      "rows": 2,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    },
+    {
+      "modelId": 16,
+      "nuxName": "RECT 412",
+      "layout": "4x12",
+      "speakerCount": 4,
+      "cols": 2,
+      "rows": 2,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    },
+    {
+      "modelId": 17,
+      "nuxName": "BOTM 412",
+      "layout": "4x12",
+      "speakerCount": 4,
+      "cols": 2,
+      "rows": 2,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    },
+    {
+      "modelId": 18,
+      "nuxName": "VIBRO 212",
+      "layout": "2x12",
+      "speakerCount": 2,
+      "cols": 2,
+      "rows": 1,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    },
+    {
+      "modelId": 19,
+      "nuxName": "EVL 112",
+      "layout": "1x12",
+      "speakerCount": 1,
+      "cols": 1,
+      "rows": 1,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    },
+    {
+      "modelId": 20,
+      "nuxName": "BUTQ 212",
+      "layout": "2x12",
+      "speakerCount": 2,
+      "cols": 2,
+      "rows": 1,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    },
+    {
+      "modelId": 21,
+      "nuxName": "PRINCE 112",
+      "layout": "1x12",
+      "speakerCount": 1,
+      "cols": 1,
+      "rows": 1,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    },
+    {
+      "modelId": 22,
+      "nuxName": "BRIT 212",
+      "layout": "2x12",
+      "speakerCount": 2,
+      "cols": 2,
+      "rows": 1,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    },
+    {
+      "modelId": 23,
+      "nuxName": "DC 212",
+      "layout": "2x12",
+      "speakerCount": 2,
+      "cols": 2,
+      "rows": 1,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    },
+    {
+      "modelId": 24,
+      "nuxName": "G12M 412",
+      "layout": "4x12",
+      "speakerCount": 4,
+      "cols": 2,
+      "rows": 2,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    },
+    {
+      "modelId": 25,
+      "nuxName": "UBER 412",
+      "layout": "4x12",
+      "speakerCount": 4,
+      "cols": 2,
+      "rows": 2,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    },
+    {
+      "modelId": 26,
+      "nuxName": "PV 412",
+      "layout": "4x12",
+      "speakerCount": 4,
+      "cols": 2,
+      "rows": 2,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    },
+    {
+      "modelId": 27,
+      "nuxName": "LS 112",
+      "layout": "1x12",
+      "speakerCount": 1,
+      "cols": 1,
+      "rows": 1,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    },
+    {
+      "modelId": 28,
+      "nuxName": "M-D45",
+      "layout": "1x12",
+      "speakerCount": 1,
+      "cols": 1,
+      "rows": 1,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    },
+    {
+      "modelId": 29,
+      "nuxName": "USER",
+      "layout": "1x12",
+      "speakerCount": 1,
+      "cols": 1,
+      "rows": 1,
+      "hasMicParams": true,
+      "axis": "horizontal-1d",
+      "positionParamKey": "knob2",
+      "micTypeParamKey": "knob1",
+      "snapPoints": [
+        {
+          "value": 2,
+          "label": "MIC CENTER",
+          "xNorm": 0.14
+        },
+        {
+          "value": 1,
+          "label": "MIC MIDDLE",
+          "xNorm": 0.5
+        },
+        {
+          "value": 0,
+          "label": "MIC EDGE",
+          "xNorm": 0.86
+        }
+      ]
+    }
+  ]
+}

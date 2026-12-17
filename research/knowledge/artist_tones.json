@@ -1,0 +1,298 @@
+{
+  "_meta": {
+    "version": "1.0.0",
+    "description": "Local tone knowledge base for offline RAG CREATE_TONE requests. sourceUrls are strictly internal audit data and must never be rendered in the UI."
+  },
+  "artists": [
+    {
+      "id": "mark-tremonti",
+      "artist": "Mark Tremonti",
+      "aliases": ["mark trimonti", "tremonti", "mark tremonti", "alter bridge", "creed", "tremonti solo"],
+      "guitar": "PRS Tremonti Signature",
+      "pickups": "High-output passive humbucker (PRS Tremonti Treble/Bass)",
+      "genre": "Modern Hard Rock / Alternative Metal",
+      "tags": ["heavy", "metal", "high-gain", "modern-rock", "tight", "drop-d", "lead"],
+      "trusted": true,
+      "sourceUrls": [
+        "https://www.premierguitar.com/gear/rig-rundown-alter-bridge-mark-tremonti",
+        "https://equipboard.com/pros/mark-tremonti"
+      ],
+      "eras": [
+        {
+          "name": "Alter Bridge / Tremonti Solo (Heavy)",
+          "years": "2007–present",
+          "amps": ["Mesa/Boogie Dual Rectifier", "Bogner Uberschall", "PRS MT15"],
+          "cabs": ["Mesa/Boogie Rectifier 4x12 V30"],
+          "pedals": ["Ibanez Tube Screamer", "Dunlop Cry Baby Wah", "Boss Analog Delay"],
+          "settingsHints": {
+            "gain": 76,
+            "bass": 62,
+            "middle": 46,
+            "treble": 68,
+            "presence": 64,
+            "gateThreshold": 58,
+            "eqCurve": [44, 48, 44, 42, 60, 66, 54],
+            "delayMix": 22,
+            "reverbMix": 18
+          }
+        },
+        {
+          "name": "Creed (Human Clay / Weathered)",
+          "years": "1999–2002",
+          "amps": ["Mesa/Boogie Dual Rectifier", "Fender Twin Reverb"],
+          "cabs": ["Mesa/Boogie Rectifier 4x12 V30"],
+          "pedals": ["Ibanez Tube Screamer", "MXR Phase 90", "Boss CE-2 Chorus"],
+          "settingsHints": {
+            "gain": 72,
+            "bass": 66,
+            "middle": 42,
+            "treble": 64,
+            "presence": 60,
+            "gateThreshold": 52,
+            "eqCurve": [48, 50, 42, 38, 56, 62, 52],
+            "delayMix": 26,
+            "reverbMix": 24
+          }
+        }
+      ]
+    },
+    {
+      "id": "metallica-hetfield",
+      "artist": "Metallica / James Hetfield",
+      "aliases": ["metallica", "james hetfield", "hetfield", "metalica", "master of puppets", "black album"],
+      "guitar": "ESP Explorer / Snakebyte",
+      "pickups": "Active EMG 81/60 humbuckers",
+      "genre": "Thrash Metal / Heavy Metal",
+      "tags": ["metal", "thrash", "rhythm", "scooped", "tight", "heavy", "chug"],
+      "trusted": true,
+      "sourceUrls": [
+        "https://www.guitarworld.com/gear/james-hetfield-rig",
+        "https://equipboard.com/pros/james-hetfield"
+      ],
+      "eras": [
+        {
+          "name": "Master of Puppets / Black Album Rhythm",
+          "years": "1986–1992",
+          "amps": ["Mesa/Boogie Mark Series", "Diezel VH4", "Mesa/Boogie Dual Rectifier"],
+          "cabs": ["Mesa/Boogie Rectifier 4x12 V30"],
+          "pedals": ["Ibanez Tube Screamer"],
+          "settingsHints": {
+            "gain": 78,
+            "bass": 64,
+            "middle": 28,
+            "treble": 72,
+            "presence": 66,
+            "gateThreshold": 64,
+            "eqCurve": [64, 52, 34, 24, 58, 72, 60],
+            "delayMix": 0,
+            "reverbMix": 12
+          }
+        }
+      ]
+    },
+    {
+      "id": "stevie-ray-vaughan",
+      "artist": "Stevie Ray Vaughan (SRV)",
+      "aliases": ["srv", "stevie ray vaughan", "stevie ray", "texas flood", "pride and joy"],
+      "guitar": "Fender Stratocaster (Heavy Gauge Strings)",
+      "pickups": "Vintage Texas Single-Coils",
+      "genre": "Texas Blues",
+      "tags": ["blues", "crunch", "strat", "vintage", "warm", "tube-screamer"],
+      "trusted": true,
+      "sourceUrls": [
+        "https://www.guitarplayer.com/players/stevie-ray-vaughan-rig",
+        "https://equipboard.com/pros/stevie-ray-vaughan"
+      ],
+      "eras": [
+        {
+          "name": "Texas Flood / Live",
+          "years": "1983–1990",
+          "amps": ["Fender Twin Reverb", "Fender Bassman"],
+          "cabs": ["Fender 2x12 Open Back"],
+          "pedals": ["Ibanez Tube Screamer", "Dunlop Cry Baby Wah"],
+          "settingsHints": {
+            "gain": 46,
+            "bass": 58,
+            "middle": 66,
+            "treble": 62,
+            "presence": 54,
+            "gateThreshold": 24,
+            "eqCurve": [52, 58, 66, 68, 56, 48, 44],
+            "delayMix": 0,
+            "reverbMix": 26
+          }
+        }
+      ]
+    },
+    {
+      "id": "john-mayer",
+      "artist": "John Mayer",
+      "aliases": ["john mayer", "mayer", "continuum", "slow dancing", "dead and company"],
+      "guitar": "Fender Stratocaster / PRS Silver Sky",
+      "pickups": "Low-output Vintage Single-Coils",
+      "genre": "Blues / Pop Rock",
+      "tags": ["clean", "edge", "blues", "strat", "glassy", "warm"],
+      "trusted": true,
+      "sourceUrls": [
+        "https://www.premierguitar.com/gear/rig-rundown-john-mayer",
+        "https://equipboard.com/pros/john-mayer"
+      ],
+      "eras": [
+        {
+          "name": "Continuum Era",
+          "years": "2006–2008",
+          "amps": ["Fender Twin Reverb", "Fender Deluxe Reverb"],
+          "cabs": ["Fender 2x12 Open Back"],
+          "pedals": ["Ibanez Tube Screamer", "Marshall Bluesbreaker", "Keeley Katana Clean Boost"],
+          "settingsHints": {
+            "gain": 34,
+            "bass": 56,
+            "middle": 60,
+            "treble": 58,
+            "presence": 52,
+            "gateThreshold": 20,
+            "eqCurve": [50, 56, 62, 58, 54, 52, 46],
+            "delayMix": 18,
+            "reverbMix": 34
+          }
+        }
+      ]
+    },
+    {
+      "id": "david-gilmour",
+      "artist": "David Gilmour",
+      "aliases": ["david gilmour", "gilmour", "pink floyd", "comfortably numb", "the wall"],
+      "guitar": "Fender Black Stratocaster",
+      "pickups": "Single-coil (SSL-5 Bridge)",
+      "genre": "Progressive Rock",
+      "tags": ["prog", "lead", "ambient", "delay", "chorus", "clean", "sustain"],
+      "trusted": true,
+      "sourceUrls": [
+        "https://www.gilmourish.com/?page_id=66",
+        "https://www.guitarplayer.com/gear/david-gilmour-rig"
+      ],
+      "eras": [
+        {
+          "name": "The Wall / Comfortably Numb",
+          "years": "1979–1981",
+          "amps": ["Hiwatt DR103"],
+          "cabs": ["Hiwatt 4x12 Fane"],
+          "pedals": ["Big Muff", "MXR Dyna Comp", "Boss CE-2 Chorus", "Roland RE-201 Space Echo"],
+          "settingsHints": {
+            "gain": 54,
+            "bass": 56,
+            "middle": 64,
+            "treble": 60,
+            "presence": 58,
+            "gateThreshold": 30,
+            "eqCurve": [52, 56, 64, 62, 58, 54, 48],
+            "delayMix": 36,
+            "reverbMix": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "slash",
+      "artist": "Slash",
+      "aliases": ["slash", "guns n roses", "gnr", "sweet child", "appetite"],
+      "guitar": "Gibson Les Paul Standard",
+      "pickups": "Alnico II Pro Humbuckers",
+      "genre": "Hard Rock",
+      "tags": ["hard-rock", "crunch", "marshall", "les-paul", "lead", "80s"],
+      "trusted": true,
+      "sourceUrls": [
+        "https://www.guitarworld.com/gear/slash-rig-rundown",
+        "https://equipboard.com/pros/slash"
+      ],
+      "eras": [
+        {
+          "name": "Appetite / Use Your Illusion",
+          "years": "1987–1993",
+          "amps": ["Marshall JCM800", "Marshall Plexi 100W"],
+          "cabs": ["Marshall 1960AV 4x12 Vintage 30"],
+          "pedals": ["Dunlop Cry Baby Wah", "Boss Analog Delay"],
+          "settingsHints": {
+            "gain": 68,
+            "bass": 58,
+            "middle": 66,
+            "treble": 62,
+            "presence": 60,
+            "gateThreshold": 38,
+            "eqCurve": [50, 56, 62, 64, 62, 56, 48],
+            "delayMix": 20,
+            "reverbMix": 22
+          }
+        }
+      ]
+    },
+    {
+      "id": "eddie-van-halen",
+      "artist": "Eddie Van Halen",
+      "aliases": ["evh", "eddie van halen", "van halen", "brown sound", "eruption"],
+      "guitar": "Frankenstrat",
+      "pickups": "PAF-style Bridge Humbucker",
+      "genre": "Classic Hard Rock / 80s Rock",
+      "tags": ["brown-sound", "plexi", "80s", "phaser", "hard-rock", "shred"],
+      "trusted": true,
+      "sourceUrls": [
+        "https://www.guitarworld.com/gear/eddie-van-halen-rig",
+        "https://equipboard.com/pros/eddie-van-halen"
+      ],
+      "eras": [
+        {
+          "name": "1978 Brown Sound",
+          "years": "1978–1984",
+          "amps": ["Marshall Plexi 100W", "Peavey 5150"],
+          "cabs": ["Marshall 4x12 Greenback"],
+          "pedals": ["MXR Phase 90", "Roland RE-201 Space Echo"],
+          "settingsHints": {
+            "gain": 72,
+            "bass": 56,
+            "middle": 68,
+            "treble": 68,
+            "presence": 66,
+            "gateThreshold": 40,
+            "eqCurve": [48, 54, 64, 66, 64, 58, 50],
+            "delayMix": 24,
+            "reverbMix": 28
+          }
+        }
+      ]
+    },
+    {
+      "id": "the-edge",
+      "artist": "The Edge (U2)",
+      "aliases": ["the edge", "u2", "where the streets", "joshua tree", "dotted eighth"],
+      "guitar": "Fender Stratocaster / Gibson Explorer",
+      "pickups": "Single-Coils & PAF Humbuckers",
+      "genre": "Arena Rock / Post-Punk",
+      "tags": ["ambient", "delay", "chime", "vox", "clean", "edge"],
+      "trusted": true,
+      "sourceUrls": [
+        "https://www.premierguitar.com/gear/rig-rundown-u2-the-edge",
+        "https://equipboard.com/pros/the-edge"
+      ],
+      "eras": [
+        {
+          "name": "The Joshua Tree",
+          "years": "1987",
+          "amps": ["Vox AC30"],
+          "cabs": ["Vox 2x12 Alnico Blue"],
+          "pedals": ["Modulated Digital Delay", "Ibanez Tube Screamer"],
+          "settingsHints": {
+            "gain": 42,
+            "bass": 46,
+            "middle": 58,
+            "treble": 72,
+            "presence": 66,
+            "gateThreshold": 20,
+            "eqCurve": [42, 48, 56, 60, 66, 70, 62],
+            "delayMix": 48,
+            "reverbMix": 30
+          }
+        }
+      ]
+    }
+  ]
+}

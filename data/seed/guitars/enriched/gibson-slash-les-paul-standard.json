@@ -1,0 +1,48 @@
+{
+  "id": "gibson-slash-les-paul-standard",
+  "brand": "Gibson",
+  "model": "Slash Les Paul Standard",
+  "series": "Slash Signature",
+  "bodyType": "solid",
+  "scaleLengthMm": 629,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    {
+      "slot": "neck",
+      "pickupType": "humbucker",
+      "outputClass": "medium",
+      "voicing": "balanced",
+      "pickupModel": "Gibson Custom Burstbucker Alnico II",
+      "mode": "full"
+    },
+    {
+      "slot": "bridge",
+      "pickupType": "humbucker",
+      "outputClass": "medium",
+      "voicing": "balanced",
+      "pickupModel": "Gibson Custom Burstbucker Alnico II",
+      "mode": "full"
+    }
+  ],
+  "selector": "3-way toggle (2 Vol / 2 Tone w/ Orange Drop)",
+  "variants": [
+    {
+      "yearFrom": 2020,
+      "yearTo": 2025,
+      "differences": "Non-weight-relieved mahogany body, AAA maple top, 50s Vintage neck, Custom Burstbucker Alnico II pickups."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "scaleLengthMm",
+      "snippet": "24.75-inch (628.65 mm) scale non-weight-relieved mahogany body with AAA flamed maple top.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGH9PemF7FoSkS6359RpYzPEsZMeVSJqlfUG0QFn72ST2Bf1ZrpzDXp4ejg8zdaBlBDNnppmn0Jz-BTZwU0pjTkBNWaNtKEtY7LGvxiSM64anvsH1Fr616gGX66TWUPAj8grNdwoNFNZvCLxuV1_lqatW7w3CcyKWCqY1yMwpwQFEi-ukMHzBMizHfpFsqZ33g="
+    },
+    {
+      "field": "defaultPickupConfig",
+      "snippet": "Custom Burstbucker Alnico II humbuckers hand-wired with Orange Drop capacitors and 3-way toggle.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfag1o8R-M_Udt7RuTyfvCzVEFtjYgKpPeR7HCTI_Nukoi-vd8gBe56jn-FQYseB7RDO_fWDj03O7qVhVETYmm_Wiz6FgsEzRL5zwB0tqifqaA4sIMkjbN0TiISp4L0VFif16njcNBNHSz5_SPULD23OeyObNaqszlOJDCQCWecdwAEw=="
+    }
+  ],
+  "confidence": "CONFIRMED"
+}

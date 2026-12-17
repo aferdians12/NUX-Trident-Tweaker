@@ -1,0 +1,85 @@
+{
+  "version": "1.0.0-lite",
+  "guitars": [
+    {
+      "id": "owner-prs-se-mark-tremonti",
+      "name": "PRS SE Mark Tremonti Signature (2021 MIK)",
+      "shortName": "PRS SE Tremonti",
+      "owner": true,
+      "pickupType": "humbucker-high",
+      "positions": ["bridge", "neck", "both"],
+      "defaultPosition": "bridge",
+      "compensation": { "gainDelta": -4, "bassDelta": -2, "trebleDelta": 2 }
+    },
+    {
+      "id": "owner-prs-se-nf3",
+      "name": "PRS SE NF3 (2025)",
+      "shortName": "PRS SE NF3",
+      "owner": true,
+      "pickupType": "narrowfield",
+      "positions": ["bridge", "bridge+middle", "middle", "neck+middle", "neck"],
+      "defaultPosition": "bridge",
+      "compensation": { "gainDelta": 2, "bassDelta": 1, "trebleDelta": -1 }
+    },
+    {
+      "id": "fender-player-strat-sss",
+      "name": "Fender Player Stratocaster (SSS)",
+      "shortName": "Strat SSS",
+      "owner": false,
+      "pickupType": "single-coil",
+      "positions": ["bridge", "bridge+middle", "middle", "neck+middle", "neck"],
+      "defaultPosition": "neck+middle",
+      "compensation": { "gainDelta": 6, "bassDelta": 4, "trebleDelta": -4 }
+    },
+    {
+      "id": "fender-player-tele-ss",
+      "name": "Fender Player Telecaster (SS)",
+      "shortName": "Tele SS",
+      "owner": false,
+      "pickupType": "single-coil",
+      "positions": ["bridge", "both", "neck"],
+      "defaultPosition": "bridge",
+      "compensation": { "gainDelta": 5, "bassDelta": 3, "trebleDelta": -5 }
+    },
+    {
+      "id": "gibson-les-paul-std",
+      "name": "Gibson Les Paul Standard (HH)",
+      "shortName": "Les Paul HH",
+      "owner": false,
+      "pickupType": "humbucker-paf",
+      "positions": ["bridge", "both", "neck"],
+      "defaultPosition": "bridge",
+      "compensation": { "gainDelta": -2, "bassDelta": -3, "trebleDelta": 3 }
+    },
+    {
+      "id": "gibson-sg-std",
+      "name": "Gibson SG Standard (HH)",
+      "shortName": "SG HH",
+      "owner": false,
+      "pickupType": "humbucker-paf",
+      "positions": ["bridge", "both", "neck"],
+      "defaultPosition": "bridge",
+      "compensation": { "gainDelta": -1, "bassDelta": 0, "trebleDelta": 1 }
+    },
+    {
+      "id": "ibanez-rg-hsh",
+      "name": "Ibanez RG Series (HSH)",
+      "shortName": "Ibanez RG",
+      "owner": false,
+      "pickupType": "humbucker-high",
+      "positions": ["bridge", "bridge+middle", "middle", "neck+middle", "neck"],
+      "defaultPosition": "bridge",
+      "compensation": { "gainDelta": -4, "bassDelta": -1, "trebleDelta": 1 }
+    },
+    {
+      "id": "prs-se-custom-24",
+      "name": "PRS SE Custom 24 (HH)",
+      "shortName": "PRS Custom 24",
+      "owner": false,
+      "pickupType": "humbucker-modern",
+      "positions": ["bridge", "both", "neck"],
+      "defaultPosition": "bridge",
+      "compensation": { "gainDelta": -2, "bassDelta": -1, "trebleDelta": 1 }
+    }
+  ]
+}

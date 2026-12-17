@@ -1,0 +1,76 @@
+{
+  "id": "music-man-majesty",
+  "brand": "Ernie Ball Music Man",
+  "model": "Majesty",
+  "series": "John Petrucci Signature",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": true,
+  "defaultPickupConfig": [
+    {
+      "slot": "neck",
+      "pickupType": "humbucker",
+      "outputClass": "high",
+      "voicing": "balanced",
+      "pickupModel": "DiMarzio Rainmaker",
+      "mode": "full"
+    },
+    {
+      "slot": "bridge",
+      "pickupType": "humbucker",
+      "outputClass": "high",
+      "voicing": "balanced",
+      "pickupModel": "DiMarzio Dreamcatcher",
+      "mode": "full"
+    }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "Piezo Acoustic / Mixed Mode",
+      "positions": [
+        {
+          "slot": "neck",
+          "pickupType": "humbucker",
+          "outputClass": "high",
+          "voicing": "balanced",
+          "pickupModel": "DiMarzio Rainmaker",
+          "mode": "full"
+        },
+        {
+          "slot": "bridge",
+          "pickupType": "piezo",
+          "outputClass": "medium",
+          "voicing": "bright",
+          "pickupModel": "Fishman Powerbridge Piezo Saddles",
+          "mode": "other"
+        }
+      ]
+    }
+  ],
+  "selector": "3-way magnetic toggle + 3-way piezo/mix toggle + push/push gain boost",
+  "variants": [
+    {
+      "yearFrom": 2019,
+      "yearTo": 2025,
+      "differences": "6 & 7-string Majesty: 25.5-inch scale, DiMarzio Rainmaker/Dreamcatcher + Fishman Powerbridge piezo + active preamp."
+    },
+    {
+      "yearFrom": 2021,
+      "yearTo": 2025,
+      "differences": "8-string Majesty: multiscale 25.5-inch treble to 27-inch bass."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "scaleLengthMm",
+      "snippet": "25-1/2 inch (64.8 cm) scale on 6/7-string; 25.5 to 27-inch multiscale on 8-string.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgg2gg3-bU93i-bLiCOw-In-jAITDhCN_Wh1yZKx6xiN_-texyNuofeyQBnCVQ8Ekkh8-dn47lJzlny8OXiCKrQfUs32_rw-5J0iOL7AjXG2oBVQUUkuSnY7ahOeP9cRQbeXzKSuqdLUMTinQ5q8nIl0lZQAznRxoDPp5EEbEBr7llmX7oQQZuAB6On3jBpXr0Dg=="
+    },
+    {
+      "field": "defaultPickupConfig",
+      "snippet": "Custom DiMarzio Rainmaker neck and Dreamcatcher bridge humbuckers plus Fishman Powerbridge piezo saddles.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdnNPJcy6wqy1sWEV1KuscEqoaAJUNCnYya_14DOOh7DC-exBpB6FSOC-mCK4gjcv1YHX9U8ON92aIH6g4OuZVjVI6cP-4K_tNdLTqSoCs2pc9MArdki66Hzue7dvbDLPYBJEeZg9_RdT5qC0kTA=="
+    }
+  ],
+  "confidence": "CONFIRMED"
+}

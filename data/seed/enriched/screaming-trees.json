@@ -1,0 +1,86 @@
+{
+  "band": "Screaming Trees",
+  "guitarists": [],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Walk Through to This Side",
+      "album": "Invisible Lantern",
+      "year": 1988,
+      "guitarist": "",
+      "toneNotes": "Screaming Trees studio track (1988); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Smokerings",
+      "album": "Invisible Lantern",
+      "year": 1988,
+      "guitarist": "",
+      "toneNotes": "Screaming Trees studio track (1988); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "All I Know",
+      "album": "Later… With Jools Holland: Louder",
+      "year": 2003,
+      "guitarist": "",
+      "toneNotes": "Screaming Trees studio track (2003); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Sworn and Broken",
+      "album": "Hitdisc 166B",
+      "year": 1996,
+      "guitarist": "",
+      "toneNotes": "Screaming Trees studio track (1996); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Asylum",
+      "album": "Electrocity, Volume 3",
+      "year": 1993,
+      "guitarist": "",
+      "toneNotes": "Screaming Trees studio track (1993); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Revelator",
+      "album": "Last Words: The Final Recordings",
+      "year": 2011,
+      "guitarist": "",
+      "toneNotes": "Screaming Trees studio track (2011); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Tales of Brave Ulysses",
+      "album": "Taste Test #1",
+      "year": 1990,
+      "guitarist": "",
+      "toneNotes": "Screaming Trees studio track (1990); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "M 1 L 3 S",
+      "album": "A Fracture In Time",
+      "year": 2020,
+      "guitarist": "",
+      "toneNotes": "Screaming Trees studio track (2020); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    }
+  ]
+}

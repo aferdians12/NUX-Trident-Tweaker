@@ -1,0 +1,226 @@
+{
+  "band": "Trivium",
+  "guitarists": [
+    {
+      "name": "Matt Heafy",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Matt_Heafy",
+          "evidence": "In 2013, Epiphone released his artist signature model Les Paul in both 6- and 7-string versions."
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Matt_Heafy",
+          "evidence": "Model Epiphone Les Paul Custom \"Snøfall\" Signature Model Gibson Les Paul Custom Gibson Explorer Gibson Hummingbird"
+        }
+      ],
+      "toneSummary": "High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Pull Harder on the Strings of Your Martyr",
+      "album": "Metal Hammer: Golden Gods 2005",
+      "year": 2005,
+      "guitarist": "Matt Heafy",
+      "toneNotes": "Trivium studio track (2005); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Matt_Heafy",
+          "evidence": "In 2013, Epiphone released his artist signature model Les Paul in both 6- and 7-string versions."
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Matt_Heafy",
+          "evidence": "Model Epiphone Les Paul Custom \"Snøfall\" Signature Model Gibson Les Paul Custom Gibson Explorer Gibson Hummingbird"
+        }
+      ]
+    },
+    {
+      "title": "Like Light to the Flies",
+      "album": "Roadrunner Roadrage 2005",
+      "year": 2005,
+      "guitarist": "Matt Heafy",
+      "toneNotes": "Trivium studio track (2005); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Matt_Heafy",
+          "evidence": "In 2013, Epiphone released his artist signature model Les Paul in both 6- and 7-string versions."
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Matt_Heafy",
+          "evidence": "Model Epiphone Les Paul Custom \"Snøfall\" Signature Model Gibson Les Paul Custom Gibson Explorer Gibson Hummingbird"
+        }
+      ]
+    },
+    {
+      "title": "Like Light to Flies",
+      "album": "Core Sampler",
+      "year": 2005,
+      "guitarist": "Matt Heafy",
+      "toneNotes": "Trivium studio track (2005); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Matt_Heafy",
+          "evidence": "In 2013, Epiphone released his artist signature model Les Paul in both 6- and 7-string versions."
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Matt_Heafy",
+          "evidence": "Model Epiphone Les Paul Custom \"Snøfall\" Signature Model Gibson Les Paul Custom Gibson Explorer Gibson Hummingbird"
+        }
+      ]
+    },
+    {
+      "title": "Shogun on Guitar",
+      "album": "Shogun",
+      "year": 2008,
+      "guitarist": "Matt Heafy",
+      "toneNotes": "Trivium studio track (2008); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Matt_Heafy",
+          "evidence": "In 2013, Epiphone released his artist signature model Les Paul in both 6- and 7-string versions."
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Matt_Heafy",
+          "evidence": "Model Epiphone Les Paul Custom \"Snøfall\" Signature Model Gibson Les Paul Custom Gibson Explorer Gibson Hummingbird"
+        }
+      ]
+    },
+    {
+      "title": "Torn Between Scylla and Charybdis",
+      "album": "Shogun",
+      "year": 2008,
+      "guitarist": "Matt Heafy",
+      "toneNotes": "Trivium studio track (2008); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Matt_Heafy",
+          "evidence": "In 2013, Epiphone released his artist signature model Les Paul in both 6- and 7-string versions."
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Matt_Heafy",
+          "evidence": "Model Epiphone Les Paul Custom \"Snøfall\" Signature Model Gibson Les Paul Custom Gibson Explorer Gibson Hummingbird"
+        }
+      ]
+    },
+    {
+      "title": "Throes of Perdition",
+      "album": "Shogun",
+      "year": 2008,
+      "guitarist": "Matt Heafy",
+      "toneNotes": "Trivium studio track (2008); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Matt_Heafy",
+          "evidence": "In 2013, Epiphone released his artist signature model Les Paul in both 6- and 7-string versions."
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Matt_Heafy",
+          "evidence": "Model Epiphone Les Paul Custom \"Snøfall\" Signature Model Gibson Les Paul Custom Gibson Explorer Gibson Hummingbird"
+        }
+      ]
+    },
+    {
+      "title": "Down from the Sky",
+      "album": "Shogun",
+      "year": 2008,
+      "guitarist": "Matt Heafy",
+      "toneNotes": "Trivium studio track (2008); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Matt_Heafy",
+          "evidence": "In 2013, Epiphone released his artist signature model Les Paul in both 6- and 7-string versions."
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Matt_Heafy",
+          "evidence": "Model Epiphone Les Paul Custom \"Snøfall\" Signature Model Gibson Les Paul Custom Gibson Explorer Gibson Hummingbird"
+        }
+      ]
+    },
+    {
+      "title": "The Calamity",
+      "album": "Shogun",
+      "year": 2008,
+      "guitarist": "Matt Heafy",
+      "toneNotes": "Trivium studio track (2008); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Matt_Heafy",
+          "evidence": "In 2013, Epiphone released his artist signature model Les Paul in both 6- and 7-string versions."
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Matt_Heafy",
+          "evidence": "Model Epiphone Les Paul Custom \"Snøfall\" Signature Model Gibson Les Paul Custom Gibson Explorer Gibson Hummingbird"
+        }
+      ]
+    }
+  ]
+}

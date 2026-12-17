@@ -1,0 +1,95 @@
+{
+  "band": "Iron Maiden",
+  "guitarists": [
+    {
+      "name": "Dave Murray",
+      "role": "both"
+    },
+    {
+      "name": "Adrian Smith",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Wrathchild",
+      "album": "Iron Maiden",
+      "year": 1998,
+      "guitarist": "Dave Murray",
+      "toneNotes": "Iron Maiden studio track (1998); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Bring Your Daughter… to the Slaughter",
+      "album": "Iron Maiden",
+      "year": 1998,
+      "guitarist": "Dave Murray",
+      "toneNotes": "Iron Maiden studio track (1998); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Wasting Love",
+      "album": "Iron Maiden",
+      "year": 1998,
+      "guitarist": "Dave Murray",
+      "toneNotes": "Iron Maiden studio track (1998); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "New Frontier",
+      "album": "Dance of Death",
+      "year": 2003,
+      "guitarist": "Dave Murray",
+      "toneNotes": "Iron Maiden studio track (2003); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Run to the Hills",
+      "album": "Beast Over Hammersmith",
+      "year": 2002,
+      "guitarist": "Dave Murray",
+      "toneNotes": "Iron Maiden studio track (2002); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Die With Your Boots On",
+      "album": "Maiden England",
+      "year": 1994,
+      "guitarist": "Dave Murray",
+      "toneNotes": "Iron Maiden studio track (1994); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Transylvania",
+      "album": "Beast Over Hammersmith",
+      "year": 2002,
+      "guitarist": "Dave Murray",
+      "toneNotes": "Iron Maiden studio track (2002); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Drifter",
+      "album": "Beast Over Hammersmith",
+      "year": 2002,
+      "guitarist": "Dave Murray",
+      "toneNotes": "Iron Maiden studio track (2002); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "schecter-hellraiser",
+  "brand": "Schecter",
+  "model": "Hellraiser C-1",
+  "series": "Hellraiser",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": true,
+  "defaultPickupConfig": [
+    {
+      "slot": "neck",
+      "pickupType": "active-humbucker",
+      "outputClass": "high",
+      "voicing": "balanced",
+      "pickupModel": "EMG 89R",
+      "mode": "full"
+    },
+    {
+      "slot": "bridge",
+      "pickupType": "active-humbucker",
+      "outputClass": "high",
+      "voicing": "bright",
+      "pickupModel": "EMG 81TW",
+      "mode": "full"
+    }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "Dual Push/Pull Volume Coil-Split",
+      "positions": [
+        {
+          "slot": "neck",
+          "pickupType": "active-single",
+          "outputClass": "medium",
+          "voicing": "bright",
+          "pickupModel": "EMG 89R (Split)",
+          "mode": "coil-split"
+        },
+        {
+          "slot": "bridge",
+          "pickupType": "active-single",
+          "outputClass": "medium",
+          "voicing": "bright",
+          "pickupModel": "EMG 81TW (Split)",
+          "mode": "coil-split"
+        }
+      ]
+    }
+  ],
+  "selector": "3-way toggle + dual push/pull volume coil-splits",
+  "variants": [
+    {
+      "yearFrom": 2008,
+      "yearTo": 2025,
+      "differences": "Hellraiser C-1 / C-1 FR: set-neck mahogany + quilted maple top, active EMG 81TW/89R coil-splittable pair."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "scaleLengthMm",
+      "snippet": "25.5-inch scale set-neck mahogany body with quilted maple top, 24 X-Jumbo frets, and TonePros TOM.",
+      "sourceUrl": "https://www.schecterguitars.com/Hellraiser-C-1"
+    },
+    {
+      "field": "defaultPickupConfig",
+      "snippet": "Equipped with active EMG 81TW bridge and EMG 89R neck humbuckers featuring push-pull coil splitting.",
+      "sourceUrl": "https://schecter.co.jp/diamond/hellraiser-c-1/"
+    }
+  ],
+  "confidence": "CONFIRMED"
+}

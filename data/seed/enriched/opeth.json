@@ -1,0 +1,296 @@
+{
+  "band": "Opeth",
+  "guitarists": [
+    {
+      "name": "Mikael Åkerfeldt",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt",
+          "evidence": "(Tobacco Sunburst) Gibson SG Standard 1961 Reissue Fender Stratocaster 1975 (Black) Fender Stratocaster 1972 Reissue (Natural)"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt",
+          "evidence": "(Vintage Cherry) Gibson Flying V ('67 Reissue) Gibson Les Paul Standard V.O.S. (Tobacco Sunburst) Gibson SG"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt",
+          "evidence": "ack Quilt) PRS Starla (Vintage Cherry) Gibson Flying V ('67 Reissue) Gibson Les Paul Standard V.O.S."
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt",
+          "evidence": "wing electric guitars, according to the Opeth website. PRS SE Mikael Åkerfeldt Signature Guitar PRS P24"
+        }
+      ],
+      "toneSummary": "High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Introduction",
+      "album": "Lamentations",
+      "year": 2003,
+      "guitarist": "Mikael Åkerfeldt",
+      "toneNotes": "Opeth studio track (2003); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt",
+          "evidence": "(Tobacco Sunburst) Gibson SG Standard 1961 Reissue Fender Stratocaster 1975 (Black) Fender Stratocaster 1972 Reissue (Natural)"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt",
+          "evidence": "(Vintage Cherry) Gibson Flying V ('67 Reissue) Gibson Les Paul Standard V.O.S. (Tobacco Sunburst) Gibson SG"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt",
+          "evidence": "ack Quilt) PRS Starla (Vintage Cherry) Gibson Flying V ('67 Reissue) Gibson Les Paul Standard V.O.S."
+        }
+      ]
+    },
+    {
+      "title": "Face of Melinda",
+      "album": "The Roundhouse Tapes",
+      "year": 2007,
+      "guitarist": "Mikael Åkerfeldt",
+      "toneNotes": "Opeth studio track (2007); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt",
+          "evidence": "(Tobacco Sunburst) Gibson SG Standard 1961 Reissue Fender Stratocaster 1975 (Black) Fender Stratocaster 1972 Reissue (Natural)"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt",
+          "evidence": "(Vintage Cherry) Gibson Flying V ('67 Reissue) Gibson Les Paul Standard V.O.S. (Tobacco Sunburst) Gibson SG"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt",
+          "evidence": "ack Quilt) PRS Starla (Vintage Cherry) Gibson Flying V ('67 Reissue) Gibson Les Paul Standard V.O.S."
+        }
+      ]
+    },
+    {
+      "title": "Opeth Speaks",
+      "album": "2013-04-20: Record Store Day, Newbury Comics, Leominster, MA, USA",
+      "year": 2013,
+      "guitarist": "Mikael Åkerfeldt",
+      "toneNotes": "Opeth studio track (2013); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt",
+          "evidence": "(Tobacco Sunburst) Gibson SG Standard 1961 Reissue Fender Stratocaster 1975 (Black) Fender Stratocaster 1972 Reissue (Natural)"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt",
+          "evidence": "(Vintage Cherry) Gibson Flying V ('67 Reissue) Gibson Les Paul Standard V.O.S. (Tobacco Sunburst) Gibson SG"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt",
+          "evidence": "ack Quilt) PRS Starla (Vintage Cherry) Gibson Flying V ('67 Reissue) Gibson Les Paul Standard V.O.S."
+        }
+      ]
+    },
+    {
+      "title": "Heir Apparent",
+      "album": "Watershed",
+      "year": 2008,
+      "guitarist": "Mikael Åkerfeldt",
+      "toneNotes": "Opeth studio track (2008); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt",
+          "evidence": "(Tobacco Sunburst) Gibson SG Standard 1961 Reissue Fender Stratocaster 1975 (Black) Fender Stratocaster 1972 Reissue (Natural)"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt",
+          "evidence": "(Vintage Cherry) Gibson Flying V ('67 Reissue) Gibson Les Paul Standard V.O.S. (Tobacco Sunburst) Gibson SG"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt",
+          "evidence": "ack Quilt) PRS Starla (Vintage Cherry) Gibson Flying V ('67 Reissue) Gibson Les Paul Standard V.O.S."
+        }
+      ]
+    },
+    {
+      "title": "The Leper Affinity",
+      "album": "Blackwater Park",
+      "year": 2010,
+      "guitarist": "Mikael Åkerfeldt",
+      "toneNotes": "Opeth studio track (2010); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt",
+          "evidence": "(Tobacco Sunburst) Gibson SG Standard 1961 Reissue Fender Stratocaster 1975 (Black) Fender Stratocaster 1972 Reissue (Natural)"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt",
+          "evidence": "(Vintage Cherry) Gibson Flying V ('67 Reissue) Gibson Les Paul Standard V.O.S. (Tobacco Sunburst) Gibson SG"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt",
+          "evidence": "ack Quilt) PRS Starla (Vintage Cherry) Gibson Flying V ('67 Reissue) Gibson Les Paul Standard V.O.S."
+        }
+      ]
+    },
+    {
+      "title": "Era",
+      "album": "Sorceress",
+      "year": 2016,
+      "guitarist": "Mikael Åkerfeldt",
+      "toneNotes": "Opeth studio track (2016); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt",
+          "evidence": "(Tobacco Sunburst) Gibson SG Standard 1961 Reissue Fender Stratocaster 1975 (Black) Fender Stratocaster 1972 Reissue (Natural)"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt",
+          "evidence": "(Vintage Cherry) Gibson Flying V ('67 Reissue) Gibson Les Paul Standard V.O.S. (Tobacco Sunburst) Gibson SG"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt",
+          "evidence": "ack Quilt) PRS Starla (Vintage Cherry) Gibson Flying V ('67 Reissue) Gibson Les Paul Standard V.O.S."
+        }
+      ]
+    },
+    {
+      "title": "De närmast sörjande (5.1 mix)",
+      "album": "In Cauda Venenum",
+      "year": 2019,
+      "guitarist": "Mikael Åkerfeldt",
+      "toneNotes": "Opeth studio track (2019); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt",
+          "evidence": "(Tobacco Sunburst) Gibson SG Standard 1961 Reissue Fender Stratocaster 1975 (Black) Fender Stratocaster 1972 Reissue (Natural)"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt",
+          "evidence": "(Vintage Cherry) Gibson Flying V ('67 Reissue) Gibson Les Paul Standard V.O.S. (Tobacco Sunburst) Gibson SG"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt",
+          "evidence": "ack Quilt) PRS Starla (Vintage Cherry) Gibson Flying V ('67 Reissue) Gibson Les Paul Standard V.O.S."
+        }
+      ]
+    },
+    {
+      "title": "The Devil’s Orchard",
+      "album": "Opeth / Enslaved",
+      "year": 2017,
+      "guitarist": "Mikael Åkerfeldt",
+      "toneNotes": "Opeth studio track (2017); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt",
+          "evidence": "(Tobacco Sunburst) Gibson SG Standard 1961 Reissue Fender Stratocaster 1975 (Black) Fender Stratocaster 1972 Reissue (Natural)"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt",
+          "evidence": "(Vintage Cherry) Gibson Flying V ('67 Reissue) Gibson Les Paul Standard V.O.S. (Tobacco Sunburst) Gibson SG"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt",
+          "evidence": "ack Quilt) PRS Starla (Vintage Cherry) Gibson Flying V ('67 Reissue) Gibson Les Paul Standard V.O.S."
+        }
+      ]
+    }
+  ]
+}

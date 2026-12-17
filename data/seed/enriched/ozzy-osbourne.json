@@ -1,0 +1,332 @@
+{
+  "band": "Ozzy Osbourne",
+  "guitarists": [
+    {
+      "name": "Randy Rhoads",
+      "role": "both"
+    },
+    {
+      "name": "Zakk Wylde",
+      "role": "both"
+    },
+    {
+      "name": "Jake E. Lee",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "Concorde Jackson Rhoads Black with fixed bridge Fender Stratocaster ==== Strings ==== He preferred .009 gauge"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "agreed to audition for Osbourne at a Los Angeles studio. === Audition === Rhoads brought his"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "2008. The amp is a limited-edition all-white Marshall Super Lead 100-watt head modeled after Rhoads' own"
+        },
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "use a lot.\" His effects pedals included: Dunlop Cry Baby Wah-wah Roland: RE-201 Space Echo Volume"
+        },
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "pedals included: Dunlop Cry Baby Wah-wah Roland: RE-201 Space Echo Volume Foot Pedal Korg echo MXR:"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Zakk_Wylde",
+          "evidence": "== Equipment == Wylde gravitated toward a particular Les Paul guitar, a bullseye-painted 1981 Gibson Les"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Zakk_Wylde",
+          "evidence": "state and tube-driven. Live, Wylde exclusively uses Marshall JCM 800's with twin 4 X 12 Cabinets"
+        },
+        {
+          "type": "pedal",
+          "name": "MXR Phase 90",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Zakk_Wylde",
+          "evidence": "Wah > Dunlop Wylde Rotovibe > MXR ZW Phase 90 > MXR Wylde Overdrive > MXR"
+        }
+      ],
+      "toneSummary": "High-gain metal rhythm and lead voicings centered on Marshall 1959 Super Lead Plexi and Marshall JCM800 with Dunlop Cry Baby Wah / Roland / Boss Tape Echo / Delay, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Mr. Crowley",
+      "album": "Blizzard of Ozz / Diary of a Madman 30th Anniversary Box: Randy Years",
+      "year": 2011,
+      "guitarist": "Randy Rhoads",
+      "toneNotes": "Ozzy Osbourne studio track (2011); High-gain metal rhythm and lead voicings centered on Marshall 1959 Super Lead Plexi and Marshall JCM800 with Dunlop Cry Baby Wah / Roland / Boss Tape Echo / Delay, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "Concorde Jackson Rhoads Black with fixed bridge Fender Stratocaster ==== Strings ==== He preferred .009 gauge"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "agreed to audition for Osbourne at a Los Angeles studio. === Audition === Rhoads brought his"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "2008. The amp is a limited-edition all-white Marshall Super Lead 100-watt head modeled after Rhoads' own"
+        }
+      ]
+    },
+    {
+      "title": "Children of the Grave",
+      "album": "Blizzard of Ozz / Diary of a Madman 30th Anniversary Box: Randy Years",
+      "year": 2011,
+      "guitarist": "Randy Rhoads",
+      "toneNotes": "Ozzy Osbourne studio track (2011); High-gain metal rhythm and lead voicings centered on Marshall 1959 Super Lead Plexi and Marshall JCM800 with Dunlop Cry Baby Wah / Roland / Boss Tape Echo / Delay, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "Concorde Jackson Rhoads Black with fixed bridge Fender Stratocaster ==== Strings ==== He preferred .009 gauge"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "agreed to audition for Osbourne at a Los Angeles studio. === Audition === Rhoads brought his"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "2008. The amp is a limited-edition all-white Marshall Super Lead 100-watt head modeled after Rhoads' own"
+        }
+      ]
+    },
+    {
+      "title": "Crazy Train",
+      "album": "Blizzard of Ozz / Diary of a Madman 30th Anniversary Box: Randy Years",
+      "year": 2011,
+      "guitarist": "Randy Rhoads",
+      "toneNotes": "Ozzy Osbourne studio track (2011); High-gain metal rhythm and lead voicings centered on Marshall 1959 Super Lead Plexi and Marshall JCM800 with Dunlop Cry Baby Wah / Roland / Boss Tape Echo / Delay, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "Concorde Jackson Rhoads Black with fixed bridge Fender Stratocaster ==== Strings ==== He preferred .009 gauge"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "agreed to audition for Osbourne at a Los Angeles studio. === Audition === Rhoads brought his"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "2008. The amp is a limited-edition all-white Marshall Super Lead 100-watt head modeled after Rhoads' own"
+        }
+      ]
+    },
+    {
+      "title": "I Don’t Know",
+      "album": "Blizzard of Ozz / Diary of a Madman 30th Anniversary Box: Randy Years",
+      "year": 2011,
+      "guitarist": "Randy Rhoads",
+      "toneNotes": "Ozzy Osbourne studio track (2011); High-gain metal rhythm and lead voicings centered on Marshall 1959 Super Lead Plexi and Marshall JCM800 with Dunlop Cry Baby Wah / Roland / Boss Tape Echo / Delay, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "Concorde Jackson Rhoads Black with fixed bridge Fender Stratocaster ==== Strings ==== He preferred .009 gauge"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "agreed to audition for Osbourne at a Los Angeles studio. === Audition === Rhoads brought his"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "2008. The amp is a limited-edition all-white Marshall Super Lead 100-watt head modeled after Rhoads' own"
+        }
+      ]
+    },
+    {
+      "title": "Devil’s Daughter",
+      "album": "The Great & Powerful",
+      "year": 2017,
+      "guitarist": "Randy Rhoads",
+      "toneNotes": "Ozzy Osbourne studio track (2017); High-gain metal rhythm and lead voicings centered on Marshall 1959 Super Lead Plexi and Marshall JCM800 with Dunlop Cry Baby Wah / Roland / Boss Tape Echo / Delay, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "Concorde Jackson Rhoads Black with fixed bridge Fender Stratocaster ==== Strings ==== He preferred .009 gauge"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "agreed to audition for Osbourne at a Los Angeles studio. === Audition === Rhoads brought his"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "2008. The amp is a limited-edition all-white Marshall Super Lead 100-watt head modeled after Rhoads' own"
+        }
+      ]
+    },
+    {
+      "title": "Nightmare",
+      "album": "Black Rain",
+      "year": 2007,
+      "guitarist": "Randy Rhoads",
+      "toneNotes": "Ozzy Osbourne studio track (2007); High-gain metal rhythm and lead voicings centered on Marshall 1959 Super Lead Plexi and Marshall JCM800 with Dunlop Cry Baby Wah / Roland / Boss Tape Echo / Delay, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "Concorde Jackson Rhoads Black with fixed bridge Fender Stratocaster ==== Strings ==== He preferred .009 gauge"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "agreed to audition for Osbourne at a Los Angeles studio. === Audition === Rhoads brought his"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "2008. The amp is a limited-edition all-white Marshall Super Lead 100-watt head modeled after Rhoads' own"
+        }
+      ]
+    },
+    {
+      "title": "I Can’t Save You",
+      "album": "Black Rain",
+      "year": 2007,
+      "guitarist": "Randy Rhoads",
+      "toneNotes": "Ozzy Osbourne studio track (2007); High-gain metal rhythm and lead voicings centered on Marshall 1959 Super Lead Plexi and Marshall JCM800 with Dunlop Cry Baby Wah / Roland / Boss Tape Echo / Delay, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "Concorde Jackson Rhoads Black with fixed bridge Fender Stratocaster ==== Strings ==== He preferred .009 gauge"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "agreed to audition for Osbourne at a Los Angeles studio. === Audition === Rhoads brought his"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "2008. The amp is a limited-edition all-white Marshall Super Lead 100-watt head modeled after Rhoads' own"
+        }
+      ]
+    },
+    {
+      "title": "Trap Door",
+      "album": "Black Rain",
+      "year": 2007,
+      "guitarist": "Randy Rhoads",
+      "toneNotes": "Ozzy Osbourne studio track (2007); High-gain metal rhythm and lead voicings centered on Marshall 1959 Super Lead Plexi and Marshall JCM800 with Dunlop Cry Baby Wah / Roland / Boss Tape Echo / Delay, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "Concorde Jackson Rhoads Black with fixed bridge Fender Stratocaster ==== Strings ==== He preferred .009 gauge"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "agreed to audition for Osbourne at a Los Angeles studio. === Audition === Rhoads brought his"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Randy_Rhoads",
+          "evidence": "2008. The amp is a limited-edition all-white Marshall Super Lead 100-watt head modeled after Rhoads' own"
+        }
+      ]
+    }
+  ]
+}

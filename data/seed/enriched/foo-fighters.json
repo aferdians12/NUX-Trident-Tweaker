@@ -1,0 +1,310 @@
+{
+  "band": "Foo Fighters",
+  "guitarists": [
+    {
+      "name": "Dave Grohl",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "diamond-shaped sound holes on what was otherwise an ES-335. Onstage during early Foo Fighters tours, Grohl"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "Left to Lose onwards, Grohl has used a Vox AC30 for clean and slightly-overdriven tones and"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "Foo Fighter records, Grohl used a 100-watt Marshall JCM800 amplifier along with a ProCo TurboRAT distortion"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "Maverick and Heartbreaker models, and later on the Dual Rectifier Road King. After Wasting Light, Grohl"
+        },
+        {
+          "type": "pedal",
+          "name": "MXR Phase 90",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "include the Electro-Harmonix Deluxe Memory Man delay, MXR Phase 90, and Xotic Effects EP Booster. =="
+        },
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "in the new millennium include the Electro-Harmonix Deluxe Memory Man delay, MXR Phase 90, and Xotic"
+        }
+      ],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall JCM800 with MXR Phase 90 / Roland / Boss Tape Echo / Delay.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Cold Day in the Sun",
+      "album": "Foo Fighters 2015: Rock AM Ring",
+      "year": 2017,
+      "guitarist": "Dave Grohl",
+      "toneNotes": "Foo Fighters studio track (2017); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall JCM800 with MXR Phase 90 / Roland / Boss Tape Echo / Delay.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "diamond-shaped sound holes on what was otherwise an ES-335. Onstage during early Foo Fighters tours, Grohl"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "Left to Lose onwards, Grohl has used a Vox AC30 for clean and slightly-overdriven tones and"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "Foo Fighter records, Grohl used a 100-watt Marshall JCM800 amplifier along with a ProCo TurboRAT distortion"
+        }
+      ]
+    },
+    {
+      "title": "Everlong",
+      "album": "Everywhere but Home",
+      "year": 2003,
+      "guitarist": "Dave Grohl",
+      "toneNotes": "Foo Fighters studio track (2003); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall JCM800 with MXR Phase 90 / Roland / Boss Tape Echo / Delay.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "diamond-shaped sound holes on what was otherwise an ES-335. Onstage during early Foo Fighters tours, Grohl"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "Left to Lose onwards, Grohl has used a Vox AC30 for clean and slightly-overdriven tones and"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "Foo Fighter records, Grohl used a 100-watt Marshall JCM800 amplifier along with a ProCo TurboRAT distortion"
+        }
+      ]
+    },
+    {
+      "title": "Stacked Actors",
+      "album": "There Is Nothing Left to Lose",
+      "year": 1999,
+      "guitarist": "Dave Grohl",
+      "toneNotes": "Foo Fighters studio track (1999); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall JCM800 with MXR Phase 90 / Roland / Boss Tape Echo / Delay.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "diamond-shaped sound holes on what was otherwise an ES-335. Onstage during early Foo Fighters tours, Grohl"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "Left to Lose onwards, Grohl has used a Vox AC30 for clean and slightly-overdriven tones and"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "Foo Fighter records, Grohl used a 100-watt Marshall JCM800 amplifier along with a ProCo TurboRAT distortion"
+        }
+      ]
+    },
+    {
+      "title": "Free Me (album edit)",
+      "album": "CLASMILD: Today's Rock Sensation: amplified",
+      "year": 2005,
+      "guitarist": "Dave Grohl",
+      "toneNotes": "Foo Fighters studio track (2005); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall JCM800 with MXR Phase 90 / Roland / Boss Tape Echo / Delay.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "diamond-shaped sound holes on what was otherwise an ES-335. Onstage during early Foo Fighters tours, Grohl"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "Left to Lose onwards, Grohl has used a Vox AC30 for clean and slightly-overdriven tones and"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "Foo Fighter records, Grohl used a 100-watt Marshall JCM800 amplifier along with a ProCo TurboRAT distortion"
+        }
+      ]
+    },
+    {
+      "title": "Weenie Beenie",
+      "album": "Everywhere but Home",
+      "year": 2003,
+      "guitarist": "Dave Grohl",
+      "toneNotes": "Foo Fighters studio track (2003); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall JCM800 with MXR Phase 90 / Roland / Boss Tape Echo / Delay.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "diamond-shaped sound holes on what was otherwise an ES-335. Onstage during early Foo Fighters tours, Grohl"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "Left to Lose onwards, Grohl has used a Vox AC30 for clean and slightly-overdriven tones and"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "Foo Fighter records, Grohl used a 100-watt Marshall JCM800 amplifier along with a ProCo TurboRAT distortion"
+        }
+      ]
+    },
+    {
+      "title": "Low",
+      "album": "Everywhere but Home",
+      "year": 2003,
+      "guitarist": "Dave Grohl",
+      "toneNotes": "Foo Fighters studio track (2003); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall JCM800 with MXR Phase 90 / Roland / Boss Tape Echo / Delay.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "diamond-shaped sound holes on what was otherwise an ES-335. Onstage during early Foo Fighters tours, Grohl"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "Left to Lose onwards, Grohl has used a Vox AC30 for clean and slightly-overdriven tones and"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "Foo Fighter records, Grohl used a 100-watt Marshall JCM800 amplifier along with a ProCo TurboRAT distortion"
+        }
+      ]
+    },
+    {
+      "title": "Big Me",
+      "album": "The Demo Tape",
+      "year": 1995,
+      "guitarist": "Dave Grohl",
+      "toneNotes": "Foo Fighters studio track (1995); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall JCM800 with MXR Phase 90 / Roland / Boss Tape Echo / Delay.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "diamond-shaped sound holes on what was otherwise an ES-335. Onstage during early Foo Fighters tours, Grohl"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "Left to Lose onwards, Grohl has used a Vox AC30 for clean and slightly-overdriven tones and"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "Foo Fighter records, Grohl used a 100-watt Marshall JCM800 amplifier along with a ProCo TurboRAT distortion"
+        }
+      ]
+    },
+    {
+      "title": "Breakout",
+      "album": "Rock in Rio III",
+      "year": 2001,
+      "guitarist": "Dave Grohl",
+      "toneNotes": "Foo Fighters studio track (2001); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall JCM800 with MXR Phase 90 / Roland / Boss Tape Echo / Delay.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "diamond-shaped sound holes on what was otherwise an ES-335. Onstage during early Foo Fighters tours, Grohl"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "Left to Lose onwards, Grohl has used a Vox AC30 for clean and slightly-overdriven tones and"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dave_Grohl",
+          "evidence": "Foo Fighter records, Grohl used a 100-watt Marshall JCM800 amplifier along with a ProCo TurboRAT distortion"
+        }
+      ]
+    }
+  ]
+}

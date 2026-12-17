@@ -1,0 +1,32 @@
+{
+  "id": "gibson-les-paul-standard",
+  "brand": "Gibson",
+  "model": "Les Paul Standard",
+  "series": "Standard",
+  "bodyType": "solid",
+  "scaleLengthMm": 628.65,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "humbucker", "outputClass": "low", "voicing": "dark", "pickupModel": "Gibson Burstbucker 1 (Alnico II)", "mode": "full" },
+    { "slot": "bridge", "pickupType": "humbucker", "outputClass": "medium", "voicing": "balanced", "pickupModel": "Gibson Burstbucker 2 (Alnico II)", "mode": "full" }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "Standard '60s Variant (Burstbucker 61R / 61T Alnico V)",
+      "positions": [
+        { "slot": "neck", "pickupType": "humbucker", "outputClass": "medium", "voicing": "balanced", "pickupModel": "Gibson Burstbucker 61R (Alnico V)", "mode": "other" },
+        { "slot": "bridge", "pickupType": "humbucker", "outputClass": "medium", "voicing": "bright", "pickupModel": "Gibson Burstbucker 61T (Alnico V)", "mode": "other" }
+      ]
+    }
+  ],
+  "selector": "3-way toggle (2 Volume, 2 Tone, hand-wired Orange Drop)",
+  "variants": [
+    { "yearFrom": 2019, "yearTo": 2025, "differences": "Les Paul Standard '50s: Vintage Rounded '50s neck, Burstbucker 1 & 2 (Alnico II, warmer/looser), Vintage Deluxe tuners." },
+    { "yearFrom": 2019, "yearTo": 2025, "differences": "Les Paul Standard '60s: SlimTaper '60s neck, Burstbucker 61R & 61T (Alnico V, hotter/tighter bite), Grover Rotomatics." }
+  ],
+  "evidence": [
+    { "field": "bodyWood / scaleLengthMm / variants", "snippet": "Non-weight-relieved mahogany body, carved maple top, 24.75\" scale, 22 medium-jumbo frets, '50s and '60s variants.", "sourceUrl": "https://www.gibson.com/" },
+    { "field": "pickups / magnetType", "snippet": "'50s uses Alnico II Burstbucker 1/2 for warm PAF voice; '60s uses Alnico V 61R/61T for tighter bite.", "sourceUrl": "https://www.sweetwater.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

@@ -1,0 +1,345 @@
+{
+  "band": "Santana",
+  "guitarists": [
+    {
+      "name": "Carlos Santana",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "guitar was a Yamaha SG 175B and Fender Stratocaster, and sometimes a white Gibson SG Custom"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "Drive-In No2 and busking to pay for a Gibson SG, replacing a destroyed Gibson Melody Maker,"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "Santana does not use many effects pedals. His PRS guitar is connected to a Mu-Tron Wah-wah"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Twin Reverb",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "a GMT transistor amplifier stack and a silverface Fender Twin. The GMT 226A rig was used"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "little thing really Boogies!\" Specifically, Santana combines a Mesa/Boogie Mark I head running through a Boogie"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Mark Series",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "multiple amplifiers. The amps consist of a Mesa Boogie Mark I, Dumble Overdrive Reverb and more"
+        },
+        {
+          "type": "cab",
+          "name": "Marshall 1960AX 4x12 Greenback",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "Brown or Marshall 4x12 cabinet with Celestion G12M \"Greenback\" speakers, depending on the desired sound. Shure"
+        },
+        {
+          "type": "pedal",
+          "name": "Ibanez Tube Screamer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "amps or cabinets. Previous setups include an Ibanez Tube Screamer right after the guitar. He is"
+        },
+        {
+          "type": "pedal",
+          "name": "Electro-Harmonix Big Muff / Fuzz",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "is also known to have used an Electro-Harmonix Big Muff distortion for his famous sustain. In"
+        },
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "His PRS guitar is connected to a Mu-Tron Wah-wah pedal (or, more recently, a Dunlop 535Q"
+        },
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "a Dunlop 535Q wah and a T-Rex Replica delay pedal, then through a customized Jim Dunlop"
+        }
+      ],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain centered on Fender Twin Reverb and Mesa/Boogie Dual Rectifier with Ibanez Tube Screamer / Electro-Harmonix Big Muff / Fuzz.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": [
+    {
+      "title": "She's Not There",
+      "album": "Rock Line 3",
+      "year": 1996,
+      "guitarist": "Carlos Santana",
+      "toneNotes": "Santana studio track (1996); Classic rock dynamic breakup and singing midrange sustain centered on Fender Twin Reverb and Mesa/Boogie Dual Rectifier with Ibanez Tube Screamer / Electro-Harmonix Big Muff / Fuzz.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "guitar was a Yamaha SG 175B and Fender Stratocaster, and sometimes a white Gibson SG Custom"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "Drive-In No2 and busking to pay for a Gibson SG, replacing a destroyed Gibson Melody Maker,"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "Santana does not use many effects pedals. His PRS guitar is connected to a Mu-Tron Wah-wah"
+        }
+      ]
+    },
+    {
+      "title": "Let’s Get Ourselves Together",
+      "album": "Jam",
+      "year": 2000,
+      "guitarist": "Carlos Santana",
+      "toneNotes": "Santana studio track (2000); Classic rock dynamic breakup and singing midrange sustain centered on Fender Twin Reverb and Mesa/Boogie Dual Rectifier with Ibanez Tube Screamer / Electro-Harmonix Big Muff / Fuzz.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "guitar was a Yamaha SG 175B and Fender Stratocaster, and sometimes a white Gibson SG Custom"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "Drive-In No2 and busking to pay for a Gibson SG, replacing a destroyed Gibson Melody Maker,"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "Santana does not use many effects pedals. His PRS guitar is connected to a Mu-Tron Wah-wah"
+        }
+      ]
+    },
+    {
+      "title": "Shades of Time",
+      "album": "Sounds...Like Fun!",
+      "year": 1970,
+      "guitarist": "Carlos Santana",
+      "toneNotes": "Santana studio track (1970); Classic rock dynamic breakup and singing midrange sustain centered on Fender Twin Reverb and Mesa/Boogie Dual Rectifier with Ibanez Tube Screamer / Electro-Harmonix Big Muff / Fuzz.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "guitar was a Yamaha SG 175B and Fender Stratocaster, and sometimes a white Gibson SG Custom"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "Drive-In No2 and busking to pay for a Gibson SG, replacing a destroyed Gibson Melody Maker,"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "Santana does not use many effects pedals. His PRS guitar is connected to a Mu-Tron Wah-wah"
+        }
+      ]
+    },
+    {
+      "title": "No One to Depend On (single version)",
+      "album": "Santana III",
+      "year": 2006,
+      "guitarist": "Carlos Santana",
+      "toneNotes": "Santana studio track (2006); Classic rock dynamic breakup and singing midrange sustain centered on Fender Twin Reverb and Mesa/Boogie Dual Rectifier with Ibanez Tube Screamer / Electro-Harmonix Big Muff / Fuzz.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "guitar was a Yamaha SG 175B and Fender Stratocaster, and sometimes a white Gibson SG Custom"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "Drive-In No2 and busking to pay for a Gibson SG, replacing a destroyed Gibson Melody Maker,"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "Santana does not use many effects pedals. His PRS guitar is connected to a Mu-Tron Wah-wah"
+        }
+      ]
+    },
+    {
+      "title": "Samba pa ti",
+      "album": "Au cœur des slows - Variété internationale",
+      "year": 1992,
+      "guitarist": "Carlos Santana",
+      "toneNotes": "Santana studio track (1992); Classic rock dynamic breakup and singing midrange sustain centered on Fender Twin Reverb and Mesa/Boogie Dual Rectifier with Ibanez Tube Screamer / Electro-Harmonix Big Muff / Fuzz.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "guitar was a Yamaha SG 175B and Fender Stratocaster, and sometimes a white Gibson SG Custom"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "Drive-In No2 and busking to pay for a Gibson SG, replacing a destroyed Gibson Melody Maker,"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "Santana does not use many effects pedals. His PRS guitar is connected to a Mu-Tron Wah-wah"
+        }
+      ]
+    },
+    {
+      "title": "La fuente del ritmo",
+      "album": "La fuente del ritmo",
+      "year": 1996,
+      "guitarist": "Carlos Santana",
+      "toneNotes": "Santana studio track (1996); Classic rock dynamic breakup and singing midrange sustain centered on Fender Twin Reverb and Mesa/Boogie Dual Rectifier with Ibanez Tube Screamer / Electro-Harmonix Big Muff / Fuzz.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "guitar was a Yamaha SG 175B and Fender Stratocaster, and sometimes a white Gibson SG Custom"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "Drive-In No2 and busking to pay for a Gibson SG, replacing a destroyed Gibson Melody Maker,"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "Santana does not use many effects pedals. His PRS guitar is connected to a Mu-Tron Wah-wah"
+        }
+      ]
+    },
+    {
+      "title": "Gitano",
+      "album": "La fuente del ritmo",
+      "year": 1996,
+      "guitarist": "Carlos Santana",
+      "toneNotes": "Santana studio track (1996); Classic rock dynamic breakup and singing midrange sustain centered on Fender Twin Reverb and Mesa/Boogie Dual Rectifier with Ibanez Tube Screamer / Electro-Harmonix Big Muff / Fuzz.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "guitar was a Yamaha SG 175B and Fender Stratocaster, and sometimes a white Gibson SG Custom"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "Drive-In No2 and busking to pay for a Gibson SG, replacing a destroyed Gibson Melody Maker,"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "Santana does not use many effects pedals. His PRS guitar is connected to a Mu-Tron Wah-wah"
+        }
+      ]
+    },
+    {
+      "title": "Love Is You",
+      "album": "The Ballade",
+      "year": 2006,
+      "guitarist": "Carlos Santana",
+      "toneNotes": "Santana studio track (2006); Classic rock dynamic breakup and singing midrange sustain centered on Fender Twin Reverb and Mesa/Boogie Dual Rectifier with Ibanez Tube Screamer / Electro-Harmonix Big Muff / Fuzz.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "guitar was a Yamaha SG 175B and Fender Stratocaster, and sometimes a white Gibson SG Custom"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "Drive-In No2 and busking to pay for a Gibson SG, replacing a destroyed Gibson Melody Maker,"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carlos_Santana",
+          "evidence": "Santana does not use many effects pedals. His PRS guitar is connected to a Mu-Tron Wah-wah"
+        }
+      ]
+    }
+  ]
+}

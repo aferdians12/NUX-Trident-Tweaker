@@ -1,0 +1,86 @@
+{
+  "band": "Motorhead",
+  "guitarists": [],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Bite the Bullet / The Chase Is Better Than the Catch",
+      "album": "No Sleep ’Til Hammersmith",
+      "year": 2001,
+      "guitarist": "",
+      "toneNotes": "Motorhead studio track (2001); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Metropolis",
+      "album": "No Sleep ’Til Hammersmith",
+      "year": 2001,
+      "guitarist": "",
+      "toneNotes": "Motorhead studio track (2001); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Jailbait",
+      "album": "No Sleep ’Til Hammersmith",
+      "year": 2001,
+      "guitarist": "",
+      "toneNotes": "Motorhead studio track (2001); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Overkill",
+      "album": "Aces High",
+      "year": 1994,
+      "guitarist": "",
+      "toneNotes": "Motorhead studio track (1994); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "I Got Mine",
+      "album": "2005-03-27: \"We Are Your Easterbunnies\", Ogden Theater, Denver, CO, USA",
+      "year": 2005,
+      "guitarist": "",
+      "toneNotes": "Motorhead studio track (2005); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Life's a Bitch",
+      "album": "2004-08-15: Jolly Joker, Braunschweig, Germany",
+      "year": 2004,
+      "guitarist": "",
+      "toneNotes": "Motorhead studio track (2004); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Dr. Rock",
+      "album": "2005-03-27: \"We Are Your Easterbunnies\", Ogden Theater, Denver, CO, USA",
+      "year": 2005,
+      "guitarist": "",
+      "toneNotes": "Motorhead studio track (2005); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Going to Brazil",
+      "album": "Better Wear Armor!",
+      "year": 1993,
+      "guitarist": "",
+      "toneNotes": "Motorhead studio track (1993); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "fender-mustang",
+  "brand": "Fender",
+  "model": "Mustang",
+  "series": "Standard",
+  "bodyType": "solid",
+  "scaleLengthMm": 610,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "Fender Mustang Single-Coil", "mode": "full" },
+    { "slot": "bridge", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "Fender Mustang Single-Coil", "mode": "full" }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "Dual Slide Switches Out-of-Phase",
+      "positions": [
+        { "slot": "neck", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "Mustang Single-Coil (Out-of-Phase)", "mode": "other" },
+        { "slot": "bridge", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "Mustang Single-Coil (Out-of-Phase)", "mode": "other" }
+      ]
+    }
+  ],
+  "selector": "Two 3-way slide switches (Off / In-Phase / Out-of-Phase per pickup; no rhythm circuit)",
+  "variants": [
+    { "yearFrom": 1964, "yearTo": null, "differences": "Vintage Dynamic Vibrato tailpiece, two 3-way In/Out-of-Phase slide switches, 24\" scale, 22 frets." },
+    { "yearFrom": 2016, "yearTo": 2025, "differences": "Modern Player/Standard Mustang variants often replace Dynamic Vibrato with 6-saddle hardtail bridge and 3-way toggle." }
+  ],
+  "evidence": [
+    { "field": "scaleLengthMm / frets / bodyWood", "snippet": "24\" (610 mm) scale length, 22 frets, alder or poplar body, single master volume and tone circuit.", "sourceUrl": "https://www.fender.com/" },
+    { "field": "selector / outOfPhase", "snippet": "No rhythm circuit; classic Mustang uses two 3-way slide switches for Off, In-Phase, and Out-of-Phase tones.", "sourceUrl": "https://en.wikipedia.org/" }
+  ],
+  "confidence": "CONFIRMED"
+}

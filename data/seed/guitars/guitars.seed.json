@@ -1,0 +1,157 @@
+{
+  "guitars": [
+    {
+      "id": "prs-se-mark-tremonti-signature",
+      "brand": "PRS",
+      "family": "PRS SE",
+      "series": "SE",
+      "model": "PRS SE Mark Tremonti Signature",
+      "owner": true,
+      "priority": 0,
+      "aliases": ["PRS SE Tremonti", "SE Tremonti", "Tremonti SE", "PRS Tremonti SE", "PRS SE Mark Tremonti"]
+    },
+    {
+      "id": "prs-se-nf3",
+      "brand": "PRS",
+      "family": "PRS SE",
+      "series": "SE",
+      "model": "PRS SE NF3",
+      "owner": true,
+      "priority": 0,
+      "aliases": ["SE NF3", "PRS NF3 SE", "PRS SE NF 3", "NF3"]
+    },
+    {
+      "id": "prs-core-mark-tremonti",
+      "brand": "PRS",
+      "family": "PRS Core",
+      "series": "Core",
+      "model": "PRS Mark Tremonti",
+      "owner": false,
+      "priority": 20,
+      "aliases": ["PRS Core Tremonti", "PRS Tremonti"]
+    },
+    {
+      "id": "prs-core-nf3",
+      "brand": "PRS",
+      "family": "PRS Core",
+      "series": "Core",
+      "model": "PRS NF3",
+      "owner": false,
+      "priority": 20,
+      "aliases": ["PRS Core NF3"]
+    },
+    {
+      "id": "prs-custom-24",
+      "brand": "PRS",
+      "family": "PRS Core",
+      "series": "Core",
+      "model": "PRS Custom 24",
+      "owner": false,
+      "priority": 15,
+      "aliases": ["Custom 24"]
+    },
+    {
+      "id": "prs-mccarty",
+      "brand": "PRS",
+      "family": "PRS Core",
+      "series": "Core",
+      "model": "PRS McCarty",
+      "owner": false,
+      "priority": 20,
+      "aliases": ["McCarty 594"]
+    },
+    {
+      "id": "prs-se-custom-24",
+      "brand": "PRS",
+      "family": "PRS SE",
+      "series": "SE",
+      "model": "PRS SE Custom 24",
+      "owner": false,
+      "priority": 10,
+      "aliases": ["SE Custom 24"]
+    },
+    {
+      "id": "prs-se-standard-24",
+      "brand": "PRS",
+      "family": "PRS SE",
+      "series": "SE",
+      "model": "PRS SE Standard 24",
+      "owner": false,
+      "priority": 15,
+      "aliases": ["SE Standard 24", "PRS SE Standard"]
+    },
+
+    { "id": "fender-player-stratocaster", "brand": "Fender", "family": "Stratocaster", "series": "Player", "model": "Player Stratocaster", "owner": false, "priority": 10, "aliases": ["Fender Player Strat"] },
+    { "id": "fender-am-pro-stratocaster", "brand": "Fender", "family": "Stratocaster", "series": "American Professional", "model": "American Professional Stratocaster", "owner": false, "priority": 10, "aliases": ["American Pro Strat", "Am Pro Strat"] },
+    { "id": "fender-standard-mex-stratocaster", "brand": "Fender", "family": "Stratocaster", "series": "Standard (MIM)", "model": "Standard Stratocaster (Mexican)", "owner": false, "priority": 10, "aliases": ["MIM Strat", "Mexican Strat"] },
+    { "id": "squier-cv-stratocaster", "brand": "Squier", "family": "Stratocaster", "series": "Classic Vibe", "model": "Classic Vibe Stratocaster", "owner": false, "priority": 15, "aliases": ["Squier Classic Vibe Strat"] },
+    { "id": "squier-affinity-stratocaster", "brand": "Squier", "family": "Stratocaster", "series": "Affinity", "model": "Affinity Series Stratocaster", "owner": false, "priority": 20, "aliases": ["Squier Affinity Strat"] },
+
+    { "id": "fender-player-telecaster", "brand": "Fender", "family": "Telecaster", "series": "Player", "model": "Player Telecaster", "owner": false, "priority": 10, "aliases": ["Fender Player Tele"] },
+    { "id": "fender-am-pro-telecaster", "brand": "Fender", "family": "Telecaster", "series": "American Professional", "model": "American Professional Telecaster", "owner": false, "priority": 10, "aliases": ["American Pro Tele"] },
+    { "id": "fender-standard-mex-telecaster", "brand": "Fender", "family": "Telecaster", "series": "Standard (MIM)", "model": "Standard Telecaster (Mexican)", "owner": false, "priority": 15, "aliases": ["MIM Tele", "Mexican Tele"] },
+    { "id": "squier-cv-telecaster", "brand": "Squier", "family": "Telecaster", "series": "Classic Vibe", "model": "Classic Vibe Telecaster", "owner": false, "priority": 15, "aliases": ["Squier Classic Vibe Tele"] },
+    { "id": "squier-affinity-telecaster", "brand": "Squier", "family": "Telecaster", "series": "Affinity", "model": "Affinity Series Telecaster", "owner": false, "priority": 20, "aliases": ["Squier Affinity Tele"] },
+
+    { "id": "fender-jazzmaster", "brand": "Fender", "family": "Offset", "series": "Standard", "model": "Jazzmaster", "owner": false, "priority": 20, "aliases": ["Fender Jazzmaster"] },
+    { "id": "fender-jaguar", "brand": "Fender", "family": "Offset", "series": "Standard", "model": "Jaguar", "owner": false, "priority": 20, "aliases": ["Fender Jaguar"] },
+    { "id": "fender-mustang", "brand": "Fender", "family": "Offset", "series": "Standard", "model": "Mustang", "owner": false, "priority": 25, "aliases": ["Fender Mustang"] },
+
+    { "id": "gibson-les-paul-standard", "brand": "Gibson", "family": "Les Paul", "series": "Standard", "model": "Les Paul Standard", "owner": false, "priority": 10, "aliases": ["Gibson LP Standard"] },
+    { "id": "gibson-les-paul-studio", "brand": "Gibson", "family": "Les Paul", "series": "Studio", "model": "Les Paul Studio", "owner": false, "priority": 15, "aliases": ["LP Studio"] },
+    { "id": "epiphone-les-paul-standard", "brand": "Epiphone", "family": "Les Paul", "series": "Standard", "model": "Les Paul Standard", "owner": false, "priority": 10, "aliases": ["Epiphone LP Standard"] },
+    { "id": "epiphone-les-paul-special", "brand": "Epiphone", "family": "Les Paul", "series": "Special", "model": "Les Paul Special", "owner": false, "priority": 20, "aliases": ["Epiphone LP Special"] },
+    { "id": "gibson-sg-standard", "brand": "Gibson", "family": "SG", "series": "Standard", "model": "SG Standard", "owner": false, "priority": 15, "aliases": ["Gibson SG"] },
+    { "id": "gibson-flying-v", "brand": "Gibson", "family": "Flying V", "series": "Standard", "model": "Flying V", "owner": false, "priority": 25, "aliases": ["Gibson Flying V"] },
+    { "id": "gibson-explorer", "brand": "Gibson", "family": "Explorer", "series": "Standard", "model": "Explorer", "owner": false, "priority": 20, "aliases": ["Gibson Explorer"] },
+    { "id": "gibson-es-335", "brand": "Gibson", "family": "ES Semi-Hollow", "series": "Standard", "model": "ES-335", "owner": false, "priority": 20, "aliases": ["Gibson ES-335"] },
+    { "id": "gibson-firebird", "brand": "Gibson", "family": "Firebird", "series": "Standard", "model": "Firebird", "owner": false, "priority": 30, "aliases": ["Gibson Firebird"] },
+
+    { "id": "ibanez-rg-series", "brand": "Ibanez", "family": "RG", "series": "Standard", "model": "RG Series", "owner": false, "priority": 10, "aliases": ["Ibanez RG"] },
+    { "id": "ibanez-s-series", "brand": "Ibanez", "family": "S", "series": "Standard", "model": "S Series", "owner": false, "priority": 20, "aliases": ["Ibanez S"] },
+    { "id": "ibanez-az-series", "brand": "Ibanez", "family": "AZ", "series": "AZ", "model": "AZ Series", "owner": false, "priority": 15, "aliases": ["Ibanez AZ"] },
+    { "id": "ibanez-iron-label", "brand": "Ibanez", "family": "RG", "series": "Iron Label", "model": "Iron Label RG", "owner": false, "priority": 25, "aliases": ["Ibanez Iron Label"] },
+    { "id": "ibanez-rg-prestige", "brand": "Ibanez", "family": "RG", "series": "Prestige/Premium", "model": "RG Prestige", "owner": false, "priority": 15, "aliases": ["Ibanez Prestige", "Ibanez Premium"] },
+    { "id": "ibanez-jem", "brand": "Ibanez", "family": "JEM", "series": "Signature", "model": "JEM", "owner": false, "priority": 20, "aliases": ["Ibanez JEM"] },
+
+    { "id": "esp-eclipse", "brand": "ESP", "family": "Eclipse", "series": "E-II / Standard", "model": "Eclipse", "owner": false, "priority": 20, "aliases": ["ESP Eclipse"] },
+    { "id": "esp-horizon", "brand": "ESP", "family": "Horizon", "series": "E-II / Standard", "model": "Horizon", "owner": false, "priority": 20, "aliases": ["ESP Horizon"] },
+    { "id": "ltd-ec-1000", "brand": "ESP LTD", "family": "Eclipse", "series": "1000 Series", "model": "EC-1000", "owner": false, "priority": 15, "aliases": ["LTD EC-1000"] },
+    { "id": "ltd-m-1000", "brand": "ESP LTD", "family": "M Series", "series": "1000 Series", "model": "M-1000", "owner": false, "priority": 20, "aliases": ["LTD M-1000"] },
+    { "id": "ltd-viper", "brand": "ESP LTD", "family": "Viper", "series": "Standard", "model": "Viper", "owner": false, "priority": 25, "aliases": ["ESP Viper", "LTD Viper"] },
+    { "id": "esp-ltd-iron-cross", "brand": "ESP LTD", "family": "Signature", "series": "James Hetfield", "model": "Iron Cross", "owner": false, "priority": 20, "aliases": ["LTD Iron Cross"] },
+    { "id": "esp-ltd-kh-series", "brand": "ESP LTD", "family": "Signature", "series": "Kirk Hammett", "model": "KH Series", "owner": false, "priority": 20, "aliases": ["KH-602", "KH-2"] },
+
+    { "id": "jackson-soloist", "brand": "Jackson", "family": "Soloist", "series": "Standard", "model": "Soloist", "owner": false, "priority": 20, "aliases": ["Jackson Soloist"] },
+    { "id": "jackson-dinky", "brand": "Jackson", "family": "Dinky", "series": "Standard", "model": "Dinky", "owner": false, "priority": 20, "aliases": ["Jackson Dinky"] },
+    { "id": "jackson-king-v", "brand": "Jackson", "family": "King V", "series": "Standard", "model": "King V", "owner": false, "priority": 25, "aliases": ["Jackson King V"] },
+    { "id": "jackson-rhoads", "brand": "Jackson", "family": "Rhoads", "series": "Signature", "model": "Rhoads", "owner": false, "priority": 20, "aliases": ["Jackson RR"] },
+    { "id": "charvel-promod-san-dimas", "brand": "Charvel", "family": "San Dimas", "series": "Pro-Mod", "model": "Pro-Mod San Dimas", "owner": false, "priority": 20, "aliases": ["Charvel San Dimas"] },
+
+    { "id": "schecter-c1", "brand": "Schecter", "family": "C-1", "series": "Standard", "model": "C-1", "owner": false, "priority": 20, "aliases": ["Schecter C-1"] },
+    { "id": "schecter-hellraiser", "brand": "Schecter", "family": "C-1", "series": "Hellraiser", "model": "Hellraiser C-1", "owner": false, "priority": 20, "aliases": ["Schecter Hellraiser"] },
+    { "id": "schecter-omen", "brand": "Schecter", "family": "Omen", "series": "Omen", "model": "Omen Extreme", "owner": false, "priority": 25, "aliases": ["Schecter Omen"] },
+    { "id": "schecter-damien", "brand": "Schecter", "family": "Damien", "series": "Damien", "model": "Damien", "owner": false, "priority": 25, "aliases": ["Schecter Damien"] },
+
+    { "id": "yamaha-pacifica", "brand": "Yamaha", "family": "Pacifica", "series": "Pacifica", "model": "Pacifica 112V", "owner": false, "priority": 15, "aliases": ["Yamaha Pacifica"] },
+    { "id": "yamaha-revstar", "brand": "Yamaha", "family": "Revstar", "series": "Revstar", "model": "Revstar", "owner": false, "priority": 20, "aliases": ["Yamaha Revstar"] },
+    { "id": "cort-g-series", "brand": "Cort", "family": "G Series", "series": "G", "model": "G Series", "owner": false, "priority": 25, "aliases": ["Cort G"] },
+    { "id": "squier-sonic-stratocaster", "brand": "Squier", "family": "Stratocaster", "series": "Sonic / Bullet", "model": "Sonic Stratocaster", "owner": false, "priority": 25, "aliases": ["Squier Bullet Strat"] },
+    { "id": "harley-benton-st-20", "brand": "Harley Benton", "family": "ST Series", "series": "Beginner", "model": "ST-20", "owner": false, "priority": 30, "aliases": ["HB ST-20"] },
+    { "id": "harley-benton-sc-450", "brand": "Harley Benton", "family": "SC Series", "series": "Beginner", "model": "SC-450", "owner": false, "priority": 30, "aliases": ["HB SC-450"] },
+
+    { "id": "gretsch-g5420t", "brand": "Gretsch", "family": "Electromatic", "series": "Hollow Body", "model": "G5420T", "owner": false, "priority": 25, "aliases": ["Gretsch G5420"] },
+    { "id": "gretsch-duo-jet", "brand": "Gretsch", "family": "Jet", "series": "Professional", "model": "Duo Jet", "owner": false, "priority": 25, "aliases": ["Gretsch Duo Jet"] },
+    { "id": "gretsch-white-falcon", "brand": "Gretsch", "family": "Falcon", "series": "Professional", "model": "White Falcon", "owner": false, "priority": 30, "aliases": ["Gretsch White Falcon"] },
+    { "id": "rickenbacker-330", "brand": "Rickenbacker", "family": "300 Series", "series": "Semi-Hollow", "model": "330", "owner": false, "priority": 25, "aliases": ["Rickenbacker 330"] },
+    { "id": "rickenbacker-360", "brand": "Rickenbacker", "family": "300 Series", "series": "Semi-Hollow", "model": "360", "owner": false, "priority": 25, "aliases": ["Rickenbacker 360"] },
+    { "id": "danelectro-59m", "brand": "Danelectro", "family": "59", "series": "Standard", "model": "59M", "owner": false, "priority": 30, "aliases": ["Danelectro 59"] },
+
+    { "id": "fender-jag-stang", "brand": "Fender", "family": "Signature", "series": "Kurt Cobain", "model": "Jag-Stang", "owner": false, "priority": 25, "aliases": ["Kurt Cobain Jag-Stang"] },
+    { "id": "gibson-slash-les-paul-standard", "brand": "Gibson", "family": "Signature", "series": "Slash", "model": "Slash Les Paul Standard", "owner": false, "priority": 20, "aliases": ["Slash Les Paul"] },
+    { "id": "evh-wolfgang", "brand": "EVH", "family": "Signature", "series": "Eddie Van Halen", "model": "Wolfgang", "owner": false, "priority": 20, "aliases": ["EVH Wolfgang"] },
+    { "id": "music-man-majesty", "brand": "Ernie Ball Music Man", "family": "Signature", "series": "John Petrucci", "model": "Majesty", "owner": false, "priority": 20, "aliases": ["Music Man JP", "EBMM Majesty"] },
+    { "id": "fender-jim-root-telecaster", "brand": "Fender", "family": "Signature", "series": "Jim Root", "model": "Jim Root Telecaster", "owner": false, "priority": 25, "aliases": ["Jim Root Tele"] },
+    { "id": "fender-tom-delonge-stratocaster", "brand": "Fender", "family": "Signature", "series": "Tom DeLonge", "model": "Tom DeLonge Stratocaster", "owner": false, "priority": 25, "aliases": ["Tom DeLonge Strat"] }
+  ]
+}

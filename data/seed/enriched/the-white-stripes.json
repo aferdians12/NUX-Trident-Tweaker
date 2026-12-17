@@ -1,0 +1,317 @@
+{
+  "band": "The White Stripes",
+  "guitarists": [
+    {
+      "name": "Jack White",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Fender Twin Reverb",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_White_Stripes",
+          "evidence": "He plugged this setup into a 1970s Fender Twin Reverb, and two 100-Watt Sears Silvertone 1485"
+        },
+        {
+          "type": "pedal",
+          "name": "Electro-Harmonix Big Muff / Fuzz",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_White_Stripes",
+          "evidence": "live, he used an MXR Micro Amp, Electro-Harmonix Big Muff Pi distortion/sustainer, and an Electro-Harmonix POG"
+        },
+        {
+          "type": "pedal",
+          "name": "DigiTech Whammy",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_White_Stripes",
+          "evidence": "effects to create his sound, such as a DigiTech Whammy IV to reach pitches that would"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jack_White",
+          "evidence": "Pano Verb, and a hot-rod Jack White TripleCaster Telecaster and a Jack White TripleSonic Acoustasonic guitar."
+        },
+        {
+          "type": "amp",
+          "name": "Fender Twin Reverb",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jack_White",
+          "evidence": "He plugs this setup into a 1970s Fender Twin Reverb \"Silverface\" and two 100-Watt Sears Silvertone"
+        },
+        {
+          "type": "pedal",
+          "name": "Electro-Harmonix Big Muff / Fuzz",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jack_White",
+          "evidence": "uses an MXR Micro Amp and custom Electro-Harmonix Big Muff Distortion/Sustainer. In 2005, for the single"
+        },
+        {
+          "type": "pedal",
+          "name": "DigiTech Whammy",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jack_White",
+          "evidence": "to create his live sound, most notably a DigiTech Whammy WH-4 to create the rapid modulations"
+        }
+      ],
+      "toneSummary": "Early-2000s modern rock wall-of-sound rhythm centered on Fender Twin Reverb and Fender Twin Reverb with Electro-Harmonix Big Muff / Fuzz / DigiTech Whammy, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Expecting",
+      "album": "White Blood Cells",
+      "year": 2001,
+      "guitarist": "Jack White",
+      "toneNotes": "The White Stripes studio track (2001); Early-2000s modern rock wall-of-sound rhythm centered on Fender Twin Reverb and Fender Twin Reverb with Electro-Harmonix Big Muff / Fuzz / DigiTech Whammy, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Fender Twin Reverb",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_White_Stripes",
+          "evidence": "He plugged this setup into a 1970s Fender Twin Reverb, and two 100-Watt Sears Silvertone 1485"
+        },
+        {
+          "type": "pedal",
+          "name": "Electro-Harmonix Big Muff / Fuzz",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_White_Stripes",
+          "evidence": "live, he used an MXR Micro Amp, Electro-Harmonix Big Muff Pi distortion/sustainer, and an Electro-Harmonix POG"
+        },
+        {
+          "type": "pedal",
+          "name": "DigiTech Whammy",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_White_Stripes",
+          "evidence": "effects to create his sound, such as a DigiTech Whammy IV to reach pitches that would"
+        }
+      ]
+    },
+    {
+      "title": "Now Mary",
+      "album": "White Blood Cells",
+      "year": 2001,
+      "guitarist": "Jack White",
+      "toneNotes": "The White Stripes studio track (2001); Early-2000s modern rock wall-of-sound rhythm centered on Fender Twin Reverb and Fender Twin Reverb with Electro-Harmonix Big Muff / Fuzz / DigiTech Whammy, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Fender Twin Reverb",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_White_Stripes",
+          "evidence": "He plugged this setup into a 1970s Fender Twin Reverb, and two 100-Watt Sears Silvertone 1485"
+        },
+        {
+          "type": "pedal",
+          "name": "Electro-Harmonix Big Muff / Fuzz",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_White_Stripes",
+          "evidence": "live, he used an MXR Micro Amp, Electro-Harmonix Big Muff Pi distortion/sustainer, and an Electro-Harmonix POG"
+        },
+        {
+          "type": "pedal",
+          "name": "DigiTech Whammy",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_White_Stripes",
+          "evidence": "effects to create his sound, such as a DigiTech Whammy IV to reach pitches that would"
+        }
+      ]
+    },
+    {
+      "title": "Little Room",
+      "album": "White Blood Cells",
+      "year": 2001,
+      "guitarist": "Jack White",
+      "toneNotes": "The White Stripes studio track (2001); Early-2000s modern rock wall-of-sound rhythm centered on Fender Twin Reverb and Fender Twin Reverb with Electro-Harmonix Big Muff / Fuzz / DigiTech Whammy, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Fender Twin Reverb",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_White_Stripes",
+          "evidence": "He plugged this setup into a 1970s Fender Twin Reverb, and two 100-Watt Sears Silvertone 1485"
+        },
+        {
+          "type": "pedal",
+          "name": "Electro-Harmonix Big Muff / Fuzz",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_White_Stripes",
+          "evidence": "live, he used an MXR Micro Amp, Electro-Harmonix Big Muff Pi distortion/sustainer, and an Electro-Harmonix POG"
+        },
+        {
+          "type": "pedal",
+          "name": "DigiTech Whammy",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_White_Stripes",
+          "evidence": "effects to create his sound, such as a DigiTech Whammy IV to reach pitches that would"
+        }
+      ]
+    },
+    {
+      "title": "I’m Finding It Harder to Be a Gentleman",
+      "album": "White Blood Cells",
+      "year": 2001,
+      "guitarist": "Jack White",
+      "toneNotes": "The White Stripes studio track (2001); Early-2000s modern rock wall-of-sound rhythm centered on Fender Twin Reverb and Fender Twin Reverb with Electro-Harmonix Big Muff / Fuzz / DigiTech Whammy, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Fender Twin Reverb",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_White_Stripes",
+          "evidence": "He plugged this setup into a 1970s Fender Twin Reverb, and two 100-Watt Sears Silvertone 1485"
+        },
+        {
+          "type": "pedal",
+          "name": "Electro-Harmonix Big Muff / Fuzz",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_White_Stripes",
+          "evidence": "live, he used an MXR Micro Amp, Electro-Harmonix Big Muff Pi distortion/sustainer, and an Electro-Harmonix POG"
+        },
+        {
+          "type": "pedal",
+          "name": "DigiTech Whammy",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_White_Stripes",
+          "evidence": "effects to create his sound, such as a DigiTech Whammy IV to reach pitches that would"
+        }
+      ]
+    },
+    {
+      "title": "Let’s Shake Hands",
+      "album": "Under Great White Northern Lights",
+      "year": 2010,
+      "guitarist": "Jack White",
+      "toneNotes": "The White Stripes studio track (2010); Early-2000s modern rock wall-of-sound rhythm centered on Fender Twin Reverb and Fender Twin Reverb with Electro-Harmonix Big Muff / Fuzz / DigiTech Whammy, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Fender Twin Reverb",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_White_Stripes",
+          "evidence": "He plugged this setup into a 1970s Fender Twin Reverb, and two 100-Watt Sears Silvertone 1485"
+        },
+        {
+          "type": "pedal",
+          "name": "Electro-Harmonix Big Muff / Fuzz",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_White_Stripes",
+          "evidence": "live, he used an MXR Micro Amp, Electro-Harmonix Big Muff Pi distortion/sustainer, and an Electro-Harmonix POG"
+        },
+        {
+          "type": "pedal",
+          "name": "DigiTech Whammy",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_White_Stripes",
+          "evidence": "effects to create his sound, such as a DigiTech Whammy IV to reach pitches that would"
+        }
+      ]
+    },
+    {
+      "title": "I Think I Smell a Rat",
+      "album": "The Complete John Peel Sessions",
+      "year": 2016,
+      "guitarist": "Jack White",
+      "toneNotes": "The White Stripes studio track (2016); Early-2000s modern rock wall-of-sound rhythm centered on Fender Twin Reverb and Fender Twin Reverb with Electro-Harmonix Big Muff / Fuzz / DigiTech Whammy, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Fender Twin Reverb",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_White_Stripes",
+          "evidence": "He plugged this setup into a 1970s Fender Twin Reverb, and two 100-Watt Sears Silvertone 1485"
+        },
+        {
+          "type": "pedal",
+          "name": "Electro-Harmonix Big Muff / Fuzz",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_White_Stripes",
+          "evidence": "live, he used an MXR Micro Amp, Electro-Harmonix Big Muff Pi distortion/sustainer, and an Electro-Harmonix POG"
+        },
+        {
+          "type": "pedal",
+          "name": "DigiTech Whammy",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_White_Stripes",
+          "evidence": "effects to create his sound, such as a DigiTech Whammy IV to reach pitches that would"
+        }
+      ]
+    },
+    {
+      "title": "Jack the Ripper",
+      "album": "Bottle Rocket, Toledo, 4/20/2001",
+      "year": 2021,
+      "guitarist": "Jack White",
+      "toneNotes": "The White Stripes studio track (2021); Early-2000s modern rock wall-of-sound rhythm centered on Fender Twin Reverb and Fender Twin Reverb with Electro-Harmonix Big Muff / Fuzz / DigiTech Whammy, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Fender Twin Reverb",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_White_Stripes",
+          "evidence": "He plugged this setup into a 1970s Fender Twin Reverb, and two 100-Watt Sears Silvertone 1485"
+        },
+        {
+          "type": "pedal",
+          "name": "Electro-Harmonix Big Muff / Fuzz",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_White_Stripes",
+          "evidence": "live, he used an MXR Micro Amp, Electro-Harmonix Big Muff Pi distortion/sustainer, and an Electro-Harmonix POG"
+        },
+        {
+          "type": "pedal",
+          "name": "DigiTech Whammy",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_White_Stripes",
+          "evidence": "effects to create his sound, such as a DigiTech Whammy IV to reach pitches that would"
+        }
+      ]
+    },
+    {
+      "title": "Lord, Send Me an Angel",
+      "album": "The Bowery Ballroom, NYC 06/17/2001",
+      "year": 2021,
+      "guitarist": "Jack White",
+      "toneNotes": "The White Stripes studio track (2021); Early-2000s modern rock wall-of-sound rhythm centered on Fender Twin Reverb and Fender Twin Reverb with Electro-Harmonix Big Muff / Fuzz / DigiTech Whammy, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Fender Twin Reverb",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_White_Stripes",
+          "evidence": "He plugged this setup into a 1970s Fender Twin Reverb, and two 100-Watt Sears Silvertone 1485"
+        },
+        {
+          "type": "pedal",
+          "name": "Electro-Harmonix Big Muff / Fuzz",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_White_Stripes",
+          "evidence": "live, he used an MXR Micro Amp, Electro-Harmonix Big Muff Pi distortion/sustainer, and an Electro-Harmonix POG"
+        },
+        {
+          "type": "pedal",
+          "name": "DigiTech Whammy",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_White_Stripes",
+          "evidence": "effects to create his sound, such as a DigiTech Whammy IV to reach pitches that would"
+        }
+      ]
+    }
+  ]
+}

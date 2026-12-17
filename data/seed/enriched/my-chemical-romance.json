@@ -1,0 +1,91 @@
+{
+  "band": "My Chemical Romance",
+  "guitarists": [
+    {
+      "name": "Ray Toro",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Headfirst for Halos",
+      "album": "In Honor: A Compilation to Beat Cancer",
+      "year": 2004,
+      "guitarist": "Ray Toro",
+      "toneNotes": "My Chemical Romance studio track (2004); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "You Know What They Do to Guys Like Us in Prison",
+      "album": "¡Venganza!",
+      "year": 2009,
+      "guitarist": "Ray Toro",
+      "toneNotes": "My Chemical Romance studio track (2009); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Intro",
+      "album": "The Black Parade Is Dead!",
+      "year": 2016,
+      "guitarist": "Ray Toro",
+      "toneNotes": "My Chemical Romance studio track (2016); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "House of Wolves",
+      "album": "The Black Parade",
+      "year": 2006,
+      "guitarist": "Ray Toro",
+      "toneNotes": "My Chemical Romance studio track (2006); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Thank You for the Venom",
+      "album": "Life on the Murder Scene",
+      "year": 2006,
+      "guitarist": "Ray Toro",
+      "toneNotes": "My Chemical Romance studio track (2006); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Our Lady of Sorrows",
+      "album": "Life on the Murder Scene",
+      "year": 2006,
+      "guitarist": "Ray Toro",
+      "toneNotes": "My Chemical Romance studio track (2006); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Head First for Halos",
+      "album": "Life on the Murder Scene",
+      "year": 2006,
+      "guitarist": "Ray Toro",
+      "toneNotes": "My Chemical Romance studio track (2006); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Sing (edit)",
+      "album": "V8 Supercars: Turn It Up 2012",
+      "year": 2012,
+      "guitarist": "Ray Toro",
+      "toneNotes": "My Chemical Romance studio track (2012); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    }
+  ]
+}

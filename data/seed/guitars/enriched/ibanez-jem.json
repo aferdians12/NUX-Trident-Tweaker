@@ -1,0 +1,34 @@
+{
+  "id": "ibanez-jem",
+  "brand": "Ibanez",
+  "model": "JEM",
+  "series": "Signature",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "humbucker", "outputClass": "high", "voicing": "balanced", "pickupModel": "DiMarzio Evolution Neck", "mode": "full" },
+    { "slot": "middle", "pickupType": "single-coil", "outputClass": "medium", "voicing": "bright", "pickupModel": "DiMarzio Evolution Middle", "mode": "full" },
+    { "slot": "bridge", "pickupType": "humbucker", "outputClass": "high", "voicing": "bright", "pickupModel": "DiMarzio Evolution Bridge", "mode": "full" }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "JEMJR Entry Variant (Ibanez Quantum HSH)",
+      "positions": [
+        { "slot": "neck", "pickupType": "humbucker", "outputClass": "high", "voicing": "balanced", "pickupModel": "Ibanez Quantum (H)", "mode": "other" },
+        { "slot": "middle", "pickupType": "single-coil", "outputClass": "medium", "voicing": "bright", "pickupModel": "Ibanez Quantum (S)", "mode": "other" },
+        { "slot": "bridge", "pickupType": "humbucker", "outputClass": "high", "voicing": "bright", "pickupModel": "Ibanez Quantum (H)", "mode": "other" }
+      ]
+    }
+  ],
+  "selector": "5-way blade (1 Volume, 1 Tone)",
+  "variants": [
+    { "yearFrom": 1993, "yearTo": 2025, "differences": "JEM7V / JEM7VP: Alder/Basswood body, Edge tremolo, 25.5\" scale, 24 jumbo frets, DiMarzio Evolution HSH." },
+    { "yearFrom": 2015, "yearTo": 2025, "differences": "JEMJR (Indonesia): Meranti/Basswood body, Wizard III maple neck, standard double-locking tremolo, Ibanez Quantum HSH." }
+  ],
+  "evidence": [
+    { "field": "defaultPickupConfig / scaleLengthMm", "snippet": "25.5\" scale, 24 jumbo frets, flagship JEM7V features DiMarzio Evolution HSH and Edge tremolo.", "sourceUrl": "https://www.ibanez.com/" },
+    { "field": "variants", "snippet": "JEMJR pairs Meranti body and Wizard III neck with passive ceramic Ibanez Quantum HSH pickups.", "sourceUrl": "https://findmyguitar.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

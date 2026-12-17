@@ -1,0 +1,210 @@
+{
+  "band": "Velvet Revolver",
+  "guitarists": [
+    {
+      "name": "Slash",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "in 2012. In January 2015 Slash received the Les Paul award. == Equipment == Slash owns"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "Velvet Revolver's debut album, Contraband, he used a Vox AC30 amp and small Fender tube amps,"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "the voicings of Slash's favored Marshall Jubilee and Super Lead amps. Slash later clarified he was"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "eponymous debut solo album, he used a Marshall JCM 800, issued as \"#34\", and later, on"
+        },
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "to 3000. In 2007, Jim Dunlop introduced the Crybaby SW-95 Slash Signature Wah, designed after Slash's"
+        }
+      ],
+      "toneSummary": "Early-2000s modern rock wall-of-sound rhythm centered on Vox AC30 and Marshall 1959 Super Lead Plexi with Dunlop Cry Baby Wah, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Get Out the Door",
+      "album": "Alternative Times, Volume 92",
+      "year": 2008,
+      "guitarist": "Slash",
+      "toneNotes": "Velvet Revolver studio track (2008); Early-2000s modern rock wall-of-sound rhythm centered on Vox AC30 and Marshall 1959 Super Lead Plexi with Dunlop Cry Baby Wah, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "in 2012. In January 2015 Slash received the Les Paul award. == Equipment == Slash owns"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "Velvet Revolver's debut album, Contraband, he used a Vox AC30 amp and small Fender tube amps,"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "the voicings of Slash's favored Marshall Jubilee and Super Lead amps. Slash later clarified he was"
+        }
+      ]
+    },
+    {
+      "title": "Gas & a Dollar Laugh / Don't Drop That Dime",
+      "album": "Libertad",
+      "year": 2007,
+      "guitarist": "Slash",
+      "toneNotes": "Velvet Revolver studio track (2007); Early-2000s modern rock wall-of-sound rhythm centered on Vox AC30 and Marshall 1959 Super Lead Plexi with Dunlop Cry Baby Wah, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "in 2012. In January 2015 Slash received the Les Paul award. == Equipment == Slash owns"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "Velvet Revolver's debut album, Contraband, he used a Vox AC30 amp and small Fender tube amps,"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "the voicings of Slash's favored Marshall Jubilee and Super Lead amps. Slash later clarified he was"
+        }
+      ]
+    },
+    {
+      "title": "Ain’t Talkin’ ’bout Love",
+      "album": "Rock and Roll Hall of Fame, Volume 9: 2006–2007",
+      "year": 2011,
+      "guitarist": "Slash",
+      "toneNotes": "Velvet Revolver studio track (2011); Early-2000s modern rock wall-of-sound rhythm centered on Vox AC30 and Marshall 1959 Super Lead Plexi with Dunlop Cry Baby Wah, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "in 2012. In January 2015 Slash received the Les Paul award. == Equipment == Slash owns"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "Velvet Revolver's debut album, Contraband, he used a Vox AC30 amp and small Fender tube amps,"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "the voicings of Slash's favored Marshall Jubilee and Super Lead amps. Slash later clarified he was"
+        }
+      ]
+    },
+    {
+      "title": "\"You Give Me Mixed Messages\"",
+      "album": "Lethal Injection",
+      "year": 2004,
+      "guitarist": "Slash",
+      "toneNotes": "Velvet Revolver studio track (2004); Early-2000s modern rock wall-of-sound rhythm centered on Vox AC30 and Marshall 1959 Super Lead Plexi with Dunlop Cry Baby Wah, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "in 2012. In January 2015 Slash received the Les Paul award. == Equipment == Slash owns"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "Velvet Revolver's debut album, Contraband, he used a Vox AC30 amp and small Fender tube amps,"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "the voicings of Slash's favored Marshall Jubilee and Super Lead amps. Slash later clarified he was"
+        }
+      ]
+    },
+    {
+      "title": "\"If I Were A Woman I'd Be A Jezebel Junkie\"",
+      "album": "Lethal Injection",
+      "year": 2004,
+      "guitarist": "Slash",
+      "toneNotes": "Velvet Revolver studio track (2004); Early-2000s modern rock wall-of-sound rhythm centered on Vox AC30 and Marshall 1959 Super Lead Plexi with Dunlop Cry Baby Wah, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "in 2012. In January 2015 Slash received the Les Paul award. == Equipment == Slash owns"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "Velvet Revolver's debut album, Contraband, he used a Vox AC30 amp and small Fender tube amps,"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "the voicings of Slash's favored Marshall Jubilee and Super Lead amps. Slash later clarified he was"
+        }
+      ]
+    }
+  ]
+}

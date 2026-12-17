@@ -1,0 +1,345 @@
+{
+  "band": "Linkin Park",
+  "guitarists": [
+    {
+      "name": "Brad Delson",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "tuned to B tuning Fender Rory Gallagher Tribute Stratocaster – Used on \"What I've Done\", \"The"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "had a problem) Fender Jaguar Fender Telecaster Gibson Les Paul (no longer used) Ibanez RGT3120 –"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "Rory Gallagher had a problem) Fender Jaguar Fender Telecaster Gibson Les Paul (no longer used) Ibanez"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "Delson's equipment includes the following: === Guitars === Paul Reed Smith Custom 24/Standard 24/CE 24 guitars"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Jaguar / Mustang",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "Divide as his Rory Gallagher had a problem) Fender Jaguar Fender Telecaster Gibson Les Paul (no"
+        },
+        {
+          "type": "amp",
+          "name": "Hiwatt DR103 Custom 100",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "800, Mesa Boogie Dual Rectifier, a 1972 50-watt Hiwatt Custom, a Bogner Uberschall, and an extremely"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "he used Mesa/Boogie Dual Rectifiers and modified Marshall 1959SLP reissue heads live and in the studio,"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "and rare amplifiers such as Soldano SLOs, Marshall JCM 800, Mesa Boogie Dual Rectifier, a 1972"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "as Soldano SLOs, Marshall JCM 800, Mesa Boogie Dual Rectifier, a 1972 50-watt Hiwatt Custom, a"
+        },
+        {
+          "type": "amp",
+          "name": "Bogner Uberschall",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "Rectifier, a 1972 50-watt Hiwatt Custom, a Bogner Uberschall, and an extremely rare Bo Diddley amplifier"
+        },
+        {
+          "type": "amp",
+          "name": "Soldano SLO-100",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "used several vintage and rare amplifiers such as Soldano SLOs, Marshall JCM 800, Mesa Boogie Dual"
+        }
+      ],
+      "toneSummary": "Early-2000s modern rock wall-of-sound rhythm centered on Hiwatt DR103 Custom 100 and Marshall 1959 Super Lead Plexi, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "A.06 (Alter-Native Mastering & Re-edit mix)",
+      "album": "Underground V2.5: Limited Edition Fan Club CD",
+      "year": 2003,
+      "guitarist": "Brad Delson",
+      "toneNotes": "Linkin Park studio track (2003); Early-2000s modern rock wall-of-sound rhythm centered on Hiwatt DR103 Custom 100 and Marshall 1959 Super Lead Plexi, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "tuned to B tuning Fender Rory Gallagher Tribute Stratocaster – Used on \"What I've Done\", \"The"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "had a problem) Fender Jaguar Fender Telecaster Gibson Les Paul (no longer used) Ibanez RGT3120 –"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "Rory Gallagher had a problem) Fender Jaguar Fender Telecaster Gibson Les Paul (no longer used) Ibanez"
+        }
+      ]
+    },
+    {
+      "title": "Faint (Beat Only Instrumental Project)",
+      "album": "Project Revolution: The Remixes",
+      "year": 2004,
+      "guitarist": "Brad Delson",
+      "toneNotes": "Linkin Park studio track (2004); Early-2000s modern rock wall-of-sound rhythm centered on Hiwatt DR103 Custom 100 and Marshall 1959 Super Lead Plexi, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "tuned to B tuning Fender Rory Gallagher Tribute Stratocaster – Used on \"What I've Done\", \"The"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "had a problem) Fender Jaguar Fender Telecaster Gibson Les Paul (no longer used) Ibanez RGT3120 –"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "Rory Gallagher had a problem) Fender Jaguar Fender Telecaster Gibson Les Paul (no longer used) Ibanez"
+        }
+      ]
+    },
+    {
+      "title": "The Untitled (In the End)",
+      "album": "Alternative Times, Volume 9",
+      "year": 2000,
+      "guitarist": "Brad Delson",
+      "toneNotes": "Linkin Park studio track (2000); Early-2000s modern rock wall-of-sound rhythm centered on Hiwatt DR103 Custom 100 and Marshall 1959 Super Lead Plexi, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "tuned to B tuning Fender Rory Gallagher Tribute Stratocaster – Used on \"What I've Done\", \"The"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "had a problem) Fender Jaguar Fender Telecaster Gibson Les Paul (no longer used) Ibanez RGT3120 –"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "Rory Gallagher had a problem) Fender Jaguar Fender Telecaster Gibson Les Paul (no longer used) Ibanez"
+        }
+      ]
+    },
+    {
+      "title": "What I’ve Done",
+      "album": "Alternative Times, Volume 83",
+      "year": 2007,
+      "guitarist": "Brad Delson",
+      "toneNotes": "Linkin Park studio track (2007); Early-2000s modern rock wall-of-sound rhythm centered on Hiwatt DR103 Custom 100 and Marshall 1959 Super Lead Plexi, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "tuned to B tuning Fender Rory Gallagher Tribute Stratocaster – Used on \"What I've Done\", \"The"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "had a problem) Fender Jaguar Fender Telecaster Gibson Les Paul (no longer used) Ibanez RGT3120 –"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "Rory Gallagher had a problem) Fender Jaguar Fender Telecaster Gibson Les Paul (no longer used) Ibanez"
+        }
+      ]
+    },
+    {
+      "title": "One Step Closer (Cut Off Instrumental Project)",
+      "album": "Project Revolution: The Remixes",
+      "year": 2004,
+      "guitarist": "Brad Delson",
+      "toneNotes": "Linkin Park studio track (2004); Early-2000s modern rock wall-of-sound rhythm centered on Hiwatt DR103 Custom 100 and Marshall 1959 Super Lead Plexi, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "tuned to B tuning Fender Rory Gallagher Tribute Stratocaster – Used on \"What I've Done\", \"The"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "had a problem) Fender Jaguar Fender Telecaster Gibson Les Paul (no longer used) Ibanez RGT3120 –"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "Rory Gallagher had a problem) Fender Jaguar Fender Telecaster Gibson Les Paul (no longer used) Ibanez"
+        }
+      ]
+    },
+    {
+      "title": "Shadow of the Day",
+      "album": "Kuschelrock 22",
+      "year": 2008,
+      "guitarist": "Brad Delson",
+      "toneNotes": "Linkin Park studio track (2008); Early-2000s modern rock wall-of-sound rhythm centered on Hiwatt DR103 Custom 100 and Marshall 1959 Super Lead Plexi, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "tuned to B tuning Fender Rory Gallagher Tribute Stratocaster – Used on \"What I've Done\", \"The"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "had a problem) Fender Jaguar Fender Telecaster Gibson Les Paul (no longer used) Ibanez RGT3120 –"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "Rory Gallagher had a problem) Fender Jaguar Fender Telecaster Gibson Les Paul (no longer used) Ibanez"
+        }
+      ]
+    },
+    {
+      "title": "Points of Authority",
+      "album": "Hybrid Theory",
+      "year": 2000,
+      "guitarist": "Brad Delson",
+      "toneNotes": "Linkin Park studio track (2000); Early-2000s modern rock wall-of-sound rhythm centered on Hiwatt DR103 Custom 100 and Marshall 1959 Super Lead Plexi, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "tuned to B tuning Fender Rory Gallagher Tribute Stratocaster – Used on \"What I've Done\", \"The"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "had a problem) Fender Jaguar Fender Telecaster Gibson Les Paul (no longer used) Ibanez RGT3120 –"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "Rory Gallagher had a problem) Fender Jaguar Fender Telecaster Gibson Les Paul (no longer used) Ibanez"
+        }
+      ]
+    },
+    {
+      "title": "Numb (Heatbeat Bootleg)",
+      "album": "Voices of Trance 034 (2nd Hour: PM mix)",
+      "year": 2008,
+      "guitarist": "Brad Delson",
+      "toneNotes": "Linkin Park studio track (2008); Early-2000s modern rock wall-of-sound rhythm centered on Hiwatt DR103 Custom 100 and Marshall 1959 Super Lead Plexi, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "tuned to B tuning Fender Rory Gallagher Tribute Stratocaster – Used on \"What I've Done\", \"The"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "had a problem) Fender Jaguar Fender Telecaster Gibson Les Paul (no longer used) Ibanez RGT3120 –"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brad_Delson",
+          "evidence": "Rory Gallagher had a problem) Fender Jaguar Fender Telecaster Gibson Les Paul (no longer used) Ibanez"
+        }
+      ]
+    }
+  ]
+}

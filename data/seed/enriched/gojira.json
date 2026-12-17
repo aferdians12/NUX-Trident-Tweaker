@@ -1,0 +1,163 @@
+{
+  "band": "Gojira",
+  "guitarists": [
+    {
+      "name": "Joe Duplantier",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Peavey 5150 / 6505",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Joe_Duplantier",
+          "evidence": "San Dimas Style 2 Jackson SLS Guitar EVH 5150 III amplifier head EVH 5150 III 4x12"
+        }
+      ],
+      "toneSummary": "High-gain metal rhythm and lead voicings centered on Peavey 5150 / 6505, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "To Sirius",
+      "album": "From Mars to Sirius",
+      "year": 2005,
+      "guitarist": "Joe Duplantier",
+      "toneNotes": "Gojira studio track (2005); High-gain metal rhythm and lead voicings centered on Peavey 5150 / 6505, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Peavey 5150 / 6505",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Joe_Duplantier",
+          "evidence": "San Dimas Style 2 Jackson SLS Guitar EVH 5150 III amplifier head EVH 5150 III 4x12"
+        }
+      ]
+    },
+    {
+      "title": "Magma",
+      "album": "Magma",
+      "year": 2016,
+      "guitarist": "Joe Duplantier",
+      "toneNotes": "Gojira studio track (2016); High-gain metal rhythm and lead voicings centered on Peavey 5150 / 6505, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Peavey 5150 / 6505",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Joe_Duplantier",
+          "evidence": "San Dimas Style 2 Jackson SLS Guitar EVH 5150 III amplifier head EVH 5150 III 4x12"
+        }
+      ]
+    },
+    {
+      "title": "Inward Movement",
+      "album": "The Link",
+      "year": 2003,
+      "guitarist": "Joe Duplantier",
+      "toneNotes": "Gojira studio track (2003); High-gain metal rhythm and lead voicings centered on Peavey 5150 / 6505, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Peavey 5150 / 6505",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Joe_Duplantier",
+          "evidence": "San Dimas Style 2 Jackson SLS Guitar EVH 5150 III amplifier head EVH 5150 III 4x12"
+        }
+      ]
+    },
+    {
+      "title": "Indians",
+      "album": "The Link",
+      "year": 2003,
+      "guitarist": "Joe Duplantier",
+      "toneNotes": "Gojira studio track (2003); High-gain metal rhythm and lead voicings centered on Peavey 5150 / 6505, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Peavey 5150 / 6505",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Joe_Duplantier",
+          "evidence": "San Dimas Style 2 Jackson SLS Guitar EVH 5150 III amplifier head EVH 5150 III 4x12"
+        }
+      ]
+    },
+    {
+      "title": "Remembrance",
+      "album": "The Link",
+      "year": 2003,
+      "guitarist": "Joe Duplantier",
+      "toneNotes": "Gojira studio track (2003); High-gain metal rhythm and lead voicings centered on Peavey 5150 / 6505, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Peavey 5150 / 6505",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Joe_Duplantier",
+          "evidence": "San Dimas Style 2 Jackson SLS Guitar EVH 5150 III amplifier head EVH 5150 III 4x12"
+        }
+      ]
+    },
+    {
+      "title": "Death of Me",
+      "album": "Goéland Second Vol…",
+      "year": 2004,
+      "guitarist": "Joe Duplantier",
+      "toneNotes": "Gojira studio track (2004); High-gain metal rhythm and lead voicings centered on Peavey 5150 / 6505, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Peavey 5150 / 6505",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Joe_Duplantier",
+          "evidence": "San Dimas Style 2 Jackson SLS Guitar EVH 5150 III amplifier head EVH 5150 III 4x12"
+        }
+      ]
+    },
+    {
+      "title": "Wisdom Comes",
+      "album": "Sampler Listenable Records 2015",
+      "year": 2015,
+      "guitarist": "Joe Duplantier",
+      "toneNotes": "Gojira studio track (2015); High-gain metal rhythm and lead voicings centered on Peavey 5150 / 6505, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Peavey 5150 / 6505",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Joe_Duplantier",
+          "evidence": "San Dimas Style 2 Jackson SLS Guitar EVH 5150 III amplifier head EVH 5150 III 4x12"
+        }
+      ]
+    },
+    {
+      "title": "Space Time",
+      "album": "Terra incognita",
+      "year": 2001,
+      "guitarist": "Joe Duplantier",
+      "toneNotes": "Gojira studio track (2001); High-gain metal rhythm and lead voicings centered on Peavey 5150 / 6505, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Peavey 5150 / 6505",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Joe_Duplantier",
+          "evidence": "San Dimas Style 2 Jackson SLS Guitar EVH 5150 III amplifier head EVH 5150 III 4x12"
+        }
+      ]
+    }
+  ]
+}

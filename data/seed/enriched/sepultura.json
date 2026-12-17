@@ -1,0 +1,86 @@
+{
+  "band": "Sepultura",
+  "guitarists": [],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Choke",
+      "album": "Tattoo the Earth: The First Crusade",
+      "year": 2000,
+      "guitarist": "",
+      "toneNotes": "Sepultura studio track (2000); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Ratamahatta",
+      "album": "ESPN X-Games, Volume 1: Music From the Edge",
+      "year": 1996,
+      "guitarist": "",
+      "toneNotes": "Sepultura studio track (1996); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Phantom Self",
+      "album": "Machine Messiah",
+      "year": 2017,
+      "guitarist": "",
+      "toneNotes": "Sepultura studio track (2017); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Sworn Oath",
+      "album": "Machine Messiah",
+      "year": 2017,
+      "guitarist": "",
+      "toneNotes": "Sepultura studio track (2017); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Chapter Seven",
+      "album": "Quadra",
+      "year": 2020,
+      "guitarist": "",
+      "toneNotes": "Sepultura studio track (2020); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Policia",
+      "album": "Europe 1991",
+      "year": 1994,
+      "guitarist": "",
+      "toneNotes": "Sepultura studio track (1994); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Kamaitachi",
+      "album": "Against",
+      "year": 1998,
+      "guitarist": "",
+      "toneNotes": "Sepultura studio track (1998); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Intro",
+      "album": "Morbid Visions",
+      "year": 1986,
+      "guitarist": "",
+      "toneNotes": "Sepultura studio track (1986); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    }
+  ]
+}

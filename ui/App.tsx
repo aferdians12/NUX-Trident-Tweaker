@@ -1,0 +1,577 @@
+import React, { Suspense, useEffect, useRef, useState } from "react";
+import { Loader2 } from "lucide-react";
+import { useEditorStore } from "@ui/store/useEditorStore";
+import { getPlatformFlags } from "@config/platform.android";
+import { bootstrapOfflineToneDb } from "@data/index";
+import {
+  isAndroidNativeBridgeAvailable,
+  isTridentPortName,
+  onAndroidMidiStateChange,
+} from "@device/index";
+import { TopBar } from "./components/TopBar";
+import { SignalChain } from "./components/SignalChain";
+import { BlockEditor } from "./components/BlockEditor";
+import { PresetManager } from "./components/PresetManager";
+import { GlobalBar } from "./components/GlobalBar";
+import { ProtocolLogPanel } from "./components/ProtocolLogPanel";
+import { ConnectTridentModal } from "./components/ConnectTridentModal";
+
+declare const __PLATFORM_TARGET__: "desktop" | "android";
+declare const __CORE_ONLY__: boolean;
+declare const __EXTRA_TONE_TWEAKER__: boolean;
+declare const __EXTRA_MATCH_TONE__: boolean;
+
+const flags = getPlatformFlags();
+
+const LazyToneMatchPanel =
+  __PLATFORM_TARGET__ !== "android"
+    ? React.lazy(() => import("./components/ToneMatchPanel").then((m) => ({ default: m.ToneMatchPanel })))
+    : null;
+const LazyArtistResearchPanel =
+  __PLATFORM_TARGET__ !== "android"
+    ? React.lazy(() => import("./components/ArtistResearchPanel").then((m) => ({ default: m.ArtistResearchPanel })))
+    : null;
+const LazyClosedLoopPanel =
+  __PLATFORM_TARGET__ !== "android"
+    ? React.lazy(() => import("./components/ClosedLoopPanel").then((m) => ({ default: m.ClosedLoopPanel })))
+    : null;
+const LazyChatTweakerPanel =
+  __PLATFORM_TARGET__ !== "android" && !__CORE_ONLY__ && __EXTRA_TONE_TWEAKER__
+    ? React.lazy(() => import("./components/ChatTweakerPanel").then((m) => ({ default: m.ChatTweakerPanel })))
+    : null;
+const LazyLibraryPanel = React.lazy(() =>
+  import("./components/LibraryPanel").then((m) => ({ default: m.LibraryPanel }))
+);
+const LazyNamPanel =
+  __PLATFORM_TARGET__ !== "android"
+    ? React.lazy(() => import("./components/NamPanel").then((m) => ({ default: m.NamPanel })))
+    : null;
+
+const LazyLightToneTweakerPanel =
+  !__CORE_ONLY__ && __EXTRA_TONE_TWEAKER__
+    ? React.lazy(() =>
+        import("./components/light/LightToneTweakerPanel").then((m) => ({
+          default: m.LightToneTweakerPanel,
+        }))
+      )
+    : null;
+const LazyLightMatchTonePanel =
+  !__CORE_ONLY__ && __EXTRA_MATCH_TONE__
+    ? React.lazy(() =>
+        import("./components/light/LightMatchTonePanel").then((m) => ({
+          default: m.LightMatchTonePanel,
+        }))
+      )
+    : null;
+
+export const App: React.FC = () => {
+  const {
+    switchToHardwareLive,
+    probeUsbTrident,
+    setUsbTridentDetected,
+    usbTridentDetected,
+    usbDetectedPortName,
+    connectModalOpen,
+    setConnectModalOpen,
+    connected,
+    connecting,
+    reconnecting,
+    autoReconnectEnabled,
+    syncingDevice,
+    deviceMode,
+    dirty,
+    recheckActivePreset,
+    attemptReconnect,
+    pendingReconnectDiff,
+    resolveReconnectDiff,
+    midOperationAbort,
+    rollbackAbortedOperation,
+    dismissMidOperationAbort,
+    connectionErrorInfo,
+    undo,
+    redo,
+    savePreset,
+    lastError,
+    clearError,
+    setExperimentalWrites,
+    experimentalWrites,
+    pendingDeviceConflict,
+    resolveDeviceConflict,
+    pendingSwitchSlot,
+    pendingSwitchName,
+    resolveSwitchConflict,
+    recoverableDraft,
+    restoreRecoverableDraft,
+    dismissRecoverableDraft,
+    activeView,
+    lightExtrasEnabled,
+    lowPowerMode,
+  } = useEditorStore();
+
+  const [cableUnpluggedAlert, setCableUnpluggedAlert] = useState(false);
+  const wasHardwareConnectedRef = useRef(false);
+
+  useEffect(() => {
+    if (connected && deviceMode === "hardware") {
+      wasHardwareConnectedRef.current = true;
+      setCableUnpluggedAlert(false);
+      if (connectModalOpen) setConnectModalOpen(false);
+    } else if (wasHardwareConnectedRef.current && !connected) {
+      wasHardwareConnectedRef.current = false;
+      setCableUnpluggedAlert(true);
+      if (isAndroidNativeBridgeAvailable() || flags.target === "android") {
+        setConnectModalOpen(true);
+      }
+    }
+  }, [connected, deviceMode, connectModalOpen, setConnectModalOpen]);
+
+  useEffect(() => {
+    const boot = async () => {
+      const detected = await probeUsbTrident(false);
+      if (detected) {
+        await switchToHardwareLive();
+        setConnectModalOpen(false);
+        return;
+      }
+      setConnectModalOpen(true);
+    };
+    void boot();
+    if (flags.off.fullDatabase) {
+      bootstrapOfflineToneDb().catch(() => {
+        // Non-blocking: falls back to bundled local KB if offline SQLite seed is unavailable
+      });
+    }
+  }, [probeUsbTrident, switchToHardwareLive, setConnectModalOpen]);
+
+  useEffect(() => {
+    if (!isAndroidNativeBridgeAvailable()) return;
+    return onAndroidMidiStateChange((ev) => {
+      if (!isTridentPortName(ev.portName)) return;
+      if (ev.state === "connected") {
+        setUsbTridentDetected(true, ev.portName);
+        const st = useEditorStore.getState();
+        if ((!st.connected || st.deviceMode !== "hardware") && !st.dirty && !st.connecting) {
+          void st.switchToHardwareLive();
+        }
+      } else if (ev.state === "disconnected") {
+        setUsbTridentDetected(false, null);
+        setCableUnpluggedAlert(true);
+        setConnectModalOpen(true);
+      }
+    });
+  }, [setUsbTridentDetected, setConnectModalOpen]);
+
+  useEffect(() => {
+    const onResume = () => {
+      if (typeof document !== "undefined" && document.visibilityState === "hidden") return;
+      if (connected && deviceMode === "hardware" && !dirty) {
+        void recheckActivePreset();
+      } else if (!connected && reconnecting && autoReconnectEnabled) {
+        void attemptReconnect();
+      }
+    };
+    window.addEventListener("focus", onResume);
+    window.addEventListener("online", onResume);
+    document.addEventListener("visibilitychange", onResume);
+    return () => {
+      window.removeEventListener("focus", onResume);
+      window.removeEventListener("online", onResume);
+      document.removeEventListener("visibilitychange", onResume);
+    };
+  }, [connected, reconnecting, autoReconnectEnabled, deviceMode, dirty, recheckActivePreset, attemptReconnect]);
+
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      const target = e.target as HTMLElement | null;
+      const isTextInput =
+        target?.tagName === "INPUT" && (target as HTMLInputElement).type === "text";
+      if (isTextInput) return;
+
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "z") {
+        e.preventDefault();
+        if (e.shiftKey) redo();
+        else undo();
+      } else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "y") {
+        e.preventDefault();
+        redo();
+      } else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "s") {
+        e.preventDefault();
+        savePreset();
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [undo, redo, savePreset]);
+
+  return (
+    <div
+      data-low-power={lowPowerMode ? "true" : undefined}
+      className="h-screen w-screen flex flex-col bg-[#121418] text-[#E8ECF2] overflow-hidden"
+    >
+      <TopBar />
+
+      {!connectModalOpen && (connecting || syncingDevice || reconnecting) && (
+        <div
+          role="status"
+          aria-live="polite"
+          aria-busy="true"
+          data-testid="usb-connecting-banner"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-[#0B0D11]/75 backdrop-blur-[2px] select-none"
+        >
+          <div className="w-[90%] max-w-sm rounded-xl border border-white/15 bg-[#161A23] px-6 py-5 shadow-2xl flex flex-col items-center text-center gap-3">
+            <div className="w-11 h-11 rounded-full bg-sky-500/15 border border-sky-400/30 flex items-center justify-center">
+              <Loader2 className="w-6 h-6 animate-spin text-sky-300" />
+            </div>
+            <div className="space-y-1">
+              <div className="text-sm font-semibold text-slate-100">
+                {reconnecting
+                  ? "Reconnecting to NUX Trident..."
+                  : connecting
+                    ? "Connecting USB MIDI..."
+                    : "Syncing with NUX Trident..."}
+              </div>
+              <div className="text-xs text-slate-400 leading-relaxed">
+                {reconnecting
+                  ? "Live sync paused while waiting for USB connection — your local edits are preserved."
+                  : connecting
+                    ? "Establishing live two-way MIDI connection with your NUX Trident..."
+                    : "Syncing active preset, slots, and User IRs from NUX Trident..."}
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {!connected && !connecting && !reconnecting && !connectModalOpen && (
+        <div
+          role="status"
+          data-testid="disconnected-banner"
+          className="px-4 py-2 bg-amber-500/12 border-b border-amber-500/25 text-xs text-amber-200 flex flex-wrap items-center justify-between gap-2"
+        >
+          <div className="min-w-0">
+            <div className="font-medium">
+              {connectionErrorInfo?.title ??
+                (usbTridentDetected
+                  ? `NUX Trident detected (${usbDetectedPortName ?? "USB MIDI"})`
+                  : "NUX Trident is not connected — plug in via USB / OTG and power on")}
+            </div>
+            {connectionErrorInfo?.hint && (
+              <div className="text-[11px] text-amber-200/80">{connectionErrorInfo.hint}</div>
+            )}
+          </div>
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={() =>
+                usbTridentDetected ? void switchToHardwareLive() : setConnectModalOpen(true)
+              }
+              className="px-2.5 py-1 rounded bg-amber-500/20 hover:bg-amber-500/30 border border-amber-500/35 text-amber-100 font-medium"
+            >
+              {usbTridentDetected ? "Connect Now" : "Connect Device"}
+            </button>
+          </div>
+        </div>
+      )}
+
+      {flags.target === "android" && connected && deviceMode !== "hardware" && !connecting && (
+        <div
+          role="status"
+          data-testid="android-usb-prompt-banner"
+          className="px-4 py-1.5 bg-[#19202C] border-b border-sky-500/25 text-xs text-sky-100 flex flex-wrap items-center justify-between gap-2"
+        >
+          <span>
+            {usbTridentDetected
+              ? `NUX Trident detected on USB (${usbDetectedPortName ?? "NUX NME-5"}) — ready to sync.`
+              : "No NUX Trident detected on USB. Plug in USB OTG cable to auto-connect."}
+          </span>
+          {usbTridentDetected && (
+            <button
+              type="button"
+              onClick={() => void switchToHardwareLive()}
+              className="px-2.5 py-1 rounded bg-sky-600 hover:bg-sky-500 text-white font-semibold"
+            >
+              Connect Trident
+            </button>
+          )}
+        </div>
+      )}
+
+      {pendingReconnectDiff && (
+        <div
+          role="alertdialog"
+          aria-label="Device changed after reconnect"
+          data-testid="reconnect-diff-banner"
+          className="px-4 py-2.5 bg-sky-500/18 border-b border-sky-500/40 text-xs text-sky-100 flex flex-wrap items-center justify-between gap-2"
+        >
+          <div className="space-y-0.5 min-w-0">
+            <div className="font-semibold">
+              Device state differs after reconnect ({pendingReconnectDiff.changes.length} block(s)):
+            </div>
+            <div className="text-[11px] text-sky-200/90 font-mono truncate">
+              {pendingReconnectDiff.changes
+                .map((c) => `${c.label}: local(${c.localSummary}) vs device(${c.deviceSummary})`)
+                .join(" · ")}
+            </div>
+          </div>
+          <div className="flex items-center gap-2 shrink-0">
+            <button
+              type="button"
+              onClick={() => resolveReconnectDiff("load_device")}
+              className="px-2.5 py-1 rounded bg-sky-600 hover:bg-sky-500 text-white font-medium"
+            >
+              Load device state
+            </button>
+            <button
+              type="button"
+              onClick={() => resolveReconnectDiff("keep_local")}
+              className="px-2.5 py-1 rounded bg-white/[0.08] hover:bg-white/[0.14] border border-white/[0.15] text-[#E2E8F0]"
+            >
+              Keep local draft
+            </button>
+          </div>
+        </div>
+      )}
+
+      {midOperationAbort && (
+        <div
+          role="alert"
+          data-testid="mid-op-abort-banner"
+          className="px-4 py-2.5 bg-rose-500/18 border-b border-rose-500/40 text-xs text-rose-100 flex flex-wrap items-center justify-between gap-2"
+        >
+          <div className="space-y-0.5 min-w-0">
+            <div className="font-semibold">
+              {midOperationAbort.operation.toUpperCase()} aborted mid-operation: {midOperationAbort.error}
+            </div>
+            {midOperationAbort.completedSteps.length > 0 && (
+              <div className="text-[11px] text-rose-200/85">
+                Completed before disconnect: {midOperationAbort.completedSteps.join(" → ")}
+              </div>
+            )}
+          </div>
+          <div className="flex items-center gap-2 shrink-0">
+            <button
+              type="button"
+              onClick={rollbackAbortedOperation}
+              className="px-2.5 py-1 rounded bg-amber-500/30 hover:bg-amber-500/40 border border-amber-400/50 text-white font-medium"
+            >
+              Rollback
+            </button>
+            <button
+              type="button"
+              onClick={dismissMidOperationAbort}
+              className="px-2.5 py-1 rounded bg-white/[0.08] hover:bg-white/[0.14] border border-white/[0.15] text-[#E2E8F0]"
+            >
+              Dismiss
+            </button>
+          </div>
+        </div>
+      )}
+
+      {recoverableDraft && (
+        <div
+          role="status"
+          data-testid="recoverable-draft-banner"
+          className="px-4 py-2 bg-sky-500/15 border-b border-sky-500/35 text-xs text-sky-100 flex flex-wrap items-center justify-between gap-2"
+        >
+          <span>
+            Unsaved draft from previous session (&ldquo;
+            {recoverableDraft.draftName ?? recoverableDraft.preset.name}&rdquo;) was preserved without overwriting the device.
+          </span>
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={restoreRecoverableDraft}
+              className="px-2.5 py-1 rounded bg-sky-600 hover:bg-sky-500 text-white font-medium"
+            >
+              Restore Draft
+            </button>
+            <button
+              type="button"
+              onClick={dismissRecoverableDraft}
+              className="px-2.5 py-1 rounded bg-white/[0.08] hover:bg-white/[0.14] border border-white/[0.15] text-[#E2E8F0]"
+            >
+              Dismiss
+            </button>
+          </div>
+        </div>
+      )}
+
+      {pendingSwitchSlot !== null && (
+        <div
+          role="alertdialog"
+          aria-label="Unsaved preset changes"
+          data-testid="unsaved-switch-dialog"
+          className="px-4 py-2.5 bg-amber-500/20 border-b border-amber-500/45 text-xs text-amber-100 flex flex-wrap items-center justify-between gap-2"
+        >
+          <span>
+            You have unsaved changes. Save before switching to &ldquo;
+            {pendingSwitchName ?? `Slot ${pendingSwitchSlot + 1}`}&rdquo;?
+          </span>
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={() => void resolveSwitchConflict("save")}
+              className="px-3 py-1 rounded bg-emerald-600 hover:bg-emerald-500 text-white font-semibold"
+            >
+              Save
+            </button>
+            <button
+              type="button"
+              onClick={() => void resolveSwitchConflict("discard")}
+              className="px-3 py-1 rounded bg-amber-500/30 hover:bg-amber-500/40 border border-amber-400/50 text-white font-medium"
+            >
+              Discard
+            </button>
+            <button
+              type="button"
+              onClick={() => void resolveSwitchConflict("cancel")}
+              className="px-3 py-1 rounded bg-white/[0.08] hover:bg-white/[0.14] border border-white/[0.15] text-[#E2E8F0]"
+            >
+              Cancel
+            </button>
+          </div>
+        </div>
+      )}
+
+      {pendingDeviceConflict && (
+        <div
+          role="alert"
+          data-testid="device-conflict-banner"
+          className="px-4 py-2 bg-amber-500/20 border-b border-amber-500/40 text-xs text-amber-100 flex flex-wrap items-center justify-between gap-2"
+        >
+          <span>
+            Hardware switched to slot {pendingDeviceConflict.slot + 1} (&ldquo;
+            {pendingDeviceConflict.preset.name}&rdquo;) while you have unsaved edits.
+          </span>
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={() => resolveDeviceConflict("load_device")}
+              className="px-2.5 py-1 rounded bg-amber-500/30 hover:bg-amber-500/40 border border-amber-400/50 text-white font-medium"
+            >
+              Discard local &amp; load from device
+            </button>
+            <button
+              type="button"
+              onClick={() => resolveDeviceConflict("keep_local")}
+              className="px-2.5 py-1 rounded bg-white/[0.08] hover:bg-white/[0.14] border border-white/[0.15] text-[#E2E8F0]"
+            >
+              Keep local edits
+            </button>
+          </div>
+        </div>
+      )}
+
+      {lastError && (
+        <div
+          role="alert"
+          className="px-4 py-2 bg-rose-500/15 border-b border-rose-500/30 text-xs text-rose-200 flex items-center justify-between gap-3"
+        >
+          <span>{lastError}</span>
+          <div className="flex items-center gap-3 shrink-0">
+            {/Experimental writes/i.test(lastError) && !experimentalWrites && (
+              <button
+                type="button"
+                onClick={() => {
+                  setExperimentalWrites(true);
+                  clearError();
+                }}
+                className="px-2.5 py-0.5 rounded bg-amber-500/25 hover:bg-amber-500/35 border border-amber-400/50 text-amber-100 font-medium"
+              >
+                Enable Experimental Writes
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={clearError}
+              className="text-rose-300 hover:text-white underline"
+            >
+              Dismiss
+            </button>
+          </div>
+        </div>
+      )}
+
+      {activeView === "editor" ? (
+        /* Official NUX Trident Editor Layout: Left Preset Browser + Right Signal Chain & Hardware Stage */
+        <div className="flex-1 flex min-h-0 overflow-hidden">
+          <PresetManager />
+          <div className="flex-1 min-w-0 flex flex-col overflow-hidden">
+            <SignalChain />
+            <BlockEditor />
+          </div>
+        </div>
+      ) : (
+        <Suspense
+          fallback={
+            <div className="flex-1 flex items-center justify-center text-xs text-[#94A3B8]">
+              Loading module...
+            </div>
+          }
+        >
+          {(() => {
+            const isOff =
+              flags.target === "android" &&
+              ((activeView === "closed-loop" && !flags.off.closedLoop) ||
+                (activeView === "research" && !flags.off.webResearch) ||
+                (activeView === "nam" && !flags.off.namRuntime));
+            if (isOff) {
+              return (
+                <div
+                  data-testid="available-on-desktop"
+                  className="flex-1 flex flex-col items-center justify-center p-6 text-center gap-3"
+                >
+                  <div className="text-sm font-semibold text-[#F8FAFC]">Available on desktop</div>
+                  <p className="text-xs text-[#94A3B8] max-w-xs">
+                    This feature is disabled on Android to keep the editor fast and reliable.
+                  </p>
+                </div>
+              );
+            }
+            if (activeView === "tone-match") {
+              if (!lightExtrasEnabled.matchTone) return null;
+              if (flags.target === "android" && LazyLightMatchTonePanel) {
+                return <LazyLightMatchTonePanel guitarGateEnabled={lightExtrasEnabled.guitarGate} />;
+              }
+              return LazyToneMatchPanel ? <LazyToneMatchPanel /> : null;
+            }
+            if (activeView === "research") return LazyArtistResearchPanel ? <LazyArtistResearchPanel /> : null;
+            if (activeView === "closed-loop") return LazyClosedLoopPanel ? <LazyClosedLoopPanel /> : null;
+            if (activeView === "chat") {
+              if (!lightExtrasEnabled.toneTweaker) return null;
+              if (flags.target === "android" && LazyLightToneTweakerPanel) {
+                return <LazyLightToneTweakerPanel guitarGateEnabled={lightExtrasEnabled.guitarGate} />;
+              }
+              return LazyChatTweakerPanel ? <LazyChatTweakerPanel /> : null;
+            }
+            if (activeView === "library") return <LazyLibraryPanel />;
+            return LazyNamPanel ? <LazyNamPanel /> : null;
+          })()}
+        </Suspense>
+      )}
+
+      <ProtocolLogPanel />
+      <GlobalBar />
+      <ConnectTridentModal
+        open={connectModalOpen}
+        usbDetected={usbTridentDetected}
+        detectedPortName={usbDetectedPortName}
+        connecting={connecting}
+        syncing={syncingDevice}
+        reconnecting={reconnecting}
+        wasDisconnected={cableUnpluggedAlert}
+        connectedToHardware={connected && deviceMode === "hardware"}
+        errorInfo={connectionErrorInfo}
+        onConnect={() => void switchToHardwareLive()}
+        onRescan={() => {
+          void probeUsbTrident(true).then((found) => {
+            if (found) void switchToHardwareLive();
+          });
+        }}
+        onDismiss={() => setConnectModalOpen(false)}
+      />
+    </div>
+  );
+};
+
+export default App;

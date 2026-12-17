@@ -1,0 +1,31 @@
+{
+  "id": "esp-horizon",
+  "brand": "ESP",
+  "model": "Horizon",
+  "series": "E-II / Standard",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": true,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "active-humbucker", "outputClass": "high", "voicing": "balanced", "pickupModel": "EMG 66TW / EMG 89R (Active)", "mode": "full" },
+    { "slot": "bridge", "pickupType": "active-humbucker", "outputClass": "high", "voicing": "bright", "pickupModel": "EMG 57TW / EMG 81 (Active)", "mode": "full" }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "Push-Pull Coil-Split Mode (EMG TW / 89R)",
+      "positions": [
+        { "slot": "neck", "pickupType": "active-single", "outputClass": "medium", "voicing": "bright", "pickupModel": "EMG 66TW / 89R (Split)", "mode": "coil-split" },
+        { "slot": "bridge", "pickupType": "active-single", "outputClass": "medium", "voicing": "bright", "pickupModel": "EMG 57TW (Split)", "mode": "coil-split" }
+      ]
+    }
+  ],
+  "selector": "3-way toggle (Master Volume, Master Tone w/ push-pull split)",
+  "variants": [
+    { "yearFrom": 2014, "yearTo": 2025, "differences": "E-II Horizon NT & FR: Neck-thru or set-thru 3-pc maple neck, mahogany + maple top, 25.5\" scale, 24 XJ frets, EMG 57TW/66TW or 81/89R." }
+  ],
+  "evidence": [
+    { "field": "scaleLengthMm / frets / construction", "snippet": "25.5\" (648 mm) scale, 24 XJ stainless frets, 3-piece maple neck, mahogany body with figured maple top.", "sourceUrl": "https://www.espguitars.com/" },
+    { "field": "pickups / bridge", "snippet": "Available as NT hardtail or FR Floyd Rose with active EMG 57TW/66TW or 81/89R pickups.", "sourceUrl": "https://www.guitarcenter.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

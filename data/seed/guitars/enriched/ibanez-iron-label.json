@@ -1,0 +1,32 @@
+{
+  "id": "ibanez-iron-label",
+  "brand": "Ibanez",
+  "model": "Iron Label RG",
+  "series": "Iron Label",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": true,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "active-humbucker", "outputClass": "high", "voicing": "balanced", "pickupModel": "EMG 60 (Active)", "mode": "full" },
+    { "slot": "bridge", "pickupType": "active-humbucker", "outputClass": "high", "voicing": "bright", "pickupModel": "EMG 81 (Active)", "mode": "full" }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "Passive DiMarzio D Activator Variant",
+      "positions": [
+        { "slot": "neck", "pickupType": "humbucker", "outputClass": "high", "voicing": "balanced", "pickupModel": "DiMarzio D Activator", "mode": "other" },
+        { "slot": "bridge", "pickupType": "humbucker", "outputClass": "high", "voicing": "bright", "pickupModel": "DiMarzio D Activator", "mode": "other" }
+      ]
+    }
+  ],
+  "selector": "3-way toggle + Kill Switch (minimalist 1 volume)",
+  "variants": [
+    { "yearFrom": 2013, "yearTo": 2020, "differences": "EMG-equipped Iron Label RG (e.g. RGIR20E): Nitro Wizard neck, EMG 60/81 active humbuckers, Kill Switch." },
+    { "yearFrom": 2019, "yearTo": 2025, "differences": "Passive/Fishman Iron Label runs: DiMarzio D Activator or Fishman Fluence Modern pickups." }
+  ],
+  "evidence": [
+    { "field": "pickups / controls / neck", "snippet": "Nitro Wizard neck, EMG 60/81 active humbuckers, Kill Switch, designed for high-gain metal.", "sourceUrl": "https://www.premierguitar.com/" },
+    { "field": "variants", "snippet": "Iron Label series includes active EMG/Fishman runs alongside passive DiMarzio D Activator models.", "sourceUrl": "https://findmyguitar.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

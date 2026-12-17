@@ -1,0 +1,75 @@
+{
+  "band": "Van Halen",
+  "guitarists": [
+    {
+      "name": "Eddie Van Halen",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Peavey 5150 / 6505",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Van_Halen",
+          "evidence": "multi-platinum albums over the course of 11 years: 5150 in 1986, OU812 in 1988, For Unlawful"
+        },
+        {
+          "type": "amp",
+          "name": "Friedman BE-100",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Van_Halen",
+          "evidence": "entirety, for Tremonti and Creed touring guitarist, Eric Friedman. Producer/engineer Ross Hogarth claimed on July 31,"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eddie_Van_Halen",
+          "evidence": "bridge was originally taken from a 1958 Fender Stratocaster and was later replaced with a Floyd"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eddie_Van_Halen",
+          "evidence": "professional music career, his father purchased a Gibson Les Paul for him. He replaced the original"
+        },
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eddie_Van_Halen",
+          "evidence": "1995, Van Halen worked with Ernie Ball / Music Man, developing the Music Man EVH model"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eddie_Van_Halen",
+          "evidence": "He later bought and briefly used a Gibson ES-335, also because of its association with Clapton,"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eddie_Van_Halen",
+          "evidence": "performed on a Wurlitzer electric piano through a Marshall amp. The riff for \"Dancing in the"
+        },
+        {
+          "type": "amp",
+          "name": "Peavey 5150 / 6505",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eddie_Van_Halen",
+          "evidence": "switch-operated vibrato system can be heard on the 5150 album. From 1991 to 1995, Van Halen"
+        }
+      ],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain centered on Peavey 5150 / 6505 and Friedman BE-100.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": []
+}

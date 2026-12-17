@@ -1,0 +1,289 @@
+{
+  "band": "Mastodon",
+  "guitarists": [
+    {
+      "name": "Bill Kelliher",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Kelliher",
+          "evidence": "guitar for a long time was a Gibson Les Paul Custom in a Silverburst finish. He"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Kelliher",
+          "evidence": "the Skye. In 2013, Kelliher got a signature Gibson Explorer, named \"The Golden Axe\". It has"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Kelliher",
+          "evidence": "the VH100R head), before switching to a Marshall JCM 800 Kerry King signature. Since 2010, Kelliher"
+        }
+      ],
+      "toneSummary": "High-gain metal rhythm and lead voicings centered on Marshall JCM800, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Roots Remain",
+      "album": "Emperor of Sand",
+      "year": 2017,
+      "guitarist": "Bill Kelliher",
+      "toneNotes": "Mastodon studio track (2017); High-gain metal rhythm and lead voicings centered on Marshall JCM800, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Kelliher",
+          "evidence": "guitar for a long time was a Gibson Les Paul Custom in a Silverburst finish. He"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Kelliher",
+          "evidence": "the Skye. In 2013, Kelliher got a signature Gibson Explorer, named \"The Golden Axe\". It has"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Kelliher",
+          "evidence": "the VH100R head), before switching to a Marshall JCM 800 Kerry King signature. Since 2010, Kelliher"
+        }
+      ]
+    },
+    {
+      "title": "Mastodon Environment",
+      "album": "The Workhorse Chronicles – The Early Years: 2000–2005",
+      "year": 2007,
+      "guitarist": "Bill Kelliher",
+      "toneNotes": "Mastodon studio track (2007); High-gain metal rhythm and lead voicings centered on Marshall JCM800, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Kelliher",
+          "evidence": "guitar for a long time was a Gibson Les Paul Custom in a Silverburst finish. He"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Kelliher",
+          "evidence": "the Skye. In 2013, Kelliher got a signature Gibson Explorer, named \"The Golden Axe\". It has"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Kelliher",
+          "evidence": "the VH100R head), before switching to a Marshall JCM 800 Kerry King signature. Since 2010, Kelliher"
+        }
+      ]
+    },
+    {
+      "title": "Teardrinker",
+      "album": "Hushed and Grim",
+      "year": 2021,
+      "guitarist": "Bill Kelliher",
+      "toneNotes": "Mastodon studio track (2021); High-gain metal rhythm and lead voicings centered on Marshall JCM800, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Kelliher",
+          "evidence": "guitar for a long time was a Gibson Les Paul Custom in a Silverburst finish. He"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Kelliher",
+          "evidence": "the Skye. In 2013, Kelliher got a signature Gibson Explorer, named \"The Golden Axe\". It has"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Kelliher",
+          "evidence": "the VH100R head), before switching to a Marshall JCM 800 Kerry King signature. Since 2010, Kelliher"
+        }
+      ]
+    },
+    {
+      "title": "Golden Spires",
+      "album": "Marrow Deep",
+      "year": 2026,
+      "guitarist": "Bill Kelliher",
+      "toneNotes": "Mastodon studio track (2026); High-gain metal rhythm and lead voicings centered on Marshall JCM800, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Kelliher",
+          "evidence": "guitar for a long time was a Gibson Les Paul Custom in a Silverburst finish. He"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Kelliher",
+          "evidence": "the Skye. In 2013, Kelliher got a signature Gibson Explorer, named \"The Golden Axe\". It has"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Kelliher",
+          "evidence": "the VH100R head), before switching to a Marshall JCM 800 Kerry King signature. Since 2010, Kelliher"
+        }
+      ]
+    },
+    {
+      "title": "Blasteroid",
+      "album": "The Hunter",
+      "year": 2011,
+      "guitarist": "Bill Kelliher",
+      "toneNotes": "Mastodon studio track (2011); High-gain metal rhythm and lead voicings centered on Marshall JCM800, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Kelliher",
+          "evidence": "guitar for a long time was a Gibson Les Paul Custom in a Silverburst finish. He"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Kelliher",
+          "evidence": "the Skye. In 2013, Kelliher got a signature Gibson Explorer, named \"The Golden Axe\". It has"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Kelliher",
+          "evidence": "the VH100R head), before switching to a Marshall JCM 800 Kerry King signature. Since 2010, Kelliher"
+        }
+      ]
+    },
+    {
+      "title": "Slick Leg",
+      "album": "The Workhorse Chronicles – The Early Years: 2000–2005",
+      "year": 2007,
+      "guitarist": "Bill Kelliher",
+      "toneNotes": "Mastodon studio track (2007); High-gain metal rhythm and lead voicings centered on Marshall JCM800, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Kelliher",
+          "evidence": "guitar for a long time was a Gibson Les Paul Custom in a Silverburst finish. He"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Kelliher",
+          "evidence": "the Skye. In 2013, Kelliher got a signature Gibson Explorer, named \"The Golden Axe\". It has"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Kelliher",
+          "evidence": "the VH100R head), before switching to a Marshall JCM 800 Kerry King signature. Since 2010, Kelliher"
+        }
+      ]
+    },
+    {
+      "title": "Moth and Bone",
+      "album": "Marrow Deep",
+      "year": 2026,
+      "guitarist": "Bill Kelliher",
+      "toneNotes": "Mastodon studio track (2026); High-gain metal rhythm and lead voicings centered on Marshall JCM800, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Kelliher",
+          "evidence": "guitar for a long time was a Gibson Les Paul Custom in a Silverburst finish. He"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Kelliher",
+          "evidence": "the Skye. In 2013, Kelliher got a signature Gibson Explorer, named \"The Golden Axe\". It has"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Kelliher",
+          "evidence": "the VH100R head), before switching to a Marshall JCM 800 Kerry King signature. Since 2010, Kelliher"
+        }
+      ]
+    },
+    {
+      "title": "Gobblers of Dregs",
+      "album": "Hushed and Grim",
+      "year": 2021,
+      "guitarist": "Bill Kelliher",
+      "toneNotes": "Mastodon studio track (2021); High-gain metal rhythm and lead voicings centered on Marshall JCM800, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Kelliher",
+          "evidence": "guitar for a long time was a Gibson Les Paul Custom in a Silverburst finish. He"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Kelliher",
+          "evidence": "the Skye. In 2013, Kelliher got a signature Gibson Explorer, named \"The Golden Axe\". It has"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Kelliher",
+          "evidence": "the VH100R head), before switching to a Marshall JCM 800 Kerry King signature. Since 2010, Kelliher"
+        }
+      ]
+    }
+  ]
+}

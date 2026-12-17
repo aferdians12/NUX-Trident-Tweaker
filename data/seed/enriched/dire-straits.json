@@ -1,0 +1,226 @@
+{
+  "band": "Dire Straits",
+  "guitarists": [
+    {
+      "name": "Mark Knopfler",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Knopfler",
+          "evidence": "his father for an expensive Fiesta Red Fender Stratocaster electric guitar just like Hank Marvin's, he"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Knopfler",
+          "evidence": "charities. Included in the auction was the 1983 Les Paul used for hits like \"Money For"
+        }
+      ],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Once Upon a Time in the West",
+      "album": "Communiqué",
+      "year": 1979,
+      "guitarist": "Mark Knopfler",
+      "toneNotes": "Dire Straits studio track (1979); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Knopfler",
+          "evidence": "his father for an expensive Fiesta Red Fender Stratocaster electric guitar just like Hank Marvin's, he"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Knopfler",
+          "evidence": "charities. Included in the auction was the 1983 Les Paul used for hits like \"Money For"
+        }
+      ]
+    },
+    {
+      "title": "Angel of Mercy",
+      "album": "Communiqué",
+      "year": 1979,
+      "guitarist": "Mark Knopfler",
+      "toneNotes": "Dire Straits studio track (1979); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Knopfler",
+          "evidence": "his father for an expensive Fiesta Red Fender Stratocaster electric guitar just like Hank Marvin's, he"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Knopfler",
+          "evidence": "charities. Included in the auction was the 1983 Les Paul used for hits like \"Money For"
+        }
+      ]
+    },
+    {
+      "title": "News",
+      "album": "Communiqué",
+      "year": 1979,
+      "guitarist": "Mark Knopfler",
+      "toneNotes": "Dire Straits studio track (1979); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Knopfler",
+          "evidence": "his father for an expensive Fiesta Red Fender Stratocaster electric guitar just like Hank Marvin's, he"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Knopfler",
+          "evidence": "charities. Included in the auction was the 1983 Les Paul used for hits like \"Money For"
+        }
+      ]
+    },
+    {
+      "title": "Follow Me Home",
+      "album": "Communiqué",
+      "year": 1979,
+      "guitarist": "Mark Knopfler",
+      "toneNotes": "Dire Straits studio track (1979); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Knopfler",
+          "evidence": "his father for an expensive Fiesta Red Fender Stratocaster electric guitar just like Hank Marvin's, he"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Knopfler",
+          "evidence": "charities. Included in the auction was the 1983 Les Paul used for hits like \"Money For"
+        }
+      ]
+    },
+    {
+      "title": "Wild West End",
+      "album": "Brothers in Arms",
+      "year": 2025,
+      "guitarist": "Mark Knopfler",
+      "toneNotes": "Dire Straits studio track (2025); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Knopfler",
+          "evidence": "his father for an expensive Fiesta Red Fender Stratocaster electric guitar just like Hank Marvin's, he"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Knopfler",
+          "evidence": "charities. Included in the auction was the 1983 Les Paul used for hits like \"Money For"
+        }
+      ]
+    },
+    {
+      "title": "Tunnel of Love",
+      "album": "Brothers in Arms",
+      "year": 2025,
+      "guitarist": "Mark Knopfler",
+      "toneNotes": "Dire Straits studio track (2025); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Knopfler",
+          "evidence": "his father for an expensive Fiesta Red Fender Stratocaster electric guitar just like Hank Marvin's, he"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Knopfler",
+          "evidence": "charities. Included in the auction was the 1983 Les Paul used for hits like \"Money For"
+        }
+      ]
+    },
+    {
+      "title": "Money for Nothing",
+      "album": "The Best College Classics in the World... Ever!",
+      "year": 2004,
+      "guitarist": "Mark Knopfler",
+      "toneNotes": "Dire Straits studio track (2004); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Knopfler",
+          "evidence": "his father for an expensive Fiesta Red Fender Stratocaster electric guitar just like Hank Marvin's, he"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Knopfler",
+          "evidence": "charities. Included in the auction was the 1983 Les Paul used for hits like \"Money For"
+        }
+      ]
+    },
+    {
+      "title": "When It Comes To You",
+      "album": "On Every Street",
+      "year": 2026,
+      "guitarist": "Mark Knopfler",
+      "toneNotes": "Dire Straits studio track (2026); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Knopfler",
+          "evidence": "his father for an expensive Fiesta Red Fender Stratocaster electric guitar just like Hank Marvin's, he"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Knopfler",
+          "evidence": "charities. Included in the auction was the 1983 Les Paul used for hits like \"Money For"
+        }
+      ]
+    }
+  ]
+}

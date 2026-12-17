@@ -1,0 +1,76 @@
+{
+  "id": "yamaha-revstar",
+  "brand": "Yamaha",
+  "model": "Revstar",
+  "series": "Revstar Standard / Element",
+  "bodyType": "semi-hollow",
+  "scaleLengthMm": 629,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    {
+      "slot": "neck",
+      "pickupType": "humbucker",
+      "outputClass": "medium",
+      "voicing": "balanced",
+      "pickupModel": "Yamaha YGD VH5 Alnico V",
+      "mode": "full"
+    },
+    {
+      "slot": "bridge",
+      "pickupType": "humbucker",
+      "outputClass": "medium",
+      "voicing": "balanced",
+      "pickupModel": "Yamaha YGD VH5 Alnico V",
+      "mode": "full"
+    }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "RSE20 Element (VH3 + Dry Switch)",
+      "positions": [
+        {
+          "slot": "neck",
+          "pickupType": "humbucker",
+          "outputClass": "medium",
+          "voicing": "balanced",
+          "pickupModel": "Yamaha YGD VH3 Alnico V",
+          "mode": "full"
+        },
+        {
+          "slot": "bridge",
+          "pickupType": "humbucker",
+          "outputClass": "medium",
+          "voicing": "balanced",
+          "pickupModel": "Yamaha YGD VH3 Alnico V",
+          "mode": "full"
+        }
+      ]
+    }
+  ],
+  "selector": "5-way blade + push/pull Focus Switch (RSS20) or 3-way + Dry Switch (RSE20)",
+  "variants": [
+    {
+      "yearFrom": 2022,
+      "yearTo": 2025,
+      "differences": "RSS20 Standard: chambered mahogany + maple top, YGD VH5 Alnico V, 5-way switch, Focus Switch."
+    },
+    {
+      "yearFrom": 2022,
+      "yearTo": 2025,
+      "differences": "RSE20 Element: chambered all-mahogany, YGD VH3 Alnico V, 3-way switch, Dry Switch high-pass filter."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "scaleLengthMm",
+      "snippet": "24.75-inch (629 mm) scale chambered mahogany body with 3-piece mahogany neck and 22 jumbo frets.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3eXUhVFbg0EppMmNQaEWmJWWzp7oI2E5MbCowGEnQhxqnKpAzWf9zUkt4CkNdcnclzBhym6HOkkedAst93ZdAy7PkL4CjHIcGNX8sOibABt8a_A-BUzhqPDO0qBEqwE-8wN4Cm4es1iaLN01C7e7GGQ4kbN45gjtEWzcPPAaLeMCI"
+    },
+    {
+      "field": "defaultPickupConfig",
+      "snippet": "RSS20 pairs YGD VH5 Alnico V humbuckers with 5-way switching and push/pull Focus Switch.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIpIL7YO2O6S7A0SkdeIi7qzLX3V-M3boXiCteq7urN07RryAAtkp28L_aeeh3CWmLqSxoyAiyqIE7zWZKetzjUMjsF9tjs7H_KvJWyvbNCFbynaUJ_j29481AjYzjMBm1T6sWNwSQnRBpWTxQrhj4CgTsvm7wBwZceCt0JJ-jTPGaOk7QsmGOsQ=="
+    }
+  ],
+  "confidence": "CONFIRMED"
+}

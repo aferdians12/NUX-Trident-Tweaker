@@ -1,0 +1,23 @@
+{
+  "id": "fender-player-telecaster",
+  "brand": "Fender",
+  "model": "Player Telecaster",
+  "series": "Player",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "single-coil", "outputClass": "low", "voicing": "balanced", "pickupModel": "Player Series Alnico 5 Tele", "mode": "full" },
+    { "slot": "bridge", "pickupType": "single-coil", "outputClass": "medium", "voicing": "bright", "pickupModel": "Player Series Alnico 5 Tele", "mode": "full" }
+  ],
+  "selector": "3-way blade (master volume, master tone)",
+  "variants": [
+    { "yearFrom": 2018, "yearTo": 2024, "differences": "Player Series (MIM): 25.5\" scale, 22 medium-jumbo frets, Modern C neck, Alnico 5 single-coils, 6-saddle bridge." },
+    { "yearFrom": 2024, "yearTo": 2025, "differences": "Player II update: rolled fingerboard edges, ClassicGear tuners, optional chambered ash/mahogany body." }
+  ],
+  "evidence": [
+    { "field": "scaleLengthMm / pickups / selector", "snippet": "25.5\" (648 mm) scale, 22 medium-jumbo frets, Player Series Alnico V Tele single-coils, 3-way blade.", "sourceUrl": "https://www.fender.com/" },
+    { "field": "voicing / bridge", "snippet": "Crystalline highs and tight lows with 6-saddle strings-through-body Telecaster bridge.", "sourceUrl": "https://www.sweelee.co.id/" }
+  ],
+  "confidence": "CONFIRMED"
+}

@@ -1,0 +1,317 @@
+{
+  "band": "Rush",
+  "guitarists": [
+    {
+      "name": "Alex Lifeson",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "until the late 1970s. He had a Fender Stratocaster with a Bill Lawrence humbucker and Floyd"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "tour. In 1976, Lifeson bought a 1974 Gibson Les Paul. He used both guitars until the"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "In Rush's early career, Lifeson used a Gibson ES-335 for the first tour. In 1976, Lifeson"
+        },
+        {
+          "type": "amp",
+          "name": "Hiwatt DR103 Custom 100",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "white Gibson ES-355. During this period Lifeson used Hiwatt amplifiers. He played a twelve-string Gibson B-45"
+        },
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "flanger, the BOSS CE-1 chorus and the Dunlop crybaby wah, among others. Lifeson and his guitar"
+        },
+        {
+          "type": "pedal",
+          "name": "Boss CE-1 / CE-2 Chorus",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "delay pedal, Electro-Harmonix Electric Mistress flanger, the BOSS CE-1 chorus and the Dunlop crybaby wah, among"
+        },
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "he has used well-known pedals such as the Echoplex delay pedal, Electro-Harmonix Electric Mistress flanger, the"
+        }
+      ],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain centered on Hiwatt DR103 Custom 100 with Dunlop Cry Baby Wah / Boss CE-1 / CE-2 Chorus.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Animate",
+      "album": "R30: 30th Anniversary World Tour",
+      "year": 2005,
+      "guitarist": "Alex Lifeson",
+      "toneNotes": "Rush studio track (2005); Classic rock dynamic breakup and singing midrange sustain centered on Hiwatt DR103 Custom 100 with Dunlop Cry Baby Wah / Boss CE-1 / CE-2 Chorus.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "until the late 1970s. He had a Fender Stratocaster with a Bill Lawrence humbucker and Floyd"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "tour. In 1976, Lifeson bought a 1974 Gibson Les Paul. He used both guitars until the"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "In Rush's early career, Lifeson used a Gibson ES-335 for the first tour. In 1976, Lifeson"
+        }
+      ]
+    },
+    {
+      "title": "Mystic Rhythms",
+      "album": "R30: 30th Anniversary World Tour",
+      "year": 2005,
+      "guitarist": "Alex Lifeson",
+      "toneNotes": "Rush studio track (2005); Classic rock dynamic breakup and singing midrange sustain centered on Hiwatt DR103 Custom 100 with Dunlop Cry Baby Wah / Boss CE-1 / CE-2 Chorus.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "until the late 1970s. He had a Fender Stratocaster with a Bill Lawrence humbucker and Floyd"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "tour. In 1976, Lifeson bought a 1974 Gibson Les Paul. He used both guitars until the"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "In Rush's early career, Lifeson used a Gibson ES-335 for the first tour. In 1976, Lifeson"
+        }
+      ]
+    },
+    {
+      "title": "Roll the Bones",
+      "album": "R30: 30th Anniversary World Tour",
+      "year": 2005,
+      "guitarist": "Alex Lifeson",
+      "toneNotes": "Rush studio track (2005); Classic rock dynamic breakup and singing midrange sustain centered on Hiwatt DR103 Custom 100 with Dunlop Cry Baby Wah / Boss CE-1 / CE-2 Chorus.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "until the late 1970s. He had a Fender Stratocaster with a Bill Lawrence humbucker and Floyd"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "tour. In 1976, Lifeson bought a 1974 Gibson Les Paul. He used both guitars until the"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "In Rush's early career, Lifeson used a Gibson ES-335 for the first tour. In 1976, Lifeson"
+        }
+      ]
+    },
+    {
+      "title": "Heart Full of Soul",
+      "album": "R30: 30th Anniversary World Tour",
+      "year": 2005,
+      "guitarist": "Alex Lifeson",
+      "toneNotes": "Rush studio track (2005); Classic rock dynamic breakup and singing midrange sustain centered on Hiwatt DR103 Custom 100 with Dunlop Cry Baby Wah / Boss CE-1 / CE-2 Chorus.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "until the late 1970s. He had a Fender Stratocaster with a Bill Lawrence humbucker and Floyd"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "tour. In 1976, Lifeson bought a 1974 Gibson Les Paul. He used both guitars until the"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "In Rush's early career, Lifeson used a Gibson ES-335 for the first tour. In 1976, Lifeson"
+        }
+      ]
+    },
+    {
+      "title": "Summertime Blues",
+      "album": "R30: 30th Anniversary World Tour",
+      "year": 2005,
+      "guitarist": "Alex Lifeson",
+      "toneNotes": "Rush studio track (2005); Classic rock dynamic breakup and singing midrange sustain centered on Hiwatt DR103 Custom 100 with Dunlop Cry Baby Wah / Boss CE-1 / CE-2 Chorus.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "until the late 1970s. He had a Fender Stratocaster with a Bill Lawrence humbucker and Floyd"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "tour. In 1976, Lifeson bought a 1974 Gibson Les Paul. He used both guitars until the"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "In Rush's early career, Lifeson used a Gibson ES-335 for the first tour. In 1976, Lifeson"
+        }
+      ]
+    },
+    {
+      "title": "Ghost Rider",
+      "album": "Vapor Trails",
+      "year": 2002,
+      "guitarist": "Alex Lifeson",
+      "toneNotes": "Rush studio track (2002); Classic rock dynamic breakup and singing midrange sustain centered on Hiwatt DR103 Custom 100 with Dunlop Cry Baby Wah / Boss CE-1 / CE-2 Chorus.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "until the late 1970s. He had a Fender Stratocaster with a Bill Lawrence humbucker and Floyd"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "tour. In 1976, Lifeson bought a 1974 Gibson Les Paul. He used both guitars until the"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "In Rush's early career, Lifeson used a Gibson ES-335 for the first tour. In 1976, Lifeson"
+        }
+      ]
+    },
+    {
+      "title": "Peaceable Kingdom",
+      "album": "Vapor Trails",
+      "year": 2002,
+      "guitarist": "Alex Lifeson",
+      "toneNotes": "Rush studio track (2002); Classic rock dynamic breakup and singing midrange sustain centered on Hiwatt DR103 Custom 100 with Dunlop Cry Baby Wah / Boss CE-1 / CE-2 Chorus.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "until the late 1970s. He had a Fender Stratocaster with a Bill Lawrence humbucker and Floyd"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "tour. In 1976, Lifeson bought a 1974 Gibson Les Paul. He used both guitars until the"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "In Rush's early career, Lifeson used a Gibson ES-335 for the first tour. In 1976, Lifeson"
+        }
+      ]
+    },
+    {
+      "title": "Freeze (Part IV of “Fear”)",
+      "album": "Vapor Trails",
+      "year": 2002,
+      "guitarist": "Alex Lifeson",
+      "toneNotes": "Rush studio track (2002); Classic rock dynamic breakup and singing midrange sustain centered on Hiwatt DR103 Custom 100 with Dunlop Cry Baby Wah / Boss CE-1 / CE-2 Chorus.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "until the late 1970s. He had a Fender Stratocaster with a Bill Lawrence humbucker and Floyd"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "tour. In 1976, Lifeson bought a 1974 Gibson Les Paul. He used both guitars until the"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Lifeson",
+          "evidence": "In Rush's early career, Lifeson used a Gibson ES-335 for the first tour. In 1976, Lifeson"
+        }
+      ]
+    }
+  ]
+}

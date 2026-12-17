@@ -1,0 +1,33 @@
+{
+  "id": "fender-am-pro-stratocaster",
+  "brand": "Fender",
+  "model": "American Professional Stratocaster",
+  "series": "American Professional",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "Fender V-Mod II Single-Coil Strat", "mode": "full" },
+    { "slot": "middle", "pickupType": "single-coil", "outputClass": "low", "voicing": "balanced", "pickupModel": "Fender V-Mod II Single-Coil Strat", "mode": "full" },
+    { "slot": "bridge", "pickupType": "single-coil", "outputClass": "medium", "voicing": "bright", "pickupModel": "Fender V-Mod II Single-Coil Strat", "mode": "full" }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "Push-Push Neck Add Mode (Pos 1 & 2)",
+      "positions": [
+        { "slot": "neck", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "Fender V-Mod II Single-Coil Strat", "mode": "other" },
+        { "slot": "bridge", "pickupType": "single-coil", "outputClass": "medium", "voicing": "bright", "pickupModel": "Fender V-Mod II Single-Coil Strat", "mode": "other" }
+      ]
+    }
+  ],
+  "selector": "5-way blade + push-push tone (adds neck pickup) + treble bleed",
+  "variants": [
+    { "yearFrom": 2017, "yearTo": 2020, "differences": "American Professional I: V-Mod pickups, Deep C neck, 22 narrow-tall frets, treble bleed." },
+    { "yearFrom": 2020, "yearTo": 2025, "differences": "American Professional II: V-Mod II pickups, push-push neck-add tone control, cold-rolled steel tremolo block." }
+  ],
+  "evidence": [
+    { "field": "pickups / neck / frets / bridge", "snippet": "V-Mod II single-coils, Deep C neck, 22 narrow-tall frets, cold-rolled steel block, treble bleed.", "sourceUrl": "https://www.fender.com/" },
+    { "field": "scaleLengthMm / controls", "snippet": "25.5\" (648 mm) scale, alder/pine body, push-push tone activates neck pickup in positions 1 and 2.", "sourceUrl": "https://www.fuzzfaced.net/" }
+  ],
+  "confidence": "CONFIRMED"
+}

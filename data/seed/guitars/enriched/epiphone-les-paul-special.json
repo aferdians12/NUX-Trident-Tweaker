@@ -1,0 +1,32 @@
+{
+  "id": "epiphone-les-paul-special",
+  "brand": "Epiphone",
+  "model": "Les Paul Special",
+  "series": "Special",
+  "bodyType": "solid",
+  "scaleLengthMm": 628.65,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "P90", "outputClass": "medium", "voicing": "bright", "pickupModel": "Epiphone P-90 PRO Soapbar", "mode": "full" },
+    { "slot": "bridge", "pickupType": "P90", "outputClass": "medium", "voicing": "bright", "pickupModel": "Epiphone P-90 PRO Soapbar", "mode": "full" }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "Special I / II Humbucker Variant",
+      "positions": [
+        { "slot": "neck", "pickupType": "humbucker", "outputClass": "medium", "voicing": "dark", "pickupModel": "Epiphone 650R Open-Coil Humbucker", "mode": "other" },
+        { "slot": "bridge", "pickupType": "humbucker", "outputClass": "medium", "voicing": "balanced", "pickupModel": "Epiphone 700T Open-Coil Humbucker", "mode": "other" }
+      ]
+    }
+  ],
+  "selector": "3-way toggle",
+  "variants": [
+    { "yearFrom": 2020, "yearTo": 2025, "differences": "Inspired by Gibson Les Paul Special: twin P-90 soapbar single-coils (raw mid-range growl, 60-cycle hum)." },
+    { "yearFrom": null, "yearTo": null, "differences": "Special-I / Special-II entry runs: open-coil 650R/700T humbuckers (quieter, thicker, darker tone)." }
+  ],
+  "evidence": [
+    { "field": "defaultPickupConfig / voicing", "snippet": "P-90 Les Paul Special delivers raw midrange aggression and growl for garage rock and punk.", "sourceUrl": "https://www.guitarworld.com/" },
+    { "field": "variants", "snippet": "Special-I/II humbucker variants trade P-90 bite for quieter, thicker dual-coil humbuckers.", "sourceUrl": "https://artofshred.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "gretsch-g5420t",
+  "brand": "Gretsch",
+  "model": "G5420T",
+  "series": "Electromatic Hollow Body",
+  "bodyType": "hollow",
+  "scaleLengthMm": 625,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    {
+      "slot": "neck",
+      "pickupType": "humbucker",
+      "outputClass": "low",
+      "voicing": "bright",
+      "pickupModel": "Gretsch FT-5E / Black Top Filter'Tron",
+      "mode": "full"
+    },
+    {
+      "slot": "bridge",
+      "pickupType": "humbucker",
+      "outputClass": "medium",
+      "voicing": "bright",
+      "pickupModel": "Gretsch FT-5E / Black Top Filter'Tron",
+      "mode": "full"
+    }
+  ],
+  "selector": "3-way toggle (Vol 1 / Vol 2 / Master Vol / Master Tone)",
+  "variants": [
+    {
+      "yearFrom": 2022,
+      "yearTo": 2025,
+      "differences": "G5420T Classic Hollow Body: trestle block bracing, FT-5E Filter'Tron pickups, treble bleed Master Volume."
+    },
+    {
+      "yearFrom": 2012,
+      "yearTo": 2021,
+      "differences": "Earlier G5420T Electromatic used Black Top Filter'Tron pickups and sound-post bracing (24.5/24.6-inch scale)."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "scaleLengthMm",
+      "snippet": "24.6-inch (625 mm) scale single-cutaway hollow body with arched laminated maple top and trestle block bracing.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWN3mA6AHJ6CV8ouZtYbpeY5LZx0QPDd7SW3qH3QSfcQwvAwxd3184F_Npzct3t8wxm_2_xQuVpjkTYPXXSjUNag9UP50MCumdO1aqrNNETKj4J03iNY8EFXC32UwhPY4TraVhLpJld9vAzjhRy1Tn_LkP7jDygvOBnHxowAh4Zw9ppWVpdjNgK9tpIgOnvZFF-ZYu5-UgZGMKp7K3v7AAf9_LnHciplcw2xqyJqFusqxtLLE="
+    },
+    {
+      "field": "defaultPickupConfig",
+      "snippet": "Dual FT-5E or Black Top Filter'Tron humbuckers delivering punchy tone and distinct Gretsch twang.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7oDXKFM_tvt11erG0bsYR-URZ7RxyBRqJbboXDvwncPAsbdz_liipfk_X4iojsi_grs-55GKf4LLQS8eo4FVg076a3XUHWfXRgksPfEVSa0yu4GJF6ZOl1YI5N9mHXRit9wQ9upbcMmsMqMeWybRO7DAB0IjucKKYDXuckOMnH85BR4B9flY-8ie5mifgvVaWCY7HZUxUsB_4x9u5hu0B45hMI4lKR_ZsyXdrVV6oKYBYvJYy426L6-g="
+    }
+  ],
+  "confidence": "CONFIRMED"
+}

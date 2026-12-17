@@ -1,0 +1,22 @@
+{
+  "id": "gibson-firebird",
+  "brand": "Gibson",
+  "model": "Firebird",
+  "series": "Standard",
+  "bodyType": "solid",
+  "scaleLengthMm": 628.65,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "mini-humbucker", "outputClass": "medium", "voicing": "bright", "pickupModel": "Gibson Firebird Alnico V Mini-Humbucker", "mode": "full" },
+    { "slot": "bridge", "pickupType": "mini-humbucker", "outputClass": "medium", "voicing": "bright", "pickupModel": "Gibson Firebird Alnico V Mini-Humbucker", "mode": "full" }
+  ],
+  "selector": "3-way toggle (2 Volume, 2 Tone)",
+  "variants": [
+    { "yearFrom": 1963, "yearTo": 2025, "differences": "9-ply mahogany/walnut neck-through-body, mahogany wings, 24.75\" scale, dual Alnico V blade-core mini-humbuckers." }
+  ],
+  "evidence": [
+    { "field": "construction / scaleLengthMm / frets", "snippet": "9-ply mahogany/walnut neck-through-body, mahogany wings, 24.75\" (628.65 mm) scale, 22 medium-jumbo frets.", "sourceUrl": "https://topguitars.info/" },
+    { "field": "defaultPickupConfig / voicing", "snippet": "Alnico V Firebird mini-humbuckers wind coils directly around bar magnets for bright, punchy single-coil-like bite.", "sourceUrl": "https://www.gibson.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

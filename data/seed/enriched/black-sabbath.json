@@ -1,0 +1,345 @@
+{
+  "band": "Black Sabbath",
+  "guitarists": [
+    {
+      "name": "Tony Iommi",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "began recording the album with a white Fender Stratocaster, his guitar of choice at the time,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "number of awards. These include Q Awards (Gibson Les Paul Award, 2015), the Lifetime Achievement Award"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "pickup forced him to finish recording with a Gibson SG, a guitar he had recently purchased"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "2554 Silver Jubilee Combo, 2558 Silver Jubilee Combo, Paul Reed Smith modded JCM800 head. Marshall 1959"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "heads: from the mid-1980s to the early 1990s Vox AC30 Top Boost during the recording sessions"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "Paul Reed Smith modded JCM800 head. Marshall 1959 Super Lead modified by John \"Dawk\" Stillwell for"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "2558 Silver Jubilee Combo, Paul Reed Smith modded JCM800 head. Marshall 1959 Super Lead modified by"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "used on Master of Reality (Requires source verification?) Mesa Boogie Mark series heads: from the mid-1980s"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Mark Series",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "on Master of Reality (Requires source verification?) Mesa Boogie Mark series heads: from the mid-1980s to"
+        },
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "Korg SDD1000 rackmount delay Peavey Addverb III Tycobrahe wah pedal === Amplifiers === Laney TI100 Tony"
+        },
+        {
+          "type": "pedal",
+          "name": "Boss CE-1 / CE-2 Chorus",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "the Epiphone Iommi SG. === Effects === Boss chorus pedal Boss octave pedal Dallas Rangemaster Treble"
+        }
+      ],
+      "toneSummary": "High-gain metal rhythm and lead voicings centered on Vox AC30 and Marshall 1959 Super Lead Plexi with Dunlop Cry Baby Wah / Boss CE-1 / CE-2 Chorus, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Zeitgeist",
+      "album": "13",
+      "year": 2013,
+      "guitarist": "Tony Iommi",
+      "toneNotes": "Black Sabbath studio track (2013); High-gain metal rhythm and lead voicings centered on Vox AC30 and Marshall 1959 Super Lead Plexi with Dunlop Cry Baby Wah / Boss CE-1 / CE-2 Chorus, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "began recording the album with a white Fender Stratocaster, his guitar of choice at the time,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "number of awards. These include Q Awards (Gibson Les Paul Award, 2015), the Lifetime Achievement Award"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "pickup forced him to finish recording with a Gibson SG, a guitar he had recently purchased"
+        }
+      ]
+    },
+    {
+      "title": "Damaged Soul",
+      "album": "13",
+      "year": 2013,
+      "guitarist": "Tony Iommi",
+      "toneNotes": "Black Sabbath studio track (2013); High-gain metal rhythm and lead voicings centered on Vox AC30 and Marshall 1959 Super Lead Plexi with Dunlop Cry Baby Wah / Boss CE-1 / CE-2 Chorus, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "began recording the album with a white Fender Stratocaster, his guitar of choice at the time,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "number of awards. These include Q Awards (Gibson Les Paul Award, 2015), the Lifetime Achievement Award"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "pickup forced him to finish recording with a Gibson SG, a guitar he had recently purchased"
+        }
+      ]
+    },
+    {
+      "title": "Loner",
+      "album": "13",
+      "year": 2013,
+      "guitarist": "Tony Iommi",
+      "toneNotes": "Black Sabbath studio track (2013); High-gain metal rhythm and lead voicings centered on Vox AC30 and Marshall 1959 Super Lead Plexi with Dunlop Cry Baby Wah / Boss CE-1 / CE-2 Chorus, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "began recording the album with a white Fender Stratocaster, his guitar of choice at the time,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "number of awards. These include Q Awards (Gibson Les Paul Award, 2015), the Lifetime Achievement Award"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "pickup forced him to finish recording with a Gibson SG, a guitar he had recently purchased"
+        }
+      ]
+    },
+    {
+      "title": "Voodoo",
+      "album": "Mob Rules",
+      "year": 1981,
+      "guitarist": "Tony Iommi",
+      "toneNotes": "Black Sabbath studio track (1981); High-gain metal rhythm and lead voicings centered on Vox AC30 and Marshall 1959 Super Lead Plexi with Dunlop Cry Baby Wah / Boss CE-1 / CE-2 Chorus, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "began recording the album with a white Fender Stratocaster, his guitar of choice at the time,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "number of awards. These include Q Awards (Gibson Les Paul Award, 2015), the Lifetime Achievement Award"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "pickup forced him to finish recording with a Gibson SG, a guitar he had recently purchased"
+        }
+      ]
+    },
+    {
+      "title": "Changes",
+      "album": "Vol 4",
+      "year": 1972,
+      "guitarist": "Tony Iommi",
+      "toneNotes": "Black Sabbath studio track (1972); High-gain metal rhythm and lead voicings centered on Vox AC30 and Marshall 1959 Super Lead Plexi with Dunlop Cry Baby Wah / Boss CE-1 / CE-2 Chorus, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "began recording the album with a white Fender Stratocaster, his guitar of choice at the time,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "number of awards. These include Q Awards (Gibson Les Paul Award, 2015), the Lifetime Achievement Award"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "pickup forced him to finish recording with a Gibson SG, a guitar he had recently purchased"
+        }
+      ]
+    },
+    {
+      "title": "Naïveté in Black",
+      "album": "13",
+      "year": 2013,
+      "guitarist": "Tony Iommi",
+      "toneNotes": "Black Sabbath studio track (2013); High-gain metal rhythm and lead voicings centered on Vox AC30 and Marshall 1959 Super Lead Plexi with Dunlop Cry Baby Wah / Boss CE-1 / CE-2 Chorus, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "began recording the album with a white Fender Stratocaster, his guitar of choice at the time,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "number of awards. These include Q Awards (Gibson Les Paul Award, 2015), the Lifetime Achievement Award"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "pickup forced him to finish recording with a Gibson SG, a guitar he had recently purchased"
+        }
+      ]
+    },
+    {
+      "title": "The Wizard",
+      "album": "The Lost 1970 Avro Sessions",
+      "year": 2026,
+      "guitarist": "Tony Iommi",
+      "toneNotes": "Black Sabbath studio track (2026); High-gain metal rhythm and lead voicings centered on Vox AC30 and Marshall 1959 Super Lead Plexi with Dunlop Cry Baby Wah / Boss CE-1 / CE-2 Chorus, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "began recording the album with a white Fender Stratocaster, his guitar of choice at the time,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "number of awards. These include Q Awards (Gibson Les Paul Award, 2015), the Lifetime Achievement Award"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "pickup forced him to finish recording with a Gibson SG, a guitar he had recently purchased"
+        }
+      ]
+    },
+    {
+      "title": "Planet Caravan",
+      "album": "Paranoid",
+      "year": 1970,
+      "guitarist": "Tony Iommi",
+      "toneNotes": "Black Sabbath studio track (1970); High-gain metal rhythm and lead voicings centered on Vox AC30 and Marshall 1959 Super Lead Plexi with Dunlop Cry Baby Wah / Boss CE-1 / CE-2 Chorus, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "began recording the album with a white Fender Stratocaster, his guitar of choice at the time,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "number of awards. These include Q Awards (Gibson Les Paul Award, 2015), the Lifetime Achievement Award"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tony_Iommi",
+          "evidence": "pickup forced him to finish recording with a Gibson SG, a guitar he had recently purchased"
+        }
+      ]
+    }
+  ]
+}

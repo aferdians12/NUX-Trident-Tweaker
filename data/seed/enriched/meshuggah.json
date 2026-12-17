@@ -1,0 +1,296 @@
+{
+  "band": "Meshuggah",
+  "guitarists": [
+    {
+      "name": "Fredrik Thordendal",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Ibanez JEM / JS / RG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fredrik_Thordendal",
+          "evidence": "to abandon the company and switch exclusively to Ibanez guitars, which then led to I, the"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fredrik_Thordendal",
+          "evidence": "Dual Rectifier (1995–2001; for studio use only) Marshall JCM800 Marshall 1960A Cabinet Rocktron Juice Extractor TC"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fredrik_Thordendal",
+          "evidence": "live use only) Mesa/Boogie .50 Caliber+ (1994) Mesa/Boogie Dual Rectifier (1995–2001; for studio use only) Marshall"
+        },
+        {
+          "type": "cab",
+          "name": "Marshall 1960AX 4x12 Greenback",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fredrik_Thordendal",
+          "evidence": "(1995–2001; for studio use only) Marshall JCM800 Marshall 1960A Cabinet Rocktron Juice Extractor TC Electronic Chorus"
+        }
+      ],
+      "toneSummary": "High-gain metal rhythm and lead voicings centered on Marshall JCM800 and Mesa/Boogie Dual Rectifier, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Stengah",
+      "album": "Nothing",
+      "year": 2006,
+      "guitarist": "Fredrik Thordendal",
+      "toneNotes": "Meshuggah studio track (2006); High-gain metal rhythm and lead voicings centered on Marshall JCM800 and Mesa/Boogie Dual Rectifier, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Ibanez JEM / JS / RG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fredrik_Thordendal",
+          "evidence": "to abandon the company and switch exclusively to Ibanez guitars, which then led to I, the"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fredrik_Thordendal",
+          "evidence": "Dual Rectifier (1995–2001; for studio use only) Marshall JCM800 Marshall 1960A Cabinet Rocktron Juice Extractor TC"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fredrik_Thordendal",
+          "evidence": "live use only) Mesa/Boogie .50 Caliber+ (1994) Mesa/Boogie Dual Rectifier (1995–2001; for studio use only) Marshall"
+        }
+      ]
+    },
+    {
+      "title": "By the Ton",
+      "album": "The Violent Sleep of Reason",
+      "year": 2016,
+      "guitarist": "Fredrik Thordendal",
+      "toneNotes": "Meshuggah studio track (2016); High-gain metal rhythm and lead voicings centered on Marshall JCM800 and Mesa/Boogie Dual Rectifier, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Ibanez JEM / JS / RG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fredrik_Thordendal",
+          "evidence": "to abandon the company and switch exclusively to Ibanez guitars, which then led to I, the"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fredrik_Thordendal",
+          "evidence": "Dual Rectifier (1995–2001; for studio use only) Marshall JCM800 Marshall 1960A Cabinet Rocktron Juice Extractor TC"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fredrik_Thordendal",
+          "evidence": "live use only) Mesa/Boogie .50 Caliber+ (1994) Mesa/Boogie Dual Rectifier (1995–2001; for studio use only) Marshall"
+        }
+      ]
+    },
+    {
+      "title": "Demiurge",
+      "album": "25 Years of Musical Deviance",
+      "year": 2016,
+      "guitarist": "Fredrik Thordendal",
+      "toneNotes": "Meshuggah studio track (2016); High-gain metal rhythm and lead voicings centered on Marshall JCM800 and Mesa/Boogie Dual Rectifier, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Ibanez JEM / JS / RG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fredrik_Thordendal",
+          "evidence": "to abandon the company and switch exclusively to Ibanez guitars, which then led to I, the"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fredrik_Thordendal",
+          "evidence": "Dual Rectifier (1995–2001; for studio use only) Marshall JCM800 Marshall 1960A Cabinet Rocktron Juice Extractor TC"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fredrik_Thordendal",
+          "evidence": "live use only) Mesa/Boogie .50 Caliber+ (1994) Mesa/Boogie Dual Rectifier (1995–2001; for studio use only) Marshall"
+        }
+      ]
+    },
+    {
+      "title": "This Spiteful Snake",
+      "album": "obZen",
+      "year": 2008,
+      "guitarist": "Fredrik Thordendal",
+      "toneNotes": "Meshuggah studio track (2008); High-gain metal rhythm and lead voicings centered on Marshall JCM800 and Mesa/Boogie Dual Rectifier, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Ibanez JEM / JS / RG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fredrik_Thordendal",
+          "evidence": "to abandon the company and switch exclusively to Ibanez guitars, which then led to I, the"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fredrik_Thordendal",
+          "evidence": "Dual Rectifier (1995–2001; for studio use only) Marshall JCM800 Marshall 1960A Cabinet Rocktron Juice Extractor TC"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fredrik_Thordendal",
+          "evidence": "live use only) Mesa/Boogie .50 Caliber+ (1994) Mesa/Boogie Dual Rectifier (1995–2001; for studio use only) Marshall"
+        }
+      ]
+    },
+    {
+      "title": "Bleed",
+      "album": "The Ophidian Trek",
+      "year": 2014,
+      "guitarist": "Fredrik Thordendal",
+      "toneNotes": "Meshuggah studio track (2014); High-gain metal rhythm and lead voicings centered on Marshall JCM800 and Mesa/Boogie Dual Rectifier, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Ibanez JEM / JS / RG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fredrik_Thordendal",
+          "evidence": "to abandon the company and switch exclusively to Ibanez guitars, which then led to I, the"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fredrik_Thordendal",
+          "evidence": "Dual Rectifier (1995–2001; for studio use only) Marshall JCM800 Marshall 1960A Cabinet Rocktron Juice Extractor TC"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fredrik_Thordendal",
+          "evidence": "live use only) Mesa/Boogie .50 Caliber+ (1994) Mesa/Boogie Dual Rectifier (1995–2001; for studio use only) Marshall"
+        }
+      ]
+    },
+    {
+      "title": "Do Not Look Down",
+      "album": "The Ophidian Trek",
+      "year": 2014,
+      "guitarist": "Fredrik Thordendal",
+      "toneNotes": "Meshuggah studio track (2014); High-gain metal rhythm and lead voicings centered on Marshall JCM800 and Mesa/Boogie Dual Rectifier, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Ibanez JEM / JS / RG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fredrik_Thordendal",
+          "evidence": "to abandon the company and switch exclusively to Ibanez guitars, which then led to I, the"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fredrik_Thordendal",
+          "evidence": "Dual Rectifier (1995–2001; for studio use only) Marshall JCM800 Marshall 1960A Cabinet Rocktron Juice Extractor TC"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fredrik_Thordendal",
+          "evidence": "live use only) Mesa/Boogie .50 Caliber+ (1994) Mesa/Boogie Dual Rectifier (1995–2001; for studio use only) Marshall"
+        }
+      ]
+    },
+    {
+      "title": "MonstroCity",
+      "album": "The Violent Sleep of Reason",
+      "year": 2016,
+      "guitarist": "Fredrik Thordendal",
+      "toneNotes": "Meshuggah studio track (2016); High-gain metal rhythm and lead voicings centered on Marshall JCM800 and Mesa/Boogie Dual Rectifier, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Ibanez JEM / JS / RG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fredrik_Thordendal",
+          "evidence": "to abandon the company and switch exclusively to Ibanez guitars, which then led to I, the"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fredrik_Thordendal",
+          "evidence": "Dual Rectifier (1995–2001; for studio use only) Marshall JCM800 Marshall 1960A Cabinet Rocktron Juice Extractor TC"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fredrik_Thordendal",
+          "evidence": "live use only) Mesa/Boogie .50 Caliber+ (1994) Mesa/Boogie Dual Rectifier (1995–2001; for studio use only) Marshall"
+        }
+      ]
+    },
+    {
+      "title": "Vanished",
+      "album": "Meshuggah: Best-Of",
+      "year": 2016,
+      "guitarist": "Fredrik Thordendal",
+      "toneNotes": "Meshuggah studio track (2016); High-gain metal rhythm and lead voicings centered on Marshall JCM800 and Mesa/Boogie Dual Rectifier, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Ibanez JEM / JS / RG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fredrik_Thordendal",
+          "evidence": "to abandon the company and switch exclusively to Ibanez guitars, which then led to I, the"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fredrik_Thordendal",
+          "evidence": "Dual Rectifier (1995–2001; for studio use only) Marshall JCM800 Marshall 1960A Cabinet Rocktron Juice Extractor TC"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fredrik_Thordendal",
+          "evidence": "live use only) Mesa/Boogie .50 Caliber+ (1994) Mesa/Boogie Dual Rectifier (1995–2001; for studio use only) Marshall"
+        }
+      ]
+    }
+  ]
+}

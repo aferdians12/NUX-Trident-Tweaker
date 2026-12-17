@@ -1,0 +1,86 @@
+{
+  "band": "Anthrax",
+  "guitarists": [],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Any Place but Here",
+      "album": "We’ve Come for You All",
+      "year": 2003,
+      "guitarist": "",
+      "toneNotes": "Anthrax studio track (2003); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Stealing From a Thief",
+      "album": "Volume 8: The Threat Is Real",
+      "year": 1998,
+      "guitarist": "",
+      "toneNotes": "Anthrax studio track (1998); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Harms Way",
+      "album": "Volume 8: The Threat Is Real",
+      "year": 1998,
+      "guitarist": "",
+      "toneNotes": "Anthrax studio track (1998); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Contact",
+      "album": "We’ve Come for You All",
+      "year": 2003,
+      "guitarist": "",
+      "toneNotes": "Anthrax studio track (2003); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Room for One More",
+      "album": "Music of Mass Destruction",
+      "year": 2004,
+      "guitarist": "",
+      "toneNotes": "Anthrax studio track (2004); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Only",
+      "album": "Music of Mass Destruction",
+      "year": 2004,
+      "guitarist": "",
+      "toneNotes": "Anthrax studio track (2004); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Safe Home",
+      "album": "Music of Mass Destruction",
+      "year": 2004,
+      "guitarist": "",
+      "toneNotes": "Anthrax studio track (2004); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "I Am the Law",
+      "album": "Music of Mass Destruction",
+      "year": 2004,
+      "guitarist": "",
+      "toneNotes": "Anthrax studio track (2004); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    }
+  ]
+}

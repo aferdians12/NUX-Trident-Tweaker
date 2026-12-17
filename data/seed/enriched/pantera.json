@@ -1,0 +1,289 @@
+{
+  "band": "Pantera",
+  "guitarists": [
+    {
+      "name": "Dimebag Darrell",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+          "evidence": "for guitar lessons \"pretty darned regular\". Abbott took up the guitar when he was 12 years"
+        },
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+          "evidence": "products. With Dunlop Manufacturing, he designed the Dimebag Cry Baby from Hell, a wah-wah pedal, and"
+        },
+        {
+          "type": "pedal",
+          "name": "DigiTech Whammy",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+          "evidence": "Randall's front end. Abbott also used a Digitech whammy pedal, a Korg DT-7 chromatic tuner and"
+        }
+      ],
+      "toneSummary": "High-gain metal rhythm and lead voicings built around era-typical tube amplification with Dunlop Cry Baby Wah / DigiTech Whammy, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Walk",
+      "album": "Vulgar Display of Power",
+      "year": 2012,
+      "guitarist": "Dimebag Darrell",
+      "toneNotes": "Pantera studio track (2012); High-gain metal rhythm and lead voicings built around era-typical tube amplification with Dunlop Cry Baby Wah / DigiTech Whammy, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+          "evidence": "for guitar lessons \"pretty darned regular\". Abbott took up the guitar when he was 12 years"
+        },
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+          "evidence": "products. With Dunlop Manufacturing, he designed the Dimebag Cry Baby from Hell, a wah-wah pedal, and"
+        },
+        {
+          "type": "pedal",
+          "name": "DigiTech Whammy",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+          "evidence": "Randall's front end. Abbott also used a Digitech whammy pedal, a Korg DT-7 chromatic tuner and"
+        }
+      ]
+    },
+    {
+      "title": "10’s",
+      "album": "The Great Southern Trendkill",
+      "year": 1996,
+      "guitarist": "Dimebag Darrell",
+      "toneNotes": "Pantera studio track (1996); High-gain metal rhythm and lead voicings built around era-typical tube amplification with Dunlop Cry Baby Wah / DigiTech Whammy, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+          "evidence": "for guitar lessons \"pretty darned regular\". Abbott took up the guitar when he was 12 years"
+        },
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+          "evidence": "products. With Dunlop Manufacturing, he designed the Dimebag Cry Baby from Hell, a wah-wah pedal, and"
+        },
+        {
+          "type": "pedal",
+          "name": "DigiTech Whammy",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+          "evidence": "Randall's front end. Abbott also used a Digitech whammy pedal, a Korg DT-7 chromatic tuner and"
+        }
+      ]
+    },
+    {
+      "title": "Suicide Note, Pt. II",
+      "album": "The Great Southern Trendkill",
+      "year": 1996,
+      "guitarist": "Dimebag Darrell",
+      "toneNotes": "Pantera studio track (1996); High-gain metal rhythm and lead voicings built around era-typical tube amplification with Dunlop Cry Baby Wah / DigiTech Whammy, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+          "evidence": "for guitar lessons \"pretty darned regular\". Abbott took up the guitar when he was 12 years"
+        },
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+          "evidence": "products. With Dunlop Manufacturing, he designed the Dimebag Cry Baby from Hell, a wah-wah pedal, and"
+        },
+        {
+          "type": "pedal",
+          "name": "DigiTech Whammy",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+          "evidence": "Randall's front end. Abbott also used a Digitech whammy pedal, a Korg DT-7 chromatic tuner and"
+        }
+      ]
+    },
+    {
+      "title": "PST 88",
+      "album": "Showdown",
+      "year": 1993,
+      "guitarist": "Dimebag Darrell",
+      "toneNotes": "Pantera studio track (1993); High-gain metal rhythm and lead voicings built around era-typical tube amplification with Dunlop Cry Baby Wah / DigiTech Whammy, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+          "evidence": "for guitar lessons \"pretty darned regular\". Abbott took up the guitar when he was 12 years"
+        },
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+          "evidence": "products. With Dunlop Manufacturing, he designed the Dimebag Cry Baby from Hell, a wah-wah pedal, and"
+        },
+        {
+          "type": "pedal",
+          "name": "DigiTech Whammy",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+          "evidence": "Randall's front end. Abbott also used a Digitech whammy pedal, a Korg DT-7 chromatic tuner and"
+        }
+      ]
+    },
+    {
+      "title": "Hard Lines, Sunken Cheeks",
+      "album": "Far Beyond Driven",
+      "year": 1994,
+      "guitarist": "Dimebag Darrell",
+      "toneNotes": "Pantera studio track (1994); High-gain metal rhythm and lead voicings built around era-typical tube amplification with Dunlop Cry Baby Wah / DigiTech Whammy, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+          "evidence": "for guitar lessons \"pretty darned regular\". Abbott took up the guitar when he was 12 years"
+        },
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+          "evidence": "products. With Dunlop Manufacturing, he designed the Dimebag Cry Baby from Hell, a wah-wah pedal, and"
+        },
+        {
+          "type": "pedal",
+          "name": "DigiTech Whammy",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+          "evidence": "Randall's front end. Abbott also used a Digitech whammy pedal, a Korg DT-7 chromatic tuner and"
+        }
+      ]
+    },
+    {
+      "title": "Use My Third Arm",
+      "album": "Far Beyond Driven",
+      "year": 1994,
+      "guitarist": "Dimebag Darrell",
+      "toneNotes": "Pantera studio track (1994); High-gain metal rhythm and lead voicings built around era-typical tube amplification with Dunlop Cry Baby Wah / DigiTech Whammy, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+          "evidence": "for guitar lessons \"pretty darned regular\". Abbott took up the guitar when he was 12 years"
+        },
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+          "evidence": "products. With Dunlop Manufacturing, he designed the Dimebag Cry Baby from Hell, a wah-wah pedal, and"
+        },
+        {
+          "type": "pedal",
+          "name": "DigiTech Whammy",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+          "evidence": "Randall's front end. Abbott also used a Digitech whammy pedal, a Korg DT-7 chromatic tuner and"
+        }
+      ]
+    },
+    {
+      "title": "Strength Beyond Strength",
+      "album": "Far Beyond Driven",
+      "year": 1994,
+      "guitarist": "Dimebag Darrell",
+      "toneNotes": "Pantera studio track (1994); High-gain metal rhythm and lead voicings built around era-typical tube amplification with Dunlop Cry Baby Wah / DigiTech Whammy, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+          "evidence": "for guitar lessons \"pretty darned regular\". Abbott took up the guitar when he was 12 years"
+        },
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+          "evidence": "products. With Dunlop Manufacturing, he designed the Dimebag Cry Baby from Hell, a wah-wah pedal, and"
+        },
+        {
+          "type": "pedal",
+          "name": "DigiTech Whammy",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+          "evidence": "Randall's front end. Abbott also used a Digitech whammy pedal, a Korg DT-7 chromatic tuner and"
+        }
+      ]
+    },
+    {
+      "title": "You’ve Got to Belong to It",
+      "album": "Reinventing The Steel",
+      "year": 2000,
+      "guitarist": "Dimebag Darrell",
+      "toneNotes": "Pantera studio track (2000); High-gain metal rhythm and lead voicings built around era-typical tube amplification with Dunlop Cry Baby Wah / DigiTech Whammy, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+          "evidence": "for guitar lessons \"pretty darned regular\". Abbott took up the guitar when he was 12 years"
+        },
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+          "evidence": "products. With Dunlop Manufacturing, he designed the Dimebag Cry Baby from Hell, a wah-wah pedal, and"
+        },
+        {
+          "type": "pedal",
+          "name": "DigiTech Whammy",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dimebag_Darrell",
+          "evidence": "Randall's front end. Abbott also used a Digitech whammy pedal, a Korg DT-7 chromatic tuner and"
+        }
+      ]
+    }
+  ]
+}

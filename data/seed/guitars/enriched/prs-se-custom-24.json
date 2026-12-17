@@ -1,0 +1,31 @@
+{
+  "id": "prs-se-custom-24",
+  "brand": "PRS",
+  "model": "PRS SE Custom 24",
+  "series": "SE",
+  "bodyType": "solid",
+  "scaleLengthMm": 635,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "humbucker", "outputClass": "medium", "voicing": "balanced", "pickupModel": "PRS 85/15 \"S\" Bass", "mode": "full" },
+    { "slot": "bridge", "pickupType": "humbucker", "outputClass": "medium", "voicing": "balanced", "pickupModel": "PRS 85/15 \"S\" Treble", "mode": "full" }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "Push-Pull Coil-Split Mode",
+      "positions": [
+        { "slot": "neck", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "PRS 85/15 \"S\" Bass", "mode": "coil-split" },
+        { "slot": "bridge", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "PRS 85/15 \"S\" Treble", "mode": "coil-split" }
+      ]
+    }
+  ],
+  "selector": "3-way blade + push-pull tone coil-split",
+  "variants": [
+    { "yearFrom": 2017, "yearTo": 2025, "differences": "85/15 \"S\" humbuckers with push-pull coil-split, mahogany back + maple top/veneer, 24 frets, 25\" scale." }
+  ],
+  "evidence": [
+    { "field": "bodyWood / pickups / controls", "snippet": "Mahogany back, maple top/veneer, 85/15 \"S\" pickups, 3-way blade, push-pull tone coil-split.", "sourceUrl": "https://prsguitars.com/" },
+    { "field": "voicing / neck", "snippet": "Wide Thin maple neck, 24 frets, glassy coil-tap tones alongside full-spectrum humbuckers.", "sourceUrl": "https://www.guitarworld.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

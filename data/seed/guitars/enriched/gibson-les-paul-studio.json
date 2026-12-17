@@ -1,0 +1,31 @@
+{
+  "id": "gibson-les-paul-studio",
+  "brand": "Gibson",
+  "model": "Les Paul Studio",
+  "series": "Studio",
+  "bodyType": "solid",
+  "scaleLengthMm": 628.65,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "humbucker", "outputClass": "low", "voicing": "balanced", "pickupModel": "Gibson 490R (Alnico II)", "mode": "full" },
+    { "slot": "bridge", "pickupType": "humbucker", "outputClass": "high", "voicing": "bright", "pickupModel": "Gibson 498T (Alnico V)", "mode": "full" }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "Push-Pull Coil-Tap Mode",
+      "positions": [
+        { "slot": "neck", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "Gibson 490R (Coil-Tap)", "mode": "coil-split" },
+        { "slot": "bridge", "pickupType": "single-coil", "outputClass": "medium", "voicing": "bright", "pickupModel": "Gibson 498T (Coil-Tap)", "mode": "coil-split" }
+      ]
+    }
+  ],
+  "selector": "3-way toggle + push/pull volume coil-tap (on modern runs)",
+  "variants": [
+    { "yearFrom": 2019, "yearTo": 2025, "differences": "Ultra-Modern weight-relieved mahogany/maple body, 490R/498T pickups with push/pull coil-tap." }
+  ],
+  "evidence": [
+    { "field": "pickups / coilTap", "snippet": "490R Alnico II neck and higher-output 498T Alnico V bridge with push/pull coil-tapping.", "sourceUrl": "https://www.gibson.com/" },
+    { "field": "bodyWood / controls", "snippet": "Mahogany body with maple top, 24.75\" scale, 4-conductor wiring for coil-split tones.", "sourceUrl": "https://guitargangsters.net/" }
+  ],
+  "confidence": "CONFIRMED"
+}

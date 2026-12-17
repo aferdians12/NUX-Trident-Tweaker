@@ -1,0 +1,22 @@
+{
+  "id": "gibson-explorer",
+  "brand": "Gibson",
+  "model": "Explorer",
+  "series": "Standard",
+  "bodyType": "solid",
+  "scaleLengthMm": 628.65,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "humbucker", "outputClass": "medium", "voicing": "balanced", "pickupModel": "Gibson Burstbucker 2 (Alnico II)", "mode": "full" },
+    { "slot": "bridge", "pickupType": "humbucker", "outputClass": "medium", "voicing": "bright", "pickupModel": "Gibson Burstbucker 3 (Alnico II)", "mode": "full" }
+  ],
+  "selector": "3-way toggle (2 Volume, 1 Master Tone)",
+  "variants": [
+    { "yearFrom": 2019, "yearTo": 2025, "differences": "Original Collection Explorer: solid mahogany body & SlimTaper neck, 24.75\" scale, 22 frets, Burstbucker 2 (neck) & 3 (bridge)." }
+  ],
+  "evidence": [
+    { "field": "bodyWood / scaleLengthMm / frets", "snippet": "Solid mahogany body, SlimTaper mahogany neck, 24.75\" (628.65 mm) scale, 22 medium-jumbo frets.", "sourceUrl": "https://guitar.ws/" },
+    { "field": "defaultPickupConfig", "snippet": "Burstbucker 2 neck (~8.4k ohm) and hotter overwound Burstbucker 3 bridge (~8.7k ohm), Alnico II.", "sourceUrl": "https://prosoundhq.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

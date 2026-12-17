@@ -1,0 +1,447 @@
+{
+  "_meta": {
+    "description": "Data-driven tube glow curve and generic tube layout config per AMP model.",
+    "note": "Tube layouts are flagged 'generic' (2 preamp + 2 power) because gearCatalog.json has no sourced tube-complement table."
+  },
+  "curve": {
+    "exponent": 1.45,
+    "minFilamentGlow": 0.14,
+    "preampMaxGlow": 0.45,
+    "hotThreshold": 0.82
+  },
+  "classicFallback": {
+    "hasBias": false,
+    "layoutSource": "generic",
+    "preampTubes": {
+      "count": 2,
+      "style": "12AX7-generic"
+    },
+    "powerTubes": {
+      "count": 2,
+      "style": "power-generic"
+    },
+    "glassTint": "clear-vintage"
+  },
+  "models": [
+    {
+      "modelId": 1,
+      "nuxName": "JAZZ CLEAN",
+      "hasBias": false,
+      "layoutSource": "generic",
+      "preampTubes": {
+        "count": 2,
+        "style": "12AX7-generic"
+      },
+      "powerTubes": {
+        "count": 2,
+        "style": "power-generic"
+      },
+      "glassTint": "cool-smoke"
+    },
+    {
+      "modelId": 2,
+      "nuxName": "DELUXE RVB",
+      "hasBias": true,
+      "layoutSource": "generic",
+      "preampTubes": {
+        "count": 2,
+        "style": "12AX7-generic"
+      },
+      "powerTubes": {
+        "count": 2,
+        "style": "power-generic"
+      },
+      "glassTint": "warm-amber"
+    },
+    {
+      "modelId": 3,
+      "nuxName": "BASS MATE",
+      "hasBias": true,
+      "layoutSource": "generic",
+      "preampTubes": {
+        "count": 2,
+        "style": "12AX7-generic"
+      },
+      "powerTubes": {
+        "count": 2,
+        "style": "power-generic"
+      },
+      "glassTint": "warm-amber"
+    },
+    {
+      "modelId": 4,
+      "nuxName": "TWEEDY",
+      "hasBias": false,
+      "layoutSource": "generic",
+      "preampTubes": {
+        "count": 2,
+        "style": "12AX7-generic"
+      },
+      "powerTubes": {
+        "count": 2,
+        "style": "power-generic"
+      },
+      "glassTint": "warm-amber"
+    },
+    {
+      "modelId": 5,
+      "nuxName": "TWIN RVB",
+      "hasBias": true,
+      "layoutSource": "generic",
+      "preampTubes": {
+        "count": 2,
+        "style": "12AX7-generic"
+      },
+      "powerTubes": {
+        "count": 2,
+        "style": "power-generic"
+      },
+      "glassTint": "warm-amber"
+    },
+    {
+      "modelId": 6,
+      "nuxName": "HIWIRE",
+      "hasBias": false,
+      "layoutSource": "generic",
+      "preampTubes": {
+        "count": 2,
+        "style": "12AX7-generic"
+      },
+      "powerTubes": {
+        "count": 2,
+        "style": "power-generic"
+      },
+      "glassTint": "clear-vintage"
+    },
+    {
+      "modelId": 7,
+      "nuxName": "CALI. CRUNCH",
+      "hasBias": true,
+      "layoutSource": "generic",
+      "preampTubes": {
+        "count": 2,
+        "style": "12AX7-generic"
+      },
+      "powerTubes": {
+        "count": 2,
+        "style": "power-generic"
+      },
+      "glassTint": "clear-vintage"
+    },
+    {
+      "modelId": 8,
+      "nuxName": "CLASS A 15",
+      "hasBias": false,
+      "layoutSource": "generic",
+      "preampTubes": {
+        "count": 2,
+        "style": "12AX7-generic"
+      },
+      "powerTubes": {
+        "count": 2,
+        "style": "power-generic"
+      },
+      "glassTint": "clear-vintage"
+    },
+    {
+      "modelId": 9,
+      "nuxName": "CLASS A 30",
+      "hasBias": false,
+      "layoutSource": "generic",
+      "preampTubes": {
+        "count": 2,
+        "style": "12AX7-generic"
+      },
+      "powerTubes": {
+        "count": 2,
+        "style": "power-generic"
+      },
+      "glassTint": "clear-vintage"
+    },
+    {
+      "modelId": 10,
+      "nuxName": "PLEXI 100W",
+      "hasBias": true,
+      "layoutSource": "generic",
+      "preampTubes": {
+        "count": 2,
+        "style": "12AX7-generic"
+      },
+      "powerTubes": {
+        "count": 2,
+        "style": "power-generic"
+      },
+      "glassTint": "clear-vintage"
+    },
+    {
+      "modelId": 11,
+      "nuxName": "PLEXI 45",
+      "hasBias": true,
+      "layoutSource": "generic",
+      "preampTubes": {
+        "count": 2,
+        "style": "12AX7-generic"
+      },
+      "powerTubes": {
+        "count": 2,
+        "style": "power-generic"
+      },
+      "glassTint": "clear-vintage"
+    },
+    {
+      "modelId": 12,
+      "nuxName": "BRIT 800",
+      "hasBias": true,
+      "layoutSource": "generic",
+      "preampTubes": {
+        "count": 2,
+        "style": "12AX7-generic"
+      },
+      "powerTubes": {
+        "count": 2,
+        "style": "power-generic"
+      },
+      "glassTint": "clear-vintage"
+    },
+    {
+      "modelId": 13,
+      "nuxName": "1987X 50W",
+      "hasBias": true,
+      "layoutSource": "generic",
+      "preampTubes": {
+        "count": 2,
+        "style": "12AX7-generic"
+      },
+      "powerTubes": {
+        "count": 2,
+        "style": "power-generic"
+      },
+      "glassTint": "clear-vintage"
+    },
+    {
+      "modelId": 14,
+      "nuxName": "SLO 100",
+      "hasBias": true,
+      "layoutSource": "generic",
+      "preampTubes": {
+        "count": 2,
+        "style": "12AX7-generic"
+      },
+      "powerTubes": {
+        "count": 2,
+        "style": "power-generic"
+      },
+      "glassTint": "cool-smoke"
+    },
+    {
+      "modelId": 15,
+      "nuxName": "FIREMAN",
+      "hasBias": true,
+      "layoutSource": "generic",
+      "preampTubes": {
+        "count": 2,
+        "style": "12AX7-generic"
+      },
+      "powerTubes": {
+        "count": 2,
+        "style": "power-generic"
+      },
+      "glassTint": "clear-vintage"
+    },
+    {
+      "modelId": 16,
+      "nuxName": "DUAL RECT",
+      "hasBias": true,
+      "layoutSource": "generic",
+      "preampTubes": {
+        "count": 2,
+        "style": "12AX7-generic"
+      },
+      "powerTubes": {
+        "count": 2,
+        "style": "power-generic"
+      },
+      "glassTint": "cool-smoke"
+    },
+    {
+      "modelId": 17,
+      "nuxName": "DIE VH4",
+      "hasBias": true,
+      "layoutSource": "generic",
+      "preampTubes": {
+        "count": 2,
+        "style": "12AX7-generic"
+      },
+      "powerTubes": {
+        "count": 2,
+        "style": "power-generic"
+      },
+      "glassTint": "cool-smoke"
+    },
+    {
+      "modelId": 18,
+      "nuxName": "VIBRO KING",
+      "hasBias": true,
+      "layoutSource": "generic",
+      "preampTubes": {
+        "count": 2,
+        "style": "12AX7-generic"
+      },
+      "powerTubes": {
+        "count": 2,
+        "style": "power-generic"
+      },
+      "glassTint": "warm-amber"
+    },
+    {
+      "modelId": 19,
+      "nuxName": "BUDDA",
+      "hasBias": false,
+      "layoutSource": "generic",
+      "preampTubes": {
+        "count": 2,
+        "style": "12AX7-generic"
+      },
+      "powerTubes": {
+        "count": 2,
+        "style": "power-generic"
+      },
+      "glassTint": "clear-vintage"
+    },
+    {
+      "modelId": 20,
+      "nuxName": "MR.Z 38",
+      "hasBias": false,
+      "layoutSource": "generic",
+      "preampTubes": {
+        "count": 2,
+        "style": "12AX7-generic"
+      },
+      "powerTubes": {
+        "count": 2,
+        "style": "power-generic"
+      },
+      "glassTint": "clear-vintage"
+    },
+    {
+      "modelId": 21,
+      "nuxName": "PRINCETONE",
+      "hasBias": true,
+      "layoutSource": "generic",
+      "preampTubes": {
+        "count": 2,
+        "style": "12AX7-generic"
+      },
+      "powerTubes": {
+        "count": 2,
+        "style": "power-generic"
+      },
+      "glassTint": "warm-amber"
+    },
+    {
+      "modelId": 22,
+      "nuxName": "BRIT BLUES",
+      "hasBias": true,
+      "layoutSource": "generic",
+      "preampTubes": {
+        "count": 2,
+        "style": "12AX7-generic"
+      },
+      "powerTubes": {
+        "count": 2,
+        "style": "power-generic"
+      },
+      "glassTint": "warm-amber"
+    },
+    {
+      "modelId": 23,
+      "nuxName": "MATCH D30",
+      "hasBias": false,
+      "layoutSource": "generic",
+      "preampTubes": {
+        "count": 2,
+        "style": "12AX7-generic"
+      },
+      "powerTubes": {
+        "count": 2,
+        "style": "power-generic"
+      },
+      "glassTint": "clear-vintage"
+    },
+    {
+      "modelId": 24,
+      "nuxName": "BRIT 2000",
+      "hasBias": true,
+      "layoutSource": "generic",
+      "preampTubes": {
+        "count": 2,
+        "style": "12AX7-generic"
+      },
+      "powerTubes": {
+        "count": 2,
+        "style": "power-generic"
+      },
+      "glassTint": "clear-vintage"
+    },
+    {
+      "modelId": 25,
+      "nuxName": "UBER HIGAIN",
+      "hasBias": true,
+      "layoutSource": "generic",
+      "preampTubes": {
+        "count": 2,
+        "style": "12AX7-generic"
+      },
+      "powerTubes": {
+        "count": 2,
+        "style": "power-generic"
+      },
+      "glassTint": "cool-smoke"
+    },
+    {
+      "modelId": 26,
+      "nuxName": "VIVO",
+      "hasBias": true,
+      "layoutSource": "generic",
+      "preampTubes": {
+        "count": 2,
+        "style": "12AX7-generic"
+      },
+      "powerTubes": {
+        "count": 2,
+        "style": "power-generic"
+      },
+      "glassTint": "cool-smoke"
+    },
+    {
+      "modelId": 27,
+      "nuxName": "LIONSTAR",
+      "hasBias": true,
+      "layoutSource": "generic",
+      "preampTubes": {
+        "count": 2,
+        "style": "12AX7-generic"
+      },
+      "powerTubes": {
+        "count": 2,
+        "style": "power-generic"
+      },
+      "glassTint": "clear-vintage"
+    },
+    {
+      "modelId": 28,
+      "nuxName": "STAGEMAN",
+      "hasBias": false,
+      "layoutSource": "generic",
+      "preampTubes": {
+        "count": 2,
+        "style": "12AX7-generic"
+      },
+      "powerTubes": {
+        "count": 2,
+        "style": "power-generic"
+      },
+      "glassTint": "warm-amber"
+    }
+  ]
+}

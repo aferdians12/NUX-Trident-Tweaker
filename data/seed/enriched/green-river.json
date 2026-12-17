@@ -1,0 +1,163 @@
+{
+  "band": "Green River",
+  "guitarists": [
+    {
+      "name": "Stone Gossard",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Stone_Gossard",
+          "evidence": "on guitar. Gossard's main instrument is a Gibson Les Paul equipped with a Bigsby vibrato system."
+        }
+      ],
+      "toneSummary": "Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Baby Takes",
+      "album": "Afternoon Delight: Love Songs From Sub Pop",
+      "year": 1992,
+      "guitarist": "Stone Gossard",
+      "toneNotes": "Green River studio track (1992); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Stone_Gossard",
+          "evidence": "on guitar. Gossard's main instrument is a Gibson Les Paul equipped with a Bigsby vibrato system."
+        }
+      ]
+    },
+    {
+      "title": "Swallow My Pride",
+      "album": "This House Is Not a Motel",
+      "year": 1989,
+      "guitarist": "Stone Gossard",
+      "toneNotes": "Green River studio track (1989); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Stone_Gossard",
+          "evidence": "on guitar. Gossard's main instrument is a Gibson Les Paul equipped with a Bigsby vibrato system."
+        }
+      ]
+    },
+    {
+      "title": "Take a Dive",
+      "album": "Rehab Doll",
+      "year": 1988,
+      "guitarist": "Stone Gossard",
+      "toneNotes": "Green River studio track (1988); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Stone_Gossard",
+          "evidence": "on guitar. Gossard's main instrument is a Gibson Les Paul equipped with a Bigsby vibrato system."
+        }
+      ]
+    },
+    {
+      "title": "One More Stitch",
+      "album": "Rehab Doll",
+      "year": 1988,
+      "guitarist": "Stone Gossard",
+      "toneNotes": "Green River studio track (1988); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Stone_Gossard",
+          "evidence": "on guitar. Gossard's main instrument is a Gibson Les Paul equipped with a Bigsby vibrato system."
+        }
+      ]
+    },
+    {
+      "title": "Smiling and Dyin'",
+      "album": "Swallow My Pride",
+      "year": 1994,
+      "guitarist": "Stone Gossard",
+      "toneNotes": "Green River studio track (1994); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Stone_Gossard",
+          "evidence": "on guitar. Gossard's main instrument is a Gibson Les Paul equipped with a Bigsby vibrato system."
+        }
+      ]
+    },
+    {
+      "title": "Bazaar",
+      "album": "Swallow My Pride",
+      "year": 1994,
+      "guitarist": "Stone Gossard",
+      "toneNotes": "Green River studio track (1994); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Stone_Gossard",
+          "evidence": "on guitar. Gossard's main instrument is a Gibson Les Paul equipped with a Bigsby vibrato system."
+        }
+      ]
+    },
+    {
+      "title": "10000 Things (Rehab Recovery)",
+      "album": "Rehab Doll",
+      "year": 2019,
+      "guitarist": "Stone Gossard",
+      "toneNotes": "Green River studio track (2019); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Stone_Gossard",
+          "evidence": "on guitar. Gossard's main instrument is a Gibson Les Paul equipped with a Bigsby vibrato system."
+        }
+      ]
+    },
+    {
+      "title": "Somebody (Reciprocal 8-Track)",
+      "album": "Rehab Doll",
+      "year": 2019,
+      "guitarist": "Stone Gossard",
+      "toneNotes": "Green River studio track (2019); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Stone_Gossard",
+          "evidence": "on guitar. Gossard's main instrument is a Gibson Les Paul equipped with a Bigsby vibrato system."
+        }
+      ]
+    }
+  ]
+}

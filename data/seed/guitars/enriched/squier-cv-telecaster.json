@@ -1,0 +1,23 @@
+{
+  "id": "squier-cv-telecaster",
+  "brand": "Squier",
+  "model": "Classic Vibe Telecaster",
+  "series": "Classic Vibe",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "single-coil", "outputClass": "low", "voicing": "balanced", "pickupModel": "Fender-Designed Alnico Tele", "mode": "full" },
+    { "slot": "bridge", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "Fender-Designed Alnico Tele", "mode": "full" }
+  ],
+  "selector": "3-way blade (master volume, master tone)",
+  "variants": [
+    { "yearFrom": 2008, "yearTo": 2018, "differences": "Chinese-made Classic Vibe '50s/'60s: pine or alder body, 21 medium-jumbo frets, 3-saddle brass barrel bridge." },
+    { "yearFrom": 2019, "yearTo": 2025, "differences": "Indonesian-made Classic Vibe '50s (pine/maple) & '60s (nato/laurel), 21 narrow-tall frets, bone nut." }
+  ],
+  "evidence": [
+    { "field": "scaleLengthMm / frets / pickups / bridge", "snippet": "25.5\" (648 mm) scale, 21 narrow-tall frets, bone nut, Fender-Designed Alnico pickups, 3-saddle barrel bridge.", "sourceUrl": "https://www.fender.com/" },
+    { "field": "variants", "snippet": "Vintage-style Alnico Tele pickups; early runs had medium-jumbo frets before 2019 narrow-tall update.", "sourceUrl": "https://www.squierwiki.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

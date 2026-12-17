@@ -1,0 +1,79 @@
+{
+  "band": "Tool",
+  "guitarists": [
+    {
+      "name": "Adam Jones",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Adam_Jones_(musician)",
+          "evidence": "seen using his prized 1979 Custom Silverburst Gibson Les Paul, which would later be sold as"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Adam_Jones_(musician)",
+          "evidence": "when recording, mainly consisting of Marshall, Diezel, and Mesa Boogie amps. === Visual art === Jones"
+        },
+        {
+          "type": "amp",
+          "name": "Diezel VH4",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Adam_Jones_(musician)",
+          "evidence": "live and when recording, mainly consisting of Marshall, Diezel, and Mesa Boogie amps. === Visual art"
+        },
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Adam_Jones_(musician)",
+          "evidence": "BF-2 Flanger, Boss DD-3 Digital Delay, a Dunlop Cry Baby, and a MXR Micro Amp, among"
+        }
+      ],
+      "toneSummary": "High-gain metal rhythm and lead voicings centered on Mesa/Boogie Dual Rectifier and Diezel VH4 with Dunlop Cry Baby Wah, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Opiate",
+      "album": "1994-02-18: Dragging Me Down: Roseland Ballroom, New York, NY, USA",
+      "year": 1994,
+      "guitarist": "Adam Jones",
+      "toneNotes": "Tool studio track (1994); High-gain metal rhythm and lead voicings centered on Mesa/Boogie Dual Rectifier and Diezel VH4 with Dunlop Cry Baby Wah, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Adam_Jones_(musician)",
+          "evidence": "seen using his prized 1979 Custom Silverburst Gibson Les Paul, which would later be sold as"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Adam_Jones_(musician)",
+          "evidence": "when recording, mainly consisting of Marshall, Diezel, and Mesa Boogie amps. === Visual art === Jones"
+        },
+        {
+          "type": "amp",
+          "name": "Diezel VH4",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Adam_Jones_(musician)",
+          "evidence": "live and when recording, mainly consisting of Marshall, Diezel, and Mesa Boogie amps. === Visual art"
+        }
+      ]
+    }
+  ]
+}

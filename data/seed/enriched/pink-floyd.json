@@ -1,0 +1,345 @@
+{
+  "band": "Pink Floyd",
+  "guitarists": [
+    {
+      "name": "David Gilmour",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Pink_Floyd",
+          "evidence": "Machine\", and \"In the Flesh?\". He used a Binson Echorec delay effect unit on his bass-guitar"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/David_Gilmour",
+          "evidence": "Arena, marking the 50th anniversary of the Fender Stratocaster guitar. On 2 July 2005, Pink Floyd"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/David_Gilmour",
+          "evidence": "Fender models, Gilmour has also used a Gibson Les Paul goldtop model with P-90 pick-ups during"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/David_Gilmour",
+          "evidence": "gave him his first Fender guitar, a white Telecaster with a white pickguard and a rosewood"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Twin Reverb",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/David_Gilmour",
+          "evidence": "on The Endless River alongside a 1958 tweed Fender Twin and Alessandro Redbone Special. He would"
+        },
+        {
+          "type": "amp",
+          "name": "Hiwatt DR103 Custom 100",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/David_Gilmour",
+          "evidence": "the Moon, Gilmour's preferred amplifier was a 1973/1974 Hiwatt DR103 with the Normal and Brilliant inputs"
+        },
+        {
+          "type": "pedal",
+          "name": "Electro-Harmonix Big Muff / Fuzz",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/David_Gilmour",
+          "evidence": "Gilmour's setup around The Wall included an Electro-Harmonix Big Muff and Electric Mistress, an MXR Phase"
+        },
+        {
+          "type": "pedal",
+          "name": "Boss CE-1 / CE-2 Chorus",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/David_Gilmour",
+          "evidence": "Tube Driver, Origin Effects Cali76 compressor, and Boss CE-2 chorus. == Legacy and impact == According"
+        },
+        {
+          "type": "pedal",
+          "name": "MXR Phase 90",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/David_Gilmour",
+          "evidence": "Electro-Harmonix Big Muff and Electric Mistress, an MXR Phase 90, and several pedals made by Pete"
+        },
+        {
+          "type": "pedal",
+          "name": "Shin-ei Uni-Vibe",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/David_Gilmour",
+          "evidence": "Dallas Arbiter Fuzz Face, Colorsound Power Boost, Univox Uni-Vibe, Binson Echorec II, and EMS Synthi Hi-Fli"
+        },
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/David_Gilmour",
+          "evidence": "Arbiter Fuzz Face, Colorsound Power Boost, Univox Uni-Vibe, Binson Echorec II, and EMS Synthi Hi-Fli guitar"
+        }
+      ],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain centered on Fender Twin Reverb and Hiwatt DR103 Custom 100 with Roland / Boss Tape Echo / Delay / Electro-Harmonix Big Muff / Fuzz.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": [
+    {
+      "title": "For Queen Amanishakheto",
+      "album": "Impro for Amerigo Vespucci",
+      "year": 2023,
+      "guitarist": "David Gilmour",
+      "toneNotes": "Pink Floyd studio track (2023); Classic rock dynamic breakup and singing midrange sustain centered on Fender Twin Reverb and Hiwatt DR103 Custom 100 with Roland / Boss Tape Echo / Delay / Electro-Harmonix Big Muff / Fuzz.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Pink_Floyd",
+          "evidence": "Machine\", and \"In the Flesh?\". He used a Binson Echorec delay effect unit on his bass-guitar"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/David_Gilmour",
+          "evidence": "Arena, marking the 50th anniversary of the Fender Stratocaster guitar. On 2 July 2005, Pink Floyd"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/David_Gilmour",
+          "evidence": "Fender models, Gilmour has also used a Gibson Les Paul goldtop model with P-90 pick-ups during"
+        }
+      ]
+    },
+    {
+      "title": "Wish I fuck her",
+      "album": "Wish I fuck her",
+      "year": 2025,
+      "guitarist": "David Gilmour",
+      "toneNotes": "Pink Floyd studio track (2025); Classic rock dynamic breakup and singing midrange sustain centered on Fender Twin Reverb and Hiwatt DR103 Custom 100 with Roland / Boss Tape Echo / Delay / Electro-Harmonix Big Muff / Fuzz.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Pink_Floyd",
+          "evidence": "Machine\", and \"In the Flesh?\". He used a Binson Echorec delay effect unit on his bass-guitar"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/David_Gilmour",
+          "evidence": "Arena, marking the 50th anniversary of the Fender Stratocaster guitar. On 2 July 2005, Pink Floyd"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/David_Gilmour",
+          "evidence": "Fender models, Gilmour has also used a Gibson Les Paul goldtop model with P-90 pick-ups during"
+        }
+      ]
+    },
+    {
+      "title": "Speak to Me (5.1 surround mix)",
+      "album": "The Dark Side of the Moon",
+      "year": 2003,
+      "guitarist": "David Gilmour",
+      "toneNotes": "Pink Floyd studio track (2003); Classic rock dynamic breakup and singing midrange sustain centered on Fender Twin Reverb and Hiwatt DR103 Custom 100 with Roland / Boss Tape Echo / Delay / Electro-Harmonix Big Muff / Fuzz.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Pink_Floyd",
+          "evidence": "Machine\", and \"In the Flesh?\". He used a Binson Echorec delay effect unit on his bass-guitar"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/David_Gilmour",
+          "evidence": "Arena, marking the 50th anniversary of the Fender Stratocaster guitar. On 2 July 2005, Pink Floyd"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/David_Gilmour",
+          "evidence": "Fender models, Gilmour has also used a Gibson Les Paul goldtop model with P-90 pick-ups during"
+        }
+      ]
+    },
+    {
+      "title": "Money (5.1 surround mix)",
+      "album": "The Dark Side of the Moon",
+      "year": 2003,
+      "guitarist": "David Gilmour",
+      "toneNotes": "Pink Floyd studio track (2003); Classic rock dynamic breakup and singing midrange sustain centered on Fender Twin Reverb and Hiwatt DR103 Custom 100 with Roland / Boss Tape Echo / Delay / Electro-Harmonix Big Muff / Fuzz.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Pink_Floyd",
+          "evidence": "Machine\", and \"In the Flesh?\". He used a Binson Echorec delay effect unit on his bass-guitar"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/David_Gilmour",
+          "evidence": "Arena, marking the 50th anniversary of the Fender Stratocaster guitar. On 2 July 2005, Pink Floyd"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/David_Gilmour",
+          "evidence": "Fender models, Gilmour has also used a Gibson Les Paul goldtop model with P-90 pick-ups during"
+        }
+      ]
+    },
+    {
+      "title": "Nobody Home",
+      "album": "The Wall",
+      "year": 1986,
+      "guitarist": "David Gilmour",
+      "toneNotes": "Pink Floyd studio track (1986); Classic rock dynamic breakup and singing midrange sustain centered on Fender Twin Reverb and Hiwatt DR103 Custom 100 with Roland / Boss Tape Echo / Delay / Electro-Harmonix Big Muff / Fuzz.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Pink_Floyd",
+          "evidence": "Machine\", and \"In the Flesh?\". He used a Binson Echorec delay effect unit on his bass-guitar"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/David_Gilmour",
+          "evidence": "Arena, marking the 50th anniversary of the Fender Stratocaster guitar. On 2 July 2005, Pink Floyd"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/David_Gilmour",
+          "evidence": "Fender models, Gilmour has also used a Gibson Les Paul goldtop model with P-90 pick-ups during"
+        }
+      ]
+    },
+    {
+      "title": "Shine On You Crazy Diamond, Parts I-V (Quadrophonic mix)",
+      "album": "Wish You Were Here",
+      "year": 1976,
+      "guitarist": "David Gilmour",
+      "toneNotes": "Pink Floyd studio track (1976); Classic rock dynamic breakup and singing midrange sustain centered on Fender Twin Reverb and Hiwatt DR103 Custom 100 with Roland / Boss Tape Echo / Delay / Electro-Harmonix Big Muff / Fuzz.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Pink_Floyd",
+          "evidence": "Machine\", and \"In the Flesh?\". He used a Binson Echorec delay effect unit on his bass-guitar"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/David_Gilmour",
+          "evidence": "Arena, marking the 50th anniversary of the Fender Stratocaster guitar. On 2 July 2005, Pink Floyd"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/David_Gilmour",
+          "evidence": "Fender models, Gilmour has also used a Gibson Les Paul goldtop model with P-90 pick-ups during"
+        }
+      ]
+    },
+    {
+      "title": "Another Brick in the Wall, Part 2",
+      "album": "EMI Special Markets Presents a World of Music",
+      "year": 1994,
+      "guitarist": "David Gilmour",
+      "toneNotes": "Pink Floyd studio track (1994); Classic rock dynamic breakup and singing midrange sustain centered on Fender Twin Reverb and Hiwatt DR103 Custom 100 with Roland / Boss Tape Echo / Delay / Electro-Harmonix Big Muff / Fuzz.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Pink_Floyd",
+          "evidence": "Machine\", and \"In the Flesh?\". He used a Binson Echorec delay effect unit on his bass-guitar"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/David_Gilmour",
+          "evidence": "Arena, marking the 50th anniversary of the Fender Stratocaster guitar. On 2 July 2005, Pink Floyd"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/David_Gilmour",
+          "evidence": "Fender models, Gilmour has also used a Gibson Les Paul goldtop model with P-90 pick-ups during"
+        }
+      ]
+    },
+    {
+      "title": "Another Brick in the Wall",
+      "album": "Clásicos del Rock: 80's de Colección",
+      "year": 2005,
+      "guitarist": "David Gilmour",
+      "toneNotes": "Pink Floyd studio track (2005); Classic rock dynamic breakup and singing midrange sustain centered on Fender Twin Reverb and Hiwatt DR103 Custom 100 with Roland / Boss Tape Echo / Delay / Electro-Harmonix Big Muff / Fuzz.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Pink_Floyd",
+          "evidence": "Machine\", and \"In the Flesh?\". He used a Binson Echorec delay effect unit on his bass-guitar"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/David_Gilmour",
+          "evidence": "Arena, marking the 50th anniversary of the Fender Stratocaster guitar. On 2 July 2005, Pink Floyd"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/David_Gilmour",
+          "evidence": "Fender models, Gilmour has also used a Gibson Les Paul goldtop model with P-90 pick-ups during"
+        }
+      ]
+    }
+  ]
+}

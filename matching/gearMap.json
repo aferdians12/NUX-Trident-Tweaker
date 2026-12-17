@@ -1,0 +1,329 @@
+{
+  "_meta": {
+    "version": "1.0.0",
+    "description": "Editable mapping of real-world guitar amps, cabinets, and pedals to nearest NUX Trident (NME-5) model IDs from docs/protocol/models.json.",
+    "policy": "Every modelId MUST exist in docs/protocol/models.json. Unknown gear falls back to genreEraFallbacks with LOW confidence."
+  },
+  "amps": [
+    {
+      "realGear": "Roland JC-120",
+      "aliases": ["jc-120", "jc120", "jazz chorus"],
+      "tridentBlock": "AMP",
+      "tridentModelId": 1,
+      "tridentModelName": "JAZZ CLEAN",
+      "confidence": "high",
+      "explanation": "Direct solid-state clean emulation modeled after the Roland JC-120."
+    },
+    {
+      "realGear": "Fender Deluxe Reverb",
+      "aliases": ["deluxe reverb", "65 deluxe", "blackface deluxe"],
+      "tridentBlock": "AMP",
+      "tridentModelId": 2,
+      "tridentModelName": "DELUXE RVB",
+      "confidence": "high",
+      "explanation": "Modeled after the classic 6V6 Fender Blackface Deluxe Reverb."
+    },
+    {
+      "realGear": "Fender Bassman",
+      "aliases": ["bassman", "59 bassman", "tweed bassman"],
+      "tridentBlock": "AMP",
+      "tridentModelId": 3,
+      "tridentModelName": "BASS MATE",
+      "confidence": "high",
+      "explanation": "Modeled after the Tweed Fender 59 Bassman."
+    },
+    {
+      "realGear": "Fender Twin Reverb",
+      "aliases": ["twin reverb", "65 twin", "two-rock", "dumble steel string singer", "fender vibroverb", "super reverb"],
+      "tridentBlock": "AMP",
+      "tridentModelId": 5,
+      "tridentModelName": "TWIN RVB",
+      "confidence": "high",
+      "explanation": "High-headroom Blackface 6L6 clean platform closest to Twin Reverb / Dumble-style cleans."
+    },
+    {
+      "realGear": "Hiwatt DR103",
+      "aliases": ["hiwatt", "dr103", "hiwatt custom 100", "reeves"],
+      "tridentBlock": "AMP",
+      "tridentModelId": 6,
+      "tridentModelName": "HIWIRE",
+      "confidence": "high",
+      "explanation": "Direct Hiwatt DR103 clean/pedal-platform model (classic Gilmour foundation)."
+    },
+    {
+      "realGear": "Mesa Boogie Mark Series",
+      "aliases": ["mark iic+", "mark iv", "mark v", "mesa mark", "cali crunch"],
+      "tridentBlock": "AMP",
+      "tridentModelId": 7,
+      "tridentModelName": "CALI. CRUNCH",
+      "confidence": "medium",
+      "explanation": "Mesa Mark-style California midrange crunch approximation."
+    },
+    {
+      "realGear": "Vox AC30",
+      "aliases": ["ac30", "vox ac30", "ac-30", "top boost"],
+      "tridentBlock": "AMP",
+      "tridentModelId": 9,
+      "tridentModelName": "CLASS A 30",
+      "confidence": "high",
+      "explanation": "EL84 Class-A chime modeled after the Vox AC30 Top Boost."
+    },
+    {
+      "realGear": "Marshall Plexi 100W",
+      "aliases": ["plexi", "super lead", "1959slp", "marshall 100w"],
+      "tridentBlock": "AMP",
+      "tridentModelId": 10,
+      "tridentModelName": "PLEXI 100W",
+      "confidence": "high",
+      "explanation": "Direct 100W Marshall 1959 Super Lead Plexi emulation."
+    },
+    {
+      "realGear": "Marshall JCM800",
+      "aliases": ["jcm800", "jcm 800", "2203", "silver jubilee", "2555", "afd100"],
+      "tridentBlock": "AMP",
+      "tridentModelId": 12,
+      "tridentModelName": "BRIT 800",
+      "confidence": "high",
+      "explanation": "Classic 80s British high-mid crunch modeled on the Marshall JCM800 2203."
+    },
+    {
+      "realGear": "Soldano SLO-100",
+      "aliases": ["slo-100", "slo 100", "soldano"],
+      "tridentBlock": "AMP",
+      "tridentModelId": 14,
+      "tridentModelName": "SLO 100",
+      "confidence": "high",
+      "explanation": "Direct Soldano SLO-100 saturated lead amp model."
+    },
+    {
+      "realGear": "Friedman BE-100",
+      "aliases": ["friedman", "be-100", "hbe"],
+      "tridentBlock": "AMP",
+      "tridentModelId": 15,
+      "tridentModelName": "FIREMAN",
+      "confidence": "high",
+      "explanation": "Hot-rodded British high-gain modeled after the Friedman BE-100."
+    },
+    {
+      "realGear": "Mesa Boogie Dual Rectifier",
+      "aliases": ["dual rectifier", "triple rectifier", "rectifier", "mesa recto"],
+      "tridentBlock": "AMP",
+      "tridentModelId": 16,
+      "tridentModelName": "DUAL RECT",
+      "confidence": "high",
+      "explanation": "Direct Mesa Dual Rectifier modern high-gain emulation."
+    },
+    {
+      "realGear": "Diezel VH4",
+      "aliases": ["diezel", "vh4"],
+      "tridentBlock": "AMP",
+      "tridentModelId": 17,
+      "tridentModelName": "DIE VH4",
+      "confidence": "high",
+      "explanation": "Tight German high-gain modeled after the Diezel VH4."
+    },
+    {
+      "realGear": "Peavey 5150 / EVH",
+      "aliases": ["5150", "6505", "evh 5150"],
+      "tridentBlock": "AMP",
+      "tridentModelId": 26,
+      "tridentModelName": "VIVO",
+      "confidence": "high",
+      "explanation": "High-gain American lead tone modeled after the 5150/6505 architecture."
+    }
+  ],
+  "cabs": [
+    {
+      "realGear": "Fender 2x12 Open Back",
+      "aliases": ["2x12 twin", "twin 212", "fender 2x12", "two-rock 2x12", "jensen 2x12"],
+      "tridentBlock": "CAB",
+      "tridentModelId": 5,
+      "tridentModelName": "TWIN 212",
+      "confidence": "high",
+      "explanation": "Open-back 2x12 clean cabinet voicing."
+    },
+    {
+      "realGear": "Hiwatt 4x12 Fane",
+      "aliases": ["hiwatt 4x12", "wembly 4x12", "fane 4x12"],
+      "tridentBlock": "CAB",
+      "tridentModelId": 6,
+      "tridentModelName": "CUSTOM 412",
+      "confidence": "high",
+      "explanation": "Paired Hiwatt-style 4x12 cabinet model."
+    },
+    {
+      "realGear": "Vox 2x12 Alnico Blue",
+      "aliases": ["alnico blue", "vox 2x12", "ac30 cab"],
+      "tridentBlock": "CAB",
+      "tridentModelId": 9,
+      "tridentModelName": "BLUE 212",
+      "confidence": "high",
+      "explanation": "2x12 Alnico Blue speaker voicing."
+    },
+    {
+      "realGear": "Marshall 4x12 Greenback",
+      "aliases": ["greenback", "1960ax", "1960tv", "g12m"],
+      "tridentBlock": "CAB",
+      "tridentModelId": 10,
+      "tridentModelName": "GREEN 412",
+      "confidence": "high",
+      "explanation": "Classic 4x12 Celestion Greenback midrange punch."
+    },
+    {
+      "realGear": "Marshall / Mesa 4x12 Vintage 30",
+      "aliases": ["vintage 30", "v30", "1960av", "mesa 4x12", "rectifier 4x12"],
+      "tridentBlock": "CAB",
+      "tridentModelId": 16,
+      "tridentModelName": "RECT 412",
+      "confidence": "high",
+      "explanation": "Oversized 4x12 loaded with Celestion Vintage 30 speakers."
+    }
+  ],
+  "pedals": [
+    {
+      "realGear": "Ibanez Tube Screamer TS808 / TS9 / TS10",
+      "aliases": ["tube screamer", "ts808", "ts9", "ts10", "tubescreamer"],
+      "tridentBlock": "BST",
+      "tridentModelId": 4,
+      "tridentModelName": "T SCREAMER",
+      "confidence": "high",
+      "explanation": "Classic mid-humped overdrive modeled after the Ibanez Tube Screamer."
+    },
+    {
+      "realGear": "Marshall Bluesbreaker / Blues Driver",
+      "aliases": ["bluesbreaker", "blues driver", "bd-2", "king of tone", "morning glory"],
+      "tridentBlock": "BST",
+      "tridentModelId": 6,
+      "tridentModelName": "MORNING DRIVE",
+      "confidence": "high",
+      "explanation": "Transparent Bluesbreaker-style low-to-mid gain overdrive."
+    },
+    {
+      "realGear": "Klon Centaur / Clean Boost",
+      "aliases": ["klon", "centaur", "rc booster", "clean boost", "ep booster", "katana boost"],
+      "tridentBlock": "BST",
+      "tridentModelId": 2,
+      "tridentModelName": "RC BST",
+      "confidence": "medium",
+      "explanation": "Transparent clean/EQ boost approximation for front-end amp push."
+    },
+    {
+      "realGear": "Big Muff / Fuzz / ProCo RAT",
+      "aliases": ["big muff", "rams head", "fuzz face", "rat", "distortion"],
+      "tridentBlock": "BST",
+      "tridentModelId": 7,
+      "tridentModelName": "RED DIRT",
+      "confidence": "medium",
+      "explanation": "Higher-saturation drive approximation (Trident lacks a dedicated Big Muff model; RED DIRT is the closest high-saturation drive)."
+    },
+    {
+      "realGear": "MXR Dyna Comp / Ross Compressor",
+      "aliases": ["dyna comp", "dynacomp", "ross comp", "keeley comp", "cs-2", "compressor"],
+      "tridentBlock": "FX",
+      "tridentModelId": 1,
+      "tridentModelName": "RED COMP",
+      "confidence": "high",
+      "explanation": "OTA-style pedal compressor modeled after the MXR Dyna Comp."
+    },
+    {
+      "realGear": "Dunlop Cry Baby / Wah",
+      "aliases": ["cry baby", "crybaby", "vox wah", "wah"],
+      "tridentBlock": "FX",
+      "tridentModelId": 5,
+      "tridentModelName": "WAH",
+      "confidence": "high",
+      "explanation": "Classic vocal sweep wah pedal."
+    },
+    {
+      "realGear": "Boss CE-1 / CE-2 Chorus",
+      "aliases": ["ce-1", "ce-2", "chorus ensemble", "electric mistress", "small clone", "chorus"],
+      "tridentBlock": "MOD",
+      "tridentModelId": 1,
+      "tridentModelName": "CE-1",
+      "confidence": "high",
+      "explanation": "Warm analog bucket-brigade chorus modeled on the Boss CE-1."
+    },
+    {
+      "realGear": "MXR Phase 90",
+      "aliases": ["phase 90", "script phase 90", "phaser", "small stone"],
+      "tridentBlock": "MOD",
+      "tridentModelId": 11,
+      "tridentModelName": "PHASE 90",
+      "confidence": "high",
+      "explanation": "4-stage analog phaser modeled after the MXR Phase 90."
+    },
+    {
+      "realGear": "Uni-Vibe / Rotary",
+      "aliases": ["uni-vibe", "univibe", "rotovibe", "leslie", "rotary"],
+      "tridentBlock": "MOD",
+      "tridentModelId": 13,
+      "tridentModelName": "U-VIBE",
+      "confidence": "high",
+      "explanation": "Optical photocell vibe modeled after the classic Uni-Vibe."
+    },
+    {
+      "realGear": "Binson Echorec / Tape Echo / Echoplex",
+      "aliases": ["echorec", "echoplex", "space echo", "re-201", "tape delay", "tape echo", "strymon el capistan"],
+      "tridentBlock": "DLY",
+      "tridentModelId": 3,
+      "tridentModelName": "TAPE ECHO",
+      "confidence": "high",
+      "explanation": "Warm modulated tape repeat emulation closest to Echorec/Space Echo."
+    },
+    {
+      "realGear": "TC 2290 / Boss DD-3 / Digital Delay",
+      "aliases": ["2290", "dd-3", "dd-7", "digital delay", "memory man", "korg sdd-3000"],
+      "tridentBlock": "DLY",
+      "tridentModelId": 4,
+      "tridentModelName": "DIGI DELAY",
+      "confidence": "high",
+      "explanation": "Crisp rhythmic digital delay suitable for dotted-eighth and lead echoes."
+    },
+    {
+      "realGear": "Spring / Plate / Hall Reverb",
+      "aliases": ["spring reverb", "fender reverb", "plate reverb", "hall reverb", "bigsky", "holy grail"],
+      "tridentBlock": "RVB",
+      "tridentModelId": 2,
+      "tridentModelName": "PLATE",
+      "confidence": "medium",
+      "explanation": "Studio plate reverb (refined to Spring/Hall based on era/genre hints)."
+    }
+  ],
+  "genreEraFallbacks": [
+    {
+      "keywords": ["metal", "thrash", "djent", "hardcore", "modern metal"],
+      "ampModelId": 16,
+      "cabModelId": 16,
+      "bstModelId": 4,
+      "explanation": "Genre fallback (Metal): Dual Rectifier + Rect 412 + T Screamer tight boost."
+    },
+    {
+      "keywords": ["hard rock", "classic rock", "80s", "arena rock", "punk"],
+      "ampModelId": 12,
+      "cabModelId": 10,
+      "bstModelId": 4,
+      "explanation": "Genre/era fallback (Classic/Hard Rock): Brit 800 + Green 412."
+    },
+    {
+      "keywords": ["blues", "john mayer", "srv", "texas", "soul", "r&b", "funk"],
+      "ampModelId": 5,
+      "cabModelId": 5,
+      "bstModelId": 4,
+      "explanation": "Genre fallback (Blues/Soul): Twin Rvb + Twin 212 + T Screamer."
+    },
+    {
+      "keywords": ["indie", "britpop", "post-punk", "worship", "ambient", "shoegaze"],
+      "ampModelId": 9,
+      "cabModelId": 9,
+      "bstModelId": 6,
+      "explanation": "Genre fallback (Indie/Ambient/Brit): Class A 30 + Blue 212 + Morning Drive."
+    },
+    {
+      "keywords": ["jazz", "fusion", "clean"],
+      "ampModelId": 1,
+      "cabModelId": 1,
+      "bstModelId": null,
+      "explanation": "Genre fallback (Jazz/Clean): Jazz Clean + Jazz 212."
+    }
+  ]
+}

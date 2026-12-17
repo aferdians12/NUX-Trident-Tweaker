@@ -1,0 +1,86 @@
+{
+  "band": "Evanescence",
+  "guitarists": [],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "My Immortal",
+      "album": "Promo Only: Hot Video, January 2004",
+      "year": 2004,
+      "guitarist": "",
+      "toneNotes": "Evanescence studio track (2004); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "If You Don’t Mind",
+      "album": "Lost Whispers",
+      "year": 2017,
+      "guitarist": "",
+      "toneNotes": "Evanescence studio track (2017); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Imaginary",
+      "album": "Fallen",
+      "year": 2003,
+      "guitarist": "",
+      "toneNotes": "Evanescence studio track (2003); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Self Destruct",
+      "album": "Sanctuary",
+      "year": 2026,
+      "guitarist": "",
+      "toneNotes": "Evanescence studio track (2026); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Forever Without You",
+      "album": "Sanctuary",
+      "year": 2026,
+      "guitarist": "",
+      "toneNotes": "Evanescence studio track (2026); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Snow White Queen",
+      "album": "The Open Door",
+      "year": 2006,
+      "guitarist": "",
+      "toneNotes": "Evanescence studio track (2006); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Your Star",
+      "album": "The Open Door",
+      "year": 2006,
+      "guitarist": "",
+      "toneNotes": "Evanescence studio track (2006); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Calm Down (instrumental)",
+      "album": "Sanctuary",
+      "year": 2026,
+      "guitarist": "",
+      "toneNotes": "Evanescence studio track (2026); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    }
+  ]
+}

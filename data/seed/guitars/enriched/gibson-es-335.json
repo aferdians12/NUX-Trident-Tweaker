@@ -1,0 +1,22 @@
+{
+  "id": "gibson-es-335",
+  "brand": "Gibson",
+  "model": "ES-335",
+  "series": "Standard",
+  "bodyType": "semi-hollow",
+  "scaleLengthMm": 628.65,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "humbucker", "outputClass": "low", "voicing": "balanced", "pickupModel": "Gibson Calibrated T-Type Rhythm (Alnico V)", "mode": "full" },
+    { "slot": "bridge", "pickupType": "humbucker", "outputClass": "medium", "voicing": "bright", "pickupModel": "Gibson Calibrated T-Type Lead (Alnico V)", "mode": "full" }
+  ],
+  "selector": "3-way toggle (2 Volume, 2 Tone, 500k Orange Drop)",
+  "variants": [
+    { "yearFrom": 2020, "yearTo": 2025, "differences": "3-ply maple/poplar/maple semi-hollow body with solid maple center block, 24.75\" scale, Calibrated T-Type Alnico V humbuckers." }
+  ],
+  "evidence": [
+    { "field": "bodyType / bodyWood / scaleLengthMm", "snippet": "Semi-hollow 3-ply maple/poplar/maple body with solid maple center block, 24.75\" scale, 22 frets.", "sourceUrl": "https://findmyguitar.com/" },
+    { "field": "defaultPickupConfig / voicing", "snippet": "Calibrated T-Type Alnico V humbuckers deliver woody, airy, articulate vintage late-60s T-Top response.", "sourceUrl": "https://www.gibson.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "prs-core-nf3",
+  "brand": "PRS",
+  "model": "PRS NF3",
+  "series": "Core",
+  "bodyType": "solid",
+  "scaleLengthMm": 641.35,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "mini-humbucker", "outputClass": "medium", "voicing": "bright", "pickupModel": "PRS 57/08 Narrowfield", "mode": "full" },
+    { "slot": "middle", "pickupType": "mini-humbucker", "outputClass": "medium", "voicing": "balanced", "pickupModel": "PRS 57/08 Narrowfield", "mode": "full" },
+    { "slot": "bridge", "pickupType": "mini-humbucker", "outputClass": "medium", "voicing": "bright", "pickupModel": "PRS 57/08 Narrowfield", "mode": "full" }
+  ],
+  "selector": "5-way blade (master volume, master tone)",
+  "variants": [
+    { "yearFrom": 2011, "yearTo": 2015, "differences": "Solid Korina body, bolt-on maple neck, 25.25\" scale, 22 frets, 3x 57/08 Narrowfield hum-canceling pickups." }
+  ],
+  "evidence": [
+    { "field": "defaultPickupConfig / selector", "snippet": "Three PRS 57/08 Narrowfield hum-canceling pickups with 5-way blade switch.", "sourceUrl": "https://prsguitars.com/" },
+    { "field": "scaleLengthMm / bodyWood", "snippet": "25.25\" scale length, solid Korina body, bolt-on maple neck, 22 frets.", "sourceUrl": "https://reverb.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

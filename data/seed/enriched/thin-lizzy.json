@@ -1,0 +1,75 @@
+{
+  "band": "Thin Lizzy",
+  "guitarists": [
+    {
+      "name": "Gary Moore",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Gary_Moore",
+          "evidence": "Future, Moore used a 1961 Fiesta Red Fender Stratocaster, which had previously belonged to Tommy Steele."
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Gary_Moore",
+          "evidence": "heavily associated with Peter Green's famed 1959 Gibson Les Paul guitar. Moore was honoured by Heritage,"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Gary_Moore",
+          "evidence": "a 1964 Gibson ES-335 and a 1968 Fender Telecaster. After his death, several of his guitars"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Gary_Moore",
+          "evidence": "used during his career include a 1964 Gibson ES-335 and a 1968 Fender Telecaster. After his"
+        },
+        {
+          "type": "amp",
+          "name": "Soldano SLO-100",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Gary_Moore",
+          "evidence": "On Still Got the Blues, Moore used a Soldano SLO-100 amplifier, which was purchased by Joe"
+        },
+        {
+          "type": "pedal",
+          "name": "Ibanez Tube Screamer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Gary_Moore",
+          "evidence": "included a Boss DS-1, an Ibanez ST-9 Super Tube Screamer, a Roland Space Echo, a Roland"
+        },
+        {
+          "type": "pedal",
+          "name": "Electro-Harmonix Big Muff / Fuzz",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Gary_Moore",
+          "evidence": "he used during the 1980s included a Boss DS-1, an Ibanez ST-9 Super Tube Screamer, a"
+        },
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Gary_Moore",
+          "evidence": "an Ibanez ST-9 Super Tube Screamer, a Roland Space Echo, a Roland SDE 3000 Digital Delay"
+        }
+      ],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain centered on Soldano SLO-100 with Ibanez Tube Screamer / Electro-Harmonix Big Muff / Fuzz.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": []
+}

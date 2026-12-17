@@ -1,0 +1,24 @@
+{
+  "id": "squier-cv-stratocaster",
+  "brand": "Squier",
+  "model": "Classic Vibe Stratocaster",
+  "series": "Classic Vibe",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "Fender-Designed Alnico Single-Coil", "mode": "full" },
+    { "slot": "middle", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "Fender-Designed Alnico Single-Coil", "mode": "full" },
+    { "slot": "bridge", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "Fender-Designed Alnico Single-Coil", "mode": "full" }
+  ],
+  "selector": "5-way blade (master volume, 2 tone)",
+  "variants": [
+    { "yearFrom": 2008, "yearTo": 2018, "differences": "Chinese-made Classic Vibe '50s/'60s: alder/basswood body, rosewood or maple fretboard, Alnico III/V single-coils." },
+    { "yearFrom": 2019, "yearTo": 2025, "differences": "Indonesian-made Classic Vibe '50s (pine/maple) & '60s (nato/poplar, Indian laurel), 21 narrow-tall frets, bone nut." }
+  ],
+  "evidence": [
+    { "field": "scaleLengthMm / frets / pickups / bridge", "snippet": "25.5\" (648 mm) scale, 21 narrow-tall frets, bone nut, Fender-Designed Alnico single-coils, vintage tremolo.", "sourceUrl": "https://www.fender.com/" },
+    { "field": "variants", "snippet": "China (2008-2018) and Indonesia (2019+) '50s and '60s runs with Alnico vintage-voiced single-coils.", "sourceUrl": "https://www.squierwiki.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

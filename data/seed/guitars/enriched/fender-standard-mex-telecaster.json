@@ -1,0 +1,22 @@
+{
+  "id": "fender-standard-mex-telecaster",
+  "brand": "Fender",
+  "model": "Standard Telecaster (Mexican)",
+  "series": "Standard (MIM)",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "single-coil", "outputClass": "medium", "voicing": "balanced", "pickupModel": "Fender Standard Ceramic Tele", "mode": "full" },
+    { "slot": "bridge", "pickupType": "single-coil", "outputClass": "medium", "voicing": "bright", "pickupModel": "Fender Standard Ceramic Tele", "mode": "full" }
+  ],
+  "selector": "3-way blade (master volume, master tone)",
+  "variants": [
+    { "yearFrom": 2007, "yearTo": 2018, "differences": "MIM Standard ceramic era: alder body, Modern C neck, 21 medium-jumbo frets, 6-saddle string-through bridge, hot ceramic pickups." }
+  ],
+  "evidence": [
+    { "field": "scaleLengthMm / pickups / bridge", "snippet": "25.5\" scale, hot ceramic single-coil Tele pickups, 6-saddle strings-through-body bridge.", "sourceUrl": "https://www.fender.com/" },
+    { "field": "frets / neck / variants", "snippet": "Alder body, Modern C maple neck, 21 medium-jumbo frets, 3-way blade switch.", "sourceUrl": "https://thelocalpickup.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

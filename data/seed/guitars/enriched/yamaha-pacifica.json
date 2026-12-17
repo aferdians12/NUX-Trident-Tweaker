@@ -1,0 +1,87 @@
+{
+  "id": "yamaha-pacifica",
+  "brand": "Yamaha",
+  "model": "Pacifica 112V",
+  "series": "Pacifica",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    {
+      "slot": "neck",
+      "pickupType": "single-coil",
+      "outputClass": "low",
+      "voicing": "bright",
+      "pickupModel": "Yamaha Alnico V Single-Coil",
+      "mode": "full"
+    },
+    {
+      "slot": "middle",
+      "pickupType": "single-coil",
+      "outputClass": "low",
+      "voicing": "bright",
+      "pickupModel": "Yamaha Alnico V Single-Coil",
+      "mode": "full"
+    },
+    {
+      "slot": "bridge",
+      "pickupType": "humbucker",
+      "outputClass": "medium",
+      "voicing": "balanced",
+      "pickupModel": "Yamaha Alnico V Humbucker",
+      "mode": "full"
+    }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "Master Tone Push/Pull Coil-Split",
+      "positions": [
+        {
+          "slot": "neck",
+          "pickupType": "single-coil",
+          "outputClass": "low",
+          "voicing": "bright",
+          "pickupModel": "Yamaha Alnico V Single-Coil",
+          "mode": "full"
+        },
+        {
+          "slot": "middle",
+          "pickupType": "single-coil",
+          "outputClass": "low",
+          "voicing": "bright",
+          "pickupModel": "Yamaha Alnico V Single-Coil",
+          "mode": "full"
+        },
+        {
+          "slot": "bridge",
+          "pickupType": "humbucker",
+          "outputClass": "low",
+          "voicing": "bright",
+          "pickupModel": "Yamaha Alnico V Humbucker (Split)",
+          "mode": "coil-split"
+        }
+      ]
+    }
+  ],
+  "selector": "5-way blade + push/pull tone coil-split",
+  "variants": [
+    {
+      "yearFrom": 2008,
+      "yearTo": 2025,
+      "differences": "PAC112V / PAC112VM: solid alder body, 25.5-inch scale, Alnico V HSS pickups, push-pull coil-split."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "scaleLengthMm",
+      "snippet": "25-1/2 inch (648 mm) scale length with solid alder body and satin maple neck.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_a6U4f0maeadDqgf11UoPqT6s3CVAJE2ilD9vSWfi-FkiSFJ-kHJEQgenoSMTA9132qkk0QqO6qpPVoUeE9rhAnzFI6IcXQUwWqpOyY0_FpZesGJIb39fFvsrBxnikMcE89WE3L_YXInGKYaL9rQBY_oPq8LI0BiXPN5vapPsE_qy8--zg0EhNA=="
+    },
+    {
+      "field": "defaultPickupConfig",
+      "snippet": "Alnico V HSS pickups with master tone push-pull switch splitting the bridge humbucker.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHCYXlVfdyqX9Kjz4-z2MNkRIeiEhE724xHJT9WYZ6fe6Y2MbKd12hOIIeGiS9tQOZu_Cfzxr5h6PX_rpTDWv29jFCN3s_xaqjvXDshHVQ8siagGCDu7ircTIAOYlqPvfTiqpNtr-JgZuSEGEm57pg6_-bF_Ibuq-Xl38xqt5iX5uEPLBYTPI="
+    }
+  ],
+  "confidence": "CONFIRMED"
+}

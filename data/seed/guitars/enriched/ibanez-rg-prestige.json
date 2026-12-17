@@ -1,0 +1,23 @@
+{
+  "id": "ibanez-rg-prestige",
+  "brand": "Ibanez",
+  "model": "RG Prestige",
+  "series": "Prestige/Premium",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "humbucker", "outputClass": "medium", "voicing": "dark", "pickupModel": "DiMarzio Air Norton", "mode": "full" },
+    { "slot": "middle", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "DiMarzio True Velvet", "mode": "full" },
+    { "slot": "bridge", "pickupType": "humbucker", "outputClass": "high", "voicing": "balanced", "pickupModel": "DiMarzio The Tone Zone", "mode": "full" }
+  ],
+  "selector": "5-way blade (1 Volume, 1 Tone)",
+  "variants": [
+    { "yearFrom": 2005, "yearTo": 2025, "differences": "Made in Japan RG Prestige (e.g. RG655 / RG5120 / RG652): Super Wizard HP 5-pc neck, 25.5\" scale, 24 jumbo frets, DiMarzio Air Norton & Tone Zone." }
+  ],
+  "evidence": [
+    { "field": "scaleLengthMm / frets / neck", "snippet": "Super Wizard HP 5-piece maple/walnut neck, 648 mm (25.5\") scale, 24 jumbo frets, Prestige edge treatment.", "sourceUrl": "https://www.ibanez.com/" },
+    { "field": "defaultPickupConfig", "snippet": "DiMarzio Air Norton neck, True Velvet middle (HSH), and high-output The Tone Zone bridge humbucker.", "sourceUrl": "https://www.hoshinogakki.co.jp/" }
+  ],
+  "confidence": "CONFIRMED"
+}

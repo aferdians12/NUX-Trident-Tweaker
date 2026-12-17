@@ -1,0 +1,71 @@
+{
+  "id": "rickenbacker-360",
+  "brand": "Rickenbacker",
+  "model": "360",
+  "series": "300 Series",
+  "bodyType": "semi-hollow",
+  "scaleLengthMm": 629,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    {
+      "slot": "neck",
+      "pickupType": "single-coil",
+      "outputClass": "medium",
+      "voicing": "bright",
+      "pickupModel": "Rickenbacker Hi-Gain Single-Coil",
+      "mode": "full"
+    },
+    {
+      "slot": "bridge",
+      "pickupType": "single-coil",
+      "outputClass": "medium",
+      "voicing": "bright",
+      "pickupModel": "Rickenbacker Hi-Gain Single-Coil",
+      "mode": "full"
+    }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "Vintage Toaster-Top Single-Coil",
+      "positions": [
+        {
+          "slot": "neck",
+          "pickupType": "single-coil",
+          "outputClass": "low",
+          "voicing": "bright",
+          "pickupModel": "Rickenbacker Toaster-Top Single-Coil",
+          "mode": "full"
+        },
+        {
+          "slot": "bridge",
+          "pickupType": "single-coil",
+          "outputClass": "low",
+          "voicing": "bright",
+          "pickupModel": "Rickenbacker Toaster-Top Single-Coil",
+          "mode": "full"
+        }
+      ]
+    }
+  ],
+  "selector": "3-way toggle + fifth blend knob + Ric-O-Sound stereo",
+  "variants": [
+    {
+      "yearFrom": 2005,
+      "yearTo": 2025,
+      "differences": "Semi-hollow carved maple body, bound back & fretboard, 21 frets, Hi-Gain single-coils, Ric-O-Sound stereo output."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "scaleLengthMm",
+      "snippet": "24-3/4 inch (62.9 cm) scale semi-acoustic carved maple body with Ric-O-Sound stereo output.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTe3aVFb94a07yVUlrFj5Nt6nEsXguQaDhwvCkAf2yiH3kuTsk4XHuP3-ER9RBGWx1pDOTaTYYSs7-iLWptgdJOPzecKXUrfXroLsb3qohC3pnkzZpONNirpYwTqisvdAMnsv4XA=="
+    },
+    {
+      "field": "defaultPickupConfig",
+      "snippet": "Standard modern 360 uses Hi-Gain single-coils while vintage reissues feature Toaster-Top pickups.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFVb8inSux868rOa1gb4Ny4OOwqfsD8qX4S8_92mRslO_-B3h9Nc-lbThsUmIstZMLHh6o6soW80g2wFrlEYqLMACC0Hm8tvonynx8Ip0-0vtaM1YX1ZTqzWYSset3JFoeTm7S"
+    }
+  ],
+  "confidence": "CONFIRMED"
+}

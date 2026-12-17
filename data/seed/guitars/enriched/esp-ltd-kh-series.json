@@ -1,0 +1,53 @@
+{
+  "id": "esp-ltd-kh-series",
+  "brand": "ESP LTD",
+  "model": "KH Series",
+  "series": "Kirk Hammett Signature",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": true,
+  "defaultPickupConfig": [
+    {
+      "slot": "neck",
+      "pickupType": "active-humbucker",
+      "outputClass": "high",
+      "voicing": "balanced",
+      "pickupModel": "EMG Kirk Hammett Bone Breaker Neck",
+      "mode": "full"
+    },
+    {
+      "slot": "bridge",
+      "pickupType": "active-humbucker",
+      "outputClass": "high",
+      "voicing": "bright",
+      "pickupModel": "EMG Kirk Hammett Bone Breaker Bridge",
+      "mode": "full"
+    }
+  ],
+  "selector": "3-way toggle (Vol/Vol/Tone)",
+  "variants": [
+    {
+      "yearFrom": 2019,
+      "yearTo": 2025,
+      "differences": "KH-602 neck-thru alder body, 24 XJ frets, Floyd Rose 1000, active EMG Bone Breaker signature set."
+    },
+    {
+      "yearFrom": 2008,
+      "yearTo": 2018,
+      "differences": "Earlier KH-602 and KH-202 runs shipped with EMG 81/60 or passive LH-301 humbuckers."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "scaleLengthMm",
+      "snippet": "25.5-inch scale neck-thru-body construction on alder body with 3-piece extra thin U maple neck.",
+      "sourceUrl": "https://www.espguitars.com/products/21849-kh-602"
+    },
+    {
+      "field": "defaultPickupConfig",
+      "snippet": "Equipped with EMG Kirk Hammett Bone Breaker active humbucker pickup set and Floyd Rose 1000 bridge.",
+      "sourceUrl": "https://www.thomannmusic.com/esp_ltd_kh_602_blk.htm"
+    }
+  ],
+  "confidence": "CONFIRMED"
+}

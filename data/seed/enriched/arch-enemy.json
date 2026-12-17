@@ -1,0 +1,86 @@
+{
+  "band": "Arch Enemy",
+  "guitarists": [],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Dark Insanity",
+      "album": "Black Earth (remastered and expanded edition)",
+      "year": 2011,
+      "guitarist": "",
+      "toneNotes": "Arch Enemy studio track (2011); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Cosmic Retribution",
+      "album": "Black Earth",
+      "year": 1996,
+      "guitarist": "",
+      "toneNotes": "Arch Enemy studio track (1996); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Bury Me an Angel",
+      "album": "Black Earth",
+      "year": 1996,
+      "guitarist": "",
+      "toneNotes": "Arch Enemy studio track (1996); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Losing Faith",
+      "album": "Black Earth",
+      "year": 1996,
+      "guitarist": "",
+      "toneNotes": "Arch Enemy studio track (1996); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "The Ides of March",
+      "album": "Black Earth",
+      "year": 1996,
+      "guitarist": "",
+      "toneNotes": "Arch Enemy studio track (1996); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Presage",
+      "album": "Blood Dynasty",
+      "year": 2025,
+      "guitarist": "",
+      "toneNotes": "Arch Enemy studio track (2025); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "March of the Miscreants",
+      "album": "Blood Dynasty",
+      "year": 2025,
+      "guitarist": "",
+      "toneNotes": "Arch Enemy studio track (2025); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "A Million Suns",
+      "album": "Blood Dynasty",
+      "year": 2025,
+      "guitarist": "",
+      "toneNotes": "Arch Enemy studio track (2025); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "band": "Audioslave",
+  "guitarists": [
+    {
+      "name": "Tom Morello",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "bears the painted text \"Arm the Homeless\"—was a Stratocaster-style custom shop build he commissioned before joining"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "in dropped D, Morello favors a 1982 Fender Telecaster that he traded a Marshall amp head"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "with minimal controls, while Morello instead had a Gibson Explorer-style guitar with \"too many knobs and"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "Other amps Morello has recorded with include a Fender Bassman head and a Vox AC30. Despite"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "with include a Fender Bassman head and a Vox AC30. Despite being known for creating unique"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "a 1982 Fender Telecaster that he traded a Marshall amp head for. The Tele has a"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "flags. Morello has played the same 50-watt Marshall JCM800 2205 amplifier head paired with a Peavey"
+        },
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "WH1 Whammy, Boss TR-2 Tremolo and a Dunlop Cry Baby Wah-Wah, all powered by a Voodoo"
+        },
+        {
+          "type": "pedal",
+          "name": "DigiTech Whammy",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "described as a \"molotov cocktail of killer riffs, Whammy pedal abuse and toggle switching.\" Much of"
+        },
+        {
+          "type": "pedal",
+          "name": "MXR Phase 90",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "effects pedals. His long-time setup includes an MXR Phase 90, DOD FX40B Equalizer, Boss DD-2 Digital"
+        }
+      ],
+      "toneSummary": "Early-2000s modern rock wall-of-sound rhythm centered on Fender Bassman and Vox AC30 with Dunlop Cry Baby Wah / DigiTech Whammy, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Original Fire",
+      "album": "Rocked 07",
+      "year": 2007,
+      "guitarist": "Tom Morello",
+      "toneNotes": "Audioslave studio track (2007); Early-2000s modern rock wall-of-sound rhythm centered on Fender Bassman and Vox AC30 with Dunlop Cry Baby Wah / DigiTech Whammy, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "bears the painted text \"Arm the Homeless\"—was a Stratocaster-style custom shop build he commissioned before joining"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "in dropped D, Morello favors a 1982 Fender Telecaster that he traded a Marshall amp head"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "with minimal controls, while Morello instead had a Gibson Explorer-style guitar with \"too many knobs and"
+        }
+      ]
+    },
+    {
+      "title": "Super Stupid (Funkadelic Cover",
+      "album": "Philadelphia PA 0727",
+      "year": 2003,
+      "guitarist": "Tom Morello",
+      "toneNotes": "Audioslave studio track (2003); Early-2000s modern rock wall-of-sound rhythm centered on Fender Bassman and Vox AC30 with Dunlop Cry Baby Wah / DigiTech Whammy, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "bears the painted text \"Arm the Homeless\"—was a Stratocaster-style custom shop build he commissioned before joining"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "in dropped D, Morello favors a 1982 Fender Telecaster that he traded a Marshall amp head"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "with minimal controls, while Morello instead had a Gibson Explorer-style guitar with \"too many knobs and"
+        }
+      ]
+    },
+    {
+      "title": "Peace Love And Understanding",
+      "album": "Philadelphia PA 0727",
+      "year": 2003,
+      "guitarist": "Tom Morello",
+      "toneNotes": "Audioslave studio track (2003); Early-2000s modern rock wall-of-sound rhythm centered on Fender Bassman and Vox AC30 with Dunlop Cry Baby Wah / DigiTech Whammy, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "bears the painted text \"Arm the Homeless\"—was a Stratocaster-style custom shop build he commissioned before joining"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "in dropped D, Morello favors a 1982 Fender Telecaster that he traded a Marshall amp head"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "with minimal controls, while Morello instead had a Gibson Explorer-style guitar with \"too many knobs and"
+        }
+      ]
+    },
+    {
+      "title": "Highway",
+      "album": "Philadelphia PA 0727",
+      "year": 2003,
+      "guitarist": "Tom Morello",
+      "toneNotes": "Audioslave studio track (2003); Early-2000s modern rock wall-of-sound rhythm centered on Fender Bassman and Vox AC30 with Dunlop Cry Baby Wah / DigiTech Whammy, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "bears the painted text \"Arm the Homeless\"—was a Stratocaster-style custom shop build he commissioned before joining"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "in dropped D, Morello favors a 1982 Fender Telecaster that he traded a Marshall amp head"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "with minimal controls, while Morello instead had a Gibson Explorer-style guitar with \"too many knobs and"
+        }
+      ]
+    },
+    {
+      "title": "Drown Me Slowly",
+      "album": "Out of Exile",
+      "year": 2005,
+      "guitarist": "Tom Morello",
+      "toneNotes": "Audioslave studio track (2005); Early-2000s modern rock wall-of-sound rhythm centered on Fender Bassman and Vox AC30 with Dunlop Cry Baby Wah / DigiTech Whammy, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "bears the painted text \"Arm the Homeless\"—was a Stratocaster-style custom shop build he commissioned before joining"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "in dropped D, Morello favors a 1982 Fender Telecaster that he traded a Marshall amp head"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "with minimal controls, while Morello instead had a Gibson Explorer-style guitar with \"too many knobs and"
+        }
+      ]
+    },
+    {
+      "title": "Dandelion",
+      "album": "Out of Exile",
+      "year": 2005,
+      "guitarist": "Tom Morello",
+      "toneNotes": "Audioslave studio track (2005); Early-2000s modern rock wall-of-sound rhythm centered on Fender Bassman and Vox AC30 with Dunlop Cry Baby Wah / DigiTech Whammy, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "bears the painted text \"Arm the Homeless\"—was a Stratocaster-style custom shop build he commissioned before joining"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "in dropped D, Morello favors a 1982 Fender Telecaster that he traded a Marshall amp head"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "with minimal controls, while Morello instead had a Gibson Explorer-style guitar with \"too many knobs and"
+        }
+      ]
+    },
+    {
+      "title": "Working Man (Rush cover)",
+      "album": "Covers & Rare",
+      "year": 2006,
+      "guitarist": "Tom Morello",
+      "toneNotes": "Audioslave studio track (2006); Early-2000s modern rock wall-of-sound rhythm centered on Fender Bassman and Vox AC30 with Dunlop Cry Baby Wah / DigiTech Whammy, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "bears the painted text \"Arm the Homeless\"—was a Stratocaster-style custom shop build he commissioned before joining"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "in dropped D, Morello favors a 1982 Fender Telecaster that he traded a Marshall amp head"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "with minimal controls, while Morello instead had a Gibson Explorer-style guitar with \"too many knobs and"
+        }
+      ]
+    },
+    {
+      "title": "Heaven’s Dead",
+      "album": "Out of Exile",
+      "year": 2005,
+      "guitarist": "Tom Morello",
+      "toneNotes": "Audioslave studio track (2005); Early-2000s modern rock wall-of-sound rhythm centered on Fender Bassman and Vox AC30 with Dunlop Cry Baby Wah / DigiTech Whammy, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "bears the painted text \"Arm the Homeless\"—was a Stratocaster-style custom shop build he commissioned before joining"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "in dropped D, Morello favors a 1982 Fender Telecaster that he traded a Marshall amp head"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "with minimal controls, while Morello instead had a Gibson Explorer-style guitar with \"too many knobs and"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "band": "Soundgarden",
+  "guitarists": [
+    {
+      "name": "Kim Thayil",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "buy a more traditional guitar like a Fender Stratocaster or Gibson Les Paul, Thayil did not"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "traditional guitar like a Fender Stratocaster or Gibson Les Paul, Thayil did not have the money"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "has used include the Gibson ES-335 and Fender Telecaster. Thayil uses Mesa/Boogie amplifiers, combining a Dual"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "=== Thayil's primary guitar is the Guild S-100—a Gibson SG-style model—which he first purchased for $250"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "Other guitars Thayil has used include the Gibson ES-335 and Fender Telecaster. Thayil uses Mesa/Boogie amplifiers,"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "Fender Telecaster. Thayil uses Mesa/Boogie amplifiers, combining a Dual Rectifier Trem-O-Verb combo and an Electrdyne head."
+        },
+        {
+          "type": "pedal",
+          "name": "Ibanez Tube Screamer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "parts, Thayil started using pedals like the Ibanez Tube Screamer to help \"cut through\" the mix,"
+        },
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "used the Ibanez CS9 chorus, Rotovibe, and Dunlop Cry Baby, the last of which he mostly"
+        }
+      ],
+      "toneSummary": "Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion centered on Mesa/Boogie Dual Rectifier with Ibanez Tube Screamer / Dunlop Cry Baby Wah.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Hands All Over",
+      "album": "The Garden Grows",
+      "year": 1994,
+      "guitarist": "Kim Thayil",
+      "toneNotes": "Soundgarden studio track (1994); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion centered on Mesa/Boogie Dual Rectifier with Ibanez Tube Screamer / Dunlop Cry Baby Wah.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "buy a more traditional guitar like a Fender Stratocaster or Gibson Les Paul, Thayil did not"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "traditional guitar like a Fender Stratocaster or Gibson Les Paul, Thayil did not have the money"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "has used include the Gibson ES-335 and Fender Telecaster. Thayil uses Mesa/Boogie amplifiers, combining a Dual"
+        }
+      ]
+    },
+    {
+      "title": "Searching With My Good Eye Closed",
+      "album": "The Garden Grows",
+      "year": 1994,
+      "guitarist": "Kim Thayil",
+      "toneNotes": "Soundgarden studio track (1994); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion centered on Mesa/Boogie Dual Rectifier with Ibanez Tube Screamer / Dunlop Cry Baby Wah.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "buy a more traditional guitar like a Fender Stratocaster or Gibson Les Paul, Thayil did not"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "traditional guitar like a Fender Stratocaster or Gibson Les Paul, Thayil did not have the money"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "has used include the Gibson ES-335 and Fender Telecaster. Thayil uses Mesa/Boogie amplifiers, combining a Dual"
+        }
+      ]
+    },
+    {
+      "title": "Superunknown",
+      "album": "The Garden Grows",
+      "year": 1994,
+      "guitarist": "Kim Thayil",
+      "toneNotes": "Soundgarden studio track (1994); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion centered on Mesa/Boogie Dual Rectifier with Ibanez Tube Screamer / Dunlop Cry Baby Wah.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "buy a more traditional guitar like a Fender Stratocaster or Gibson Les Paul, Thayil did not"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "traditional guitar like a Fender Stratocaster or Gibson Les Paul, Thayil did not have the money"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "has used include the Gibson ES-335 and Fender Telecaster. Thayil uses Mesa/Boogie amplifiers, combining a Dual"
+        }
+      ]
+    },
+    {
+      "title": "Mind Riot",
+      "album": "The Garden Grows",
+      "year": 1994,
+      "guitarist": "Kim Thayil",
+      "toneNotes": "Soundgarden studio track (1994); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion centered on Mesa/Boogie Dual Rectifier with Ibanez Tube Screamer / Dunlop Cry Baby Wah.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "buy a more traditional guitar like a Fender Stratocaster or Gibson Les Paul, Thayil did not"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "traditional guitar like a Fender Stratocaster or Gibson Les Paul, Thayil did not have the money"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "has used include the Gibson ES-335 and Fender Telecaster. Thayil uses Mesa/Boogie amplifiers, combining a Dual"
+        }
+      ]
+    },
+    {
+      "title": "Face Pollution",
+      "album": "Norway 1994",
+      "year": 1994,
+      "guitarist": "Kim Thayil",
+      "toneNotes": "Soundgarden studio track (1994); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion centered on Mesa/Boogie Dual Rectifier with Ibanez Tube Screamer / Dunlop Cry Baby Wah.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "buy a more traditional guitar like a Fender Stratocaster or Gibson Les Paul, Thayil did not"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "traditional guitar like a Fender Stratocaster or Gibson Les Paul, Thayil did not have the money"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "has used include the Gibson ES-335 and Fender Telecaster. Thayil uses Mesa/Boogie amplifiers, combining a Dual"
+        }
+      ]
+    },
+    {
+      "title": "Searching with my Good Eye",
+      "album": "Moonlight on Vermont",
+      "year": 1994,
+      "guitarist": "Kim Thayil",
+      "toneNotes": "Soundgarden studio track (1994); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion centered on Mesa/Boogie Dual Rectifier with Ibanez Tube Screamer / Dunlop Cry Baby Wah.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "buy a more traditional guitar like a Fender Stratocaster or Gibson Les Paul, Thayil did not"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "traditional guitar like a Fender Stratocaster or Gibson Les Paul, Thayil did not have the money"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "has used include the Gibson ES-335 and Fender Telecaster. Thayil uses Mesa/Boogie amplifiers, combining a Dual"
+        }
+      ]
+    },
+    {
+      "title": "Toy Box",
+      "album": "Moonlight on Vermont",
+      "year": 1994,
+      "guitarist": "Kim Thayil",
+      "toneNotes": "Soundgarden studio track (1994); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion centered on Mesa/Boogie Dual Rectifier with Ibanez Tube Screamer / Dunlop Cry Baby Wah.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "buy a more traditional guitar like a Fender Stratocaster or Gibson Les Paul, Thayil did not"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "traditional guitar like a Fender Stratocaster or Gibson Les Paul, Thayil did not have the money"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "has used include the Gibson ES-335 and Fender Telecaster. Thayil uses Mesa/Boogie amplifiers, combining a Dual"
+        }
+      ]
+    },
+    {
+      "title": "Mailman",
+      "album": "Norway 1994",
+      "year": 1994,
+      "guitarist": "Kim Thayil",
+      "toneNotes": "Soundgarden studio track (1994); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion centered on Mesa/Boogie Dual Rectifier with Ibanez Tube Screamer / Dunlop Cry Baby Wah.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "buy a more traditional guitar like a Fender Stratocaster or Gibson Les Paul, Thayil did not"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "traditional guitar like a Fender Stratocaster or Gibson Les Paul, Thayil did not have the money"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kim_Thayil",
+          "evidence": "has used include the Gibson ES-335 and Fender Telecaster. Thayil uses Mesa/Boogie amplifiers, combining a Dual"
+        }
+      ]
+    }
+  ]
+}

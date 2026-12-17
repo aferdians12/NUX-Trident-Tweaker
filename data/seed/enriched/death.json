@@ -1,0 +1,91 @@
+{
+  "band": "Death",
+  "guitarists": [
+    {
+      "name": "Chuck Schuldiner",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Pull the Plug",
+      "album": "Vivus!",
+      "year": 2012,
+      "guitarist": "Chuck Schuldiner",
+      "toneNotes": "Death studio track (2012); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Suicide Machine",
+      "album": "Vivus!",
+      "year": 2012,
+      "guitarist": "Chuck Schuldiner",
+      "toneNotes": "Death studio track (2012); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Crystal Mountain",
+      "album": "Vivus!",
+      "year": 2012,
+      "guitarist": "Chuck Schuldiner",
+      "toneNotes": "Death studio track (2012); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Flesh and the Power It Holds",
+      "album": "Vivus!",
+      "year": 2012,
+      "guitarist": "Chuck Schuldiner",
+      "toneNotes": "Death studio track (2012); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Suicide Machine / Left to Die",
+      "album": "Baptized in Blood",
+      "year": 1992,
+      "guitarist": "Chuck Schuldiner",
+      "toneNotes": "Death studio track (1992); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Flattening of Emotions",
+      "album": "Baptized in Blood",
+      "year": 1992,
+      "guitarist": "Chuck Schuldiner",
+      "toneNotes": "Death studio track (1992); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Living Monstrosity",
+      "album": "Baptized in Blood",
+      "year": 1992,
+      "guitarist": "Chuck Schuldiner",
+      "toneNotes": "Death studio track (1992); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Regurgitated Guts",
+      "album": "Demo #3 #4 #5",
+      "year": 2003,
+      "guitarist": "Chuck Schuldiner",
+      "toneNotes": "Death studio track (2003); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    }
+  ]
+}
