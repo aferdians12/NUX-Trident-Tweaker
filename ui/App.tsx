@@ -9,6 +9,7 @@ import {
   onAndroidMidiStateChange,
 } from "@device/index";
 import { TopBar } from "./components/TopBar";
+import { MobileBottomNav } from "./components/MobileBottomNav";
 import { SignalChain } from "./components/SignalChain";
 import { BlockEditor } from "./components/BlockEditor";
 import { PresetManager } from "./components/PresetManager";
@@ -133,7 +134,6 @@ export const App: React.FC = () => {
         setConnectModalOpen(false);
         return;
       }
-      setConnectModalOpen(true);
     };
     void boot();
     if (flags.off.fullDatabase) {
@@ -246,26 +246,26 @@ export const App: React.FC = () => {
         <div
           role="status"
           data-testid="disconnected-banner"
-          className="px-4 py-2 bg-amber-500/12 border-b border-amber-500/25 text-xs text-amber-200 flex flex-wrap items-center justify-between gap-2"
+          className="px-3 sm:px-4 py-1.5 sm:py-2 bg-amber-500/12 border-b border-amber-500/25 text-xs text-amber-200 flex items-center justify-between gap-2"
         >
-          <div className="min-w-0">
-            <div className="font-medium">
+          <div className="min-w-0 flex-1">
+            <div className="font-medium truncate">
               {connectionErrorInfo?.title ??
                 (usbTridentDetected
                   ? `NUX Trident detected (${usbDetectedPortName ?? "USB MIDI"})`
-                  : "NUX Trident is not connected — plug in via USB / OTG and power on")}
+                  : "NUX Trident not connected — plug USB OTG")}
             </div>
             {connectionErrorInfo?.hint && (
-              <div className="text-[11px] text-amber-200/80">{connectionErrorInfo.hint}</div>
+              <div className="text-[11px] text-amber-200/80 truncate">{connectionErrorInfo.hint}</div>
             )}
           </div>
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 shrink-0">
             <button
               type="button"
               onClick={() =>
                 usbTridentDetected ? void switchToHardwareLive() : setConnectModalOpen(true)
               }
-              className="px-2.5 py-1 rounded bg-amber-500/20 hover:bg-amber-500/30 border border-amber-500/35 text-amber-100 font-medium"
+              className="px-2.5 py-1 rounded bg-amber-500/20 hover:bg-amber-500/30 border border-amber-500/35 text-amber-100 font-medium whitespace-nowrap"
             >
               {usbTridentDetected ? "Connect Now" : "Connect Device"}
             </button>
@@ -552,6 +552,7 @@ export const App: React.FC = () => {
 
       <ProtocolLogPanel />
       <GlobalBar />
+      <MobileBottomNav />
       <ConnectTridentModal
         open={connectModalOpen}
         usbDetected={usbTridentDetected}

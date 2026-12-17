@@ -36,9 +36,9 @@ Editing a NUX Trident normally needs a computer. Trident Tweaker lets guitarists
 |---|---|---|
 | <img src="docs/screenshots/01-connect.png" width="300"> | <img src="docs/screenshots/03-model-picker.png" width="300"> | <img src="docs/screenshots/04-guitar-picker.png" width="300"> |
 
-| Phone editor | Phone presets |
-|---|---|
-| <img src="docs/screenshots/05-editor-phone.png" width="200"> | <img src="docs/screenshots/06-presets-phone.png" width="200"> |
+| Phone portrait | Phone landscape | Phone presets |
+|---|---|---|
+| <img src="docs/screenshots/05-editor-phone.png" width="200"> | <img src="docs/screenshots/07-editor-phone-landscape.png" width="320"> | <img src="docs/screenshots/06-presets-phone.png" width="200"> |
 
 ## Install (Android)
 

@@ -54,5 +54,15 @@ async function open(viewport, name) {
   await ctx.close();
 }
 
+// Phone landscape
+{
+  const { ctx, page } = await open({ width: 844, height: 390 });
+  await page.getByTestId("connect-modal-dismiss-btn").click();
+  await page.getByTestId("signalchain-preset-title").waitFor();
+  await page.waitForTimeout(500);
+  await page.screenshot({ path: `${OUT}/07-editor-phone-landscape.png` });
+  await ctx.close();
+}
+
 await browser.close();
 console.log("Screenshots written to", OUT);

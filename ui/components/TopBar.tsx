@@ -131,7 +131,9 @@ export const TopBar: React.FC = () => {
       setConnectModalOpen: s.setConnectModalOpen,
     }))
   );
-  const { isTouchLayout, isLandscape } = useViewportMode();
+  const { mode, isTouchLayout, isLandscape } = useViewportMode();
+  const isPhonePortrait = mode === "phone-portrait";
+  const isPhoneLandscape = mode === "phone-landscape";
   const platformFlags = getPlatformFlags();
   const visibleTabs = WORKSPACE_TABS.filter((tab) => {
     if (tab.id === "chat" && (!platformFlags.light.toneTweaker || !lightExtrasEnabled.toneTweaker)) {
@@ -178,9 +180,17 @@ export const TopBar: React.FC = () => {
 
   return (
     <>
-      <header className="bg-[#262B33] border-b border-black/80 shrink-0 select-none">
+      <header className="bg-[#20252E] border-b border-black/80 shrink-0 select-none">
         {/* Row 1: Official NUX Trident Editor Top Bar (Brand | Preset | PL | Save | Settings | USB) */}
-        <div className="min-h-[46px] px-2 lg:px-3 py-1 lg:py-0 flex flex-wrap lg:flex-nowrap items-center justify-between gap-1.5 lg:gap-2.5 border-b border-black/40">
+        <div
+          className={`${
+            isPhoneLandscape
+              ? "min-h-[42px] px-2 py-0.5 flex-nowrap gap-1.5"
+              : isPhonePortrait
+                ? "px-2 pt-1.5 pb-1 flex-wrap gap-1.5"
+                : "min-h-[46px] px-2 lg:px-3 py-1 lg:py-0 flex-wrap lg:flex-nowrap gap-1.5 lg:gap-2.5"
+          } flex items-center justify-between border-b border-black/40`}
+        >
           {/* Left: Brand aligned over Left Preset Sidebar (compact on phone/tablet + Presets trigger) */}
           <div className="flex items-center gap-1.5 lg:gap-2 shrink-0 lg:w-60">
             {isTouchLayout && (
@@ -190,16 +200,26 @@ export const TopBar: React.FC = () => {
                 aria-label="Open preset list"
                 aria-expanded={mobilePresetsOpen}
                 onClick={() => setMobilePresetsOpen(true)}
-                className="min-w-[44px] min-h-[44px] px-2 rounded bg-[#1B1F26] hover:bg-white/[0.1] border border-white/[0.1] text-[#E2E8F0] flex items-center justify-center gap-1"
+                className={`${
+                  isPhoneLandscape
+                    ? "min-w-[36px] min-h-[36px] px-2"
+                    : isPhonePortrait
+                      ? "min-w-[40px] min-h-[40px] px-2"
+                      : "min-w-[44px] min-h-[44px] px-2"
+                } rounded-lg bg-[#161A22] hover:bg-white/[0.1] border border-white/[0.1] text-[#E2E8F0] flex items-center justify-center gap-1`}
               >
                 <ListMusic className="w-4 h-4 text-sky-300" />
-                <span className="hidden sm:inline text-[11px] font-medium">Presets</span>
+                <span className="hidden sm:inline lg:inline text-[11px] font-medium">
+                  {isPhoneLandscape ? "" : "Presets"}
+                </span>
               </button>
             )}
             <img
               src="/trident-logo.png"
               alt="TRIDENT TWEAKER logo"
-              className="w-7 h-7 object-contain shrink-0 drop-shadow-[0_0_8px_rgba(245,158,11,0.5)] hidden sm:block"
+              className={`w-7 h-7 object-contain shrink-0 drop-shadow-[0_0_8px_rgba(245,158,11,0.5)] ${
+                isPhoneLandscape ? "hidden" : "hidden sm:block"
+              }`}
             />
             <span className="text-[12.5px] font-bold tracking-wider text-[#F1F5F9] whitespace-nowrap hidden lg:inline">
               TRIDENT <span className="text-amber-400">TWEAKER</span>
@@ -212,7 +232,7 @@ export const TopBar: React.FC = () => {
                     setConnectModalOpen(true);
                   }
                 }}
-                className={`lg:ml-auto flex items-center gap-1 px-2 py-0.5 rounded text-[10px] font-medium border transition-colors ${
+                className={`${isPhoneLandscape ? "hidden" : "flex"} lg:ml-auto items-center gap-1 px-2 py-0.5 rounded text-[10px] font-medium border transition-colors ${
                   connected && deviceMode === "hardware"
                     ? "bg-emerald-500/15 border-emerald-500/35 text-emerald-200"
                     : "bg-slate-500/15 border-white/[0.12] text-[#CBD5E1] hover:border-amber-400/40 hover:text-amber-200"
@@ -234,11 +254,11 @@ export const TopBar: React.FC = () => {
           </div>
 
           {/* Center-Left: Active Preset Name + Undo/Redo + A/B */}
-          <div className="flex items-center gap-2 min-w-0">
-            <div className="bg-[#1B1F26] border border-white/[0.1] rounded px-2.5 py-1 flex items-center gap-2">
+          <div className={`flex items-center gap-1.5 min-w-0 ${isPhonePortrait ? "flex-1" : ""}`}>
+            <div className={`bg-[#141820] border border-white/[0.1] rounded-lg px-2.5 py-1 flex items-center gap-1.5 min-w-0 ${isPhonePortrait ? "flex-1 min-h-[40px]" : isPhoneLandscape ? "min-h-[36px]" : ""}`}>
               <span
                 data-testid="topbar-slot-label"
-                className="font-mono text-xs font-bold text-[#38BDF8] tabular-nums"
+                className="font-mono text-xs font-bold text-[#38BDF8] tabular-nums shrink-0"
               >
                 {slotKnown ? formatSlotLabel(activeSlot) : "??"}
               </span>
@@ -249,7 +269,9 @@ export const TopBar: React.FC = () => {
                 value={displayPresetName}
                 title={fullDraftTitle ?? undefined}
                 onChange={(e) => renamePreset(e.target.value)}
-                className="bg-transparent text-xs font-semibold text-[#F8FAFC] w-32 sm:w-40 focus:outline-none"
+                className={`bg-transparent text-xs font-semibold text-[#F8FAFC] focus:outline-none min-w-0 ${
+                  isPhonePortrait ? "flex-1 w-auto" : isPhoneLandscape ? "w-24" : "w-32 sm:w-40"
+                }`}
               />
               {syncingDevice && (
                 <span
@@ -353,8 +375,38 @@ export const TopBar: React.FC = () => {
             </div>
           </div>
 
+          {/* Inline compact tabs for phone landscape (saves 40px vertical space) */}
+          {isPhoneLandscape && (
+            <nav
+              aria-label="Workspace tabs"
+              className="flex items-center gap-1 bg-[#141820] border border-white/[0.08] rounded-lg p-0.5 shrink-0"
+            >
+              {visibleTabs.map((tab) => {
+                const Icon = tab.icon;
+                const active = activeView === tab.id;
+                return (
+                  <button
+                    key={tab.id}
+                    type="button"
+                    aria-label={tab.label}
+                    aria-current={active ? "page" : undefined}
+                    onClick={() => setActiveView(tab.id)}
+                    className={`min-h-[32px] px-2 rounded-md text-[10.5px] font-medium flex items-center gap-1 transition-colors shrink-0 ${
+                      active
+                        ? "bg-[#2B72C6] text-white font-semibold"
+                        : "text-[#94A3B8] hover:text-white"
+                    }`}
+                  >
+                    <Icon className="w-3.5 h-3.5" />
+                    {active && <span>{tab.id === "tone-match" ? "Match" : tab.id === "chat" ? "Chat" : tab.label}</span>}
+                  </button>
+                );
+              })}
+            </nav>
+          )}
+
           {/* Right: Official PL Slider + Save + Mode + Settings + USB */}
-          <div className="flex items-center gap-2.5 shrink-0">
+          <div className={`flex items-center ${isPhonePortrait ? "w-full justify-between gap-1.5" : "gap-1.5 lg:gap-2.5"} shrink-0`}>
 
             {/* PL (Patch Level) Slider (mirrors official "PL [==●--]") */}
             <div className="hidden xl:flex items-center gap-1.5 text-xs">
@@ -391,7 +443,7 @@ export const TopBar: React.FC = () => {
             </button>
 
             {/* USB MIDI connection button */}
-            <div className="hidden sm:flex items-center rounded border border-white/[0.1] bg-[#1B1F26] overflow-hidden text-[11px]">
+            <div className={`${isPhoneLandscape ? "hidden" : "hidden sm:flex"} items-center rounded border border-white/[0.1] bg-[#1B1F26] overflow-hidden text-[11px]`}>
               <button
                 type="button"
                 data-testid="usb-midi-connect-btn"
@@ -455,7 +507,7 @@ export const TopBar: React.FC = () => {
                 }`}
               >
                 <Maximize2 className="w-3.5 h-3.5" />
-                <span className="hidden sm:inline">Stage</span>
+                {!isPhoneLandscape && <span className="hidden sm:inline">Stage</span>}
               </button>
             )}
 
@@ -465,7 +517,7 @@ export const TopBar: React.FC = () => {
               onClick={() => void resyncActivePreset()}
               title="Resync active preset from device (overwrites local unsaved state)"
               aria-label="Resync from device"
-              className="p-1.5 rounded bg-[#1B1F26] hover:bg-white/[0.1] disabled:opacity-40 border border-white/[0.1] text-[#CBD5E1] hover:text-white transition-colors"
+              className={`${isPhoneLandscape ? "hidden" : "p-1.5"} rounded bg-[#1B1F26] hover:bg-white/[0.1] disabled:opacity-40 border border-white/[0.1] text-[#CBD5E1] hover:text-white transition-colors`}
             >
               <RefreshCw className="w-3.5 h-3.5" />
             </button>
@@ -503,32 +555,34 @@ export const TopBar: React.FC = () => {
           </div>
         </div>
 
-        {/* Row 2: Slim Integrated TridentAI Tools Strip */}
-        <nav
-          aria-label="Workspace tabs"
-          className="h-8 px-3 bg-[#1B1F26] flex items-center gap-1 overflow-x-auto"
-        >
-          {visibleTabs.map((tab) => {
-            const Icon = tab.icon;
-            const active = activeView === tab.id;
-            return (
-              <button
-                key={tab.id}
-                type="button"
-                onClick={() => setActiveView(tab.id)}
-                aria-current={active ? "page" : undefined}
-                className={`px-2.5 h-6 rounded text-[11px] font-medium flex items-center gap-1.5 transition-colors shrink-0 ${
-                  active
-                    ? "bg-[#2B72C6] text-white font-semibold"
-                    : "text-[#94A3B8] hover:text-white hover:bg-white/[0.06]"
-                }`}
-              >
-                <Icon className="w-3 h-3" />
-                <span>{tab.label}</span>
-              </button>
-            );
-          })}
-        </nav>
+        {/* Row 2: Slim Integrated TridentAI Tools Strip (hidden on phone-portrait: moved to sticky bottom bar; hidden on phone-landscape: inline in Row 1) */}
+        {!isPhonePortrait && !isPhoneLandscape && (
+          <nav
+            aria-label="Workspace tabs"
+            className="h-8 px-3 bg-[#1B1F26] flex items-center gap-1 overflow-x-auto"
+          >
+            {visibleTabs.map((tab) => {
+              const Icon = tab.icon;
+              const active = activeView === tab.id;
+              return (
+                <button
+                  key={tab.id}
+                  type="button"
+                  onClick={() => setActiveView(tab.id)}
+                  aria-current={active ? "page" : undefined}
+                  className={`px-2.5 h-6 rounded text-[11px] font-medium flex items-center gap-1.5 transition-colors shrink-0 ${
+                    active
+                      ? "bg-[#2B72C6] text-white font-semibold"
+                      : "text-[#94A3B8] hover:text-white hover:bg-white/[0.06]"
+                  }`}
+                >
+                  <Icon className="w-3 h-3" />
+                  <span>{tab.label}</span>
+                </button>
+              );
+            })}
+          </nav>
+        )}
       </header>
 
       <SettingsModal open={settingsOpen} onClose={() => setSettingsOpen(false)} />

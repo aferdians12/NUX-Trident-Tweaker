@@ -1,10 +1,12 @@
 import React from "react";
 import { Volume2, GitBranch, ShieldCheck, Terminal } from "lucide-react";
 import { getPlatformFlags } from "@config/platform.android";
+import { useViewportMode } from "@ui/hooks/useViewportMode";
 import { useEditorStore } from "@ui/store/useEditorStore";
 
 export const GlobalBar: React.FC = () => {
   const isAndroidTarget = getPlatformFlags().target === "android";
+  const { isPhone } = useViewportMode();
   const {
     activePreset,
     statusMessage,
@@ -15,6 +17,10 @@ export const GlobalBar: React.FC = () => {
     setDlyRvbRouting,
     toggleProtocolLog,
   } = useEditorStore();
+
+  // On phone portrait, MobileBottomNav renders the non-clipped Quick Mix strip;
+  // on phone landscape, hiding GlobalBar frees 40px of vertical height for knobs.
+  if (isPhone) return null;
 
   return (
     <footer className="h-10 px-4 bg-[#0F1218] border-t border-white/[0.07] flex items-center justify-between gap-4 text-xs shrink-0">

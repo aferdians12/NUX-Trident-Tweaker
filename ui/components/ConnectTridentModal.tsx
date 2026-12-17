@@ -41,9 +41,9 @@ export const ConnectTridentModal: React.FC<ConnectTridentModalProps> = ({
       aria-modal="true"
       aria-label="Connect your NUX Trident"
       data-testid="connect-trident-modal"
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#05070B]/88 backdrop-blur-md select-none"
+      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-[#05070B]/88 backdrop-blur-md select-none"
     >
-      <div className="relative w-full max-w-xl rounded-2xl overflow-hidden border border-amber-500/20 bg-[#0B0E14] shadow-[0_36px_110px_rgba(0,0,0,0.92)]">
+      <div className="relative w-full max-w-xl max-h-[92dvh] overflow-y-auto rounded-2xl border border-amber-500/20 bg-[#0B0E14] shadow-[0_36px_110px_rgba(0,0,0,0.92)]">
         {/* Studio Dark Atmospheric Wallpaper + Warm Tube Glow & Cool Console Ambient Lights */}
         <div
           aria-hidden="true"
