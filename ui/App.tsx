@@ -208,7 +208,7 @@ export const App: React.FC = () => {
   return (
     <div
       data-low-power={lowPowerMode ? "true" : undefined}
-      className="h-screen w-screen flex flex-col bg-[#121418] text-[#E8ECF2] overflow-hidden"
+      className="h-full w-full flex flex-col bg-[#121418] text-[#E8ECF2] overflow-hidden"
     >
       <TopBar />
 

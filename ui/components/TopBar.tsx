@@ -190,7 +190,7 @@ export const TopBar: React.FC = () => {
         <div
           className={`${
             isPhoneLandscape
-              ? "min-h-[42px] px-2 py-0.5 flex-nowrap gap-1.5"
+              ? "min-h-[40px] px-1.5 py-0.5 flex-nowrap gap-1 overflow-x-auto"
               : isPhonePortrait
                 ? "px-2 pt-1.5 pb-1 flex-wrap gap-1.5"
                 : "min-h-[46px] px-2 lg:px-3 py-1 lg:py-0 flex-wrap lg:flex-nowrap gap-1.5 lg:gap-2.5"
@@ -275,7 +275,7 @@ export const TopBar: React.FC = () => {
                 title={fullDraftTitle ?? undefined}
                 onChange={(e) => renamePreset(e.target.value)}
                 className={`bg-transparent text-xs font-semibold text-[#F8FAFC] focus:outline-none min-w-0 ${
-                  isPhonePortrait ? "flex-1 w-auto" : isPhoneLandscape ? "w-24" : "w-32 sm:w-40"
+                  isPhonePortrait ? "flex-1 w-auto" : isPhoneLandscape ? "w-16" : "w-32 sm:w-40"
                 }`}
               />
               {syncingDevice && (
@@ -342,7 +342,9 @@ export const TopBar: React.FC = () => {
                 disabled={past.length === 0 || stageLocked}
                 aria-label="Undo"
                 title="Undo (Ctrl+Z)"
-                className="min-w-[40px] min-h-[40px] lg:min-w-0 lg:min-h-0 px-2 py-1 text-[#CBD5E1] hover:bg-white/[0.08] disabled:opacity-30 flex items-center justify-center"
+                className={`${
+                  isPhoneLandscape ? "min-w-[30px] min-h-[32px] px-1.5" : "min-w-[40px] min-h-[40px] lg:min-w-0 lg:min-h-0 px-2 py-1"
+                } text-[#CBD5E1] hover:bg-white/[0.08] disabled:opacity-30 flex items-center justify-center`}
               >
                 <Undo2 className="w-3.5 h-3.5" />
               </button>
@@ -352,7 +354,9 @@ export const TopBar: React.FC = () => {
                 disabled={future.length === 0 || stageLocked}
                 aria-label="Redo"
                 title="Redo (Ctrl+Y)"
-                className="min-w-[40px] min-h-[40px] lg:min-w-0 lg:min-h-0 px-2 py-1 text-[#CBD5E1] hover:bg-white/[0.08] disabled:opacity-30 border-l border-white/[0.08] flex items-center justify-center"
+                className={`${
+                  isPhoneLandscape ? "min-w-[30px] min-h-[32px] px-1.5" : "min-w-[40px] min-h-[40px] lg:min-w-0 lg:min-h-0 px-2 py-1"
+                } text-[#CBD5E1] hover:bg-white/[0.08] disabled:opacity-30 border-l border-white/[0.08] flex items-center justify-center`}
               >
                 <Redo2 className="w-3.5 h-3.5" />
               </button>
@@ -411,7 +415,7 @@ export const TopBar: React.FC = () => {
           )}
 
           {/* Right: Official PL Slider + Save + Mode + Settings + USB */}
-          <div className={`flex items-center ${isPhonePortrait ? "w-full justify-between gap-1.5" : "gap-1.5 lg:gap-2.5"} shrink-0`}>
+          <div className={`flex items-center ${isPhonePortrait ? "w-full justify-between gap-1" : "gap-1.5 lg:gap-2.5"} shrink-0`}>
 
             {/* PL (Patch Level) Slider (mirrors official "PL [==●--]") */}
             <div className="hidden xl:flex items-center gap-1.5 text-xs">
@@ -437,7 +441,7 @@ export const TopBar: React.FC = () => {
                   ? "Read-Only hardware mode — writes locked"
                   : "Save preset to device (auto-backs up previous slot)"
               }
-              className={`min-h-[40px] lg:min-h-0 px-2.5 py-1 rounded text-xs font-semibold flex items-center gap-1.5 transition-colors disabled:opacity-40 ${
+              className={`${isPhonePortrait ? "min-h-[36px] px-2" : isPhoneLandscape ? "min-h-[34px] px-2.5" : "min-h-[40px] lg:min-h-0 px-2.5 py-1"} rounded text-xs font-semibold flex items-center gap-1 transition-colors disabled:opacity-40 ${
                 dirty
                   ? "bg-[#2B72C6] hover:bg-[#3582DE] text-white"
                   : "bg-[#1B1F26] hover:bg-[#313846] text-[#E2E8F0] border border-white/[0.1]"
@@ -487,7 +491,7 @@ export const TopBar: React.FC = () => {
             {/* Live Sync Status Pill + Stage Mode + Resync Button */}
             <span
               data-testid="sync-status-badge"
-              className={`inline-flex items-center gap-1 px-2 py-0.5 rounded text-[10px] font-medium border ${syncBadgeClass}`}
+              className={`${isPhoneLandscape ? "hidden sm:hidden md:inline-flex" : "inline-flex"} items-center gap-1 px-2 py-0.5 rounded text-[10px] font-medium border ${syncBadgeClass}`}
               title={
                 experimentalWrites
                   ? `Sync status: ${syncBadgeLabel} (Experimental writes ON)`
@@ -506,7 +510,7 @@ export const TopBar: React.FC = () => {
                   onClick={toggleOrientationLock}
                   title={`Orientation: ${orientationLock} (tap to rotate)`}
                   aria-label={`Rotate screen orientation (currently ${orientationLock})`}
-                  className={`lg:hidden ${isPhoneLandscape ? "min-h-[34px] px-2" : "min-h-[40px] px-2"} py-1 rounded text-[11px] font-medium border flex items-center gap-1 bg-[#1B1F26] border-white/[0.1] text-[#CBD5E1] hover:text-white`}
+                  className={`lg:hidden ${isPhoneLandscape ? "min-h-[34px] px-2" : "min-h-[36px] px-2"} py-1 rounded text-[11px] font-medium border flex items-center gap-1 bg-[#1B1F26] border-white/[0.1] text-[#CBD5E1] hover:text-white`}
                 >
                   <RotateCw className="w-3.5 h-3.5 text-sky-300" />
                 </button>
@@ -516,7 +520,7 @@ export const TopBar: React.FC = () => {
                   aria-pressed={stageMode}
                   onClick={toggleStageMode}
                   title="Toggle Landscape Stage Mode"
-                  className={`lg:hidden ${isPhoneLandscape ? "min-h-[34px]" : "min-h-[40px]"} px-2 py-1 rounded text-[11px] font-medium border flex items-center gap-1 ${
+                  className={`lg:hidden ${isPhoneLandscape ? "min-h-[34px]" : "min-h-[36px]"} px-2 py-1 rounded text-[11px] font-medium border flex items-center gap-1 ${
                     stageMode
                       ? "bg-amber-500/20 border-amber-500/45 text-amber-200"
                       : "bg-[#1B1F26] border-white/[0.1] text-[#CBD5E1]"
@@ -534,7 +538,7 @@ export const TopBar: React.FC = () => {
               onClick={() => void resyncActivePreset()}
               title="Resync active preset from device (overwrites local unsaved state)"
               aria-label="Resync from device"
-              className={`${isPhoneLandscape ? "hidden" : "p-1.5"} rounded bg-[#1B1F26] hover:bg-white/[0.1] disabled:opacity-40 border border-white/[0.1] text-[#CBD5E1] hover:text-white transition-colors`}
+              className={`${isPhoneLandscape || (isPhonePortrait && !connected) ? "hidden" : "p-1.5"} rounded bg-[#1B1F26] hover:bg-white/[0.1] disabled:opacity-40 border border-white/[0.1] text-[#CBD5E1] hover:text-white transition-colors`}
             >
               <RefreshCw className="w-3.5 h-3.5" />
             </button>

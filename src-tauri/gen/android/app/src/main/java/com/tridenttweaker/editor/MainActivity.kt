@@ -6,13 +6,13 @@ import android.content.pm.ActivityInfo
 import android.graphics.Color
 import android.os.Bundle
 import android.webkit.WebView
-import androidx.activity.enableEdgeToEdge
+import androidx.core.view.WindowCompat
+import androidx.core.view.WindowInsetsControllerCompat
 
 class MainActivity : TauriActivity() {
   private var bridge: TridentAndroidBridge? = null
 
   override fun onCreate(savedInstanceState: Bundle?) {
-    enableEdgeToEdge()
     val prefs = getSharedPreferences("trident_secure_prefs", Context.MODE_PRIVATE)
     val savedOrientation = prefs.getString("orientation_lock", "portrait") ?: "portrait"
     requestedOrientation = when (savedOrientation) {
@@ -21,6 +21,15 @@ class MainActivity : TauriActivity() {
       else -> ActivityInfo.SCREEN_ORIENTATION_PORTRAIT
     }
     super.onCreate(savedInstanceState)
+    WindowCompat.setDecorFitsSystemWindows(window, true)
+    @Suppress("DEPRECATION")
+    window.statusBarColor = Color.parseColor("#20252E")
+    @Suppress("DEPRECATION")
+    window.navigationBarColor = Color.parseColor("#12161F")
+    WindowInsetsControllerCompat(window, window.decorView).apply {
+      isAppearanceLightStatusBars = false
+      isAppearanceLightNavigationBars = false
+    }
   }
 
   override fun onWebViewCreate(webView: WebView) {
