@@ -29,6 +29,8 @@ import {
   EditBufferStatus,
   isAndroidNativeBridgeAvailable,
   isTridentPortName,
+  OrientationLockMode,
+  setAndroidOrientationLock,
   UnitIrSlot,
   MockDeviceAdapter,
   PresetBackupRecord,
@@ -137,6 +139,7 @@ export interface EditorState {
   beginnerHints: boolean;
   simpleView: boolean;
   lowPowerMode: boolean;
+  orientationLock: OrientationLockMode;
   stageMode: boolean;
   stageLocked: boolean;
   keepAwake: boolean;
@@ -209,6 +212,8 @@ export interface EditorState {
   toggleBeginnerHints: () => void;
   toggleSimpleView: () => void;
   toggleLowPowerMode: () => void;
+  setOrientationLock: (mode: OrientationLockMode) => void;
+  toggleOrientationLock: () => void;
   toggleStageMode: () => void;
   setStageLocked: (locked: boolean) => void;
   toggleKeepAwake: () => void;
@@ -330,6 +335,13 @@ export function createEditorStore(initialAdapter?: DeviceAdapter) {
     beginnerHints: false,
     simpleView: false,
     lowPowerMode: false,
+    orientationLock: (() => {
+      try {
+        const saved = localStorage.getItem("trident.orientationLock.v1");
+        if (saved === "landscape" || saved === "auto" || saved === "portrait") return saved;
+      } catch {}
+      return "portrait";
+    })(),
     stageMode: false,
     stageLocked: false,
     keepAwake: false,
@@ -1792,6 +1804,22 @@ export function createEditorStore(initialAdapter?: DeviceAdapter) {
             patchSharing: f.light.patchSharing,
           },
         };
+      }),
+    setOrientationLock: (mode) => {
+      try {
+        localStorage.setItem("trident.orientationLock.v1", mode);
+      } catch {}
+      setAndroidOrientationLock(mode);
+      set({ orientationLock: mode });
+    },
+    toggleOrientationLock: () =>
+      set((s) => {
+        const next: OrientationLockMode = s.orientationLock === "landscape" ? "portrait" : "landscape";
+        try {
+          localStorage.setItem("trident.orientationLock.v1", next);
+        } catch {}
+        setAndroidOrientationLock(next);
+        return { orientationLock: next };
       }),
     toggleStageMode: () =>
       set((s) => ({

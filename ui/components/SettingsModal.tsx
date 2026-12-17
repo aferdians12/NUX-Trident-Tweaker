@@ -817,19 +817,41 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
               </div>
             </div>
 
-            <div className="flex items-center gap-2">
-              <label htmlFor="settings-lang" className="text-[#94A3B8]">
-                Language
-              </label>
-              <select
-                id="settings-lang"
-                value={language}
-                onChange={(e) => setLanguage(e.target.value)}
-                className="px-2.5 py-1 rounded bg-[#13161C] border border-white/[0.1] text-xs text-[#F1F5F9]"
-              >
-                <option value="English">English</option>
-                <option value="Bahasa Indonesia">Bahasa Indonesia</option>
-              </select>
+            <div className="flex flex-wrap items-center gap-3">
+              <div className="flex items-center gap-2">
+                <label htmlFor="settings-orientation" className="text-[#94A3B8]">
+                  Orientation
+                </label>
+                <select
+                  id="settings-orientation"
+                  data-testid="settings-orientation-select"
+                  value={useEditorStore((s) => s.orientationLock)}
+                  onChange={(e) =>
+                    useEditorStore
+                      .getState()
+                      .setOrientationLock(e.target.value as "portrait" | "landscape" | "auto")
+                  }
+                  className="px-2.5 py-1 rounded bg-[#13161C] border border-white/[0.1] text-xs text-[#F1F5F9]"
+                >
+                  <option value="portrait">Portrait (Locked)</option>
+                  <option value="landscape">Landscape (Locked)</option>
+                  <option value="auto">Auto (System)</option>
+                </select>
+              </div>
+              <div className="flex items-center gap-2">
+                <label htmlFor="settings-lang" className="text-[#94A3B8]">
+                  Language
+                </label>
+                <select
+                  id="settings-lang"
+                  value={language}
+                  onChange={(e) => setLanguage(e.target.value)}
+                  className="px-2.5 py-1 rounded bg-[#13161C] border border-white/[0.1] text-xs text-[#F1F5F9]"
+                >
+                  <option value="English">English</option>
+                  <option value="Bahasa Indonesia">Bahasa Indonesia</option>
+                </select>
+              </div>
             </div>
           </section>
 

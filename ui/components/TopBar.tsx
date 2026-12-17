@@ -19,6 +19,7 @@ import {
   Loader2,
   ListMusic,
   Maximize2,
+  RotateCw,
 } from "lucide-react";
 import { useShallow } from "zustand/react/shallow";
 import { formatSlotLabel } from "@core/index";
@@ -82,6 +83,8 @@ export const TopBar: React.FC = () => {
     setMobilePresetsOpen,
     stageMode,
     toggleStageMode,
+    orientationLock,
+    toggleOrientationLock,
     stageLocked,
     lightExtrasEnabled,
     usbTridentDetected,
@@ -125,6 +128,8 @@ export const TopBar: React.FC = () => {
       setMobilePresetsOpen: s.setMobilePresetsOpen,
       stageMode: s.stageMode,
       toggleStageMode: s.toggleStageMode,
+      orientationLock: s.orientationLock,
+      toggleOrientationLock: s.toggleOrientationLock,
       stageLocked: s.stageLocked,
       lightExtrasEnabled: s.lightExtrasEnabled,
       usbTridentDetected: s.usbTridentDetected,
@@ -494,21 +499,33 @@ export const TopBar: React.FC = () => {
             </span>
 
             {(isTouchLayout || isLandscape) && (
-              <button
-                type="button"
-                data-testid="stage-mode-toggle-btn"
-                aria-pressed={stageMode}
-                onClick={toggleStageMode}
-                title="Toggle Landscape Stage Mode"
-                className={`lg:hidden min-h-[40px] px-2 py-1 rounded text-[11px] font-medium border flex items-center gap-1 ${
-                  stageMode
-                    ? "bg-amber-500/20 border-amber-500/45 text-amber-200"
-                    : "bg-[#1B1F26] border-white/[0.1] text-[#CBD5E1]"
-                }`}
-              >
-                <Maximize2 className="w-3.5 h-3.5" />
-                {!isPhoneLandscape && <span className="hidden sm:inline">Stage</span>}
-              </button>
+              <>
+                <button
+                  type="button"
+                  data-testid="orientation-toggle-btn"
+                  onClick={toggleOrientationLock}
+                  title={`Orientation: ${orientationLock} (tap to rotate)`}
+                  aria-label={`Rotate screen orientation (currently ${orientationLock})`}
+                  className={`lg:hidden ${isPhoneLandscape ? "min-h-[34px] px-2" : "min-h-[40px] px-2"} py-1 rounded text-[11px] font-medium border flex items-center gap-1 bg-[#1B1F26] border-white/[0.1] text-[#CBD5E1] hover:text-white`}
+                >
+                  <RotateCw className="w-3.5 h-3.5 text-sky-300" />
+                </button>
+                <button
+                  type="button"
+                  data-testid="stage-mode-toggle-btn"
+                  aria-pressed={stageMode}
+                  onClick={toggleStageMode}
+                  title="Toggle Landscape Stage Mode"
+                  className={`lg:hidden ${isPhoneLandscape ? "min-h-[34px]" : "min-h-[40px]"} px-2 py-1 rounded text-[11px] font-medium border flex items-center gap-1 ${
+                    stageMode
+                      ? "bg-amber-500/20 border-amber-500/45 text-amber-200"
+                      : "bg-[#1B1F26] border-white/[0.1] text-[#CBD5E1]"
+                  }`}
+                >
+                  <Maximize2 className="w-3.5 h-3.5" />
+                  {!isPhoneLandscape && <span className="hidden sm:inline">Stage</span>}
+                </button>
+              </>
             )}
 
             <button

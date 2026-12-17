@@ -3,6 +3,7 @@ package com.tridenttweaker.editor
 import android.app.Activity
 import android.content.Context
 import android.content.Intent
+import android.content.pm.ActivityInfo
 import android.media.midi.MidiDevice
 import android.media.midi.MidiDeviceInfo
 import android.media.midi.MidiInputPort
@@ -449,5 +450,31 @@ class TridentAndroidBridge(
         notifyOpResult(callbackId, false, e.message ?: "Cloud LLM request failed")
       }
     }
+  }
+
+  @JavascriptInterface
+  fun setOrientationLock(mode: String) {
+    val normalized = when (mode.lowercase()) {
+      "landscape" -> "landscape"
+      "auto" -> "auto"
+      else -> "portrait"
+    }
+    activity.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
+      .edit()
+      .putString("orientation_lock", normalized)
+      .apply()
+    mainHandler.post {
+      activity.requestedOrientation = when (normalized) {
+        "landscape" -> ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE
+        "auto" -> ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED
+        else -> ActivityInfo.SCREEN_ORIENTATION_PORTRAIT
+      }
+    }
+  }
+
+  @JavascriptInterface
+  fun getOrientationLock(): String {
+    return activity.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
+      .getString("orientation_lock", "portrait") ?: "portrait"
   }
 }

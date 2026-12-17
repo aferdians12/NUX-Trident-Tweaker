@@ -7,6 +7,7 @@ import {
   isAndroidNativeBridgeAvailable,
   isTridentPortName,
   onAndroidMidiStateChange,
+  setAndroidOrientationLock,
 } from "@device/index";
 import { TopBar } from "./components/TopBar";
 import { MobileBottomNav } from "./components/MobileBottomNav";
@@ -127,6 +128,7 @@ export const App: React.FC = () => {
   }, [connected, deviceMode, connectModalOpen, setConnectModalOpen]);
 
   useEffect(() => {
+    setAndroidOrientationLock(useEditorStore.getState().orientationLock);
     const boot = async () => {
       const detected = await probeUsbTrident(false);
       if (detected) {
