@@ -1,0 +1,48 @@
+{
+  "pickups": [
+    { "id": "prs-tremonti-s", "brand": "PRS", "family": "PRS SE Signature", "model": "Tremonti \"S\"", "aliases": ["PRS Tremonti S"] },
+    { "id": "prs-narrowfield-dd-s", "brand": "PRS", "family": "PRS Narrowfield", "model": "Narrowfield DD \"S\"", "aliases": ["Narrowfield DD S", "PRS Narrowfield S"] },
+    { "id": "prs-85-15-s", "brand": "PRS", "family": "PRS SE", "model": "85/15 \"S\"", "aliases": ["PRS 85/15 S"] },
+    { "id": "prs-85-15", "brand": "PRS", "family": "PRS Core", "model": "85/15", "aliases": ["PRS 85/15"] },
+    { "id": "prs-tremonti-core", "brand": "PRS", "family": "PRS Core Signature", "model": "Tremonti Treble / Bass", "aliases": ["PRS Tremonti Core"] },
+
+    { "id": "sd-jb-sh4", "brand": "Seymour Duncan", "family": "Humbucker", "model": "JB Model (SH-4)", "aliases": ["SD JB", "SH-4", "TB-4"] },
+    { "id": "sd-jazz-sh2", "brand": "Seymour Duncan", "family": "Humbucker", "model": "Jazz Model (SH-2)", "aliases": ["SD Jazz", "SH-2"] },
+    { "id": "sd-59-sh1", "brand": "Seymour Duncan", "family": "Humbucker", "model": "'59 Model (SH-1)", "aliases": ["SD 59", "SH-1"] },
+    { "id": "sd-distortion-sh6", "brand": "Seymour Duncan", "family": "Humbucker", "model": "Duncan Distortion (SH-6)", "aliases": ["SH-6"] },
+    { "id": "sd-invader-sh8", "brand": "Seymour Duncan", "family": "Humbucker", "model": "Invader (SH-8)", "aliases": ["SH-8"] },
+    { "id": "sd-hot-rails", "brand": "Seymour Duncan", "family": "Single-Coil Sized Humbucker", "model": "Hot Rails", "aliases": ["SHR-1"] },
+
+    { "id": "dimarzio-super-distortion", "brand": "DiMarzio", "family": "Humbucker", "model": "Super Distortion (DP100)", "aliases": ["DP100"] },
+    { "id": "dimarzio-paf-pro", "brand": "DiMarzio", "family": "Humbucker", "model": "PAF Pro (DP151)", "aliases": ["DP151"] },
+    { "id": "dimarzio-tone-zone", "brand": "DiMarzio", "family": "Humbucker", "model": "The Tone Zone (DP155)", "aliases": ["DP155"] },
+    { "id": "dimarzio-evolution", "brand": "DiMarzio", "family": "Humbucker", "model": "Evolution", "aliases": ["DP159"] },
+    { "id": "dimarzio-crunch-lab", "brand": "DiMarzio", "family": "Humbucker", "model": "Crunch Lab / LiquiFire", "aliases": ["DP228"] },
+
+    { "id": "emg-81", "brand": "EMG", "family": "Active Humbucker", "model": "EMG 81", "aliases": ["81"] },
+    { "id": "emg-85", "brand": "EMG", "family": "Active Humbucker", "model": "EMG 85", "aliases": ["85"] },
+    { "id": "emg-60", "brand": "EMG", "family": "Active Humbucker", "model": "EMG 60", "aliases": ["60"] },
+    { "id": "emg-het-set", "brand": "EMG", "family": "Active Humbucker", "model": "EMG JH Het Set", "aliases": ["Het Set"] },
+
+    { "id": "fishman-fluence-modern", "brand": "Fishman", "family": "Fluence Active", "model": "Fluence Modern", "aliases": ["Fishman Modern"] },
+    { "id": "fishman-fluence-classic", "brand": "Fishman", "family": "Fluence Active", "model": "Fluence Classic", "aliases": ["Fishman Classic"] },
+
+    { "id": "lace-sensor-gold", "brand": "Lace", "family": "Lace Sensor", "model": "Lace Sensor Gold", "aliases": ["Lace Gold"] },
+    { "id": "lace-sensor-blue-red", "brand": "Lace", "family": "Lace Sensor", "model": "Lace Sensor Blue / Red", "aliases": ["Lace Red", "Lace Blue"] },
+
+    { "id": "gibson-burstbucker", "brand": "Gibson", "family": "PAF Humbucker", "model": "Burstbucker", "aliases": ["Burstbucker Pro"] },
+    { "id": "gibson-490r-498t", "brand": "Gibson", "family": "Humbucker", "model": "490R / 498T", "aliases": ["498T"] },
+    { "id": "gibson-57-classic", "brand": "Gibson", "family": "PAF Humbucker", "model": "'57 Classic", "aliases": ["57 Classic"] },
+    { "id": "gibson-p90", "brand": "Gibson", "family": "P-90", "model": "P-90", "aliases": ["P90"] },
+
+    { "id": "fender-player-alnico5-strat", "brand": "Fender", "family": "Strat Single-Coil", "model": "Player Series Alnico 5 Strat", "aliases": [] },
+    { "id": "fender-vmod-strat", "brand": "Fender", "family": "Strat Single-Coil", "model": "V-Mod Stratocaster", "aliases": ["V-Mod II Strat"] },
+    { "id": "fender-texas-special", "brand": "Fender", "family": "Strat Single-Coil", "model": "Texas Special", "aliases": ["Fender Texas Specials"] },
+    { "id": "fender-noiseless", "brand": "Fender", "family": "Noiseless Single-Coil", "model": "Noiseless", "aliases": ["Fender Vintage Noiseless"] },
+    { "id": "fender-tele-single", "brand": "Fender", "family": "Tele Single-Coil", "model": "Telecaster Single-Coil", "aliases": ["Fender Tele Pickup"] },
+
+    { "id": "bkp-nailbomb", "brand": "Bare Knuckle", "family": "Humbucker", "model": "Nailbomb", "aliases": ["BKP Nailbomb"] },
+    { "id": "bkp-juggernaut", "brand": "Bare Knuckle", "family": "Humbucker", "model": "Juggernaut", "aliases": ["BKP Juggernaut"] },
+    { "id": "bkp-warpig", "brand": "Bare Knuckle", "family": "Humbucker", "model": "Warpig", "aliases": ["BKP Warpig"] }
+  ]
+}

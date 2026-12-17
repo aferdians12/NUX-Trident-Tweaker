@@ -1,0 +1,39 @@
+{
+  "id": "ltd-viper",
+  "brand": "ESP LTD",
+  "model": "Viper",
+  "series": "Standard",
+  "bodyType": "solid",
+  "scaleLengthMm": 628.65,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "humbucker", "outputClass": "medium", "voicing": "balanced", "pickupModel": "ESP Designed LH-150N", "mode": "full" },
+    { "slot": "bridge", "pickupType": "humbucker", "outputClass": "high", "voicing": "bright", "pickupModel": "ESP Designed LH-150B", "mode": "full" }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "Viper-256 Push-Pull Coil-Split Mode",
+      "positions": [
+        { "slot": "neck", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "ESP Designed LH-150N (Split)", "mode": "coil-split" },
+        { "slot": "bridge", "pickupType": "single-coil", "outputClass": "medium", "voicing": "bright", "pickupModel": "ESP Designed LH-150B (Split)", "mode": "coil-split" }
+      ]
+    },
+    {
+      "name": "Viper-1000 Deluxe Variant (Fishman Fluence Modern)",
+      "positions": [
+        { "slot": "neck", "pickupType": "active-humbucker", "outputClass": "high", "voicing": "balanced", "pickupModel": "Fishman Fluence Modern Alnico", "mode": "other" },
+        { "slot": "bridge", "pickupType": "active-humbucker", "outputClass": "high", "voicing": "bright", "pickupModel": "Fishman Fluence Modern Ceramic", "mode": "other" }
+      ]
+    }
+  ],
+  "selector": "3-way toggle (Master Volume, Master Tone w/ push-pull split)",
+  "variants": [
+    { "yearFrom": 2010, "yearTo": 2025, "differences": "Viper-256: Set-neck mahogany, 24.75\" scale, 24 XJ frets, passive LH-150N/B with push-pull coil-split." },
+    { "yearFrom": 2019, "yearTo": 2025, "differences": "Viper-1000: Set-thru mahogany, 22-24 stainless frets, TonePros TOM, Fishman Fluence Modern or Seymour Duncan." }
+  ],
+  "evidence": [
+    { "field": "scaleLengthMm / pickups / controls", "snippet": "Viper-256 features set-neck mahogany, 24.75\" scale, 24 XJ frets, LH-150N/B pickups with push-pull coil-split.", "sourceUrl": "https://www.espguitars.com/" },
+    { "field": "variants", "snippet": "Viper-1000 Deluxe upgrades to set-thru construction, TonePros locking TOM, and Fishman Fluence Modern.", "sourceUrl": "https://reverb.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

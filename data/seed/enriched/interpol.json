@@ -1,0 +1,23 @@
+{
+  "band": "Interpol",
+  "guitarists": [],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Untitled",
+      "album": "Back to Mine: Adam Freeland",
+      "year": 2005,
+      "guitarist": "",
+      "toneNotes": "Interpol studio track (2005); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    }
+  ]
+}

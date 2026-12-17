@@ -1,0 +1,30 @@
+{
+  "abbreviations": {
+    "ratm": "Rage Against the Machine",
+    "soad": "System of a Down",
+    "gnr": "Guns N' Roses",
+    "rhcp": "Red Hot Chili Peppers",
+    "qotsa": "Queens of the Stone Age",
+    "stp": "Stone Temple Pilots",
+    "acdc": "AC/DC",
+    "a7x": "Avenged Sevenfold",
+    "bfmv": "Bullet for My Valentine",
+    "aic": "Alice in Chains",
+    "ccr": "Creedence Clearwater Revival",
+    "mcr": "My Chemical Romance",
+    "fob": "Fall Out Boy",
+    "cob": "Children of Bodom",
+    "srv": "Stevie Ray Vaughan",
+    "evh": "Eddie Van Halen"
+  },
+  "needsReview": [
+    { "abbr": "lp", "candidate": "Linkin Park", "reason": "2-letter abbreviation; also means Les Paul / Long Play" },
+    { "abbr": "dt", "candidate": "Dream Theater", "reason": "2-letter abbreviation; ambiguous without context" },
+    { "abbr": "pj", "candidate": "Pearl Jam", "reason": "2-letter abbreviation; ambiguous without context" },
+    { "abbr": "ab", "candidate": "Alter Bridge", "reason": "2-letter abbreviation; ambiguous without context" },
+    { "abbr": "vh", "candidate": "Van Halen", "reason": "2-letter abbreviation; ambiguous without context" },
+    { "abbr": "log", "candidate": "Lamb of God", "reason": "Common English word ('log')" },
+    { "abbr": "tdg", "candidate": "Three Days Grace", "reason": "Less universal outside fan forums" },
+    { "abbr": "kol", "candidate": "Kings of Leon", "reason": "Also means Key Opinion Leader" }
+  ]
+}

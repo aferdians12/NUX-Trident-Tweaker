@@ -1,0 +1,86 @@
+{
+  "band": "Bush",
+  "guitarists": [],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Reasons",
+      "album": "Golden State",
+      "year": 2001,
+      "guitarist": "",
+      "toneNotes": "Bush studio track (2001); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "History (Dub Pistols mix)",
+      "album": "Deconstructed",
+      "year": 1997,
+      "guitarist": "",
+      "toneNotes": "Bush studio track (1997); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Bonedriven (Mekon/Beat Me Clever mix)",
+      "album": "Deconstructed",
+      "year": 1997,
+      "guitarist": "",
+      "toneNotes": "Bush studio track (1997); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Out of This World",
+      "album": "Golden State",
+      "year": 2001,
+      "guitarist": "",
+      "toneNotes": "Bush studio track (2001); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Solutions",
+      "album": "Golden State",
+      "year": 2001,
+      "guitarist": "",
+      "toneNotes": "Bush studio track (2001); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Machinehead",
+      "album": "ESPN Presents: Jock Rock 2000",
+      "year": 1999,
+      "guitarist": "",
+      "toneNotes": "Bush studio track (1999); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Prizefighter",
+      "album": "The Science of Things",
+      "year": 1999,
+      "guitarist": "",
+      "toneNotes": "Bush studio track (1999); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Got to Leave the City",
+      "album": "Bush",
+      "year": 1970,
+      "guitarist": "",
+      "toneNotes": "Bush studio track (1970); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    }
+  ]
+}

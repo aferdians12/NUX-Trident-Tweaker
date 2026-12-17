@@ -1,0 +1,86 @@
+{
+  "band": "Def Leppard",
+  "guitarists": [],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Hysteria",
+      "album": "Unplugged and Unshaved",
+      "year": 1995,
+      "guitarist": "",
+      "toneNotes": "Def Leppard studio track (1995); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Kiss the Day",
+      "album": "X",
+      "year": 2002,
+      "guitarist": "",
+      "toneNotes": "Def Leppard studio track (2002); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Overture",
+      "album": "Warchild",
+      "year": 1996,
+      "guitarist": "",
+      "toneNotes": "Def Leppard studio track (1996); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Got to See the Lights",
+      "album": "Warchild",
+      "year": 1996,
+      "guitarist": "",
+      "toneNotes": "Def Leppard studio track (1996); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Tear It Down",
+      "album": "Los Angeles 1992",
+      "year": 1994,
+      "guitarist": "",
+      "toneNotes": "Def Leppard studio track (1994); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Heartbeat",
+      "album": "Yeah! Bonus CD With Backstage Interviews",
+      "year": 2006,
+      "guitarist": "",
+      "toneNotes": "Def Leppard studio track (2006); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Never Say Goodbye",
+      "album": "The Ballad Album",
+      "year": 2006,
+      "guitarist": "",
+      "toneNotes": "Def Leppard studio track (2006); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Where Does Love Go When It Dies",
+      "album": "The Ballad Album",
+      "year": 2006,
+      "guitarist": "",
+      "toneNotes": "Def Leppard studio track (2006); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    }
+  ]
+}

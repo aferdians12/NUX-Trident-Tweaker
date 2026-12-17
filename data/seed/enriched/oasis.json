@@ -1,0 +1,296 @@
+{
+  "band": "Oasis",
+  "guitarists": [
+    {
+      "name": "Noel Gallagher",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+          "evidence": "messing around\". === Guitars === Electric guitars Epiphone Les Paul – Gallagher played a cherry sunburst"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+          "evidence": "the Smiths' album The Queen Is Dead. Fender Telecaster – Gallagher uses several, one of which,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+          "evidence": "Depp as a birthday present. Epiphone Casino Gibson ES-355 Vintage Model – Since 2001, this has"
+        },
+        {
+          "type": "pedal",
+          "name": "Ibanez Tube Screamer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+          "evidence": "number of effects, but singled out the Ibanez Tube Screamer. === Amplification === Gallagher has said"
+        }
+      ],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification with Ibanez Tube Screamer.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Rock ’n’ Roll Star",
+      "album": "Familiar to Millions",
+      "year": 2000,
+      "guitarist": "Noel Gallagher",
+      "toneNotes": "Oasis studio track (2000); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification with Ibanez Tube Screamer.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+          "evidence": "messing around\". === Guitars === Electric guitars Epiphone Les Paul – Gallagher played a cherry sunburst"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+          "evidence": "the Smiths' album The Queen Is Dead. Fender Telecaster – Gallagher uses several, one of which,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+          "evidence": "Depp as a birthday present. Epiphone Casino Gibson ES-355 Vintage Model – Since 2001, this has"
+        }
+      ]
+    },
+    {
+      "title": "Dyer Wanna Be a Spaceman",
+      "album": "Unplugged, Vol.2",
+      "year": 1996,
+      "guitarist": "Noel Gallagher",
+      "toneNotes": "Oasis studio track (1996); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification with Ibanez Tube Screamer.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+          "evidence": "messing around\". === Guitars === Electric guitars Epiphone Les Paul – Gallagher played a cherry sunburst"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+          "evidence": "the Smiths' album The Queen Is Dead. Fender Telecaster – Gallagher uses several, one of which,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+          "evidence": "Depp as a birthday present. Epiphone Casino Gibson ES-355 Vintage Model – Since 2001, this has"
+        }
+      ]
+    },
+    {
+      "title": "Chipper Sob",
+      "album": "Unplugged, Vol.2",
+      "year": 1996,
+      "guitarist": "Noel Gallagher",
+      "toneNotes": "Oasis studio track (1996); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification with Ibanez Tube Screamer.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+          "evidence": "messing around\". === Guitars === Electric guitars Epiphone Les Paul – Gallagher played a cherry sunburst"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+          "evidence": "the Smiths' album The Queen Is Dead. Fender Telecaster – Gallagher uses several, one of which,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+          "evidence": "Depp as a birthday present. Epiphone Casino Gibson ES-355 Vintage Model – Since 2001, this has"
+        }
+      ]
+    },
+    {
+      "title": "Stand by Me",
+      "album": "Was het nu 70 of 80 of 90?",
+      "year": 1999,
+      "guitarist": "Noel Gallagher",
+      "toneNotes": "Oasis studio track (1999); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification with Ibanez Tube Screamer.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+          "evidence": "messing around\". === Guitars === Electric guitars Epiphone Les Paul – Gallagher played a cherry sunburst"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+          "evidence": "the Smiths' album The Queen Is Dead. Fender Telecaster – Gallagher uses several, one of which,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+          "evidence": "Depp as a birthday present. Epiphone Casino Gibson ES-355 Vintage Model – Since 2001, this has"
+        }
+      ]
+    },
+    {
+      "title": "The Swamp Song",
+      "album": "…There and Then",
+      "year": 1996,
+      "guitarist": "Noel Gallagher",
+      "toneNotes": "Oasis studio track (1996); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification with Ibanez Tube Screamer.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+          "evidence": "messing around\". === Guitars === Electric guitars Epiphone Les Paul – Gallagher played a cherry sunburst"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+          "evidence": "the Smiths' album The Queen Is Dead. Fender Telecaster – Gallagher uses several, one of which,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+          "evidence": "Depp as a birthday present. Epiphone Casino Gibson ES-355 Vintage Model – Since 2001, this has"
+        }
+      ]
+    },
+    {
+      "title": "Hello",
+      "album": "…There and Then",
+      "year": 1996,
+      "guitarist": "Noel Gallagher",
+      "toneNotes": "Oasis studio track (1996); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification with Ibanez Tube Screamer.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+          "evidence": "messing around\". === Guitars === Electric guitars Epiphone Les Paul – Gallagher played a cherry sunburst"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+          "evidence": "the Smiths' album The Queen Is Dead. Fender Telecaster – Gallagher uses several, one of which,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+          "evidence": "Depp as a birthday present. Epiphone Casino Gibson ES-355 Vintage Model – Since 2001, this has"
+        }
+      ]
+    },
+    {
+      "title": "Morning Glory",
+      "album": "…There and Then",
+      "year": 1996,
+      "guitarist": "Noel Gallagher",
+      "toneNotes": "Oasis studio track (1996); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification with Ibanez Tube Screamer.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+          "evidence": "messing around\". === Guitars === Electric guitars Epiphone Les Paul – Gallagher played a cherry sunburst"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+          "evidence": "the Smiths' album The Queen Is Dead. Fender Telecaster – Gallagher uses several, one of which,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+          "evidence": "Depp as a birthday present. Epiphone Casino Gibson ES-355 Vintage Model – Since 2001, this has"
+        }
+      ]
+    },
+    {
+      "title": "Songbird",
+      "album": "Lord Don't Slow Me Down",
+      "year": 2007,
+      "guitarist": "Noel Gallagher",
+      "toneNotes": "Oasis studio track (2007); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification with Ibanez Tube Screamer.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+          "evidence": "messing around\". === Guitars === Electric guitars Epiphone Les Paul – Gallagher played a cherry sunburst"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+          "evidence": "the Smiths' album The Queen Is Dead. Fender Telecaster – Gallagher uses several, one of which,"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noel_Gallagher",
+          "evidence": "Depp as a birthday present. Epiphone Casino Gibson ES-355 Vintage Model – Since 2001, this has"
+        }
+      ]
+    }
+  ]
+}

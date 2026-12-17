@@ -1,0 +1,32 @@
+{
+  "id": "gibson-sg-standard",
+  "brand": "Gibson",
+  "model": "SG Standard",
+  "series": "Standard",
+  "bodyType": "solid",
+  "scaleLengthMm": 628.65,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "humbucker", "outputClass": "medium", "voicing": "balanced", "pickupModel": "Gibson 490R (Alnico II)", "mode": "full" },
+    { "slot": "bridge", "pickupType": "humbucker", "outputClass": "medium", "voicing": "balanced", "pickupModel": "Gibson 490T (Alnico II)", "mode": "full" }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "SG Standard '61 Variant (Burstbucker 61R / 61T)",
+      "positions": [
+        { "slot": "neck", "pickupType": "humbucker", "outputClass": "low", "voicing": "balanced", "pickupModel": "Gibson Burstbucker 61R (Alnico II)", "mode": "other" },
+        { "slot": "bridge", "pickupType": "humbucker", "outputClass": "medium", "voicing": "bright", "pickupModel": "Gibson Burstbucker 61T (Alnico II)", "mode": "other" }
+      ]
+    }
+  ],
+  "selector": "3-way toggle (2 Volume, 2 Tone)",
+  "variants": [
+    { "yearFrom": 2019, "yearTo": 2025, "differences": "SG Standard: Rounded C neck, batwing pickguard, 490R & 490T pickups, Nashville Tune-O-Matic." },
+    { "yearFrom": 2019, "yearTo": 2025, "differences": "SG Standard '61: SlimTaper neck, small teardrop pickguard, unpotted 61R & 61T Burstbuckers, ABR-1 bridge." }
+  ],
+  "evidence": [
+    { "field": "bodyWood / scaleLengthMm / variants", "snippet": "Solid mahogany body, 24.75\" scale, rosewood fingerboard; Standard vs '61 small-guard variants.", "sourceUrl": "https://aeonicfrets.com/" },
+    { "field": "pickups", "snippet": "Standard uses 490R/490T Alnico II humbuckers; '61 uses unpotted 61R/61T vintage PAF pickups.", "sourceUrl": "https://resyn.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

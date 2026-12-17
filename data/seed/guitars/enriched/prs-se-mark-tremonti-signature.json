@@ -1,0 +1,112 @@
+{
+  "id": "prs-se-mark-tremonti-signature",
+  "brand": "PRS",
+  "model": "PRS SE Mark Tremonti Signature",
+  "series": "SE",
+  "owner": true,
+  "priority": 0,
+  "bodyType": "solid",
+  "bodyWood": "Mahogany back with beveled maple top and flame maple veneer",
+  "neckConstruction": "Maple neck, Wide Thin profile, rosewood fretboard",
+  "scaleLengthMm": 635,
+  "scaleLengthInches": 25,
+  "frets": 22,
+  "strings": 6,
+  "activeElectronics": false,
+  "tremoloType": "PRS Patented Tremolo, Molded with Trem-Up Route",
+  "controls": "Dual Volume, Dual Tone (per pickup), 3-way toggle switch on upper bout (no coil-split)",
+  "selector": "3-way toggle",
+  "tuningDefault": null,
+  "factoryStringGauge": null,
+  "ownerActiveVariantId": "prs-se-tremonti-trem-up-2021",
+  "ownerPreferences": {
+    "year": 2021,
+    "origin": "Made in Korea",
+    "pickupsStock": true,
+    "stringGauge": "0.010",
+    "tuning": "E Standard",
+    "preferredPositions": ["bridge"]
+  },
+  "defaultPickupConfig": [
+    {
+      "slot": "neck",
+      "pickupType": "humbucker",
+      "outputClass": "high",
+      "voicing": "balanced",
+      "pickupModel": "PRS Tremonti \"S\" Bass",
+      "mode": "full"
+    },
+    {
+      "slot": "bridge",
+      "pickupType": "humbucker",
+      "outputClass": "high",
+      "voicing": "balanced",
+      "pickupModel": "PRS Tremonti \"S\" Treble",
+      "mode": "full"
+    }
+  ],
+  "pickupSpecs": {
+    "magnetType": "Ceramic",
+    "dcResistanceOhm": null
+  },
+  "variants": [
+    {
+      "id": "prs-se-tremonti-stoptail",
+      "yearFrom": null,
+      "yearTo": null,
+      "differences": "Fixed stoptail bridge variant (no trem-up route); more direct attack for drop tunings.",
+      "confidence": "INFERRED"
+    },
+    {
+      "id": "prs-se-tremonti-trem-up-2021",
+      "yearFrom": 2021,
+      "yearTo": 2021,
+      "differences": "Owner active variant (2021, Made in Korea): PRS Patented Tremolo Molded with Trem-Up Route, beveled maple top/flame veneer over mahogany, Tremonti \"S\" ceramic humbuckers.",
+      "confidence": "CONFIRMED"
+    }
+  ],
+  "derivedTraits": {
+    "brightness": {
+      "value": "balanced-to-bright",
+      "reason": "Ceramic-magnet Tremonti \"S\" humbuckers paired with maple neck and 25\" scale deliver articulate highs without shrillness."
+    },
+    "output": {
+      "value": "high",
+      "reason": "Tremonti \"S\" ceramic humbuckers are voiced for high-output rock and metal gain."
+    },
+    "lowMidWeight": {
+      "value": "full-to-heavy",
+      "reason": "Singlecut mahogany back with maple top and dual humbuckers produce thick low-mid punch."
+    },
+    "noise": {
+      "value": "quiet",
+      "reason": "Dual full-size passive humbuckers cancel 60 Hz hum even under high gain."
+    },
+    "sustainFeel": {
+      "value": "high-compressed",
+      "reason": "High-output ceramic humbuckers and solid singlecut body naturally compress and sustain under distortion."
+    },
+    "lowEndScaleTuningNote": {
+      "value": "tight-moderate (25\" scale, .010 gauge, E Standard)",
+      "reason": "25\" (635 mm) scale sits between Gibson 24.75\" and Fender 25.5\"; tight enough for heavy rhythm on .010s."
+    }
+  },
+  "evidence": [
+    {
+      "field": "bodyWood / neck / scaleLengthMm / frets / tremoloType / controls",
+      "snippet": "25\" scale, 22 frets, mahogany back, beveled maple top, Wide Thin maple neck, PRS Patented Tremolo with Trem-Up Route.",
+      "sourceUrl": "https://prsguitars.com/"
+    },
+    {
+      "field": "defaultPickupConfig / controls",
+      "snippet": "Tremonti \"S\" treble and bass humbuckers with dual volume, dual tone, and 3-way upper-bout toggle switch.",
+      "sourceUrl": "https://www.sweetwater.com/"
+    },
+    {
+      "field": "pickupSpecs.magnetType / outputClass",
+      "snippet": "Tremonti \"S\" pickups use ceramic magnets voiced for high-output, tight compression, and articulate mids.",
+      "sourceUrl": "https://prsguitars.com/"
+    }
+  ],
+  "confidence": "CONFIRMED"
+}

@@ -1,0 +1,18 @@
+{
+  "band": "Avenged Sevenfold",
+  "guitarists": [
+    {
+      "name": "Synyster Gates",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": []
+}

@@ -1,0 +1,53 @@
+{
+  "id": "jackson-king-v",
+  "brand": "Jackson",
+  "model": "King V",
+  "series": "USA / Pro / X Series",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    {
+      "slot": "neck",
+      "pickupType": "humbucker",
+      "outputClass": "medium",
+      "voicing": "balanced",
+      "pickupModel": "Seymour Duncan '59 SH-1N / Jazz SH-2N",
+      "mode": "full"
+    },
+    {
+      "slot": "bridge",
+      "pickupType": "humbucker",
+      "outputClass": "high",
+      "voicing": "bright",
+      "pickupModel": "Seymour Duncan JB TB-4",
+      "mode": "full"
+    }
+  ],
+  "selector": "3-way toggle",
+  "variants": [
+    {
+      "yearFrom": 2010,
+      "yearTo": 2025,
+      "differences": "USA Select KV2: neck-thru quartersawn maple, alder wings, Original Floyd Rose, Seymour Duncan JB/'59."
+    },
+    {
+      "yearFrom": 2010,
+      "yearTo": 2025,
+      "differences": "KV2T King V hardtail variant with TonePros adjustable string-through-body bridge instead of Floyd Rose."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "scaleLengthMm",
+      "snippet": "25.5-inch scale neck-through quartersawn maple neck, alder body wings, and 12-16 inch compound ebony fretboard.",
+      "sourceUrl": "https://www.sweetwater.com/store/detail/KV2BLK--jackson-usa-select-king-v-kv2-black"
+    },
+    {
+      "field": "defaultPickupConfig",
+      "snippet": "Equipped with Seymour Duncan JB TB-4 bridge and '59 SH-1N or Jazz SH-2N neck humbuckers.",
+      "sourceUrl": "https://www.thomannmusic.com/jackson_usa_kv2_king_v_bk.htm"
+    }
+  ],
+  "confidence": "CONFIRMED"
+}

@@ -1,0 +1,310 @@
+{
+  "band": "Whitesnake",
+  "guitarists": [
+    {
+      "name": "John Sykes",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "clean tones, he often used a 1961 Fender Stratocaster. When he first joined Thin Lizzy, Sykes"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "released a limited line of John Sykes Signature Les Pauls, which were modelled after his 1978"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "Gibson Les Paul Goldtop, and a 1965 Fender Telecaster, among many others. Sykes used Ernie Ball"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "Blue Murder's later tours, Sykes used a Mesa/Boogie Dual Rectifier, before switching to Marshall JCM800s. Later"
+        },
+        {
+          "type": "amp",
+          "name": "Peavey 5150 / 6505",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "switching to Marshall JCM800s. Later he used EVH 5150 III amplifiers and cabinets. During live performances,"
+        },
+        {
+          "type": "pedal",
+          "name": "Boss CE-1 / CE-2 Chorus",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "ykes used a variety of rack‐mounted chorus and delay effects. During his first stint with Thin"
+        }
+      ],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain centered on Mesa/Boogie Dual Rectifier and Peavey 5150 / 6505 with Boss CE-1 / CE-2 Chorus.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": [
+    {
+      "title": "All for Love (edit)",
+      "album": "Compilation Rock Hard 76",
+      "year": 2008,
+      "guitarist": "John Sykes",
+      "toneNotes": "Whitesnake studio track (2008); Classic rock dynamic breakup and singing midrange sustain centered on Mesa/Boogie Dual Rectifier and Peavey 5150 / 6505 with Boss CE-1 / CE-2 Chorus.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "clean tones, he often used a 1961 Fender Stratocaster. When he first joined Thin Lizzy, Sykes"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "released a limited line of John Sykes Signature Les Pauls, which were modelled after his 1978"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "Gibson Les Paul Goldtop, and a 1965 Fender Telecaster, among many others. Sykes used Ernie Ball"
+        }
+      ]
+    },
+    {
+      "title": "Lounge Lizards (Unfinished Symphonies)",
+      "album": "Slide It In (The Ultimate Special Edition)",
+      "year": 2019,
+      "guitarist": "John Sykes",
+      "toneNotes": "Whitesnake studio track (2019); Classic rock dynamic breakup and singing midrange sustain centered on Mesa/Boogie Dual Rectifier and Peavey 5150 / 6505 with Boss CE-1 / CE-2 Chorus.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "clean tones, he often used a 1961 Fender Stratocaster. When he first joined Thin Lizzy, Sykes"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "released a limited line of John Sykes Signature Les Pauls, which were modelled after his 1978"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "Gibson Les Paul Goldtop, and a 1965 Fender Telecaster, among many others. Sykes used Ernie Ball"
+        }
+      ]
+    },
+    {
+      "title": "Love for Sale",
+      "album": "Ready an' Willing",
+      "year": 2010,
+      "guitarist": "John Sykes",
+      "toneNotes": "Whitesnake studio track (2010); Classic rock dynamic breakup and singing midrange sustain centered on Mesa/Boogie Dual Rectifier and Peavey 5150 / 6505 with Boss CE-1 / CE-2 Chorus.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "clean tones, he often used a 1961 Fender Stratocaster. When he first joined Thin Lizzy, Sykes"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "released a limited line of John Sykes Signature Les Pauls, which were modelled after his 1978"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "Gibson Les Paul Goldtop, and a 1965 Fender Telecaster, among many others. Sykes used Ernie Ball"
+        }
+      ]
+    },
+    {
+      "title": "Steal Your Heart Away",
+      "album": "The Blues Album",
+      "year": 2021,
+      "guitarist": "John Sykes",
+      "toneNotes": "Whitesnake studio track (2021); Classic rock dynamic breakup and singing midrange sustain centered on Mesa/Boogie Dual Rectifier and Peavey 5150 / 6505 with Boss CE-1 / CE-2 Chorus.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "clean tones, he often used a 1961 Fender Stratocaster. When he first joined Thin Lizzy, Sykes"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "released a limited line of John Sykes Signature Les Pauls, which were modelled after his 1978"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "Gibson Les Paul Goldtop, and a 1965 Fender Telecaster, among many others. Sykes used Ernie Ball"
+        }
+      ]
+    },
+    {
+      "title": "Crying in the Rain",
+      "album": "Slip of the Tongue: 30th Anniversary Remaster MMXIX",
+      "year": 2019,
+      "guitarist": "John Sykes",
+      "toneNotes": "Whitesnake studio track (2019); Classic rock dynamic breakup and singing midrange sustain centered on Mesa/Boogie Dual Rectifier and Peavey 5150 / 6505 with Boss CE-1 / CE-2 Chorus.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "clean tones, he often used a 1961 Fender Stratocaster. When he first joined Thin Lizzy, Sykes"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "released a limited line of John Sykes Signature Les Pauls, which were modelled after his 1978"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "Gibson Les Paul Goldtop, and a 1965 Fender Telecaster, among many others. Sykes used Ernie Ball"
+        }
+      ]
+    },
+    {
+      "title": "Adagio for Strato",
+      "album": "Slip of the Tongue: 30th Anniversary Remaster MMXIX",
+      "year": 2019,
+      "guitarist": "John Sykes",
+      "toneNotes": "Whitesnake studio track (2019); Classic rock dynamic breakup and singing midrange sustain centered on Mesa/Boogie Dual Rectifier and Peavey 5150 / 6505 with Boss CE-1 / CE-2 Chorus.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "clean tones, he often used a 1961 Fender Stratocaster. When he first joined Thin Lizzy, Sykes"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "released a limited line of John Sykes Signature Les Pauls, which were modelled after his 1978"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "Gibson Les Paul Goldtop, and a 1965 Fender Telecaster, among many others. Sykes used Ernie Ball"
+        }
+      ]
+    },
+    {
+      "title": "Outlaw",
+      "album": "Lovehunter / Saints An' Sinners",
+      "year": 2001,
+      "guitarist": "John Sykes",
+      "toneNotes": "Whitesnake studio track (2001); Classic rock dynamic breakup and singing midrange sustain centered on Mesa/Boogie Dual Rectifier and Peavey 5150 / 6505 with Boss CE-1 / CE-2 Chorus.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "clean tones, he often used a 1961 Fender Stratocaster. When he first joined Thin Lizzy, Sykes"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "released a limited line of John Sykes Signature Les Pauls, which were modelled after his 1978"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "Gibson Les Paul Goldtop, and a 1965 Fender Telecaster, among many others. Sykes used Ernie Ball"
+        }
+      ]
+    },
+    {
+      "title": "Here I Go Again",
+      "album": "Lovehunter / Saints An' Sinners",
+      "year": 2001,
+      "guitarist": "John Sykes",
+      "toneNotes": "Whitesnake studio track (2001); Classic rock dynamic breakup and singing midrange sustain centered on Mesa/Boogie Dual Rectifier and Peavey 5150 / 6505 with Boss CE-1 / CE-2 Chorus.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "clean tones, he often used a 1961 Fender Stratocaster. When he first joined Thin Lizzy, Sykes"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "released a limited line of John Sykes Signature Les Pauls, which were modelled after his 1978"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Sykes",
+          "evidence": "Gibson Les Paul Goldtop, and a 1965 Fender Telecaster, among many others. Sykes used Ernie Ball"
+        }
+      ]
+    }
+  ]
+}

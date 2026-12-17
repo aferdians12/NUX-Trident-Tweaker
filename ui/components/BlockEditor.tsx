@@ -1,0 +1,707 @@
+import React, { Suspense, useEffect, useMemo, useState } from "react";
+import { useShallow } from "zustand/react/shallow";
+import { Power, Info, Search, ChevronDown, Users, BookOpen, X, Lightbulb } from "lucide-react";
+import {
+  BLOCK_CATALOG,
+  formatGearDisplay,
+  GearCatalogEntry,
+  getGearEntry,
+  getModelParameters,
+  resolveEffectiveSkin,
+  resolveGearSearch,
+  SkinBrief,
+} from "@core/index";
+import {
+  MiniSkinThumbnail,
+  PowerAmpModule,
+  SkinEnclosure,
+  StudioRigPreview,
+} from "@ui/skins/index";
+import { BEGINNER_BLOCK_HINTS } from "@ui/theme";
+import { useViewportMode } from "@ui/hooks/useViewportMode";
+import {
+  getStudioAtmosphere,
+  StudioBackdropOverlay,
+} from "../skins/studioBackdrop";
+import {
+  CabClipboard,
+  CabContextMenu,
+  CabPasteDiffModal,
+  CabSettingsDrawer,
+  buildCabPasteDiff,
+  validateCabClipboard,
+} from "./CabContextMenu";
+import { useEditorStore } from "@ui/store/useEditorStore";
+
+const LazyCabIrModal = React.lazy(() =>
+  import("./CabIrModal").then((m) => ({ default: m.CabIrModal })),
+);
+
+export const BlockEditor: React.FC = () => {
+  const {
+    activePreset,
+    unitIrSlots,
+    patchRevision,
+    unknownParamKeys,
+    recheckActivePreset,
+    selectedBlock,
+    selectBlock,
+    setParameter,
+    toggleBlockEnabled,
+    setBlockModel,
+    selectUserIr,
+    namingMode,
+    beginnerHints,
+    simpleView,
+    stageLocked,
+    canUndo,
+    canRedo,
+    undo,
+    redo,
+  } = useEditorStore(
+    useShallow((s) => ({
+      activePreset: s.activePreset,
+      unitIrSlots: s.unitIrSlots,
+      patchRevision: s.patchRevision,
+      unknownParamKeys: s.unknownParamKeys,
+      recheckActivePreset: s.recheckActivePreset,
+      selectedBlock: s.selectedBlock,
+      selectBlock: s.selectBlock,
+      setParameter: s.setParameter,
+      toggleBlockEnabled: s.toggleBlockEnabled,
+      setBlockModel: s.setBlockModel,
+      selectUserIr: s.selectUserIr,
+      namingMode: s.namingMode,
+      beginnerHints: s.beginnerHints,
+      simpleView: s.simpleView,
+      stageLocked: s.stageLocked,
+      canUndo: s.past.length > 0,
+      canRedo: s.future.length > 0,
+      undo: s.undo,
+      redo: s.redo,
+    }))
+  );
+  const { isTouchLayout, isPhone } = useViewportMode();
+  const isTouchDevice =
+    isTouchLayout ||
+    (typeof window !== "undefined" &&
+      (navigator.maxTouchPoints > 0 || Boolean(window.matchMedia?.("(pointer: coarse)")?.matches)));
+
+  const [pickerOpen, setPickerOpen] = useState(false);
+  const [pickerSearch, setPickerSearch] = useState("");
+  const [inspectedEntry, setInspectedEntry] = useState<GearCatalogEntry | null>(null);
+  const [cabMenuPos, setCabMenuPos] = useState<{ x: number; y: number } | null>(null);
+  const [cabSettingsOpen, setCabSettingsOpen] = useState(false);
+  const [cabClipboard, setCabClipboard] = useState<CabClipboard | null>(null);
+  const [pasteDiffOpen, setPasteDiffOpen] = useState(false);
+  const [irModalOpen, setIrModalOpen] = useState(false);
+  const [droppedIrFile, setDroppedIrFile] = useState<File | null>(null);
+
+  // Reset transient panel state whenever patchRevision or selectedBlock changes
+  useEffect(() => {
+    setInspectedEntry(null);
+    setPickerOpen(false);
+    setPickerSearch("");
+    setCabMenuPos(null);
+  }, [patchRevision, selectedBlock]);
+
+  const meta = BLOCK_CATALOG[selectedBlock];
+  const blockState = activePreset.blocks[selectedBlock];
+  const currentModel = meta.models.find((m) => m.id === blockState.modelId) ?? meta.models[0];
+  const allParams = getModelParameters(selectedBlock, blockState.modelId);
+
+  // Mirror official NUX Trident Editor: split AMP Bias/Level into the floating POWER AMP tube unit
+  const isAmpBlock = selectedBlock === "AMP";
+  const powerAmpParams = isAmpBlock
+    ? allParams.filter((p) => /^(bias|level)$/i.test(p.label.trim()))
+    : [];
+  const mainFaceplateParams =
+    isAmpBlock && powerAmpParams.length > 0
+      ? allParams.filter((p) => !/^(bias|level)$/i.test(p.label.trim()))
+      : allParams;
+
+  const activeUserIrName =
+    activePreset.blocks.CAB.modelId === 29 && activePreset.irName?.trim()
+      ? activePreset.irName.trim()
+      : "";
+
+  const activeGearEntry = getGearEntry(selectedBlock, blockState.modelId);
+  const baseDisplay = activeGearEntry
+    ? formatGearDisplay(activeGearEntry, namingMode)
+    : {
+        primaryName: currentModel.name,
+        secondaryLine: `Based on: ${currentModel.name}`,
+        confidence: currentModel.confidence,
+        isUnverified: currentModel.confidence === "UNVERIFIED",
+      };
+  const display =
+    selectedBlock === "CAB" && activeUserIrName
+      ? {
+          ...baseDisplay,
+          primaryName: activeUserIrName,
+          secondaryLine: "User IR · NUX: USER",
+        }
+      : baseDisplay;
+
+  const baseActiveSkin = resolveEffectiveSkin(activeGearEntry);
+  const toClassicSkin = (skin: SkinBrief): SkinBrief => ({
+    ...skin,
+    family: "classic",
+    knobStyle: "fluted-stomp",
+    palette: {
+      ...skin.palette,
+      enclosure: "#181C24",
+      faceplate: "#212631",
+      accent: "#38BDF8",
+      labelText: "#E2E8F0",
+      knobBody: "#11151C",
+      knobPointer: "#F59E0B",
+    },
+    materials: {
+      ...skin.materials,
+      enclosureTexture: "anodized-rack",
+      faceplateFinish: "brushed-dark",
+      grillePattern: "none",
+    },
+  });
+  const themedSkin =
+    selectedBlock === "CAB" && activeUserIrName
+      ? {
+          ...baseActiveSkin,
+          typographyVibe: {
+            ...baseActiveSkin.typographyVibe,
+            displayTitle: activeUserIrName,
+          },
+        }
+      : baseActiveSkin;
+  const activeSkin = simpleView ? toClassicSkin(themedSkin) : themedSkin;
+
+  // Studio Rig Preview always reflects the preset's live AMP + CAB + Mic
+  const ampEntry = getGearEntry("AMP", activePreset.blocks.AMP.modelId);
+  const cabEntry = getGearEntry("CAB", activePreset.blocks.CAB.modelId);
+  const ampSkin = resolveEffectiveSkin(ampEntry);
+  const baseCabSkin = resolveEffectiveSkin(cabEntry);
+  const cabSkin = activeUserIrName
+    ? {
+        ...baseCabSkin,
+        typographyVibe: {
+          ...baseCabSkin.typographyVibe,
+          displayTitle: activeUserIrName,
+        },
+      }
+    : baseCabSkin;
+  const ampDisp = ampEntry ? formatGearDisplay(ampEntry, namingMode).primaryName : "AMP";
+  const cabDisp =
+    activeUserIrName || (cabEntry ? formatGearDisplay(cabEntry, namingMode).primaryName : "CAB");
+  const cabSpecs = getModelParameters("CAB", activePreset.blocks.CAB.modelId);
+  const micSpec = cabSpecs.find((s) => /mic\s*type/i.test(s.label));
+  const micPosSpec = cabSpecs.find((s) => /mic\s*pos/i.test(s.label));
+  const micVal = micSpec ? activePreset.blocks.CAB.params[micSpec.key] ?? micSpec.defaultValue : 1;
+  const micPosVal = micPosSpec
+    ? activePreset.blocks.CAB.params[micPosSpec.key] ?? micPosSpec.defaultValue
+    : 0;
+  const micLabel = micSpec?.enumValues?.[micVal - (micSpec.min ?? 1)] ?? "SM57";
+  const micPosLabel = micPosSpec?.enumValues?.[micPosVal - (micPosSpec.min ?? 0)] ?? "CENTER";
+
+  const filteredModels = useMemo(() => {
+    return resolveGearSearch(pickerSearch, selectedBlock);
+  }, [pickerSearch, selectedBlock]);
+
+  const detailEntry =
+    inspectedEntry && inspectedEntry.blockId === selectedBlock
+      ? inspectedEntry
+      : activeGearEntry;
+  const detailDisplay = detailEntry ? formatGearDisplay(detailEntry, namingMode) : display;
+  const detailParams = detailEntry
+    ? getModelParameters(detailEntry.blockId, detailEntry.modelId)
+    : allParams;
+
+  const studioAtmosphere = useMemo(() => getStudioAtmosphere(ampEntry), [ampEntry]);
+
+  return (
+    <section
+      aria-label={`${meta.fullName} editor`}
+      className="flex-1 min-w-0 overflow-y-auto transition-colors duration-300 motion-reduce:transition-none"
+      style={{ background: isPhone || simpleView ? "#12151C" : studioAtmosphere.wallBg }}
+    >
+      <div className="relative min-h-full flex flex-col">
+        {!isPhone && !simpleView && <StudioBackdropOverlay atmosphere={studioAtmosphere} />}
+      {/* Upper Studio Wall: Model Header + Wide Control Faceplate */}
+      <div className="relative z-10 px-3 lg:px-5 pt-3 lg:pt-4 pb-4 lg:pb-5 max-w-5xl w-full mx-auto space-y-3 lg:space-y-4">
+        <div className="flex flex-wrap items-center justify-between gap-2.5 lg:gap-3">
+          <div className="flex items-center gap-2.5 lg:gap-3 min-w-0">
+            <button
+              type="button"
+              disabled={stageLocked}
+              onClick={() => toggleBlockEnabled(selectedBlock)}
+              className={`min-h-[44px] lg:min-h-0 px-3 py-1 rounded-full border text-xs font-semibold flex items-center gap-1.5 transition-all shrink-0 disabled:opacity-40 ${
+                blockState.enabled
+                  ? "bg-emerald-500/15 border-emerald-500/35 text-emerald-300"
+                  : "bg-white/[0.04] border-white/[0.12] text-[#8A94A6] hover:text-white"
+              }`}
+            >
+              <Power className="w-3.5 h-3.5" />
+              <span>{blockState.enabled ? "Active" : "Bypassed"}</span>
+            </button>
+
+            <div className="min-w-0">
+              <div className="flex flex-wrap items-center gap-2">
+                <h2
+                  data-testid="active-model-primary-name"
+                  className="text-base font-semibold tracking-tight text-[#F8FAFC] truncate"
+                >
+                  {display.primaryName}
+                </h2>
+                <span
+                  data-testid="studio-atmosphere-badge"
+                  data-atmosphere={studioAtmosphere.id}
+                  className={`text-[10px] font-medium px-2 py-0.5 rounded-full border ${studioAtmosphere.badgeClass}`}
+                  title="Studio room visual theme follows the active Amp character"
+                >
+                  {studioAtmosphere.label}
+                </span>
+              </div>
+              <p
+                data-testid="active-model-based-on"
+                className="text-[11px] text-[#94A3B8] truncate"
+              >
+                {display.secondaryLine}
+              </p>
+            </div>
+          </div>
+
+          {/* Searchable Model Picker */}
+          {meta.models.length > 1 && (
+            <div className="relative shrink-0">
+              <button
+                type="button"
+                disabled={stageLocked}
+                aria-expanded={pickerOpen}
+                aria-label="Open model picker"
+                onClick={() => setPickerOpen((o) => !o)}
+                className="min-h-[44px] lg:min-h-0 px-3 py-1.5 rounded-lg bg-[#1A1F29] hover:bg-[#232A38] border border-white/[0.12] text-xs font-medium text-[#F1F5F9] flex items-center gap-2 min-w-[215px] justify-between transition-colors disabled:opacity-45"
+              >
+                <span className="flex items-center gap-2 truncate">
+                  <MiniSkinThumbnail skin={activeSkin} active={blockState.enabled} className="w-6 h-4" />
+                  <span className="truncate">
+                    {blockState.modelId}. {display.primaryName}
+                  </span>
+                </span>
+                <ChevronDown className="w-3.5 h-3.5 text-[#8A94A6] shrink-0" />
+              </button>
+
+              {pickerOpen && (
+                <div
+                  data-testid="searchable-model-picker"
+                  className={
+                    isTouchDevice
+                      ? "fixed inset-0 z-50 bg-[#12161E] flex flex-col p-3.5 space-y-2.5"
+                      : "absolute right-0 mt-1.5 w-80 sm:w-96 rounded-xl bg-[#161B24]/98 backdrop-blur-xl border border-white/[0.12] shadow-[0_24px_60px_rgba(0,0,0,0.75)] z-50 p-2.5 space-y-2"
+                  }
+                >
+                  {isTouchDevice && (
+                    <div className="flex items-center justify-between pb-1 border-b border-white/[0.08]">
+                      <span className="text-sm font-semibold text-[#F8FAFC]">
+                        Select {meta.fullName} Model
+                      </span>
+                      <button
+                        type="button"
+                        aria-label="Close model picker"
+                        onClick={() => setPickerOpen(false)}
+                        className="min-w-[44px] min-h-[44px] rounded-lg flex items-center justify-center text-[#94A3B8] hover:text-white hover:bg-white/[0.08]"
+                      >
+                        <X className="w-5 h-5" />
+                      </button>
+                    </div>
+                  )}
+                  <div className="relative shrink-0">
+                    <Search className="w-3.5 h-3.5 text-[#64748B] absolute left-2.5 top-3" />
+                    <input
+                      type="text"
+                      aria-label="Search models by real name, NUX name, brand, or alias"
+                      value={pickerSearch}
+                      onChange={(e) => setPickerSearch(e.target.value)}
+                      placeholder="Search real name, NUX name, alias..."
+                      autoFocus={!isTouchDevice}
+                      className="w-full min-h-[44px] lg:min-h-0 pl-8 pr-2.5 py-2 rounded-lg bg-[#0D1016] border border-white/[0.08] text-xs text-[#F1F5F9] focus:outline-none focus:border-amber-400"
+                    />
+                  </div>
+
+                  <div
+                    className={`overflow-y-auto space-y-1 pr-0.5 ${
+                      isTouchDevice ? "flex-1" : "max-h-72"
+                    }`}
+                  >
+                    {filteredModels.length === 0 ? (
+                      <div className="p-3 text-center text-xs text-[#64748B]">
+                        No models match &ldquo;{pickerSearch}&rdquo;
+                      </div>
+                    ) : (
+                      filteredModels.map((entry) => {
+                        const fmt = formatGearDisplay(entry, namingMode);
+                        const thumbSkin = resolveEffectiveSkin(entry);
+                        const selected = entry.modelId === blockState.modelId;
+                        return (
+                          <div
+                            key={entry.modelId}
+                            className={`rounded-lg border flex items-center gap-1 transition-colors ${
+                              selected
+                                ? "bg-[#2B72C6]/25 border-[#2B72C6]"
+                                : "bg-white/[0.02] border-transparent hover:bg-white/[0.06]"
+                            }`}
+                          >
+                            <button
+                              type="button"
+                              onClick={() => {
+                                void setBlockModel(selectedBlock, entry.modelId);
+                                setInspectedEntry(null);
+                                setPickerOpen(false);
+                                setPickerSearch("");
+                              }}
+                              className="flex-1 min-w-0 text-left p-2 flex items-center gap-2.5"
+                            >
+                              <MiniSkinThumbnail skin={thumbSkin} className="w-9 h-6" />
+                              <div className="min-w-0 flex-1">
+                                <div className="flex items-center justify-between gap-1">
+                                  <span className="text-xs font-semibold text-[#F1F5F9] truncate">
+                                    {entry.modelId}. {fmt.primaryName}
+                                  </span>
+                                </div>
+                                <div className="text-[10px] text-[#94A3B8] truncate">
+                                  {fmt.secondaryLine}
+                                </div>
+                              </div>
+                            </button>
+
+                            <button
+                              type="button"
+                              aria-label={`View details for ${fmt.primaryName}`}
+                              title="View Model Details"
+                              onClick={() => {
+                                setInspectedEntry(entry);
+                                setPickerOpen(false);
+                              }}
+                              className="p-2 mr-1 rounded text-[#8A94A6] hover:text-amber-300 hover:bg-white/[0.08] shrink-0"
+                            >
+                              <Info className="w-3.5 h-3.5" />
+                            </button>
+                          </div>
+                        );
+                      })
+                    )}
+                  </div>
+                </div>
+              )}
+            </div>
+          )}
+        </div>
+
+        {/* Optional Beginner Hint Strip */}
+        {beginnerHints && BEGINNER_BLOCK_HINTS[selectedBlock] && (
+          <div className="px-3 py-2 rounded-lg bg-amber-500/12 border border-amber-500/30 text-xs text-amber-100 flex items-center gap-2">
+            <Lightbulb className="w-3.5 h-3.5 text-amber-400 shrink-0" />
+            <span>{BEGINNER_BLOCK_HINTS[selectedBlock]}</span>
+          </div>
+        )}
+
+        {/* Cab Status & Global Cab-Sim Routing Notice */}
+        {selectedBlock === "CAB" && (
+          <div
+            data-testid="cab-status-strip"
+            className={`px-3 py-2 rounded-lg border text-xs flex flex-wrap items-center justify-between gap-2 ${
+              blockState.enabled
+                ? "bg-emerald-500/10 border-emerald-500/30 text-emerald-100"
+                : "bg-amber-500/15 border-amber-500/40 text-amber-100"
+            }`}
+          >
+            <span className="font-semibold">
+              {blockState.enabled
+                ? "Cab: ON"
+                : "Cab: BYPASSED (cab edits are inaudible while bypassed — click Power On to enable)"}
+            </span>
+            <span className="text-[11px] opacity-85">
+              Note: Hardware global Cab Sim / Dry Out routing (0x14) can also bypass cab simulation on the unit.
+            </span>
+          </div>
+        )}
+
+        {/* Wide Procedural Control Faceplate */}
+        <SkinEnclosure
+          key={`${selectedBlock}:${blockState.modelId}:${patchRevision}`}
+          skin={activeSkin}
+          enabled={blockState.enabled}
+          specs={mainFaceplateParams}
+          values={blockState.params}
+          blockId={selectedBlock}
+          modelId={blockState.modelId}
+          unknownParamKeys={unknownParamKeys}
+          onRetryUnknown={() => void recheckActivePreset()}
+          onChangeParam={(key, nextVal) => {
+            if (!stageLocked) void setParameter(selectedBlock, key, nextVal);
+          }}
+          onToggleEnabled={() => {
+            if (!stageLocked) void toggleBlockEnabled(selectedBlock);
+          }}
+          canUndo={canUndo}
+          canRedo={canRedo}
+          onUndo={undo}
+          onRedo={redo}
+          onOpenCabContextMenu={
+            selectedBlock === "CAB"
+              ? (x, y) => setCabMenuPos({ x, y })
+              : undefined
+          }
+          onDropCabIrFile={
+            selectedBlock === "CAB"
+              ? (file) => {
+                  setDroppedIrFile(file);
+                  setIrModalOpen(true);
+                }
+              : undefined
+          }
+        />
+      </div>
+
+      {/* Lower Studio Hardwood Floor Stage: POWER AMP Tube Module + Live Studio Rig Preview + Model Details */}
+      <div
+        className="relative z-10 flex-1 border-t border-black/60 px-5 py-5 transition-colors duration-300 motion-reduce:transition-none"
+        style={{ background: studioAtmosphere.floorBg }}
+      >
+        <div className="max-w-5xl mx-auto space-y-5">
+          {/* Studio Floor Scene: Left POWER AMP Tube Unit + Right Amp/Cab/Mic Rig */}
+          <div className="flex flex-wrap items-end justify-between gap-6">
+            <div className="flex flex-col gap-3">
+              {(powerAmpParams.length > 0 || isAmpBlock) && (
+                <PowerAmpModule
+                  key={`poweramp:${blockState.modelId}:${patchRevision}`}
+                  specs={powerAmpParams}
+                  values={blockState.params}
+                  skin={activeSkin}
+                  enabled={blockState.enabled}
+                  blockId={selectedBlock}
+                  modelId={blockState.modelId}
+                  unknownParamKeys={unknownParamKeys}
+                  onRetryUnknown={() => void recheckActivePreset()}
+                  onChangeParam={(key, nextVal) => {
+                    if (!stageLocked) void setParameter(selectedBlock, key, nextVal);
+                  }}
+                />
+              )}
+            </div>
+
+            {!isPhone && !simpleView && (
+              <StudioRigPreview
+                key={`rig:${activePreset.blocks.AMP.modelId}:${activePreset.blocks.CAB.modelId}:${patchRevision}`}
+                ampSkin={ampSkin}
+                cabSkin={cabSkin}
+                ampDisplayName={ampDisp}
+                cabDisplayName={cabDisp}
+                micLabel={micLabel}
+                micPositionLabel={micPosLabel}
+                micPosValue={activePreset.blocks.CAB.params.knob2 ?? 1}
+                onChangeMicPosition={(nextVal) => {
+                  if (!stageLocked) void setParameter("CAB", "knob2", nextVal);
+                }}
+                ampEnabled={activePreset.blocks.AMP.enabled}
+                cabEnabled={activePreset.blocks.CAB.enabled}
+                onSelectAmp={() => selectBlock("AMP")}
+                onSelectCab={() => selectBlock("CAB")}
+              />
+            )}
+          </div>
+
+          {/* Balanced 2-Column Model Details Card */}
+          {detailEntry && (
+            <div
+              data-testid="model-details-panel"
+              className="p-3.5 rounded-xl bg-[#12151C]/90 backdrop-blur-md border border-white/[0.09] space-y-2.5 text-xs"
+            >
+              <div className="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-white/[0.07]">
+                <div className="flex flex-wrap items-center gap-2">
+                  <BookOpen className="w-3.5 h-3.5 text-amber-400" />
+                  <span className="font-semibold text-[#F1F5F9]">
+                    Model Details: {detailDisplay.primaryName}
+                  </span>
+                  <span className="text-[#94A3B8]">{detailDisplay.secondaryLine}</span>
+                </div>
+
+                {inspectedEntry &&
+                  inspectedEntry.blockId === selectedBlock &&
+                  inspectedEntry.modelId !== blockState.modelId && (
+                    <button
+                      type="button"
+                      onClick={() => setInspectedEntry(null)}
+                      className="text-[11px] text-[#94A3B8] hover:text-white flex items-center gap-1"
+                    >
+                      <X className="w-3 h-3" />
+                      <span>Back to active model</span>
+                    </button>
+                  )}
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="space-y-1.5">
+                  <div className="text-[#CBD5E1]">
+                    <span className="text-[#8A94A6]">Era:</span> {detailEntry.era} ·{" "}
+                    <span className="text-[#8A94A6]">Type:</span>{" "}
+                    <span className="capitalize">{detailEntry.type}</span>
+                  </div>
+                  <div className="flex flex-wrap gap-1.5">
+                    {detailEntry.genre.map((g) => (
+                      <span
+                        key={g}
+                        className="px-2 py-0.5 rounded-full bg-white/[0.05] border border-white/[0.08] text-[10px] text-[#CBD5E1]"
+                      >
+                        {g}
+                      </span>
+                    ))}
+                  </div>
+                  <div className="text-[11px] text-[#94A3B8]">
+                    <span className="text-[#E2E8F0] font-medium">
+                      Controls ({detailParams.length}):
+                    </span>{" "}
+                    {detailParams.map((p) => p.label).join(", ")}
+                  </div>
+                </div>
+
+                <div className="space-y-1">
+                  <div className="text-[11px] font-medium text-[#94A3B8] flex items-center gap-1.5">
+                    <Users className="w-3.5 h-3.5 text-sky-400" />
+                    <span>Notable Users</span>
+                  </div>
+                  <div className="text-[#CBD5E1]">
+                    {detailEntry.knownUsers.length > 0
+                      ? detailEntry.knownUsers.join(", ")
+                      : "No specific artist reference listed for this model."}
+                  </div>
+                </div>
+              </div>
+            </div>
+          )}
+        </div>
+      </div>
+      </div>
+
+      {/* Phase 3: Cabinet Context Menu, Settings Drawer & Paste Diff Preview */}
+      {selectedBlock === "CAB" && cabMenuPos && (
+        <CabContextMenu
+          x={cabMenuPos.x}
+          y={cabMenuPos.y}
+          cabEnabled={blockState.enabled}
+          modelId={blockState.modelId}
+          irName={activePreset.irName}
+          unitUserIrs={[
+            ...unitIrSlots
+              .filter((u) => u.irName.trim().length > 0)
+              .map((u) => ({
+                irIdx: u.irIdx,
+                slotLabel: `IR ${String(u.irIdx + 1).padStart(2, "0")}`,
+                irName: u.irName,
+                isCurrent: Boolean(
+                  blockState.modelId === 29 && activePreset.irName && u.irName === activePreset.irName,
+                ),
+              })),
+            ...(activePreset.irName &&
+            !unitIrSlots.some((u) => u.irName === activePreset.irName)
+              ? [{ irIdx: -1, slotLabel: "Preset", irName: activePreset.irName, isCurrent: blockState.modelId === 29 }]
+              : []),
+          ]}
+          irUploadVerified={false}
+          specs={allParams}
+          values={blockState.params}
+          hasClipboard={cabClipboard !== null}
+          onClose={() => setCabMenuPos(null)}
+          onOpenLoadIr={() => {
+            setDroppedIrFile(null);
+            setIrModalOpen(true);
+          }}
+          onSelectUserIr={(item) => void selectUserIr(item.irIdx, item.irName)}
+          onOpenCabSettings={() => setCabSettingsOpen(true)}
+          onOpenChangeModel={() => setPickerOpen(true)}
+          onResetMicPosition={() => {
+            const posSpec = allParams.find((s) => /mic\s*pos/i.test(s.label));
+            if (posSpec) void setParameter("CAB", posSpec.key, posSpec.defaultValue);
+          }}
+          onSelectMicType={(idx) => {
+            const micSpec = allParams.find((s) => /mic\s*type/i.test(s.label));
+            if (micSpec) void setParameter("CAB", micSpec.key, idx);
+          }}
+          onToggleBypass={() => void toggleBlockEnabled("CAB")}
+          onCopyCabSettings={() => {
+            const valid = validateCabClipboard({
+              modelId: blockState.modelId,
+              enabled: blockState.enabled,
+              params: { ...blockState.params },
+            });
+            if (valid) setCabClipboard(valid);
+          }}
+          onPasteCabSettings={() => setPasteDiffOpen(true)}
+          onResetToDefaults={async () => {
+            for (const spec of allParams) {
+              const cur = blockState.params[spec.key] ?? spec.defaultValue;
+              if (cur !== spec.defaultValue) {
+                await setParameter("CAB", spec.key, spec.defaultValue);
+              }
+            }
+          }}
+          onRemoveIr={() => void setBlockModel("CAB", 1)}
+        />
+      )}
+
+      {selectedBlock === "CAB" && (
+        <>
+          <CabSettingsDrawer
+            open={cabSettingsOpen}
+            modelId={blockState.modelId}
+            enabled={blockState.enabled}
+            specs={allParams}
+            values={blockState.params}
+            namingMode={namingMode}
+            onClose={() => setCabSettingsOpen(false)}
+            onChangeModel={(mId) => void setBlockModel("CAB", mId)}
+            onToggleEnabled={() => void toggleBlockEnabled("CAB")}
+            onChangeParam={(key, val) => void setParameter("CAB", key, val)}
+          />
+          <CabPasteDiffModal
+            open={pasteDiffOpen && cabClipboard !== null}
+            diffItems={
+              cabClipboard
+                ? buildCabPasteDiff(cabClipboard, blockState.modelId, blockState.enabled, blockState.params)
+                : []
+            }
+            onCancel={() => setPasteDiffOpen(false)}
+            onConfirm={async () => {
+              if (!cabClipboard) return;
+              setPasteDiffOpen(false);
+              if (cabClipboard.enabled !== blockState.enabled) {
+                await toggleBlockEnabled("CAB");
+              }
+              for (const spec of allParams) {
+                const v = cabClipboard.params[spec.key];
+                if (typeof v === "number") {
+                  const clamped = Math.max(spec.min, Math.min(spec.max, Math.round(v)));
+                  const cur = blockState.params[spec.key] ?? spec.defaultValue;
+                  if (cur !== clamped) {
+                    await setParameter("CAB", spec.key, clamped);
+                  }
+                }
+              }
+            }}
+          />
+          {irModalOpen && (
+            <Suspense fallback={null}>
+              <LazyCabIrModal
+                open={irModalOpen}
+                initialFile={droppedIrFile}
+                onClose={() => {
+                  setIrModalOpen(false);
+                  setDroppedIrFile(null);
+                }}
+              />
+            </Suspense>
+          )}
+        </>
+      )}
+    </section>
+  );
+};

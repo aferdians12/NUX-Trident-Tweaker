@@ -1,0 +1,36 @@
+{
+  "core": [
+    { "artistId": "mark-tremonti", "query": "Mark Tremonti", "expectedAnyGear": ["gtr-prs", "amp-dualrect", "amp-uberschall", "ped-ts"] },
+    { "artistId": "james-hetfield", "query": "James Hetfield", "expectedAnyGear": ["gtr-explorer", "amp-dualrect", "amp-mark", "amp-jc120"] },
+    { "artistId": "stevie-ray-vaughan", "query": "Stevie Ray Vaughan", "expectedAnyGear": ["gtr-strat", "amp-twin", "ped-ts"] },
+    { "artistId": "john-mayer", "query": "John Mayer", "expectedAnyGear": ["gtr-strat", "amp-twin", "ped-ts"] },
+    { "artistId": "david-gilmour", "query": "David Gilmour", "expectedAnyGear": ["gtr-strat", "amp-hiwatt", "ped-muff", "ped-delay"] },
+    { "artistId": "slash", "query": "Slash", "expectedAnyGear": ["gtr-lespaul", "amp-jcm800", "amp-plexi", "ped-wah"] },
+    { "artistId": "eddie-van-halen", "query": "Eddie Van Halen", "expectedAnyGear": ["gtr-strat", "amp-plexi", "amp-5150", "ped-phase90"] },
+    { "artistId": "the-edge", "query": "The Edge", "expectedAnyGear": ["gtr-strat", "gtr-explorer", "amp-ac30", "ped-delay"] },
+    { "artistId": "jimi-hendrix", "query": "Jimi Hendrix", "expectedAnyGear": ["gtr-strat", "amp-plexi", "ped-muff", "ped-univibe", "ped-wah"] },
+    { "artistId": "eric-clapton", "query": "Eric Clapton", "expectedAnyGear": ["gtr-strat", "gtr-lespaul", "amp-jtm45", "amp-twin"] },
+    { "artistId": "jimmy-page", "query": "Jimmy Page", "expectedAnyGear": ["gtr-lespaul", "gtr-tele", "amp-plexi", "ped-muff"] },
+    { "artistId": "brian-may", "query": "Brian May", "expectedAnyGear": ["gtr-redspecial", "amp-ac30"] },
+    { "artistId": "angus-young", "query": "Angus Young", "expectedAnyGear": ["gtr-sg", "amp-jtm45", "amp-plexi"] },
+    { "artistId": "tony-iommi", "query": "Tony Iommi", "expectedAnyGear": ["gtr-sg", "amp-plexi"] },
+    { "artistId": "john-frusciante", "query": "John Frusciante", "expectedAnyGear": ["gtr-strat", "amp-jcm800", "amp-plexi", "ped-ce1"] },
+    { "artistId": "kurt-cobain", "query": "Kurt Cobain", "expectedAnyGear": ["gtr-jaguar", "amp-twin", "ped-muff", "ped-ce1"] },
+    { "artistId": "john-petrucci", "query": "John Petrucci", "expectedAnyGear": ["gtr-musicman", "amp-mark", "amp-dualrect"] },
+    { "artistId": "joe-satriani", "query": "Joe Satriani", "expectedAnyGear": ["gtr-ibanez-js", "amp-jcm800", "amp-plexi", "ped-muff"] },
+    { "artistId": "zakk-wylde", "query": "Zakk Wylde", "expectedAnyGear": ["gtr-lespaul", "amp-jcm800", "ped-ts"] },
+    { "artistId": "tom-morello", "query": "Tom Morello", "expectedAnyGear": ["gtr-strat", "amp-jcm800", "ped-whammy", "ped-delay"] }
+  ],
+  "tricky": [
+    { "query": "Mark trimonti", "expectedArtistId": "mark-tremonti" },
+    { "query": "Metalica", "expectedArtistId": "james-hetfield" },
+    { "query": "SRV", "expectedArtistId": "stevie-ray-vaughan" },
+    { "query": "buatkan sound berat Mark trimonti", "expectedArtistId": "mark-tremonti" },
+    { "query": "GNR", "expectedArtistId": "slash" },
+    { "query": "Pink Floyd Comfortably Numb", "expectedArtistId": "david-gilmour" },
+    { "query": "EVH brown sound", "expectedArtistId": "eddie-van-halen" },
+    { "query": "The Edge", "expectedArtistId": "the-edge" },
+    { "query": "RHCP", "expectedArtistId": "john-frusciante" },
+    { "query": "Zorgblax 9000", "expectedArtistId": null }
+  ]
+}

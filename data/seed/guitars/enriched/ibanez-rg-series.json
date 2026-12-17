@@ -1,0 +1,32 @@
+{
+  "id": "ibanez-rg-series",
+  "brand": "Ibanez",
+  "model": "RG Series",
+  "series": "Standard",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "humbucker", "outputClass": "high", "voicing": "balanced", "pickupModel": "Ibanez Quantum (H) Ceramic", "mode": "full" },
+    { "slot": "middle", "pickupType": "single-coil", "outputClass": "medium", "voicing": "bright", "pickupModel": "Ibanez Quantum (S) Alnico", "mode": "full" },
+    { "slot": "bridge", "pickupType": "humbucker", "outputClass": "high", "voicing": "bright", "pickupModel": "Ibanez Quantum (H) Ceramic", "mode": "full" }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "HH 5-Way Split/Parallel Positions",
+      "positions": [
+        { "slot": "neck", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "Ibanez Quantum (Split/Parallel)", "mode": "coil-split" },
+        { "slot": "bridge", "pickupType": "single-coil", "outputClass": "medium", "voicing": "bright", "pickupModel": "Ibanez Quantum (Split/Parallel)", "mode": "coil-split" }
+      ]
+    }
+  ],
+  "selector": "5-way lever blade (1 Volume, 1 Tone)",
+  "variants": [
+    { "yearFrom": 2015, "yearTo": 2025, "differences": "Standard RG (e.g. RG450/RG370): Wizard III maple neck, 25.5\" scale, 24 jumbo frets, Quantum HSH ceramic/alnico pickups." }
+  ],
+  "evidence": [
+    { "field": "scaleLengthMm / frets / neck", "snippet": "Wizard III maple neck, 648 mm (25.5\") scale, 24 jumbo frets, 400mmR fretboard.", "sourceUrl": "https://www.ibanez.com/" },
+    { "field": "defaultPickupConfig", "snippet": "HSH Quantum pickups: ceramic neck/bridge humbuckers and Alnico middle single-coil with 5-way blade.", "sourceUrl": "https://estermusicshop.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

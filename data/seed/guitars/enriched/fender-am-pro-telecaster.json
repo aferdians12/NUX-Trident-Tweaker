@@ -1,0 +1,32 @@
+{
+  "id": "fender-am-pro-telecaster",
+  "brand": "Fender",
+  "model": "American Professional Telecaster",
+  "series": "American Professional",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "single-coil", "outputClass": "low", "voicing": "balanced", "pickupModel": "Fender V-Mod II Tele Single-Coil", "mode": "full" },
+    { "slot": "bridge", "pickupType": "single-coil", "outputClass": "medium", "voicing": "bright", "pickupModel": "Fender V-Mod II Tele Single-Coil", "mode": "full" }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "Push-Push Series Wiring Mode (Pos 2)",
+      "positions": [
+        { "slot": "neck", "pickupType": "humbucker", "outputClass": "high", "voicing": "balanced", "pickupModel": "V-Mod II Series Pair", "mode": "other" },
+        { "slot": "bridge", "pickupType": "humbucker", "outputClass": "high", "voicing": "balanced", "pickupModel": "V-Mod II Series Pair", "mode": "other" }
+      ]
+    }
+  ],
+  "selector": "3-way blade + push-push series tone control + treble bleed",
+  "variants": [
+    { "yearFrom": 2017, "yearTo": 2020, "differences": "American Professional I: V-Mod pickups, Deep C neck, 22 narrow-tall frets, treble bleed." },
+    { "yearFrom": 2020, "yearTo": 2025, "differences": "American Professional II: V-Mod II pickups, push-push series mode in Pos 2, bullet brass saddles." }
+  ],
+  "evidence": [
+    { "field": "scaleLengthMm / pickups / neck", "snippet": "25.5\" scale, 22 narrow-tall frets, Deep C neck, V-Mod II single-coils, treble bleed, brass saddles.", "sourceUrl": "https://www.fender.com/" },
+    { "field": "controls / series mode", "snippet": "Push-push tone control wires neck and bridge pickups in series in switch position 2.", "sourceUrl": "https://www.equipboard.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

@@ -1,0 +1,91 @@
+{
+  "band": "System of a Down",
+  "guitarists": [
+    {
+      "name": "Daron Malakian",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Prison Song",
+      "album": "Oorgasm 6",
+      "year": 2001,
+      "guitarist": "Daron Malakian",
+      "toneNotes": "System of a Down studio track (2001); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "She’s Like Heroin",
+      "album": "Hypnotize",
+      "year": 2005,
+      "guitarist": "Daron Malakian",
+      "toneNotes": "System of a Down studio track (2005); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Goodbye Blue Sky",
+      "album": "Chop Suey! A Campingflight to Lowlands Paradise 2001",
+      "year": 2001,
+      "guitarist": "Daron Malakian",
+      "toneNotes": "System of a Down studio track (2001); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Soldier Side (intro)",
+      "album": "Mezmerize",
+      "year": 2005,
+      "guitarist": "Daron Malakian",
+      "toneNotes": "System of a Down studio track (2005); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Psycho",
+      "album": "One Night in France",
+      "year": 2002,
+      "guitarist": "Daron Malakian",
+      "toneNotes": "System of a Down studio track (2002); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "P.L.U.C.K. (1)",
+      "album": "One Night in France",
+      "year": 2002,
+      "guitarist": "Daron Malakian",
+      "toneNotes": "System of a Down studio track (2002); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Ddevil",
+      "album": "Hold Up in Antwerpen",
+      "year": 2002,
+      "guitarist": "Daron Malakian",
+      "toneNotes": "System of a Down studio track (2002); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "X",
+      "album": "KROQ Almost Acoustic Christmas Concert",
+      "year": 2002,
+      "guitarist": "Daron Malakian",
+      "toneNotes": "System of a Down studio track (2002); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    }
+  ]
+}

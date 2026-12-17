@@ -1,0 +1,113 @@
+{
+  "id": "prs-se-nf3",
+  "brand": "PRS",
+  "model": "PRS SE NF3",
+  "series": "SE",
+  "owner": true,
+  "priority": 0,
+  "bodyType": "solid",
+  "bodyWood": "Poplar (flat top)",
+  "neckConstruction": "Bolt-on maple neck, Wide Thin profile, rosewood or maple 10\"-radius fretboard",
+  "scaleLengthMm": 635,
+  "scaleLengthInches": 25,
+  "frets": 22,
+  "strings": 6,
+  "activeElectronics": false,
+  "tremoloType": "PRS Patented Tremolo",
+  "controls": "Master Volume, Master Tone, 5-way blade pickup switch (no coil-split)",
+  "selector": "5-way blade",
+  "tuningDefault": null,
+  "factoryStringGauge": null,
+  "ownerActiveVariantId": "prs-se-nf3-2024-2025",
+  "ownerPreferences": {
+    "year": 2025,
+    "origin": null,
+    "pickupsStock": true,
+    "stringGauge": "0.010",
+    "tuning": "E Standard",
+    "preferredPositions": ["neck", "bridge"]
+  },
+  "defaultPickupConfig": [
+    {
+      "slot": "neck",
+      "pickupType": "mini-humbucker",
+      "outputClass": "medium",
+      "voicing": "bright",
+      "pickupModel": "PRS Narrowfield DD \"S\"",
+      "mode": "full"
+    },
+    {
+      "slot": "middle",
+      "pickupType": "mini-humbucker",
+      "outputClass": "medium",
+      "voicing": "balanced",
+      "pickupModel": "PRS Narrowfield DD \"S\"",
+      "mode": "full"
+    },
+    {
+      "slot": "bridge",
+      "pickupType": "mini-humbucker",
+      "outputClass": "medium",
+      "voicing": "bright",
+      "pickupModel": "PRS Narrowfield DD \"S\"",
+      "mode": "full"
+    }
+  ],
+  "pickupSpecs": {
+    "magnetType": "Mixed magnet / steel pole-piece hum-canceling Narrowfield DD (Deep Dish)",
+    "dcResistanceOhm": null
+  },
+  "variants": [
+    {
+      "id": "prs-se-nf3-2024-2025",
+      "yearFrom": 2024,
+      "yearTo": 2025,
+      "differences": "Owner active variant (2025): Poplar solidbody, bolt-on maple Wide Thin neck, 25\" scale, 22 frets, trio of Narrowfield DD \"S\" hum-canceling pickups, 5-way blade switch.",
+      "confidence": "CONFIRMED"
+    }
+  ],
+  "derivedTraits": {
+    "brightness": {
+      "value": "bright-articulate",
+      "reason": "Narrowfield DD \"S\" pickups in a bolt-on poplar/maple platform deliver single-coil-like clarity and chime with focused attack."
+    },
+    "output": {
+      "value": "medium",
+      "reason": "Deep Dish taller bobbins yield stronger punch than vintage single-coils while staying cleaner than high-output metal humbuckers."
+    },
+    "lowMidWeight": {
+      "value": "balanced-punchy",
+      "reason": "Hum-canceling narrow-aperture coils add fuller midrange and low-end than traditional Strat single-coils without getting muddy."
+    },
+    "noise": {
+      "value": "quiet",
+      "reason": "All three Narrowfield DD \"S\" pickups are hum-canceling (zero 60-cycle single-coil hum across all 5 blade positions)."
+    },
+    "sustainFeel": {
+      "value": "moderate-dynamic",
+      "reason": "Bolt-on maple neck and medium-output Narrowfield pickups keep pick dynamics snappy while adding light compression under drive."
+    },
+    "lowEndScaleTuningNote": {
+      "value": "balanced-clear (25\" scale, .010 gauge, E Standard)",
+      "reason": "25\" (635 mm) scale with .010s keeps bass notes articulate and balanced in E Standard."
+    }
+  },
+  "evidence": [
+    {
+      "field": "bodyWood / neck / scaleLengthMm / frets / tremoloType / controls",
+      "snippet": "Poplar flat-top body, bolt-on Wide Thin maple neck, 25\" scale, 22 frets, PRS Patented Tremolo, 5-way blade switch.",
+      "sourceUrl": "https://prsguitars.com/"
+    },
+    {
+      "field": "defaultPickupConfig / pickupSpecs",
+      "snippet": "Trio of Narrowfield DD (Deep Dish) \"S\" hum-canceling pickups with taller bobbins for focused, punchy, noise-free tone.",
+      "sourceUrl": "https://www.guitarworld.com/"
+    },
+    {
+      "field": "voicing / outputClass",
+      "snippet": "Single-coil-like clarity and chime with thicker midrange, fuller low-end, and zero 60-cycle hum under overdrive.",
+      "sourceUrl": "https://www.ultimate-guitar.com/"
+    }
+  ],
+  "confidence": "CONFIRMED"
+}

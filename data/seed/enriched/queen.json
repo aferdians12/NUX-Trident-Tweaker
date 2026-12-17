@@ -1,0 +1,359 @@
+{
+  "band": "Queen",
+  "guitarists": [
+    {
+      "name": "Brian May",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "evidence": "core but one with a high level of majesty and theatricality that delivered a little something"
+        },
+        {
+          "type": "guitar",
+          "name": "Custom Red Special",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "evidence": "May and his father custom-built his signature guitar Red Special, which was purposely designed to feedback."
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "evidence": "was purposely designed to feedback. May has used Vox AC30 amplifiers almost exclusively since a meeting"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "evidence": "Earls Court, London, in June, which commemorated the Silver Jubilee of Queen Elizabeth II, and at"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brian_May",
+          "evidence": "it seemed. I remember looking at that battered Stratocaster and thinking, 'How does that (sound) come"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brian_May",
+          "evidence": "be 1972) October 1974 – May 1975: Gibson Les Paul Deluxe, and the Stratocaster from the"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brian_May",
+          "evidence": "1979 – June 1982: Birch replica (back-up), Fender Telecaster (\"Crazy Little Thing Called Love\" 2nd verse,"
+        },
+        {
+          "type": "guitar",
+          "name": "Ibanez JEM / JS / RG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brian_May",
+          "evidence": "It Up\" (album versions only, not on stage). Ibanez JS on \"Nothing But Blue\" (1991). Parker"
+        },
+        {
+          "type": "guitar",
+          "name": "Custom Red Special",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brian_May",
+          "evidence": "n with a distinctive sound created through his layered guitar work, often using a home-built electric"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brian_May",
+          "evidence": "==== Amplifiers and effects ==== May has used Vox AC30 amplifiers almost exclusively since a meeting"
+        },
+        {
+          "type": "pedal",
+          "name": "Boss CE-1 / CE-2 Chorus",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brian_May",
+          "evidence": "BOSS pedal from the '70s, the Chorus Ensemble CE-1, which can be heard in \"In The"
+        },
+        {
+          "type": "pedal",
+          "name": "MXR Phase 90",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brian_May",
+          "evidence": "in the chain, he uses a Foxx Foot Phaser (\"We Will Rock You\", \"We Are the"
+        },
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Brian_May",
+          "evidence": "mid-1970s he used six of them, with an Echoplex delay (with extended delay time) plugged into"
+        }
+      ],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall JCM800 with Boss CE-1 / CE-2 Chorus / MXR Phase 90.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Obey X",
+      "album": "Unadorned",
+      "year": 2012,
+      "guitarist": "Brian May",
+      "toneNotes": "Queen studio track (2012); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall JCM800 with Boss CE-1 / CE-2 Chorus / MXR Phase 90.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "evidence": "core but one with a high level of majesty and theatricality that delivered a little something"
+        },
+        {
+          "type": "guitar",
+          "name": "Custom Red Special",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "evidence": "May and his father custom-built his signature guitar Red Special, which was purposely designed to feedback."
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "evidence": "was purposely designed to feedback. May has used Vox AC30 amplifiers almost exclusively since a meeting"
+        }
+      ]
+    },
+    {
+      "title": "Let's Go",
+      "album": "Unadorned",
+      "year": 2012,
+      "guitarist": "Brian May",
+      "toneNotes": "Queen studio track (2012); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall JCM800 with Boss CE-1 / CE-2 Chorus / MXR Phase 90.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "evidence": "core but one with a high level of majesty and theatricality that delivered a little something"
+        },
+        {
+          "type": "guitar",
+          "name": "Custom Red Special",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "evidence": "May and his father custom-built his signature guitar Red Special, which was purposely designed to feedback."
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "evidence": "was purposely designed to feedback. May has used Vox AC30 amplifiers almost exclusively since a meeting"
+        }
+      ]
+    },
+    {
+      "title": "Stay X Schemin",
+      "album": "Unadorned",
+      "year": 2012,
+      "guitarist": "Brian May",
+      "toneNotes": "Queen studio track (2012); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall JCM800 with Boss CE-1 / CE-2 Chorus / MXR Phase 90.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "evidence": "core but one with a high level of majesty and theatricality that delivered a little something"
+        },
+        {
+          "type": "guitar",
+          "name": "Custom Red Special",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "evidence": "May and his father custom-built his signature guitar Red Special, which was purposely designed to feedback."
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "evidence": "was purposely designed to feedback. May has used Vox AC30 amplifiers almost exclusively since a meeting"
+        }
+      ]
+    },
+    {
+      "title": "Distress X",
+      "album": "Unadorned",
+      "year": 2012,
+      "guitarist": "Brian May",
+      "toneNotes": "Queen studio track (2012); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall JCM800 with Boss CE-1 / CE-2 Chorus / MXR Phase 90.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "evidence": "core but one with a high level of majesty and theatricality that delivered a little something"
+        },
+        {
+          "type": "guitar",
+          "name": "Custom Red Special",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "evidence": "May and his father custom-built his signature guitar Red Special, which was purposely designed to feedback."
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "evidence": "was purposely designed to feedback. May has used Vox AC30 amplifiers almost exclusively since a meeting"
+        }
+      ]
+    },
+    {
+      "title": "Can U Feel Me XX",
+      "album": "Unadorned",
+      "year": 2012,
+      "guitarist": "Brian May",
+      "toneNotes": "Queen studio track (2012); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall JCM800 with Boss CE-1 / CE-2 Chorus / MXR Phase 90.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "evidence": "core but one with a high level of majesty and theatricality that delivered a little something"
+        },
+        {
+          "type": "guitar",
+          "name": "Custom Red Special",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "evidence": "May and his father custom-built his signature guitar Red Special, which was purposely designed to feedback."
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "evidence": "was purposely designed to feedback. May has used Vox AC30 amplifiers almost exclusively since a meeting"
+        }
+      ]
+    },
+    {
+      "title": "Let Me in Your Heart Again",
+      "album": "Forever",
+      "year": 2014,
+      "guitarist": "Brian May",
+      "toneNotes": "Queen studio track (2014); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall JCM800 with Boss CE-1 / CE-2 Chorus / MXR Phase 90.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "evidence": "core but one with a high level of majesty and theatricality that delivered a little something"
+        },
+        {
+          "type": "guitar",
+          "name": "Custom Red Special",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "evidence": "May and his father custom-built his signature guitar Red Special, which was purposely designed to feedback."
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "evidence": "was purposely designed to feedback. May has used Vox AC30 amplifiers almost exclusively since a meeting"
+        }
+      ]
+    },
+    {
+      "title": "Modern Times Rock ’n’ Roll",
+      "album": "Queen",
+      "year": 1973,
+      "guitarist": "Brian May",
+      "toneNotes": "Queen studio track (1973); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall JCM800 with Boss CE-1 / CE-2 Chorus / MXR Phase 90.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "evidence": "core but one with a high level of majesty and theatricality that delivered a little something"
+        },
+        {
+          "type": "guitar",
+          "name": "Custom Red Special",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "evidence": "May and his father custom-built his signature guitar Red Special, which was purposely designed to feedback."
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "evidence": "was purposely designed to feedback. May has used Vox AC30 amplifiers almost exclusively since a meeting"
+        }
+      ]
+    },
+    {
+      "title": "Great King Rat",
+      "album": "Queen",
+      "year": 1973,
+      "guitarist": "Brian May",
+      "toneNotes": "Queen studio track (1973); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall JCM800 with Boss CE-1 / CE-2 Chorus / MXR Phase 90.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "evidence": "core but one with a high level of majesty and theatricality that delivered a little something"
+        },
+        {
+          "type": "guitar",
+          "name": "Custom Red Special",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "evidence": "May and his father custom-built his signature guitar Red Special, which was purposely designed to feedback."
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "evidence": "was purposely designed to feedback. May has used Vox AC30 amplifiers almost exclusively since a meeting"
+        }
+      ]
+    }
+  ]
+}

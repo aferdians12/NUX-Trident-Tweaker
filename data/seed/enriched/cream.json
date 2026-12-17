@@ -1,0 +1,317 @@
+{
+  "band": "Cream",
+  "guitarists": [
+    {
+      "name": "Eric Clapton",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "Hendrix's death, Clapton had purchased a left-handed Fender Stratocaster that he had planned to give to"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "and Vox AC30 amplifier for a 1960 Gibson Les Paul Standard guitar and Marshall amplifier, Clapton's"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "children's comic The Beano. Having swapped his Fender Telecaster and Vox AC30 amplifier for a 1960"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "RKO Theater in New York. Clapton's 1964 painted Gibson SG guitar – The Fool – a"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "double-cutaway Gretsch 6120, and a 1964 Cherry-Red Gibson ES-335. He became exclusively a Gibson player for"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "The Beano. Having swapped his Fender Telecaster and Vox AC30 amplifier for a 1960 Gibson Les"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JTM45 / Bluesbreaker",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "control settings on the guitars and Clapton's Marshall JTM45 amplifier. Vintage Guitar magazine identifies \"the opening"
+        }
+      ],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall JTM45 / Bluesbreaker.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Steppin’ Out",
+      "album": "BBC Sessions",
+      "year": 2003,
+      "guitarist": "Eric Clapton",
+      "toneNotes": "Cream studio track (2003); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall JTM45 / Bluesbreaker.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "Hendrix's death, Clapton had purchased a left-handed Fender Stratocaster that he had planned to give to"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "and Vox AC30 amplifier for a 1960 Gibson Les Paul Standard guitar and Marshall amplifier, Clapton's"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "children's comic The Beano. Having swapped his Fender Telecaster and Vox AC30 amplifier for a 1960"
+        }
+      ]
+    },
+    {
+      "title": "Crossroads",
+      "album": "Triple M’s Best Ever Driving Songs",
+      "year": 1999,
+      "guitarist": "Eric Clapton",
+      "toneNotes": "Cream studio track (1999); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall JTM45 / Bluesbreaker.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "Hendrix's death, Clapton had purchased a left-handed Fender Stratocaster that he had planned to give to"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "and Vox AC30 amplifier for a 1960 Gibson Les Paul Standard guitar and Marshall amplifier, Clapton's"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "children's comic The Beano. Having swapped his Fender Telecaster and Vox AC30 amplifier for a 1960"
+        }
+      ]
+    },
+    {
+      "title": "Tales of Brave Ulysses",
+      "album": "BBC Sessions",
+      "year": 2003,
+      "guitarist": "Eric Clapton",
+      "toneNotes": "Cream studio track (2003); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall JTM45 / Bluesbreaker.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "Hendrix's death, Clapton had purchased a left-handed Fender Stratocaster that he had planned to give to"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "and Vox AC30 amplifier for a 1960 Gibson Les Paul Standard guitar and Marshall amplifier, Clapton's"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "children's comic The Beano. Having swapped his Fender Telecaster and Vox AC30 amplifier for a 1960"
+        }
+      ]
+    },
+    {
+      "title": "Spoonful",
+      "album": "Silver Horse Running Moonbeams in Your Dark Eyes",
+      "year": 1999,
+      "guitarist": "Eric Clapton",
+      "toneNotes": "Cream studio track (1999); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall JTM45 / Bluesbreaker.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "Hendrix's death, Clapton had purchased a left-handed Fender Stratocaster that he had planned to give to"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "and Vox AC30 amplifier for a 1960 Gibson Les Paul Standard guitar and Marshall amplifier, Clapton's"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "children's comic The Beano. Having swapped his Fender Telecaster and Vox AC30 amplifier for a 1960"
+        }
+      ]
+    },
+    {
+      "title": "Deserted Cities of the Heart",
+      "album": "Silver Horse Running Moonbeams in Your Dark Eyes",
+      "year": 1999,
+      "guitarist": "Eric Clapton",
+      "toneNotes": "Cream studio track (1999); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall JTM45 / Bluesbreaker.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "Hendrix's death, Clapton had purchased a left-handed Fender Stratocaster that he had planned to give to"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "and Vox AC30 amplifier for a 1960 Gibson Les Paul Standard guitar and Marshall amplifier, Clapton's"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "children's comic The Beano. Having swapped his Fender Telecaster and Vox AC30 amplifier for a 1960"
+        }
+      ]
+    },
+    {
+      "title": "Rollin’ and Tumblin’",
+      "album": "Cream Gold",
+      "year": 2005,
+      "guitarist": "Eric Clapton",
+      "toneNotes": "Cream studio track (2005); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall JTM45 / Bluesbreaker.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "Hendrix's death, Clapton had purchased a left-handed Fender Stratocaster that he had planned to give to"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "and Vox AC30 amplifier for a 1960 Gibson Les Paul Standard guitar and Marshall amplifier, Clapton's"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "children's comic The Beano. Having swapped his Fender Telecaster and Vox AC30 amplifier for a 1960"
+        }
+      ]
+    },
+    {
+      "title": "Stepping Out",
+      "album": "Stepping Out",
+      "year": 1989,
+      "guitarist": "Eric Clapton",
+      "toneNotes": "Cream studio track (1989); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall JTM45 / Bluesbreaker.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "Hendrix's death, Clapton had purchased a left-handed Fender Stratocaster that he had planned to give to"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "and Vox AC30 amplifier for a 1960 Gibson Les Paul Standard guitar and Marshall amplifier, Clapton's"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "children's comic The Beano. Having swapped his Fender Telecaster and Vox AC30 amplifier for a 1960"
+        }
+      ]
+    },
+    {
+      "title": "Sweet Wine",
+      "album": "The Psychedelic Years Revisited",
+      "year": 1992,
+      "guitarist": "Eric Clapton",
+      "toneNotes": "Cream studio track (1992); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall JTM45 / Bluesbreaker.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "Hendrix's death, Clapton had purchased a left-handed Fender Stratocaster that he had planned to give to"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "and Vox AC30 amplifier for a 1960 Gibson Les Paul Standard guitar and Marshall amplifier, Clapton's"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Eric_Clapton",
+          "evidence": "children's comic The Beano. Having swapped his Fender Telecaster and Vox AC30 amplifier for a 1960"
+        }
+      ]
+    }
+  ]
+}

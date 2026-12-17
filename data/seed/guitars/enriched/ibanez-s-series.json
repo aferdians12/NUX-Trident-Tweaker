@@ -1,0 +1,31 @@
+{
+  "id": "ibanez-s-series",
+  "brand": "Ibanez",
+  "model": "S Series",
+  "series": "Standard",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "humbucker", "outputClass": "high", "voicing": "balanced", "pickupModel": "Ibanez Quantum (H) Ceramic", "mode": "full" },
+    { "slot": "bridge", "pickupType": "humbucker", "outputClass": "high", "voicing": "bright", "pickupModel": "Ibanez Quantum (H) Ceramic", "mode": "full" }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "5-Way Split / Parallel Positions (Pos 2 & 4)",
+      "positions": [
+        { "slot": "neck", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "Ibanez Quantum (Split/Parallel)", "mode": "coil-split" },
+        { "slot": "bridge", "pickupType": "single-coil", "outputClass": "medium", "voicing": "bright", "pickupModel": "Ibanez Quantum (Split/Parallel)", "mode": "coil-split" }
+      ]
+    }
+  ],
+  "selector": "5-way lever blade (1 Master Volume, 1 Master Tone)",
+  "variants": [
+    { "yearFrom": 2015, "yearTo": 2025, "differences": "Thin sculpted 3D mahogany/meranti body, Wizard III neck, 25.5\" scale, 24 jumbo frets, Quantum HH or HSH pickups." }
+  ],
+  "evidence": [
+    { "field": "bodyWood / scaleLengthMm / frets", "snippet": "Ultra-thin sculpted mahogany/meranti body, Wizard III maple neck, 648 mm (25.5\") scale, 24 jumbo frets.", "sourceUrl": "https://www.ibanez.com/" },
+    { "field": "defaultPickupConfig / voicing", "snippet": "Passive ceramic Quantum humbuckers give tight low-end tracking and crushing midrange with 5-way switching.", "sourceUrl": "https://www.sweelee.co.id/" }
+  ],
+  "confidence": "CONFIRMED"
+}

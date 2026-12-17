@@ -1,0 +1,86 @@
+{
+  "band": "Exodus",
+  "guitarists": [],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Cajun Hell",
+      "album": "Good Friendly Violent Fun",
+      "year": 1991,
+      "guitarist": "",
+      "toneNotes": "Exodus studio track (1991); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Corruption",
+      "album": "Good Friendly Violent Fun",
+      "year": 1991,
+      "guitarist": "",
+      "toneNotes": "Exodus studio track (1991); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Ten najpiękniejszy dzień",
+      "album": "The Most Beautiful Day",
+      "year": 1980,
+      "guitarist": "",
+      "toneNotes": "Exodus studio track (1980); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Ponury pejzaż",
+      "album": "The Most Beautiful Day",
+      "year": 2001,
+      "guitarist": "",
+      "toneNotes": "Exodus studio track (2001); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Bust da Beat",
+      "album": "Rave Massacre, Volume 7",
+      "year": 1998,
+      "guitarist": "",
+      "toneNotes": "Exodus studio track (1998); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Together Forever",
+      "album": "Disco Spectrum",
+      "year": 1999,
+      "guitarist": "",
+      "toneNotes": "Exodus studio track (1999); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Impact Is Imminent",
+      "album": "Impact Is Imminent",
+      "year": 1990,
+      "guitarist": "",
+      "toneNotes": "Exodus studio track (1990); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Only Death Decides",
+      "album": "Impact Is Imminent",
+      "year": 1990,
+      "guitarist": "",
+      "toneNotes": "Exodus studio track (1990); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    }
+  ]
+}

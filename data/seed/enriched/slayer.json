@@ -1,0 +1,163 @@
+{
+  "band": "Slayer",
+  "guitarists": [
+    {
+      "name": "Kerry King",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kerry_King",
+          "evidence": "father's Gibson ES-175 and later had a Fender Stratocaster which he traded for a BC Rich"
+        }
+      ],
+      "toneSummary": "High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Playing With Dolls",
+      "album": "World Painted Blood",
+      "year": 2009,
+      "guitarist": "Kerry King",
+      "toneNotes": "Slayer studio track (2009); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kerry_King",
+          "evidence": "father's Gibson ES-175 and later had a Fender Stratocaster which he traded for a BC Rich"
+        }
+      ]
+    },
+    {
+      "title": "Snuff",
+      "album": "World Painted Blood",
+      "year": 2009,
+      "guitarist": "Kerry King",
+      "toneNotes": "Slayer studio track (2009); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kerry_King",
+          "evidence": "father's Gibson ES-175 and later had a Fender Stratocaster which he traded for a BC Rich"
+        }
+      ]
+    },
+    {
+      "title": "Not of This God",
+      "album": "World Painted Blood",
+      "year": 2009,
+      "guitarist": "Kerry King",
+      "toneNotes": "Slayer studio track (2009); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kerry_King",
+          "evidence": "father's Gibson ES-175 and later had a Fender Stratocaster which he traded for a BC Rich"
+        }
+      ]
+    },
+    {
+      "title": "Public Display of Dismemberment",
+      "album": "World Painted Blood",
+      "year": 2009,
+      "guitarist": "Kerry King",
+      "toneNotes": "Slayer studio track (2009); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kerry_King",
+          "evidence": "father's Gibson ES-175 and later had a Fender Stratocaster which he traded for a BC Rich"
+        }
+      ]
+    },
+    {
+      "title": "Criminally Insane",
+      "album": "Reign in Blood",
+      "year": 1986,
+      "guitarist": "Kerry King",
+      "toneNotes": "Slayer studio track (1986); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kerry_King",
+          "evidence": "father's Gibson ES-175 and later had a Fender Stratocaster which he traded for a BC Rich"
+        }
+      ]
+    },
+    {
+      "title": "Necrophobic",
+      "album": "Reign in Blood",
+      "year": 1986,
+      "guitarist": "Kerry King",
+      "toneNotes": "Slayer studio track (1986); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kerry_King",
+          "evidence": "father's Gibson ES-175 and later had a Fender Stratocaster which he traded for a BC Rich"
+        }
+      ]
+    },
+    {
+      "title": "Fictional Reality",
+      "album": "Divine Intervention",
+      "year": 1994,
+      "guitarist": "Kerry King",
+      "toneNotes": "Slayer studio track (1994); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kerry_King",
+          "evidence": "father's Gibson ES-175 and later had a Fender Stratocaster which he traded for a BC Rich"
+        }
+      ]
+    },
+    {
+      "title": "Circle of Beliefs",
+      "album": "Divine Intervention",
+      "year": 1994,
+      "guitarist": "Kerry King",
+      "toneNotes": "Slayer studio track (1994); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kerry_King",
+          "evidence": "father's Gibson ES-175 and later had a Fender Stratocaster which he traded for a BC Rich"
+        }
+      ]
+    }
+  ]
+}

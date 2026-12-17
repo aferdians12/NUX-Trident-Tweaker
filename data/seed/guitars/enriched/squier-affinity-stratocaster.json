@@ -1,0 +1,33 @@
+{
+  "id": "squier-affinity-stratocaster",
+  "brand": "Squier",
+  "model": "Affinity Series Stratocaster",
+  "series": "Affinity",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "single-coil", "outputClass": "medium", "voicing": "bright", "pickupModel": "Squier Ceramic Single-Coil", "mode": "full" },
+    { "slot": "middle", "pickupType": "single-coil", "outputClass": "medium", "voicing": "bright", "pickupModel": "Squier Ceramic Single-Coil", "mode": "full" },
+    { "slot": "bridge", "pickupType": "single-coil", "outputClass": "medium", "voicing": "bright", "pickupModel": "Squier Ceramic Single-Coil", "mode": "full" }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "HSS Variant (Ceramic Humbucker Bridge)",
+      "positions": [
+        { "slot": "neck", "pickupType": "single-coil", "outputClass": "medium", "voicing": "bright", "pickupModel": "Squier Ceramic Single-Coil", "mode": "full" },
+        { "slot": "middle", "pickupType": "single-coil", "outputClass": "medium", "voicing": "bright", "pickupModel": "Squier Ceramic Single-Coil", "mode": "full" },
+        { "slot": "bridge", "pickupType": "humbucker", "outputClass": "high", "voicing": "balanced", "pickupModel": "Squier Ceramic Humbucker", "mode": "full" }
+      ]
+    }
+  ],
+  "selector": "5-way blade (master volume, 2 tone)",
+  "variants": [
+    { "yearFrom": 2021, "yearTo": 2025, "differences": "Current generation: poplar body, 21 medium-jumbo frets, 2-point tremolo, SSS or HSS ceramic pickups." }
+  ],
+  "evidence": [
+    { "field": "scaleLengthMm / frets / bridge", "snippet": "25.5\" (648 mm) scale, poplar body, 21 medium-jumbo frets, 2-point synchronized tremolo, synthetic bone nut.", "sourceUrl": "https://www.fender.com/" },
+    { "field": "defaultPickupConfig / variants", "snippet": "Available in SSS ceramic single-coil or HSS ceramic humbucker bridge with 5-way blade switch.", "sourceUrl": "https://www.sweelee.co.id/" }
+  ],
+  "confidence": "CONFIRMED"
+}

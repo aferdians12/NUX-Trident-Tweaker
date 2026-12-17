@@ -1,0 +1,86 @@
+{
+  "band": "Sum 41",
+  "guitarists": [],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Motivation",
+      "album": "Go Chuck Yourself",
+      "year": 2006,
+      "guitarist": "",
+      "toneNotes": "Sum 41 studio track (2006); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Still Waiting",
+      "album": "Go Chuck Yourself",
+      "year": 2006,
+      "guitarist": "",
+      "toneNotes": "Sum 41 studio track (2006); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Pain for Pleasure",
+      "album": "Go Chuck Yourself",
+      "year": 2006,
+      "guitarist": "",
+      "toneNotes": "Sum 41 studio track (2006); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Never Wake Up",
+      "album": "Go Chuck Yourself",
+      "year": 2006,
+      "guitarist": "",
+      "toneNotes": "Sum 41 studio track (2006); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Over My Head (Better Off Dead)",
+      "album": "Go Chuck Yourself",
+      "year": 2006,
+      "guitarist": "",
+      "toneNotes": "Sum 41 studio track (2006); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "No Brains",
+      "album": "Go Chuck Yourself",
+      "year": 2006,
+      "guitarist": "",
+      "toneNotes": "Sum 41 studio track (2006); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Pieces",
+      "album": "Go Chuck Yourself",
+      "year": 2006,
+      "guitarist": "",
+      "toneNotes": "Sum 41 studio track (2006); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Tables Have Turned",
+      "album": "Vans Warped Tour: 2001 Tour Compilation",
+      "year": 2001,
+      "guitarist": "",
+      "toneNotes": "Sum 41 studio track (2001); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    }
+  ]
+}

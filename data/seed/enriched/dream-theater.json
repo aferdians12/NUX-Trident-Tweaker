@@ -1,0 +1,303 @@
+{
+  "band": "Dream Theater",
+  "guitarists": [
+    {
+      "name": "John Petrucci",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dream_Theater",
+          "evidence": "Ultimate Guitar: \"The eight-string project with Ernie Ball Music Man is something we are working on"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Petrucci",
+          "evidence": "model of all time, behind only the Gibson Les Paul. == Equipment == Petrucci is a"
+        },
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Petrucci",
+          "evidence": "magazine reader's poll. According to Forbes, the Ernie Ball-Music Man John Petrucci JP6 is the second-best-selling"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Petrucci",
+          "evidence": "Music Man JP and Majesty series guitars and Mesa/Boogie amplifiers. While his pedalboard, controller, effects and"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Mark Series",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Petrucci",
+          "evidence": "a rack-mounted amp head. It differs from other Mesa/Boogie Mark series amps in that it features"
+        }
+      ],
+      "toneSummary": "High-gain metal rhythm and lead voicings centered on Mesa/Boogie Dual Rectifier and Mesa/Boogie Mark Series, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "A Fortune in Lies",
+      "album": "When Dream and Day Unite",
+      "year": 1989,
+      "guitarist": "John Petrucci",
+      "toneNotes": "Dream Theater studio track (1989); High-gain metal rhythm and lead voicings centered on Mesa/Boogie Dual Rectifier and Mesa/Boogie Mark Series, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dream_Theater",
+          "evidence": "Ultimate Guitar: \"The eight-string project with Ernie Ball Music Man is something we are working on"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Petrucci",
+          "evidence": "model of all time, behind only the Gibson Les Paul. == Equipment == Petrucci is a"
+        },
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Petrucci",
+          "evidence": "magazine reader's poll. According to Forbes, the Ernie Ball-Music Man John Petrucci JP6 is the second-best-selling"
+        }
+      ]
+    },
+    {
+      "title": "Another Won",
+      "album": "Score: 20th Anniversary World Tour",
+      "year": 2006,
+      "guitarist": "John Petrucci",
+      "toneNotes": "Dream Theater studio track (2006); High-gain metal rhythm and lead voicings centered on Mesa/Boogie Dual Rectifier and Mesa/Boogie Mark Series, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dream_Theater",
+          "evidence": "Ultimate Guitar: \"The eight-string project with Ernie Ball Music Man is something we are working on"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Petrucci",
+          "evidence": "model of all time, behind only the Gibson Les Paul. == Equipment == Petrucci is a"
+        },
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Petrucci",
+          "evidence": "magazine reader's poll. According to Forbes, the Ernie Ball-Music Man John Petrucci JP6 is the second-best-selling"
+        }
+      ]
+    },
+    {
+      "title": "The Spirit Carries On",
+      "album": "Score: 20th Anniversary World Tour",
+      "year": 2006,
+      "guitarist": "John Petrucci",
+      "toneNotes": "Dream Theater studio track (2006); High-gain metal rhythm and lead voicings centered on Mesa/Boogie Dual Rectifier and Mesa/Boogie Mark Series, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dream_Theater",
+          "evidence": "Ultimate Guitar: \"The eight-string project with Ernie Ball Music Man is something we are working on"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Petrucci",
+          "evidence": "model of all time, behind only the Gibson Les Paul. == Equipment == Petrucci is a"
+        },
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Petrucci",
+          "evidence": "magazine reader's poll. According to Forbes, the Ernie Ball-Music Man John Petrucci JP6 is the second-best-selling"
+        }
+      ]
+    },
+    {
+      "title": "Afterlife",
+      "album": "Score: 20th Anniversary World Tour",
+      "year": 2006,
+      "guitarist": "John Petrucci",
+      "toneNotes": "Dream Theater studio track (2006); High-gain metal rhythm and lead voicings centered on Mesa/Boogie Dual Rectifier and Mesa/Boogie Mark Series, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dream_Theater",
+          "evidence": "Ultimate Guitar: \"The eight-string project with Ernie Ball Music Man is something we are working on"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Petrucci",
+          "evidence": "model of all time, behind only the Gibson Les Paul. == Equipment == Petrucci is a"
+        },
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Petrucci",
+          "evidence": "magazine reader's poll. According to Forbes, the Ernie Ball-Music Man John Petrucci JP6 is the second-best-selling"
+        }
+      ]
+    },
+    {
+      "title": "Raise the Knife",
+      "album": "Score: 20th Anniversary World Tour",
+      "year": 2006,
+      "guitarist": "John Petrucci",
+      "toneNotes": "Dream Theater studio track (2006); High-gain metal rhythm and lead voicings centered on Mesa/Boogie Dual Rectifier and Mesa/Boogie Mark Series, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dream_Theater",
+          "evidence": "Ultimate Guitar: \"The eight-string project with Ernie Ball Music Man is something we are working on"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Petrucci",
+          "evidence": "model of all time, behind only the Gibson Les Paul. == Equipment == Petrucci is a"
+        },
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Petrucci",
+          "evidence": "magazine reader's poll. According to Forbes, the Ernie Ball-Music Man John Petrucci JP6 is the second-best-selling"
+        }
+      ]
+    },
+    {
+      "title": "Constant Motion (5.1 mix)",
+      "album": "Systematic Chaos",
+      "year": 2007,
+      "guitarist": "John Petrucci",
+      "toneNotes": "Dream Theater studio track (2007); High-gain metal rhythm and lead voicings centered on Mesa/Boogie Dual Rectifier and Mesa/Boogie Mark Series, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dream_Theater",
+          "evidence": "Ultimate Guitar: \"The eight-string project with Ernie Ball Music Man is something we are working on"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Petrucci",
+          "evidence": "model of all time, behind only the Gibson Les Paul. == Equipment == Petrucci is a"
+        },
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Petrucci",
+          "evidence": "magazine reader's poll. According to Forbes, the Ernie Ball-Music Man John Petrucci JP6 is the second-best-selling"
+        }
+      ]
+    },
+    {
+      "title": "Prophets of War (5.1 mix)",
+      "album": "Systematic Chaos",
+      "year": 2007,
+      "guitarist": "John Petrucci",
+      "toneNotes": "Dream Theater studio track (2007); High-gain metal rhythm and lead voicings centered on Mesa/Boogie Dual Rectifier and Mesa/Boogie Mark Series, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dream_Theater",
+          "evidence": "Ultimate Guitar: \"The eight-string project with Ernie Ball Music Man is something we are working on"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Petrucci",
+          "evidence": "model of all time, behind only the Gibson Les Paul. == Equipment == Petrucci is a"
+        },
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Petrucci",
+          "evidence": "magazine reader's poll. According to Forbes, the Ernie Ball-Music Man John Petrucci JP6 is the second-best-selling"
+        }
+      ]
+    },
+    {
+      "title": "The Ministry of Lost Souls (5.1 mix)",
+      "album": "Systematic Chaos",
+      "year": 2007,
+      "guitarist": "John Petrucci",
+      "toneNotes": "Dream Theater studio track (2007); High-gain metal rhythm and lead voicings centered on Mesa/Boogie Dual Rectifier and Mesa/Boogie Mark Series, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dream_Theater",
+          "evidence": "Ultimate Guitar: \"The eight-string project with Ernie Ball Music Man is something we are working on"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Petrucci",
+          "evidence": "model of all time, behind only the Gibson Les Paul. == Equipment == Petrucci is a"
+        },
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Petrucci",
+          "evidence": "magazine reader's poll. According to Forbes, the Ernie Ball-Music Man John Petrucci JP6 is the second-best-selling"
+        }
+      ]
+    }
+  ]
+}

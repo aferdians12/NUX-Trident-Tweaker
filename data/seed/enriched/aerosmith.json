@@ -1,0 +1,163 @@
+{
+  "band": "Aerosmith",
+  "guitarists": [
+    {
+      "name": "Joe Perry",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Aerosmith",
+          "evidence": "Performance for the track \"Mercy\", but lost to Les Paul. In October 2005, Aerosmith released a"
+        }
+      ],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Rats in the Cellar",
+      "album": "California Jam 1978",
+      "year": 2000,
+      "guitarist": "Joe Perry",
+      "toneNotes": "Aerosmith studio track (2000); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Aerosmith",
+          "evidence": "Performance for the track \"Mercy\", but lost to Les Paul. In October 2005, Aerosmith released a"
+        }
+      ]
+    },
+    {
+      "title": "Train Kept a Rollin'",
+      "album": "California Jam 1978",
+      "year": 2000,
+      "guitarist": "Joe Perry",
+      "toneNotes": "Aerosmith studio track (2000); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Aerosmith",
+          "evidence": "Performance for the track \"Mercy\", but lost to Les Paul. In October 2005, Aerosmith released a"
+        }
+      ]
+    },
+    {
+      "title": "No More No More",
+      "album": "California Jam 1978",
+      "year": 2000,
+      "guitarist": "Joe Perry",
+      "toneNotes": "Aerosmith studio track (2000); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Aerosmith",
+          "evidence": "Performance for the track \"Mercy\", but lost to Les Paul. In October 2005, Aerosmith released a"
+        }
+      ]
+    },
+    {
+      "title": "Big Ten Inch Record",
+      "album": "The Big Ten-Inch Sampler… Can You Handle It?",
+      "year": 1991,
+      "guitarist": "Joe Perry",
+      "toneNotes": "Aerosmith studio track (1991); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Aerosmith",
+          "evidence": "Performance for the track \"Mercy\", but lost to Les Paul. In October 2005, Aerosmith released a"
+        }
+      ]
+    },
+    {
+      "title": "Dude (Looks Like a Lady)",
+      "album": "Permanent Outtakes",
+      "year": 1999,
+      "guitarist": "Joe Perry",
+      "toneNotes": "Aerosmith studio track (1999); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Aerosmith",
+          "evidence": "Performance for the track \"Mercy\", but lost to Les Paul. In October 2005, Aerosmith released a"
+        }
+      ]
+    },
+    {
+      "title": "Magic Touch",
+      "album": "Permanent Outtakes",
+      "year": 1999,
+      "guitarist": "Joe Perry",
+      "toneNotes": "Aerosmith studio track (1999); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Aerosmith",
+          "evidence": "Performance for the track \"Mercy\", but lost to Les Paul. In October 2005, Aerosmith released a"
+        }
+      ]
+    },
+    {
+      "title": "Once Is Never Enough",
+      "album": "Permanent Outtakes",
+      "year": 1999,
+      "guitarist": "Joe Perry",
+      "toneNotes": "Aerosmith studio track (1999); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Aerosmith",
+          "evidence": "Performance for the track \"Mercy\", but lost to Les Paul. In October 2005, Aerosmith released a"
+        }
+      ]
+    },
+    {
+      "title": "Come Together",
+      "album": "Another Bunch of Rarities",
+      "year": 1994,
+      "guitarist": "Joe Perry",
+      "toneNotes": "Aerosmith studio track (1994); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Aerosmith",
+          "evidence": "Performance for the track \"Mercy\", but lost to Les Paul. In October 2005, Aerosmith released a"
+        }
+      ]
+    }
+  ]
+}

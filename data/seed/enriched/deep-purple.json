@@ -1,0 +1,82 @@
+{
+  "band": "Deep Purple",
+  "guitarists": [
+    {
+      "name": "Ritchie Blackmore",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Mark Series",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Deep_Purple",
+          "evidence": "was replaced by Tommy Bolin, and the resulting \"Mark IV\" line-up made one studio album, Come"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ritchie_Blackmore",
+          "evidence": "but from 1970 he mainly played a Fender Stratocaster until he formed Blackmore's Night in 1997."
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ritchie_Blackmore",
+          "evidence": "=== Lead guitar === Introduced by jazz musicians Les Paul, Barney Kessel and Tal Farlow in"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ritchie_Blackmore",
+          "evidence": "and not used. Blackmore occasionally used a Fender Telecaster Thinline during recording sessions. He is also"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ritchie_Blackmore",
+          "evidence": "== During the 1960s, Blackmore played a Gibson ES-335 but from 1970 he mainly played a"
+        },
+        {
+          "type": "pedal",
+          "name": "Electro-Harmonix Big Muff / Fuzz",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ritchie_Blackmore",
+          "evidence": "Blackmore used were a Uni-Vibe, a Dallas Arbiter Fuzz Face and an Octave Divider. In the"
+        },
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ritchie_Blackmore",
+          "evidence": "Hi Fli guitar synthesizer. He sometimes used a wah-wah pedal and a variable control treble-booster for"
+        },
+        {
+          "type": "pedal",
+          "name": "Shin-ei Uni-Vibe",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ritchie_Blackmore",
+          "evidence": "pre-amp. Other effects that Blackmore used were a Uni-Vibe, a Dallas Arbiter Fuzz Face and an"
+        },
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ritchie_Blackmore",
+          "evidence": "used from 1970 to 1997, besides his usual tape echo, included a Hornby Skewes treble booster"
+        }
+      ],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain centered on Mesa/Boogie Mark Series with Electro-Harmonix Big Muff / Fuzz / Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": []
+}

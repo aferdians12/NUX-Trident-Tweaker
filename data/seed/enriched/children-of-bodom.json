@@ -1,0 +1,163 @@
+{
+  "band": "Children of Bodom",
+  "guitarists": [
+    {
+      "name": "Alexi Laiho",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alexi_Laiho",
+          "evidence": "black metal. His first guitar was a Tokai Stratocaster. In 1993, after taking part in an"
+        }
+      ],
+      "toneSummary": "High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Sixpounder",
+      "album": "Hate Crew Deathroll",
+      "year": 2003,
+      "guitarist": "Alexi Laiho",
+      "toneNotes": "Children of Bodom studio track (2003); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alexi_Laiho",
+          "evidence": "black metal. His first guitar was a Tokai Stratocaster. In 1993, after taking part in an"
+        }
+      ]
+    },
+    {
+      "title": "Triple Corpse Hammerblow",
+      "album": "Hate Crew Deathroll",
+      "year": 2003,
+      "guitarist": "Alexi Laiho",
+      "toneNotes": "Children of Bodom studio track (2003); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alexi_Laiho",
+          "evidence": "black metal. His first guitar was a Tokai Stratocaster. In 1993, after taking part in an"
+        }
+      ]
+    },
+    {
+      "title": "Morrigan",
+      "album": "Hexed",
+      "year": 2019,
+      "guitarist": "Alexi Laiho",
+      "toneNotes": "Children of Bodom studio track (2019); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alexi_Laiho",
+          "evidence": "black metal. His first guitar was a Tokai Stratocaster. In 1993, after taking part in an"
+        }
+      ]
+    },
+    {
+      "title": "Hexed",
+      "album": "Hexed",
+      "year": 2019,
+      "guitarist": "Alexi Laiho",
+      "toneNotes": "Children of Bodom studio track (2019); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alexi_Laiho",
+          "evidence": "black metal. His first guitar was a Tokai Stratocaster. In 1993, after taking part in an"
+        }
+      ]
+    },
+    {
+      "title": "In the Shadows",
+      "album": "Something Wild",
+      "year": 1997,
+      "guitarist": "Alexi Laiho",
+      "toneNotes": "Children of Bodom studio track (1997); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alexi_Laiho",
+          "evidence": "black metal. His first guitar was a Tokai Stratocaster. In 1993, after taking part in an"
+        }
+      ]
+    },
+    {
+      "title": "Deadnight Warrior",
+      "album": "Something Wild",
+      "year": 2008,
+      "guitarist": "Alexi Laiho",
+      "toneNotes": "Children of Bodom studio track (2008); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alexi_Laiho",
+          "evidence": "black metal. His first guitar was a Tokai Stratocaster. In 1993, after taking part in an"
+        }
+      ]
+    },
+    {
+      "title": "Lake Bodom",
+      "album": "Something Wild",
+      "year": 1997,
+      "guitarist": "Alexi Laiho",
+      "toneNotes": "Children of Bodom studio track (1997); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alexi_Laiho",
+          "evidence": "black metal. His first guitar was a Tokai Stratocaster. In 1993, after taking part in an"
+        }
+      ]
+    },
+    {
+      "title": "Black Widow",
+      "album": "Hatebreeder",
+      "year": 1999,
+      "guitarist": "Alexi Laiho",
+      "toneNotes": "Children of Bodom studio track (1999); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alexi_Laiho",
+          "evidence": "black metal. His first guitar was a Tokai Stratocaster. In 1993, after taking part in an"
+        }
+      ]
+    }
+  ]
+}

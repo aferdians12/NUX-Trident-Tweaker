@@ -1,0 +1,324 @@
+{
+  "band": "Judas Priest",
+  "guitarists": [
+    {
+      "name": "Glenn Tipton",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "until he was able to afford a Fender Stratocaster. This guitar would become his main live"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "1978 to 1979, he used a black Gibson Les Paul Custom, and he started using a"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "years ESP LTD GT-600 – using currently Fender Telecaster – For studio use ESP Eclipse acoustic"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "soon bought a black Stratocaster and, later, a Gibson SG Special afterwards with money he received"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "Demolition (Possibly used for the song \"In Between\") Gibson Explorer – Could be seen on the"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "without a master volume until 1981, when the JCM 800 head was developed. The JCM 800"
+        },
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "with Rob Halford, Tipton only used a modified Crybaby 535Q Wah, Digitech Tone Driver, DigiTech Main"
+        },
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "100, MXR digital delay, MXR 12-band EQ, Maestro Echoplex, line boosters between each effect to preserve"
+        }
+      ],
+      "toneSummary": "High-gain metal rhythm and lead voicings centered on Marshall JCM800 with Dunlop Cry Baby Wah / Roland / Boss Tape Echo / Delay, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Heading Out to the Highway",
+      "album": "Breaking the Law",
+      "year": 1993,
+      "guitarist": "Glenn Tipton",
+      "toneNotes": "Judas Priest studio track (1993); High-gain metal rhythm and lead voicings centered on Marshall JCM800 with Dunlop Cry Baby Wah / Roland / Boss Tape Echo / Delay, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "until he was able to afford a Fender Stratocaster. This guitar would become his main live"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "1978 to 1979, he used a black Gibson Les Paul Custom, and he started using a"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "years ESP LTD GT-600 – using currently Fender Telecaster – For studio use ESP Eclipse acoustic"
+        }
+      ]
+    },
+    {
+      "title": "Grinder",
+      "album": "L.A. Nights",
+      "year": 1993,
+      "guitarist": "Glenn Tipton",
+      "toneNotes": "Judas Priest studio track (1993); High-gain metal rhythm and lead voicings centered on Marshall JCM800 with Dunlop Cry Baby Wah / Roland / Boss Tape Echo / Delay, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "until he was able to afford a Fender Stratocaster. This guitar would become his main live"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "1978 to 1979, he used a black Gibson Les Paul Custom, and he started using a"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "years ESP LTD GT-600 – using currently Fender Telecaster – For studio use ESP Eclipse acoustic"
+        }
+      ]
+    },
+    {
+      "title": "Breaking the Law",
+      "album": "Electric Eye",
+      "year": 2003,
+      "guitarist": "Glenn Tipton",
+      "toneNotes": "Judas Priest studio track (2003); High-gain metal rhythm and lead voicings centered on Marshall JCM800 with Dunlop Cry Baby Wah / Roland / Boss Tape Echo / Delay, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "until he was able to afford a Fender Stratocaster. This guitar would become his main live"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "1978 to 1979, he used a black Gibson Les Paul Custom, and he started using a"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "years ESP LTD GT-600 – using currently Fender Telecaster – For studio use ESP Eclipse acoustic"
+        }
+      ]
+    },
+    {
+      "title": "Death Row",
+      "album": "Jugulator",
+      "year": 1997,
+      "guitarist": "Glenn Tipton",
+      "toneNotes": "Judas Priest studio track (1997); High-gain metal rhythm and lead voicings centered on Marshall JCM800 with Dunlop Cry Baby Wah / Roland / Boss Tape Echo / Delay, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "until he was able to afford a Fender Stratocaster. This guitar would become his main live"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "1978 to 1979, he used a black Gibson Les Paul Custom, and he started using a"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "years ESP LTD GT-600 – using currently Fender Telecaster – For studio use ESP Eclipse acoustic"
+        }
+      ]
+    },
+    {
+      "title": "Judas Rising",
+      "album": "The Music of Judas Priest",
+      "year": 2010,
+      "guitarist": "Glenn Tipton",
+      "toneNotes": "Judas Priest studio track (2010); High-gain metal rhythm and lead voicings centered on Marshall JCM800 with Dunlop Cry Baby Wah / Roland / Boss Tape Echo / Delay, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "until he was able to afford a Fender Stratocaster. This guitar would become his main live"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "1978 to 1979, he used a black Gibson Les Paul Custom, and he started using a"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "years ESP LTD GT-600 – using currently Fender Telecaster – For studio use ESP Eclipse acoustic"
+        }
+      ]
+    },
+    {
+      "title": "Freewheel Burning",
+      "album": "Skate 2",
+      "year": 2009,
+      "guitarist": "Glenn Tipton",
+      "toneNotes": "Judas Priest studio track (2009); High-gain metal rhythm and lead voicings centered on Marshall JCM800 with Dunlop Cry Baby Wah / Roland / Boss Tape Echo / Delay, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "until he was able to afford a Fender Stratocaster. This guitar would become his main live"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "1978 to 1979, he used a black Gibson Les Paul Custom, and he started using a"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "years ESP LTD GT-600 – using currently Fender Telecaster – For studio use ESP Eclipse acoustic"
+        }
+      ]
+    },
+    {
+      "title": "You’ve Got Another Thing Comin’",
+      "album": "50 Heavy Metal Years of Music",
+      "year": 2021,
+      "guitarist": "Glenn Tipton",
+      "toneNotes": "Judas Priest studio track (2021); High-gain metal rhythm and lead voicings centered on Marshall JCM800 with Dunlop Cry Baby Wah / Roland / Boss Tape Echo / Delay, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "until he was able to afford a Fender Stratocaster. This guitar would become his main live"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "1978 to 1979, he used a black Gibson Les Paul Custom, and he started using a"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "years ESP LTD GT-600 – using currently Fender Telecaster – For studio use ESP Eclipse acoustic"
+        }
+      ]
+    },
+    {
+      "title": "Pestilence and Plague",
+      "album": "The Music of Judas Priest",
+      "year": 2010,
+      "guitarist": "Glenn Tipton",
+      "toneNotes": "Judas Priest studio track (2010); High-gain metal rhythm and lead voicings centered on Marshall JCM800 with Dunlop Cry Baby Wah / Roland / Boss Tape Echo / Delay, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "until he was able to afford a Fender Stratocaster. This guitar would become his main live"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "1978 to 1979, he used a black Gibson Les Paul Custom, and he started using a"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Tipton",
+          "evidence": "years ESP LTD GT-600 – using currently Fender Telecaster – For studio use ESP Eclipse acoustic"
+        }
+      ]
+    }
+  ]
+}

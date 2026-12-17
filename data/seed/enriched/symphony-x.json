@@ -1,0 +1,86 @@
+{
+  "band": "Symphony X",
+  "guitarists": [],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "A Fool’s Paradise",
+      "album": "Hard n’ Heavy, Volume 27",
+      "year": 2000,
+      "guitarist": "",
+      "toneNotes": "Symphony X studio track (2000); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "The Divine Wings of Tragedy",
+      "album": "The Divine Wings of Tragedy",
+      "year": 1996,
+      "guitarist": "",
+      "toneNotes": "Symphony X studio track (1996); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Premonition",
+      "album": "Symphony X",
+      "year": 1994,
+      "guitarist": "",
+      "toneNotes": "Symphony X studio track (1994); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Masquerade ’98",
+      "album": "Twilight in Olympus",
+      "year": 1998,
+      "guitarist": "",
+      "toneNotes": "Symphony X studio track (1998); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Wicked",
+      "album": "KnuckleTracks XLVI",
+      "year": 2002,
+      "guitarist": "",
+      "toneNotes": "Symphony X studio track (2002); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "In My Darkest Hour",
+      "album": "Underworld",
+      "year": 2015,
+      "guitarist": "",
+      "toneNotes": "Symphony X studio track (2015); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "The Odyssey - Part II (Hollywood)",
+      "album": "Paradise Lost",
+      "year": 2007,
+      "guitarist": "",
+      "toneNotes": "Symphony X studio track (2007); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Thorns of Sorrow",
+      "album": "Symphony X",
+      "year": 1994,
+      "guitarist": "",
+      "toneNotes": "Symphony X studio track (1994); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    }
+  ]
+}

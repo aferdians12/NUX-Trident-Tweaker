@@ -1,0 +1,91 @@
+{
+  "band": "Lamb of God",
+  "guitarists": [
+    {
+      "name": "Mark Morton",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Requiem",
+      "album": "Sacrament",
+      "year": 2006,
+      "guitarist": "Mark Morton",
+      "toneNotes": "Lamb of God studio track (2006); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "More Time to Kill",
+      "album": "Sacrament",
+      "year": 2006,
+      "guitarist": "Mark Morton",
+      "toneNotes": "Lamb of God studio track (2006); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Pathetic",
+      "album": "Sacrament",
+      "year": 2006,
+      "guitarist": "Mark Morton",
+      "toneNotes": "Lamb of God studio track (2006); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Now You’ve Got Something to Die For",
+      "album": "Ashes of the Wake",
+      "year": 2004,
+      "guitarist": "Mark Morton",
+      "toneNotes": "Lamb of God studio track (2004); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Break You",
+      "album": "Ashes of the Wake",
+      "year": 2004,
+      "guitarist": "Mark Morton",
+      "toneNotes": "Lamb of God studio track (2004); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "In the Absence of the Sacred",
+      "album": "New American Gospel",
+      "year": 2000,
+      "guitarist": "Mark Morton",
+      "toneNotes": "Lamb of God studio track (2000); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "O.D.H.G.A.B.F.E.",
+      "album": "New American Gospel",
+      "year": 2000,
+      "guitarist": "Mark Morton",
+      "toneNotes": "Lamb of God studio track (2000); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Letter to the Unborn",
+      "album": "Knuckle Tracks XXVII",
+      "year": 2000,
+      "guitarist": "Mark Morton",
+      "toneNotes": "Lamb of God studio track (2000); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    }
+  ]
+}

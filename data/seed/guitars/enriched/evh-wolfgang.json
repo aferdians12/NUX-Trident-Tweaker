@@ -1,0 +1,53 @@
+{
+  "id": "evh-wolfgang",
+  "brand": "EVH",
+  "model": "Wolfgang",
+  "series": "Wolfgang Special / Standard",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    {
+      "slot": "neck",
+      "pickupType": "humbucker",
+      "outputClass": "high",
+      "voicing": "balanced",
+      "pickupModel": "EVH Wolfgang Alnico II Humbucker",
+      "mode": "full"
+    },
+    {
+      "slot": "bridge",
+      "pickupType": "humbucker",
+      "outputClass": "high",
+      "voicing": "bright",
+      "pickupModel": "EVH Wolfgang Alnico II Humbucker",
+      "mode": "full"
+    }
+  ],
+  "selector": "3-way toggle",
+  "variants": [
+    {
+      "yearFrom": 2014,
+      "yearTo": 2025,
+      "differences": "Wolfgang Special: basswood arched top, quartersawn maple neck, EVH Floyd Rose + D-Tuna included."
+    },
+    {
+      "yearFrom": 2015,
+      "yearTo": 2025,
+      "differences": "Wolfgang WG Standard: basswood w/ comfort contour, baked maple neck, EVH Floyd Rose Special."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "scaleLengthMm",
+      "snippet": "25.5-inch (648 mm) scale length on basswood body with graphite-reinforced maple neck.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElR3kozT9p3TRWUrue78GYWC8E0BOEIj6exgNUFQ4WKcvHQpx9Ax4-3MM3BqMqcf0GZVqKK2Dn_S_yIzaPPDUyuAhkgYZt-I2HHpmQR_F0bZED3x7H-mw-c6XSLjiI2cyfMhpYKdtYBanEixuXAuApZIJj9HBS-_73AJQk6AZFSAQvepMxDqziTDUbVsYz6_012U20C8v7"
+    },
+    {
+      "field": "defaultPickupConfig",
+      "snippet": "Dual direct-mount EVH Wolfgang Alnico II humbuckers with EVH Floyd Rose and D-Tuna on Special.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVD-USTN2hn631nxR7hue3eJ_laeIuBRzt-S5MrbJbsDfj6ck17qHo1V3FgrcOoaTo9ocUXhO7252sfkhPT-a3-TLj2eA8tOx9ja-ZjJwO4IHepdPgRHoUnUXYytR3mRZBlz2w9D0WxWQftko8N0MVdZ1VLvi-9fj-CfCkPduSZ0eVqs0CWXzNLojrWpy9jd4T5YWL71g="
+    }
+  ],
+  "confidence": "CONFIRMED"
+}

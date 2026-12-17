@@ -1,0 +1,163 @@
+{
+  "band": "Kiss",
+  "guitarists": [
+    {
+      "name": "Ace Frehley",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ace_Frehley",
+          "evidence": "of many \"special effects\" guitars, including a Gibson Les Paul guitar that emitted smoke from its"
+        }
+      ],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Greetings",
+      "album": "Ponte 25",
+      "year": 2012,
+      "guitarist": "Ace Frehley",
+      "toneNotes": "Kiss studio track (2012); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ace_Frehley",
+          "evidence": "of many \"special effects\" guitars, including a Gibson Les Paul guitar that emitted smoke from its"
+        }
+      ]
+    },
+    {
+      "title": "Ponte 25",
+      "album": "Ponte 25",
+      "year": 2012,
+      "guitarist": "Ace Frehley",
+      "toneNotes": "Kiss studio track (2012); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ace_Frehley",
+          "evidence": "of many \"special effects\" guitars, including a Gibson Les Paul guitar that emitted smoke from its"
+        }
+      ]
+    },
+    {
+      "title": "Idaho",
+      "album": "Ponte 25",
+      "year": 2012,
+      "guitarist": "Ace Frehley",
+      "toneNotes": "Kiss studio track (2012); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ace_Frehley",
+          "evidence": "of many \"special effects\" guitars, including a Gibson Les Paul guitar that emitted smoke from its"
+        }
+      ]
+    },
+    {
+      "title": "Natur",
+      "album": "Ponte 25",
+      "year": 2012,
+      "guitarist": "Ace Frehley",
+      "toneNotes": "Kiss studio track (2012); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ace_Frehley",
+          "evidence": "of many \"special effects\" guitars, including a Gibson Les Paul guitar that emitted smoke from its"
+        }
+      ]
+    },
+    {
+      "title": "Natur Musik",
+      "album": "Ponte 25",
+      "year": 2012,
+      "guitarist": "Ace Frehley",
+      "toneNotes": "Kiss studio track (2012); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ace_Frehley",
+          "evidence": "of many \"special effects\" guitars, including a Gibson Les Paul guitar that emitted smoke from its"
+        }
+      ]
+    },
+    {
+      "title": "Horses",
+      "album": "Ponte 25",
+      "year": 2012,
+      "guitarist": "Ace Frehley",
+      "toneNotes": "Kiss studio track (2012); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ace_Frehley",
+          "evidence": "of many \"special effects\" guitars, including a Gibson Les Paul guitar that emitted smoke from its"
+        }
+      ]
+    },
+    {
+      "title": "Ja",
+      "album": "Ponte 25",
+      "year": 2012,
+      "guitarist": "Ace Frehley",
+      "toneNotes": "Kiss studio track (2012); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ace_Frehley",
+          "evidence": "of many \"special effects\" guitars, including a Gibson Les Paul guitar that emitted smoke from its"
+        }
+      ]
+    },
+    {
+      "title": "Castle Of The Hawk",
+      "album": "Ponte 25",
+      "year": 2012,
+      "guitarist": "Ace Frehley",
+      "toneNotes": "Kiss studio track (2012); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ace_Frehley",
+          "evidence": "of many \"special effects\" guitars, including a Gibson Les Paul guitar that emitted smoke from its"
+        }
+      ]
+    }
+  ]
+}

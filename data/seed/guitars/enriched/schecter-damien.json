@@ -1,0 +1,76 @@
+{
+  "id": "schecter-damien",
+  "brand": "Schecter",
+  "model": "Damien",
+  "series": "Damien",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": true,
+  "defaultPickupConfig": [
+    {
+      "slot": "neck",
+      "pickupType": "active-humbucker",
+      "outputClass": "high",
+      "voicing": "dark",
+      "pickupModel": "EMG 85",
+      "mode": "full"
+    },
+    {
+      "slot": "bridge",
+      "pickupType": "active-humbucker",
+      "outputClass": "high",
+      "voicing": "bright",
+      "pickupModel": "EMG 81",
+      "mode": "full"
+    }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "Damien-6 Passive Heretic / EMG-HZ",
+      "positions": [
+        {
+          "slot": "neck",
+          "pickupType": "humbucker",
+          "outputClass": "high",
+          "voicing": "balanced",
+          "pickupModel": "Schecter Diamond Heretic / EMG-HZ H4",
+          "mode": "full"
+        },
+        {
+          "slot": "bridge",
+          "pickupType": "humbucker",
+          "outputClass": "high",
+          "voicing": "bright",
+          "pickupModel": "Schecter Diamond Heretic / EMG-HZ H4",
+          "mode": "full"
+        }
+      ]
+    }
+  ],
+  "selector": "3-way toggle",
+  "variants": [
+    {
+      "yearFrom": 2014,
+      "yearTo": 2025,
+      "differences": "Damien Platinum-6: set-neck mahogany arched top, 24 XJ frets, active EMG 81/85 humbuckers."
+    },
+    {
+      "yearFrom": 2006,
+      "yearTo": 2025,
+      "differences": "Damien-6 / Damien-6 FR: bolt-on maple neck, passive EMG-HZ H4 or Schecter Diamond Heretic pickups."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "scaleLengthMm",
+      "snippet": "25.5-inch scale mahogany arched-top body, 24 X-Jumbo frets, and 14-inch fingerboard radius.",
+      "sourceUrl": "https://www.schecterguitars.com/Damien-Platinum-6"
+    },
+    {
+      "field": "defaultPickupConfig",
+      "snippet": "Damien Platinum uses active EMG 81/85; standard Damien-6 uses passive EMG-HZ H4 or Diamond Heretic.",
+      "sourceUrl": "https://www.schecter-guitars.de/en/guitars/damien-platinum-6/"
+    }
+  ],
+  "confidence": "CONFIRMED"
+}

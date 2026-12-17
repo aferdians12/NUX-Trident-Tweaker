@@ -1,0 +1,78 @@
+entity_type,entity_key,artist,issue,decision
+artist_gear,marty-friedman:missing-gear,Marty Friedman,missing_guitar,pending
+artist_gear,dimebag-darrell:missing-gear,Dimebag Darrell,missing_amp,pending
+artist_gear,steve-vai:missing-gear,Steve Vai,missing_amp,pending
+artist_gear,ritchie-blackmore:missing-gear,Ritchie Blackmore,missing_amp,pending
+artist_gear,jeff-beck:missing-gear,Jeff Beck,missing_amp,pending
+artist_gear,mark-knopfler:missing-gear,Mark Knopfler,missing_amp,pending
+artist_gear,eric-johnson:missing-gear,Eric Johnson,missing_amp_and_guitar,pending
+artist_gear,paul-gilbert:missing-gear,Paul Gilbert,missing_guitar,pending
+artist_gear,nuno-bettencourt:missing-gear,Nuno Bettencourt,missing_amp_and_guitar,pending
+artist_gear,george-harrison:missing-gear,George Harrison,missing_amp,pending
+artist_gear,chuck-berry:missing-gear,Chuck Berry,missing_amp,pending
+artist_gear,derek-trucks:missing-gear,Derek Trucks,missing_amp,pending
+artist_gear,freddie-king:missing-gear,Freddie King,missing_amp,pending
+artist_gear,buddy-guy:missing-gear,Buddy Guy,missing_amp,pending
+artist_gear,nile-rodgers:missing-gear,Nile Rodgers,missing_amp,pending
+artist_gear,prince:missing-gear,Prince,missing_amp,pending
+artist_gear,matt-bellamy:missing-gear,Matt Bellamy,missing_amp,pending
+artist_gear,johnny-ramone:missing-gear,Johnny Ramone,missing_amp_and_guitar,pending
+artist_gear,josh-homme:missing-gear,Josh Homme,missing_amp_and_guitar,pending
+artist_gear,noel-gallagher:missing-gear,Noel Gallagher,missing_amp,pending
+artist_gear,robert-fripp:missing-gear,Robert Fripp,missing_amp,pending
+artist_gear,mikael-akerfeldt:missing-gear,Mikael Åkerfeldt,missing_amp_and_guitar,pending
+artist_gear,tosin-abasi:missing-gear,Tosin Abasi,missing_amp,pending
+artist_gear,synyster-gates:missing-gear,Synyster Gates,missing_guitar,pending
+artist_gear,kerry-king:missing-gear,Kerry King,missing_amp,pending
+artist_gear,adrian-smith:missing-gear,Adrian Smith,missing_amp,pending
+artist_gear,joe-walsh:missing-gear,Joe Walsh,missing_amp,pending
+artist_gear,steve-lukather:missing-gear,Steve Lukather,missing_amp,pending
+artist_gear,neal-schon:missing-gear,Neal Schon,missing_amp,pending
+artist_gear,joe-perry:missing-gear,Joe Perry,missing_amp,pending
+artist_gear,ace-frehley:missing-gear,Ace Frehley,missing_amp,pending
+artist_gear,brent-mason:missing-gear,Brent Mason,missing_amp,pending
+artist_gear,wes-montgomery:missing-gear,Wes Montgomery,missing_amp_and_guitar,pending
+artist_gear,pat-metheny:missing-gear,Pat Metheny,missing_amp,pending
+artist_gear,john-scofield:missing-gear,John Scofield,missing_amp_and_guitar,pending
+artist_gear,tim-henson:missing-gear,Tim Henson,missing_amp_and_guitar,pending
+artist_gear,robert-smith:missing-gear,Robert Smith,missing_amp_and_guitar,pending
+artist_gear,kevin-shields:missing-gear,Kevin Shields,missing_amp_and_guitar,pending
+artist_gear,j-mascis:missing-gear,J Mascis,missing_amp_and_guitar,pending
+artist_gear,matthew-tuck:missing-gear,Matt Tuck,missing_amp_and_guitar,pending
+artist_gear,andra-ramadhan:missing-gear,Andra Ramadhan,missing_amp_and_guitar,pending
+artist_gear,eross-candra:missing-gear,Eross Candra,missing_amp_and_guitar,pending
+artist_gear,dewa-budjana:missing-gear,Dewa Budjana,missing_amp_and_guitar,pending
+artist_gear,piyu-padi:missing-gear,Piyu,missing_amp_and_guitar,pending
+artist_gear,abdee-negara:missing-gear,Abdee Negara,missing_amp,pending
+artist_gear,balawan:missing-gear,I Wayan Balawan,missing_amp_and_guitar,pending
+artist_gear,stevie-item:missing-gear,Stevie Item,missing_amp_and_guitar,pending
+artist_gear,ridho-hafiedz:missing-gear,Ridho Hafiedz,missing_amp_and_guitar,pending
+artist_gear,jonny-buckland:missing-gear,Jonny Buckland,missing_amp,pending
+artist_gear,matt-heafy:missing-gear,Matt Heafy,missing_amp,pending
+artist_gear,mark-morton:missing-gear,Mark Morton,missing_amp_and_guitar,pending
+artist_gear,joe-duplantier:missing-gear,Joe Duplantier,missing_guitar,pending
+artist_gear,alexi-laiho:missing-gear,Alexi Laiho,missing_amp,pending
+artist_gear,chuck-schuldiner:missing-gear,Chuck Schuldiner,missing_amp_and_guitar,pending
+artist_gear,daron-malakian:missing-gear,Daron Malakian,missing_amp_and_guitar,pending
+artist_gear,stephen-carpenter:missing-gear,Stephen Carpenter,missing_guitar,pending
+artist_gear,stone-gossard:missing-gear,Stone Gossard,missing_amp,pending
+artist_gear,ray-toro:missing-gear,Ray Toro,missing_amp_and_guitar,pending
+artist_gear,taylor-york:missing-gear,Taylor York,missing_amp_and_guitar,pending
+artist_gear,nick-valensi:missing-gear,Nick Valensi,missing_amp,pending
+artist_gear,jamie-cook:missing-gear,Jamie Cook,missing_amp_and_guitar,pending
+artist_gear,cory-wong:missing-gear,Cory Wong,missing_amp,pending
+artist_gear,mateus-asato:missing-gear,Mateus Asato,missing_amp_and_guitar,pending
+artist_gear,plini:missing-gear,Plini,missing_amp_and_guitar,pending
+artist_gear,yvette-young:missing-gear,Yvette Young,missing_guitar,pending
+artist_gear,andy-timmons:missing-gear,Andy Timmons,missing_amp_and_guitar,pending
+artist_gear,greg-howe:missing-gear,Greg Howe,missing_amp,pending
+artist_gear,gary-clark-jr:missing-gear,Gary Clark Jr.,missing_amp,pending
+artist_gear,warren-haynes:missing-gear,Warren Haynes,missing_amp,pending
+artist_gear,billy-duffy:missing-gear,Billy Duffy,missing_amp,pending
+artist_gear,george-lynch:missing-gear,George Lynch,missing_guitar,pending
+artist_gear,jake-e-lee:missing-gear,Jake E. Lee,missing_amp_and_guitar,pending
+artist_gear,michael-schenker:missing-gear,Michael Schenker,missing_guitar,pending
+artist_gear,matthias-jabs:missing-gear,Matthias Jabs,missing_amp_and_guitar,pending
+artist_gear,tomoyasu-hotei:missing-gear,Tomoyasu Hotei,missing_amp,pending
+artist_gear,hide-xjapan:missing-gear,hide,missing_amp,pending
+artist_gear,toru-yamashita:missing-gear,Toru Yamashita,missing_amp_and_guitar,pending

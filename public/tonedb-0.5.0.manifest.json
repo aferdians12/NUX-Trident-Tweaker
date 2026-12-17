@@ -1,0 +1,19 @@
+{
+  "version": "0.5.0",
+  "builtAt": "2026-12-16T03:24:20.449Z",
+  "sha256": "b29ce96eb8c9433e734252c3cdd4e4fcb7fdc9dd432d33f6931d1f464f71bbe6",
+  "counts": {
+    "guitars": 70,
+    "variants": 109,
+    "pickups": 36,
+    "guitarAliases": 1037,
+    "pickupAliases": 515,
+    "compensationRules": 19,
+    "unknownPickups": 99,
+    "confidence": {
+      "CONFIRMED": 70,
+      "INFERRED": 0,
+      "UNVERIFIED": 0
+    }
+  }
+}

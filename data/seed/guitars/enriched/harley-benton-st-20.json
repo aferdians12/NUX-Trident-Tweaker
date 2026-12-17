@@ -1,0 +1,56 @@
+{
+  "id": "harley-benton-st-20",
+  "brand": "Harley Benton",
+  "model": "ST-20",
+  "series": "Standard Series",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    {
+      "slot": "neck",
+      "pickupType": "single-coil",
+      "outputClass": "low",
+      "voicing": "bright",
+      "pickupModel": "Harley Benton ST-Style Ceramic Single-Coil",
+      "mode": "full"
+    },
+    {
+      "slot": "middle",
+      "pickupType": "single-coil",
+      "outputClass": "low",
+      "voicing": "bright",
+      "pickupModel": "Harley Benton ST-Style Ceramic Single-Coil",
+      "mode": "full"
+    },
+    {
+      "slot": "bridge",
+      "pickupType": "single-coil",
+      "outputClass": "low",
+      "voicing": "bright",
+      "pickupModel": "Harley Benton ST-Style Ceramic Single-Coil",
+      "mode": "full"
+    }
+  ],
+  "selector": "5-way blade",
+  "variants": [
+    {
+      "yearFrom": 2018,
+      "yearTo": 2025,
+      "differences": "Poplar body (earlier runs basswood), maple Modern C neck, 22 frets, 3x ceramic single-coils."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "scaleLengthMm",
+      "snippet": "648 mm (25.5 inch) scale length, poplar body, maple neck, and 22 frets.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFP4y8zdPfm4kM-AIds46PmR_IANZld4wzmwogJjDXgxKle3Y30IiF8orisyolPxThJVP7SZ0MAUynSkd6945PcVYQSLJAKcYqU0m3yLpStld2NFWiSJ5lgKQnfLk7iJx6G-xDKjIrCpc95"
+    },
+    {
+      "field": "defaultPickupConfig",
+      "snippet": "3 ST-style ceramic single-coil pickups with 1 volume, 2 tone, and 5-way switch.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFB0eBXXxf-IcIKK2Tr2JTIzrpa86wKeypMT4IdtzhEH8vnaPzn1-MQIdj2SiIxXS3RJLh8r6O2uD1wPcGES3NE7yV6Qs_ON_FKupYGWNcFEUjTlolU4pZZs049U01wVZgKcLNH6AoKWJmj5A=="
+    }
+  ],
+  "confidence": "CONFIRMED"
+}

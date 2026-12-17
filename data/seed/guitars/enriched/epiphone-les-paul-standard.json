@@ -1,0 +1,32 @@
+{
+  "id": "epiphone-les-paul-standard",
+  "brand": "Epiphone",
+  "model": "Les Paul Standard",
+  "series": "Standard",
+  "bodyType": "solid",
+  "scaleLengthMm": 628.65,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "humbucker", "outputClass": "low", "voicing": "dark", "pickupModel": "Epiphone ProBucker 1 (Alnico II)", "mode": "full" },
+    { "slot": "bridge", "pickupType": "humbucker", "outputClass": "medium", "voicing": "balanced", "pickupModel": "Epiphone ProBucker 2 (Alnico II)", "mode": "full" }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "Standard '60s Variant (ProBucker 2 / ProBucker 3)",
+      "positions": [
+        { "slot": "neck", "pickupType": "humbucker", "outputClass": "medium", "voicing": "balanced", "pickupModel": "Epiphone ProBucker 2 (Alnico II)", "mode": "other" },
+        { "slot": "bridge", "pickupType": "humbucker", "outputClass": "medium", "voicing": "bright", "pickupModel": "Epiphone ProBucker 3 (Alnico II)", "mode": "other" }
+      ]
+    }
+  ],
+  "selector": "3-way toggle (CTS pots)",
+  "variants": [
+    { "yearFrom": 2020, "yearTo": 2025, "differences": "Inspired by Gibson '50s: '59 Rounded Medium C neck, ProBucker 1 & 2, '50s wiring." },
+    { "yearFrom": 2020, "yearTo": 2025, "differences": "Inspired by Gibson '60s: SlimTaper '60s C neck, ProBucker 2 & hotter ProBucker 3, modern wiring." }
+  ],
+  "evidence": [
+    { "field": "pickups / electronics", "snippet": "Inspired by Gibson models feature Alnico II ProBucker pickups with CTS potentiometers.", "sourceUrl": "https://www.gibson.com/" },
+    { "field": "variants", "snippet": "'50s pairs ProBucker-1/2 with '50s wiring; '60s uses ProBucker-2/3 and SlimTaper neck.", "sourceUrl": "https://www.findmyguitar.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

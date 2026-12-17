@@ -1,0 +1,167 @@
+{
+  "band": "Scorpions",
+  "guitarists": [
+    {
+      "name": "Matthias Jabs",
+      "role": "both"
+    },
+    {
+      "name": "Michael Schenker",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Michael_Schenker",
+          "evidence": "V, which he typically played through a \"cocked\" wah-wah pedal (switched on but left in a"
+        }
+      ],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification with Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Another Piece of Meat",
+      "album": "Box of Scorpions",
+      "year": 2004,
+      "guitarist": "Matthias Jabs",
+      "toneNotes": "Scorpions studio track (2004); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification with Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Michael_Schenker",
+          "evidence": "V, which he typically played through a \"cocked\" wah-wah pedal (switched on but left in a"
+        }
+      ]
+    },
+    {
+      "title": "Are You the One?",
+      "album": "Pure Instinct",
+      "year": 1996,
+      "guitarist": "Matthias Jabs",
+      "toneNotes": "Scorpions studio track (1996); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification with Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Michael_Schenker",
+          "evidence": "V, which he typically played through a \"cocked\" wah-wah pedal (switched on but left in a"
+        }
+      ]
+    },
+    {
+      "title": "Tease Me Please Me",
+      "album": "Classic Bites",
+      "year": 2002,
+      "guitarist": "Matthias Jabs",
+      "toneNotes": "Scorpions studio track (2002); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification with Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Michael_Schenker",
+          "evidence": "V, which he typically played through a \"cocked\" wah-wah pedal (switched on but left in a"
+        }
+      ]
+    },
+    {
+      "title": "Holiday",
+      "album": "Best 2000",
+      "year": 1999,
+      "guitarist": "Matthias Jabs",
+      "toneNotes": "Scorpions studio track (1999); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification with Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Michael_Schenker",
+          "evidence": "V, which he typically played through a \"cocked\" wah-wah pedal (switched on but left in a"
+        }
+      ]
+    },
+    {
+      "title": "Virgin Killer",
+      "album": "Absolute Rock",
+      "year": 2003,
+      "guitarist": "Matthias Jabs",
+      "toneNotes": "Scorpions studio track (2003); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification with Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Michael_Schenker",
+          "evidence": "V, which he typically played through a \"cocked\" wah-wah pedal (switched on but left in a"
+        }
+      ]
+    },
+    {
+      "title": "In Trance",
+      "album": "Die schönsten Rock Balladen",
+      "year": 1997,
+      "guitarist": "Matthias Jabs",
+      "toneNotes": "Scorpions studio track (1997); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification with Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Michael_Schenker",
+          "evidence": "V, which he typically played through a \"cocked\" wah-wah pedal (switched on but left in a"
+        }
+      ]
+    },
+    {
+      "title": "Love Drive",
+      "album": "The Michael Schenker Portfolio",
+      "year": 1987,
+      "guitarist": "Matthias Jabs",
+      "toneNotes": "Scorpions studio track (1987); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification with Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Michael_Schenker",
+          "evidence": "V, which he typically played through a \"cocked\" wah-wah pedal (switched on but left in a"
+        }
+      ]
+    },
+    {
+      "title": "Send Me an Angel",
+      "album": "Phonogram News 9/91",
+      "year": 1991,
+      "guitarist": "Matthias Jabs",
+      "toneNotes": "Scorpions studio track (1991); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification with Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Michael_Schenker",
+          "evidence": "V, which he typically played through a \"cocked\" wah-wah pedal (switched on but left in a"
+        }
+      ]
+    }
+  ]
+}

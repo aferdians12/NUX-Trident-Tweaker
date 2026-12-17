@@ -1,0 +1,352 @@
+{
+  "band": "Led Zeppelin",
+  "guitarists": [
+    {
+      "name": "Jimmy Page",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Led_Zeppelin",
+          "evidence": "guitar. From 1969 onwards the mahogany \"Number 1\" Les Paul has been Page's main guitar. ==="
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Led_Zeppelin",
+          "evidence": "the Billboard chart. Page played his 1959 Dragon Telecaster until a friend stripped Page's custom modifications"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimmy_Page",
+          "evidence": "and \"Hot Dog\". 1964 Lake Placid Blue Fender Stratocaster. Used during recording sessions for In Through"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimmy_Page",
+          "evidence": "having been let down by a poorly tuned Les Paul. Page, Plant, and Jones, as well"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimmy_Page",
+          "evidence": "1959 Futurama Grazioso, later replaced by a Fender Telecaster. Page had seen Buddy Holly playing a"
+        },
+        {
+          "type": "amp",
+          "name": "Hiwatt DR103 Custom 100",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimmy_Page",
+          "evidence": "Axis, Fender, and Orange amplification. Live, he used Hiwatt and Marshall amps. The first Led Zeppelin"
+        },
+        {
+          "type": "pedal",
+          "name": "Electro-Harmonix Big Muff / Fuzz",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimmy_Page",
+          "evidence": "a Yamaha CH-10Mk II Chorus, a Sola Sound Tone Bender Professional Mk II, an MXR Blue"
+        },
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimmy_Page",
+          "evidence": "of effects, including a Maestro Echoplex, a Dunlop Cry Baby, an MXR Phase 90, a Vox"
+        },
+        {
+          "type": "pedal",
+          "name": "DigiTech Whammy",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimmy_Page",
+          "evidence": "II, an MXR Blue Box (distortion/octaver), and a DigiTech Whammy. == Personal life == === Relationships"
+        },
+        {
+          "type": "pedal",
+          "name": "Boss CE-1 / CE-2 Chorus",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimmy_Page",
+          "evidence": "90, a Vox Cry Baby Wah, a Boss CE-2 Chorus, a Yamaha CH-10Mk II Chorus, a"
+        },
+        {
+          "type": "pedal",
+          "name": "MXR Phase 90",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimmy_Page",
+          "evidence": "Maestro Echoplex, a Dunlop Cry Baby, an MXR Phase 90, a Vox Cry Baby Wah, a"
+        },
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimmy_Page",
+          "evidence": "a limited number of effects, including a Maestro Echoplex, a Dunlop Cry Baby, an MXR Phase"
+        }
+      ],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain centered on Hiwatt DR103 Custom 100 with Electro-Harmonix Big Muff / Fuzz / Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Whole Lotta Love",
+      "album": "Dundee 1973",
+      "year": 2022,
+      "guitarist": "Jimmy Page",
+      "toneNotes": "Led Zeppelin studio track (2022); Classic rock dynamic breakup and singing midrange sustain centered on Hiwatt DR103 Custom 100 with Electro-Harmonix Big Muff / Fuzz / Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Led_Zeppelin",
+          "evidence": "guitar. From 1969 onwards the mahogany \"Number 1\" Les Paul has been Page's main guitar. ==="
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Led_Zeppelin",
+          "evidence": "the Billboard chart. Page played his 1959 Dragon Telecaster until a friend stripped Page's custom modifications"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimmy_Page",
+          "evidence": "and \"Hot Dog\". 1964 Lake Placid Blue Fender Stratocaster. Used during recording sessions for In Through"
+        }
+      ]
+    },
+    {
+      "title": "Communication Breakdown",
+      "album": "Dundee 1973",
+      "year": 2022,
+      "guitarist": "Jimmy Page",
+      "toneNotes": "Led Zeppelin studio track (2022); Classic rock dynamic breakup and singing midrange sustain centered on Hiwatt DR103 Custom 100 with Electro-Harmonix Big Muff / Fuzz / Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Led_Zeppelin",
+          "evidence": "guitar. From 1969 onwards the mahogany \"Number 1\" Les Paul has been Page's main guitar. ==="
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Led_Zeppelin",
+          "evidence": "the Billboard chart. Page played his 1959 Dragon Telecaster until a friend stripped Page's custom modifications"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimmy_Page",
+          "evidence": "and \"Hot Dog\". 1964 Lake Placid Blue Fender Stratocaster. Used during recording sessions for In Through"
+        }
+      ]
+    },
+    {
+      "title": "Dancing Dasys (Deutschlandhalle, Berlin)",
+      "album": "European Tour 1973",
+      "year": 2022,
+      "guitarist": "Jimmy Page",
+      "toneNotes": "Led Zeppelin studio track (2022); Classic rock dynamic breakup and singing midrange sustain centered on Hiwatt DR103 Custom 100 with Electro-Harmonix Big Muff / Fuzz / Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Led_Zeppelin",
+          "evidence": "guitar. From 1969 onwards the mahogany \"Number 1\" Les Paul has been Page's main guitar. ==="
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Led_Zeppelin",
+          "evidence": "the Billboard chart. Page played his 1959 Dragon Telecaster until a friend stripped Page's custom modifications"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimmy_Page",
+          "evidence": "and \"Hot Dog\". 1964 Lake Placid Blue Fender Stratocaster. Used during recording sessions for In Through"
+        }
+      ]
+    },
+    {
+      "title": "Dazed and Confused (K.B. Hallen, Copenhagen)",
+      "album": "European Tour 1973",
+      "year": 2022,
+      "guitarist": "Jimmy Page",
+      "toneNotes": "Led Zeppelin studio track (2022); Classic rock dynamic breakup and singing midrange sustain centered on Hiwatt DR103 Custom 100 with Electro-Harmonix Big Muff / Fuzz / Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Led_Zeppelin",
+          "evidence": "guitar. From 1969 onwards the mahogany \"Number 1\" Les Paul has been Page's main guitar. ==="
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Led_Zeppelin",
+          "evidence": "the Billboard chart. Page played his 1959 Dragon Telecaster until a friend stripped Page's custom modifications"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimmy_Page",
+          "evidence": "and \"Hot Dog\". 1964 Lake Placid Blue Fender Stratocaster. Used during recording sessions for In Through"
+        }
+      ]
+    },
+    {
+      "title": "Going to California",
+      "album": "Wild West Side",
+      "year": 2022,
+      "guitarist": "Jimmy Page",
+      "toneNotes": "Led Zeppelin studio track (2022); Classic rock dynamic breakup and singing midrange sustain centered on Hiwatt DR103 Custom 100 with Electro-Harmonix Big Muff / Fuzz / Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Led_Zeppelin",
+          "evidence": "guitar. From 1969 onwards the mahogany \"Number 1\" Les Paul has been Page's main guitar. ==="
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Led_Zeppelin",
+          "evidence": "the Billboard chart. Page played his 1959 Dragon Telecaster until a friend stripped Page's custom modifications"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimmy_Page",
+          "evidence": "and \"Hot Dog\". 1964 Lake Placid Blue Fender Stratocaster. Used during recording sessions for In Through"
+        }
+      ]
+    },
+    {
+      "title": "Since I’ve Been Loving You",
+      "album": "Wild West Side",
+      "year": 2022,
+      "guitarist": "Jimmy Page",
+      "toneNotes": "Led Zeppelin studio track (2022); Classic rock dynamic breakup and singing midrange sustain centered on Hiwatt DR103 Custom 100 with Electro-Harmonix Big Muff / Fuzz / Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Led_Zeppelin",
+          "evidence": "guitar. From 1969 onwards the mahogany \"Number 1\" Les Paul has been Page's main guitar. ==="
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Led_Zeppelin",
+          "evidence": "the Billboard chart. Page played his 1959 Dragon Telecaster until a friend stripped Page's custom modifications"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimmy_Page",
+          "evidence": "and \"Hot Dog\". 1964 Lake Placid Blue Fender Stratocaster. Used during recording sessions for In Through"
+        }
+      ]
+    },
+    {
+      "title": "The Rain Song",
+      "album": "Barrage of Riffs: Buffalo 1973",
+      "year": 2022,
+      "guitarist": "Jimmy Page",
+      "toneNotes": "Led Zeppelin studio track (2022); Classic rock dynamic breakup and singing midrange sustain centered on Hiwatt DR103 Custom 100 with Electro-Harmonix Big Muff / Fuzz / Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Led_Zeppelin",
+          "evidence": "guitar. From 1969 onwards the mahogany \"Number 1\" Les Paul has been Page's main guitar. ==="
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Led_Zeppelin",
+          "evidence": "the Billboard chart. Page played his 1959 Dragon Telecaster until a friend stripped Page's custom modifications"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimmy_Page",
+          "evidence": "and \"Hot Dog\". 1964 Lake Placid Blue Fender Stratocaster. Used during recording sessions for In Through"
+        }
+      ]
+    },
+    {
+      "title": "The Ocean",
+      "album": "Barrage of Riffs: Buffalo 1973",
+      "year": 2022,
+      "guitarist": "Jimmy Page",
+      "toneNotes": "Led Zeppelin studio track (2022); Classic rock dynamic breakup and singing midrange sustain centered on Hiwatt DR103 Custom 100 with Electro-Harmonix Big Muff / Fuzz / Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Led_Zeppelin",
+          "evidence": "guitar. From 1969 onwards the mahogany \"Number 1\" Les Paul has been Page's main guitar. ==="
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Led_Zeppelin",
+          "evidence": "the Billboard chart. Page played his 1959 Dragon Telecaster until a friend stripped Page's custom modifications"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jimmy_Page",
+          "evidence": "and \"Hot Dog\". 1964 Lake Placid Blue Fender Stratocaster. Used during recording sessions for In Through"
+        }
+      ]
+    }
+  ]
+}

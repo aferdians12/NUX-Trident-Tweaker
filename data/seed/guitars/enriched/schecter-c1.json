@@ -1,0 +1,76 @@
+{
+  "id": "schecter-c1",
+  "brand": "Schecter",
+  "model": "C-1",
+  "series": "Diamond Series",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": true,
+  "defaultPickupConfig": [
+    {
+      "slot": "neck",
+      "pickupType": "active-humbucker",
+      "outputClass": "high",
+      "voicing": "dark",
+      "pickupModel": "EMG 85",
+      "mode": "full"
+    },
+    {
+      "slot": "bridge",
+      "pickupType": "active-humbucker",
+      "outputClass": "high",
+      "voicing": "bright",
+      "pickupModel": "EMG 81",
+      "mode": "full"
+    }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "C-1 Standard / Classic Passive",
+      "positions": [
+        {
+          "slot": "neck",
+          "pickupType": "humbucker",
+          "outputClass": "medium",
+          "voicing": "balanced",
+          "pickupModel": "Schecter Diamond Plus / Duncan Designed",
+          "mode": "full"
+        },
+        {
+          "slot": "bridge",
+          "pickupType": "humbucker",
+          "outputClass": "high",
+          "voicing": "bright",
+          "pickupModel": "Schecter Diamond Plus / Duncan Designed",
+          "mode": "full"
+        }
+      ]
+    }
+  ],
+  "selector": "3-way toggle",
+  "variants": [
+    {
+      "yearFrom": 2014,
+      "yearTo": 2025,
+      "differences": "C-1 Platinum: set-neck mahogany arched top, 24 XJ frets, TonePros TOM string-thru, active EMG 81/85."
+    },
+    {
+      "yearFrom": 2005,
+      "yearTo": 2013,
+      "differences": "Earlier C-1 Standard / Plus models shipped with passive Duncan Designed or Schecter Diamond Plus pickups."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "scaleLengthMm",
+      "snippet": "25.5-inch scale set-neck mahogany arched-top body with 24 extra-jumbo frets and TonePros string-thru bridge.",
+      "sourceUrl": "https://www.schecter-guitars.de/en/guitars/c-1-platinum/"
+    },
+    {
+      "field": "defaultPickupConfig",
+      "snippet": "C-1 Platinum loads active EMG 81 bridge and EMG 85 neck humbuckers; passive runs use Diamond Plus.",
+      "sourceUrl": "https://www.nafiriguitar.com/products/schecter-c-1-platinum-satin-black"
+    }
+  ],
+  "confidence": "CONFIRMED"
+}

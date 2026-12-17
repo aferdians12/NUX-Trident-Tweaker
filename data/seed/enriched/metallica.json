@@ -1,0 +1,363 @@
+{
+  "band": "Metallica",
+  "guitarists": [
+    {
+      "name": "James Hetfield",
+      "role": "both"
+    },
+    {
+      "name": "Kirk Hammett",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Metallica",
+          "evidence": "were \"blown away\" by Burton's use of a wah-wah pedal and asked him to join Metallica."
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/James_Hetfield",
+          "evidence": "exclusively until 1984 when he switched to the Gibson Explorer model. During the mid-1990s, ESP produced"
+        },
+        {
+          "type": "amp",
+          "name": "Roland JC-120 Jazz Chorus",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/James_Hetfield",
+          "evidence": "with Celestion V30 speakers in isolation cabinets Roland JC-120 combo amplifiers === Effects === To avoid"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/James_Hetfield",
+          "evidence": "(x4) Mesa/Boogie Simul-Class 2:90 power amp (x2) Mesa/Boogie Triple Rectifier heads Diezel VH4 heads Mesa/Boogie 4x12"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Mark Series",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/James_Hetfield",
+          "evidence": "Puppets, he and Kirk Hammett each bought a Mesa/Boogie Mark IIC+ amplifier (the preamp sections of"
+        },
+        {
+          "type": "amp",
+          "name": "Diezel VH4",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/James_Hetfield",
+          "evidence": "time of St. Anger, Hetfield began using the Diezel VH4 head. The majority of his clean"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kirk_Hammett",
+          "evidence": "for an amp. After purchasing a 1978 Fender Stratocaster copy, Hammett attempted to customize his sound"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kirk_Hammett",
+          "evidence": "Spider graphic. It is taken from a classic Les Paul Jr. shape with a Floyd Rose"
+        },
+        {
+          "type": "guitar",
+          "name": "Ibanez JEM / JS / RG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kirk_Hammett",
+          "evidence": "Standard – Used on songs from St. Anger. Ibanez RG – Used during the Wherever We"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kirk_Hammett",
+          "evidence": "a Mesa/Boogie Mark IIC+ amplifier, and used Mesa/Boogie Dual Rectifier heads. Even when he made his"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Mark Series",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kirk_Hammett",
+          "evidence": "Puppets (1986), he and James Hetfield bought a Mesa/Boogie Mark IIC+ amplifier, and used Mesa/Boogie Dual"
+        },
+        {
+          "type": "pedal",
+          "name": "Ibanez Tube Screamer",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kirk_Hammett",
+          "evidence": "Baby From Hell. Hammett said that the Ibanez Tube Screamer has been an essential part of"
+        },
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kirk_Hammett",
+          "evidence": "his favorite one to be the Dunlop Dimebag Cry Baby From Hell. Hammett said that the"
+        }
+      ],
+      "toneSummary": "High-gain metal rhythm and lead voicings centered on Roland JC-120 Jazz Chorus and Mesa/Boogie Dual Rectifier with Dunlop Cry Baby Wah / Ibanez Tube Screamer, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "[bass solo]",
+      "album": "By Request",
+      "year": 2014,
+      "guitarist": "James Hetfield",
+      "toneNotes": "Metallica studio track (2014); High-gain metal rhythm and lead voicings centered on Roland JC-120 Jazz Chorus and Mesa/Boogie Dual Rectifier with Dunlop Cry Baby Wah / Ibanez Tube Screamer, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Metallica",
+          "evidence": "were \"blown away\" by Burton's use of a wah-wah pedal and asked him to join Metallica."
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/James_Hetfield",
+          "evidence": "exclusively until 1984 when he switched to the Gibson Explorer model. During the mid-1990s, ESP produced"
+        },
+        {
+          "type": "amp",
+          "name": "Roland JC-120 Jazz Chorus",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/James_Hetfield",
+          "evidence": "with Celestion V30 speakers in isolation cabinets Roland JC-120 combo amplifiers === Effects === To avoid"
+        }
+      ]
+    },
+    {
+      "title": "Battery",
+      "album": "By Request",
+      "year": 2014,
+      "guitarist": "James Hetfield",
+      "toneNotes": "Metallica studio track (2014); High-gain metal rhythm and lead voicings centered on Roland JC-120 Jazz Chorus and Mesa/Boogie Dual Rectifier with Dunlop Cry Baby Wah / Ibanez Tube Screamer, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Metallica",
+          "evidence": "were \"blown away\" by Burton's use of a wah-wah pedal and asked him to join Metallica."
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/James_Hetfield",
+          "evidence": "exclusively until 1984 when he switched to the Gibson Explorer model. During the mid-1990s, ESP produced"
+        },
+        {
+          "type": "amp",
+          "name": "Roland JC-120 Jazz Chorus",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/James_Hetfield",
+          "evidence": "with Celestion V30 speakers in isolation cabinets Roland JC-120 combo amplifiers === Effects === To avoid"
+        }
+      ]
+    },
+    {
+      "title": "Whiskey in the Jar",
+      "album": "By Request",
+      "year": 2014,
+      "guitarist": "James Hetfield",
+      "toneNotes": "Metallica studio track (2014); High-gain metal rhythm and lead voicings centered on Roland JC-120 Jazz Chorus and Mesa/Boogie Dual Rectifier with Dunlop Cry Baby Wah / Ibanez Tube Screamer, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Metallica",
+          "evidence": "were \"blown away\" by Burton's use of a wah-wah pedal and asked him to join Metallica."
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/James_Hetfield",
+          "evidence": "exclusively until 1984 when he switched to the Gibson Explorer model. During the mid-1990s, ESP produced"
+        },
+        {
+          "type": "amp",
+          "name": "Roland JC-120 Jazz Chorus",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/James_Hetfield",
+          "evidence": "with Celestion V30 speakers in isolation cabinets Roland JC-120 combo amplifiers === Effects === To avoid"
+        }
+      ]
+    },
+    {
+      "title": "Orion",
+      "album": "By Request",
+      "year": 2014,
+      "guitarist": "James Hetfield",
+      "toneNotes": "Metallica studio track (2014); High-gain metal rhythm and lead voicings centered on Roland JC-120 Jazz Chorus and Mesa/Boogie Dual Rectifier with Dunlop Cry Baby Wah / Ibanez Tube Screamer, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Metallica",
+          "evidence": "were \"blown away\" by Burton's use of a wah-wah pedal and asked him to join Metallica."
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/James_Hetfield",
+          "evidence": "exclusively until 1984 when he switched to the Gibson Explorer model. During the mid-1990s, ESP produced"
+        },
+        {
+          "type": "amp",
+          "name": "Roland JC-120 Jazz Chorus",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/James_Hetfield",
+          "evidence": "with Celestion V30 speakers in isolation cabinets Roland JC-120 combo amplifiers === Effects === To avoid"
+        }
+      ]
+    },
+    {
+      "title": "St. Anger",
+      "album": "By Request",
+      "year": 2014,
+      "guitarist": "James Hetfield",
+      "toneNotes": "Metallica studio track (2014); High-gain metal rhythm and lead voicings centered on Roland JC-120 Jazz Chorus and Mesa/Boogie Dual Rectifier with Dunlop Cry Baby Wah / Ibanez Tube Screamer, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Metallica",
+          "evidence": "were \"blown away\" by Burton's use of a wah-wah pedal and asked him to join Metallica."
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/James_Hetfield",
+          "evidence": "exclusively until 1984 when he switched to the Gibson Explorer model. During the mid-1990s, ESP produced"
+        },
+        {
+          "type": "amp",
+          "name": "Roland JC-120 Jazz Chorus",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/James_Hetfield",
+          "evidence": "with Celestion V30 speakers in isolation cabinets Roland JC-120 combo amplifiers === Effects === To avoid"
+        }
+      ]
+    },
+    {
+      "title": "Am I Evil?",
+      "album": "Garage Days Revisited",
+      "year": 2013,
+      "guitarist": "James Hetfield",
+      "toneNotes": "Metallica studio track (2013); High-gain metal rhythm and lead voicings centered on Roland JC-120 Jazz Chorus and Mesa/Boogie Dual Rectifier with Dunlop Cry Baby Wah / Ibanez Tube Screamer, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Metallica",
+          "evidence": "were \"blown away\" by Burton's use of a wah-wah pedal and asked him to join Metallica."
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/James_Hetfield",
+          "evidence": "exclusively until 1984 when he switched to the Gibson Explorer model. During the mid-1990s, ESP produced"
+        },
+        {
+          "type": "amp",
+          "name": "Roland JC-120 Jazz Chorus",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/James_Hetfield",
+          "evidence": "with Celestion V30 speakers in isolation cabinets Roland JC-120 combo amplifiers === Effects === To avoid"
+        }
+      ]
+    },
+    {
+      "title": "Cure",
+      "album": "Load",
+      "year": 1996,
+      "guitarist": "James Hetfield",
+      "toneNotes": "Metallica studio track (1996); High-gain metal rhythm and lead voicings centered on Roland JC-120 Jazz Chorus and Mesa/Boogie Dual Rectifier with Dunlop Cry Baby Wah / Ibanez Tube Screamer, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Metallica",
+          "evidence": "were \"blown away\" by Burton's use of a wah-wah pedal and asked him to join Metallica."
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/James_Hetfield",
+          "evidence": "exclusively until 1984 when he switched to the Gibson Explorer model. During the mid-1990s, ESP produced"
+        },
+        {
+          "type": "amp",
+          "name": "Roland JC-120 Jazz Chorus",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/James_Hetfield",
+          "evidence": "with Celestion V30 speakers in isolation cabinets Roland JC-120 combo amplifiers === Effects === To avoid"
+        }
+      ]
+    },
+    {
+      "title": "Poor Twisted Me",
+      "album": "Load",
+      "year": 1996,
+      "guitarist": "James Hetfield",
+      "toneNotes": "Metallica studio track (1996); High-gain metal rhythm and lead voicings centered on Roland JC-120 Jazz Chorus and Mesa/Boogie Dual Rectifier with Dunlop Cry Baby Wah / Ibanez Tube Screamer, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Metallica",
+          "evidence": "were \"blown away\" by Burton's use of a wah-wah pedal and asked him to join Metallica."
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/James_Hetfield",
+          "evidence": "exclusively until 1984 when he switched to the Gibson Explorer model. During the mid-1990s, ESP produced"
+        },
+        {
+          "type": "amp",
+          "name": "Roland JC-120 Jazz Chorus",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/James_Hetfield",
+          "evidence": "with Celestion V30 speakers in isolation cabinets Roland JC-120 combo amplifiers === Effects === To avoid"
+        }
+      ]
+    }
+  ]
+}

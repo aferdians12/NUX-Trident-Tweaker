@@ -1,0 +1,86 @@
+{
+  "band": "Tom Petty and the Heartbreakers",
+  "guitarists": [],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": [
+    {
+      "title": "You and Me",
+      "album": "Ladder 49",
+      "year": 2004,
+      "guitarist": "",
+      "toneNotes": "Tom Petty and the Heartbreakers studio track (2004); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Rockin’ Around (With You)",
+      "album": "An American Treasure",
+      "year": 2018,
+      "guitarist": "",
+      "toneNotes": "Tom Petty and the Heartbreakers studio track (2018); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Wild Thing",
+      "album": "Long After Dark",
+      "year": 2024,
+      "guitarist": "",
+      "toneNotes": "Tom Petty and the Heartbreakers studio track (2024); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Mary Jane’s Last Dance",
+      "album": "HitDisc 016A",
+      "year": 1993,
+      "guitarist": "",
+      "toneNotes": "Tom Petty and the Heartbreakers studio track (1993); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Refugee",
+      "album": "Commemorative Edition",
+      "year": 2017,
+      "guitarist": "",
+      "toneNotes": "Tom Petty and the Heartbreakers studio track (2017); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Love Is a Long Road",
+      "album": "Commemorative Edition",
+      "year": 2017,
+      "guitarist": "",
+      "toneNotes": "Tom Petty and the Heartbreakers studio track (2017); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Born in Chicago",
+      "album": "Commemorative Edition",
+      "year": 2017,
+      "guitarist": "",
+      "toneNotes": "Tom Petty and the Heartbreakers studio track (2017); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Lost Children",
+      "album": "Commemorative Edition",
+      "year": 2017,
+      "guitarist": "",
+      "toneNotes": "Tom Petty and the Heartbreakers studio track (2017); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    }
+  ]
+}

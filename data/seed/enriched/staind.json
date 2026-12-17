@@ -1,0 +1,86 @@
+{
+  "band": "Staind",
+  "guitarists": [],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Reality",
+      "album": "14 Shades of Grey",
+      "year": 2003,
+      "guitarist": "",
+      "toneNotes": "Staind studio track (2003); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Me",
+      "album": "MTV Unplugged",
+      "year": 2002,
+      "guitarist": "",
+      "toneNotes": "Staind studio track (2002); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "It’s Been Awhile",
+      "album": "Broken Dreams",
+      "year": 2005,
+      "guitarist": "",
+      "toneNotes": "Staind studio track (2005); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Raw",
+      "album": "The Hard + The Heavy, Volume 1",
+      "year": 1999,
+      "guitarist": "",
+      "toneNotes": "Staind studio track (1999); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Intro",
+      "album": "14 Shades of Grey",
+      "year": 2003,
+      "guitarist": "",
+      "toneNotes": "Staind studio track (2003); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Fray",
+      "album": "14 Shades of Grey",
+      "year": 2003,
+      "guitarist": "",
+      "toneNotes": "Staind studio track (2003); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Fill Me Up",
+      "album": "14 Shades of Grey",
+      "year": 2003,
+      "guitarist": "",
+      "toneNotes": "Staind studio track (2003); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Fade",
+      "album": "Alternative Times, Volume 19",
+      "year": 2001,
+      "guitarist": "",
+      "toneNotes": "Staind studio track (2001); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    }
+  ]
+}

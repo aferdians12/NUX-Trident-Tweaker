@@ -1,0 +1,86 @@
+{
+  "band": "Hoobastank",
+  "guitarists": [],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Stuck Without a Voice",
+      "album": "They Sure Don't Make Basketball Shorts Like They Used To",
+      "year": 1998,
+      "guitarist": "",
+      "toneNotes": "Hoobastank studio track (1998); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "The Dance That Broke My Jaw",
+      "album": "They Sure Don't Make Basketball Shorts Like They Used To",
+      "year": 1998,
+      "guitarist": "",
+      "toneNotes": "Hoobastank studio track (1998); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Our Song",
+      "album": "They Sure Don't Make Basketball Shorts Like They Used To",
+      "year": 1998,
+      "guitarist": "",
+      "toneNotes": "Hoobastank studio track (1998); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Up and Gone",
+      "album": "Hoobastank",
+      "year": 2001,
+      "guitarist": "",
+      "toneNotes": "Hoobastank studio track (2001); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Too Little Too Late",
+      "album": "Hoobastank",
+      "year": 2001,
+      "guitarist": "",
+      "toneNotes": "Hoobastank studio track (2001); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Look Where We Are",
+      "album": "Every Man for Himself",
+      "year": 2006,
+      "guitarist": "",
+      "toneNotes": "Hoobastank studio track (2006); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "My Turn",
+      "album": "Is This the Day?",
+      "year": 2010,
+      "guitarist": "",
+      "toneNotes": "Hoobastank studio track (2010); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "What I Meant to Say",
+      "album": "Is This the Day?",
+      "year": 2010,
+      "guitarist": "",
+      "toneNotes": "Hoobastank studio track (2010); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    }
+  ]
+}

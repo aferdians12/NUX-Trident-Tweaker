@@ -1,0 +1,105 @@
+<div align="center">
+
+# TRIDENT TWEAKER
+
+**Edit your NUX Trident (NME-5) from an Android phone or tablet. No PC needed.**
+
+[![Download APK](https://img.shields.io/badge/Download-Android%20APK-3DDC84?logo=android&logoColor=white)](../../releases/latest)
+![Status](https://img.shields.io/badge/status-beta-F59E0B)
+![License](https://img.shields.io/badge/license-MIT-blue)
+
+<img src="docs/screenshots/02-editor-tablet.png" alt="Trident Tweaker editor on a tablet" width="860">
+
+</div>
+
+> **BETA.** Expect rough edges. Back up your presets before saving to the device.
+>
+> **Not affiliated with NUX.** This is an independent, open-source community project. It is not made, endorsed or sponsored by NUX or Cherub Technology Co., Ltd. See the [disclaimer](#disclaimer).
+
+## Why this exists
+
+Editing a NUX Trident normally needs a computer. Trident Tweaker lets guitarists edit presets, amps, cabinets and effects straight from a phone or tablet over a USB OTG cable, at home, at rehearsal or on stage.
+
+## Features
+
+- Live two-way sync over USB: turn a knob in the app and the unit changes, and the other way round.
+- Full block and model editing: NR, BST, FX, S/R, AMP, CAB, EQ, MOD, DLY, RVB.
+- Preset list and switching, rename, save to slot, undo/redo, "Unsaved changes" state.
+- Automatic backup before every write, plus manual backup and restore.
+- Reconnect handling: unplug the cable and a popup tells you; unsaved edits are kept as a local draft and never written to the device until you press Save.
+- Touch-first UI: large knobs, fine-adjust by long press, tap a value to type it, haptic tick per step, stage mode.
+- Beta extras: AI Chat tone tweaker (offline keyword mode or cloud), Tone Match with a small bundled band database, guitar-aware compensation (you pick your guitar once and it is remembered).
+
+## Screenshots
+
+| Connect | Model picker | Guitar choice |
+|---|---|---|
+| <img src="docs/screenshots/01-connect.png" width="300"> | <img src="docs/screenshots/03-model-picker.png" width="300"> | <img src="docs/screenshots/04-guitar-picker.png" width="300"> |
+
+| Phone editor | Phone presets |
+|---|---|
+| <img src="docs/screenshots/05-editor-phone.png" width="200"> | <img src="docs/screenshots/06-presets-phone.png" width="200"> |
+
+## Install (Android)
+
+1. Download `TridentTweaker-<version>-debug.apk` from the [latest release](../../releases/latest).
+2. Open it on your device and allow "Install unknown apps" for your browser or file manager when asked.
+3. Plug the Trident into your phone or tablet with a USB-C OTG cable, power the unit on, and open the app.
+
+Requires Android 7.0 (API 24) or newer with USB host support. The APK is **debug-signed** for sideloading; it is not a Play Store build. Verify the download with the SHA-256 in the release notes.
+
+### Tested hardware
+
+Tested on a Lenovo Tab TB321FU (Android 16) with a real NUX Trident over USB OTG: connect, read presets and live editing. Other phones, tablets and firmware versions are untested. Reports are welcome via issues.
+
+## Build from source
+
+Prerequisites: Node.js 20+, Rust, Android SDK + NDK (for the APK). Details in [docs/android.md](docs/android.md).
+
+```bash
+npm install
+npm run dev          # web dev server
+npm run typecheck
+npm test             # unit tests
+```
+
+Android debug APK (PowerShell):
+
+```powershell
+$env:VITE_PLATFORM_TARGET = "android"
+$env:ANDROID_HOME = "$env:LOCALAPPDATA\Android\Sdk"
+$env:NDK_HOME = "$env:ANDROID_HOME\ndk\<your-ndk-version>"
+npx tauri android build --debug --target aarch64
+```
+
+The APK is written to `src-tauri/gen/android/app/build/outputs/apk/universal/debug/`.
+
+## Project layout
+
+| Path | What it is |
+|---|---|
+| `ui/` | React + Tailwind interface |
+| `device/` | MIDI adapters (Android native, Web MIDI, mock) and protocol codec |
+| `core/` | Parameter schema and validation |
+| `matching/` | Tone matching and tweak planner |
+| `src-tauri/` | Tauri 2 shell and the Kotlin Android bridge |
+| `docs/` | Protocol notes, Android guide, progress log |
+
+## Safety
+
+- Writes to the device only happen when you press Save, after a backup.
+- Parameter values are clamped to the schema ranges.
+- Device facts come from `docs/protocol/`. Anything not verified on hardware is marked as such.
+- API keys are never stored in client code and are never committed.
+
+## Contributing
+
+Issues and pull requests are welcome. Please run `npm run typecheck` and `npm test` first.
+
+## License
+
+[MIT](LICENSE)
+
+## Disclaimer
+
+Trident Tweaker is an independent project with **no association with NUX or Cherub Technology Co., Ltd.** "NUX" and "Trident" are trademarks of their respective owners. All product, amplifier, cabinet, effect and brand names mentioned in the app are trademarks of their respective owners and are used only to identify the hardware models emulated by the unit. Tone matching produces approximations, never exact clones. Use at your own risk; the authors are not liable for any damage to your device or presets.

@@ -1,0 +1,23 @@
+{
+  "collection": "top-grunge",
+  "bands": [
+    { "name": "Nirvana", "rank": 1, "aliases": [], "guitarists": ["Kurt Cobain"] },
+    { "name": "Pearl Jam", "rank": 2, "aliases": ["PJ"], "guitarists": ["Mike McCready", "Stone Gossard"] },
+    { "name": "Soundgarden", "rank": 3, "aliases": [], "guitarists": ["Kim Thayil"] },
+    { "name": "Alice in Chains", "rank": 4, "aliases": ["AIC"], "guitarists": ["Jerry Cantrell"] },
+    { "name": "Stone Temple Pilots", "rank": 5, "aliases": ["STP"], "guitarists": [] },
+    { "name": "Mudhoney", "rank": 6, "aliases": [], "guitarists": [] },
+    { "name": "Screaming Trees", "rank": 7, "aliases": [], "guitarists": [] },
+    { "name": "Temple of the Dog", "rank": 8, "aliases": [], "guitarists": ["Mike McCready", "Stone Gossard"] },
+    { "name": "Mother Love Bone", "rank": 9, "aliases": [], "guitarists": ["Stone Gossard"] },
+    { "name": "Melvins", "rank": 10, "aliases": ["The Melvins"], "guitarists": [] },
+    { "name": "Tad", "rank": 11, "aliases": [], "guitarists": [] },
+    { "name": "Green River", "rank": 12, "aliases": [], "guitarists": ["Stone Gossard"] },
+    { "name": "L7", "rank": 13, "aliases": [], "guitarists": [] },
+    { "name": "Hole", "rank": 14, "aliases": [], "guitarists": [] },
+    { "name": "Candlebox", "rank": 15, "aliases": [], "guitarists": [] },
+    { "name": "Silverchair", "rank": 16, "aliases": [], "guitarists": [] },
+    { "name": "Bush", "rank": 17, "aliases": [], "guitarists": [] },
+    { "name": "Mad Season", "rank": 18, "aliases": [], "guitarists": ["Mike McCready"] }
+  ]
+}

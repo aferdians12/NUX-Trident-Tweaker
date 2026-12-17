@@ -1,0 +1,32 @@
+{
+  "id": "esp-eclipse",
+  "brand": "ESP",
+  "model": "Eclipse",
+  "series": "E-II / Standard",
+  "bodyType": "solid",
+  "scaleLengthMm": 628,
+  "activeElectronics": true,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "active-humbucker", "outputClass": "high", "voicing": "balanced", "pickupModel": "EMG 60 (Active)", "mode": "full" },
+    { "slot": "bridge", "pickupType": "active-humbucker", "outputClass": "high", "voicing": "bright", "pickupModel": "EMG 81 (Active)", "mode": "full" }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "E-II Modern EMG 57TW/66TW or Fishman Fluence Variant",
+      "positions": [
+        { "slot": "neck", "pickupType": "active-humbucker", "outputClass": "high", "voicing": "balanced", "pickupModel": "EMG 66TW / Fishman Fluence Modern", "mode": "other" },
+        { "slot": "bridge", "pickupType": "active-humbucker", "outputClass": "high", "voicing": "bright", "pickupModel": "EMG 57TW / Fishman Fluence Modern", "mode": "other" }
+      ]
+    }
+  ],
+  "selector": "3-way toggle (2 Volume, 1 Tone)",
+  "variants": [
+    { "yearFrom": 2005, "yearTo": 2018, "differences": "Standard / early E-II Eclipse: Set-thru mahogany + maple cap, 24.75\" scale, 22 XJ frets, EMG 81/60 active." },
+    { "yearFrom": 2019, "yearTo": 2025, "differences": "Modern E-II Eclipse: EMG 57TW/66TW (push-pull split) or Fishman Fluence Modern / Seymour Duncan options." }
+  ],
+  "evidence": [
+    { "field": "scaleLengthMm / frets / construction", "snippet": "Set-thru mahogany with maple cap, 24.75\" (628 mm) scale, 22 XJ frets, ebony fretboard, Gotoh TOM.", "sourceUrl": "https://www.espguitars.com/" },
+    { "field": "pickups / variants", "snippet": "Classic Eclipse runs use active EMG 81/60; modern E-II runs use EMG 57TW/66TW or Fishman Fluence.", "sourceUrl": "https://findmyguitar.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

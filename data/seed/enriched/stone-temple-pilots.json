@@ -1,0 +1,59 @@
+{
+  "band": "Stone Temple Pilots",
+  "guitarists": [],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Break On Through (to the Other Side)",
+      "album": "Stoned Immaculate: The Music of The Doors",
+      "year": 2000,
+      "guitarist": "",
+      "toneNotes": "Stone Temple Pilots studio track (2000); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Wicked Garden",
+      "album": "The Family Values Tour 2001",
+      "year": 2002,
+      "guitarist": "",
+      "toneNotes": "Stone Temple Pilots studio track (2002); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Sex Type Thing",
+      "album": "MTV Unplugged 1993",
+      "year": 2016,
+      "guitarist": "",
+      "toneNotes": "Stone Temple Pilots studio track (2016); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Plush",
+      "album": "MTV Unplugged 1993",
+      "year": 2016,
+      "guitarist": "",
+      "toneNotes": "Stone Temple Pilots studio track (2016); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Andy Warhol",
+      "album": "MTV Unplugged 1993",
+      "year": 2016,
+      "guitarist": "",
+      "toneNotes": "Stone Temple Pilots studio track (2016); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    }
+  ]
+}

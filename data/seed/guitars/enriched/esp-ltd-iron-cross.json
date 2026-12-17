@@ -1,0 +1,22 @@
+{
+  "id": "esp-ltd-iron-cross",
+  "brand": "ESP LTD",
+  "model": "Iron Cross",
+  "series": "James Hetfield",
+  "bodyType": "solid",
+  "scaleLengthMm": 628.65,
+  "activeElectronics": true,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "active-humbucker", "outputClass": "high", "voicing": "balanced", "pickupModel": "EMG JH-N (James Hetfield Set)", "mode": "full" },
+    { "slot": "bridge", "pickupType": "active-humbucker", "outputClass": "high", "voicing": "bright", "pickupModel": "EMG JH-B (James Hetfield Set)", "mode": "full" }
+  ],
+  "selector": "3-way toggle (2 Volume, 1 Master Tone)",
+  "variants": [
+    { "yearFrom": 2014, "yearTo": 2025, "differences": "James Hetfield Signature: Set-neck mahogany + maple cap, 24.75\" scale, 22 XJ frets, Macassar ebony, EMG JH Het Set." }
+  ],
+  "evidence": [
+    { "field": "bodyWood / scaleLengthMm / frets", "snippet": "Set-neck mahogany body with maple cap, 24.75\" scale, 22 XJ frets, TonePros locking TOM.", "sourceUrl": "https://www.espguitars.com/" },
+    { "field": "defaultPickupConfig / controls", "snippet": "Active EMG JH Het Set humbuckers with neck volume, bridge volume, master tone, and 3-way toggle.", "sourceUrl": "https://www.nafiriguitar.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

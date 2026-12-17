@@ -1,0 +1,23 @@
+{
+  "id": "prs-core-mark-tremonti",
+  "brand": "PRS",
+  "model": "PRS Mark Tremonti",
+  "series": "Core",
+  "bodyType": "solid",
+  "scaleLengthMm": 635,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "humbucker", "outputClass": "high", "voicing": "balanced", "pickupModel": "PRS Tremonti Bass", "mode": "full" },
+    { "slot": "bridge", "pickupType": "humbucker", "outputClass": "high", "voicing": "balanced", "pickupModel": "PRS Tremonti Treble", "mode": "full" }
+  ],
+  "selector": "3-way toggle (dual volume, dual tone)",
+  "variants": [
+    { "yearFrom": 2001, "yearTo": null, "differences": "PRS Adjustable Stoptail fixed-bridge variant." },
+    { "yearFrom": null, "yearTo": null, "differences": "PRS Patented Tremolo recessed (trem-up route) variant; Pattern Thin mahogany neck, 22 frets." }
+  ],
+  "evidence": [
+    { "field": "scaleLengthMm / frets / neck", "snippet": "25\" scale, 22 frets, mahogany back with carved maple top, Pattern Thin mahogany neck.", "sourceUrl": "https://prsguitars.com/" },
+    { "field": "defaultPickupConfig / controls", "snippet": "Tremonti Treble and Bass humbuckers, dual volume, dual tone, upper-bout 3-way toggle.", "sourceUrl": "https://www.premierguitar.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

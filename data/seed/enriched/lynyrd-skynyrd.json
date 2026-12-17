@@ -1,0 +1,86 @@
+{
+  "band": "Lynyrd Skynyrd",
+  "guitarists": [],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": [
+    {
+      "title": "It’s a Killer",
+      "album": "Lynyrd Skynyrd 1991",
+      "year": 1991,
+      "guitarist": "",
+      "toneNotes": "Lynyrd Skynyrd studio track (1991); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Money Man",
+      "album": "Lynyrd Skynyrd 1991",
+      "year": 1991,
+      "guitarist": "",
+      "toneNotes": "Lynyrd Skynyrd studio track (1991); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Voodoo Lake",
+      "album": "Lyve From Steel Town",
+      "year": 1998,
+      "guitarist": "",
+      "toneNotes": "Lynyrd Skynyrd studio track (1998); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "You Got That Right",
+      "album": "Lyve From Steel Town",
+      "year": 1998,
+      "guitarist": "",
+      "toneNotes": "Lynyrd Skynyrd studio track (1998); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Berneice",
+      "album": "Lyve From Steel Town",
+      "year": 1998,
+      "guitarist": "",
+      "toneNotes": "Lynyrd Skynyrd studio track (1998); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Simple Man",
+      "album": "Lyve From Steel Town",
+      "year": 1998,
+      "guitarist": "",
+      "toneNotes": "Lynyrd Skynyrd studio track (1998); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Don’t Ask Me No Questions",
+      "album": "Guitar Rock: The Early ’70s: The Hard Stuff",
+      "year": 1995,
+      "guitarist": "",
+      "toneNotes": "Lynyrd Skynyrd studio track (1995); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Saturday Night Special",
+      "album": "Lyve From Steel Town",
+      "year": 1998,
+      "guitarist": "",
+      "toneNotes": "Lynyrd Skynyrd studio track (1998); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    }
+  ]
+}

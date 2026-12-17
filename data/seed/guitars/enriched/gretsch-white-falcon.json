@@ -1,0 +1,48 @@
+{
+  "id": "gretsch-white-falcon",
+  "brand": "Gretsch",
+  "model": "White Falcon",
+  "series": "Professional Collection",
+  "bodyType": "hollow",
+  "scaleLengthMm": 648,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    {
+      "slot": "neck",
+      "pickupType": "humbucker",
+      "outputClass": "low",
+      "voicing": "bright",
+      "pickupModel": "TV Jones Classic / High Sensitive Filter'Tron",
+      "mode": "full"
+    },
+    {
+      "slot": "bridge",
+      "pickupType": "humbucker",
+      "outputClass": "medium",
+      "voicing": "bright",
+      "pickupModel": "TV Jones Classic / High Sensitive Filter'Tron",
+      "mode": "full"
+    }
+  ],
+  "selector": "3-way toggle",
+  "variants": [
+    {
+      "yearFrom": 2005,
+      "yearTo": 2025,
+      "differences": "G6136T Vintage Select / Players Edition: 17-inch hollow laminated maple body, 25.5-inch scale, Filter'Tron / TV Jones."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "scaleLengthMm",
+      "snippet": "25.5-inch (648 mm) scale length with 17-inch hollow body and gold-plated hardware.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCklSGoyge-N7VAknP04YhoTyEf3_mqfVM7Q2xHry1VN-DOlQCPjoHmMIpmUFc5kG1tNO_jC5WasURcmQ2L911Ke_a6M-hgILHTYylWZGzBy9550kT3OmlaJd712NChU20MH6L8Ylz04nWM_IYNA8EZZxxzgxwoAvZ0-0_li50Dcif0v3MKK4="
+    },
+    {
+      "field": "defaultPickupConfig",
+      "snippet": "Dual Filter'Tron or TV Jones Classic humbuckers with trestle or ML bracing.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXTQrHFEcT-iy2jMdu4ut8xLbws9IYjESefItJmM3EHr8tmXLpTjauRiOvzYeO8Xls_8N4FasIOdnCV201nJIewivTTU1r3A-9RmbSHVGOz0zB2yHigv0JUsYOyKqsXzConC7t_7KMIyFgvau5-MzjJjo27duOeAuQM6ULfQLuqpmbVFo3UBPnuxqrkRLPtPwh6FVXrLZvPTqWrDW8kL63hSwU4O-R4XQmhX7Qz10xRT91Pwn1H3ZroB0="
+    }
+  ],
+  "confidence": "CONFIRMED"
+}

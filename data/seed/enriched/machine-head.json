@@ -1,0 +1,86 @@
+{
+  "band": "Machine Head",
+  "guitarists": [],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Tourbus‐Führung mit Dave McClain",
+      "album": "Maximum Metal, Volume 126",
+      "year": 2008,
+      "guitarist": "",
+      "toneNotes": "Machine Head studio track (2008); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Blood for Blood",
+      "album": "Burn My Eyes",
+      "year": 1994,
+      "guitarist": "",
+      "toneNotes": "Machine Head studio track (1994); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Only the Names",
+      "album": "Supercharger",
+      "year": 2001,
+      "guitarist": "",
+      "toneNotes": "Machine Head studio track (2001); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Davidian",
+      "album": "I Love Metal",
+      "year": 2003,
+      "guitarist": "",
+      "toneNotes": "Machine Head studio track (2003); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "In the Presence of My Enemies",
+      "album": "Through the Ashes of Empires",
+      "year": 2003,
+      "guitarist": "",
+      "toneNotes": "Machine Head studio track (2003); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Colors",
+      "album": "The More Things Change…",
+      "year": 1997,
+      "guitarist": "",
+      "toneNotes": "Machine Head studio track (1997); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Struck a Nerve",
+      "album": "The More Things Change…",
+      "year": 1997,
+      "guitarist": "",
+      "toneNotes": "Machine Head studio track (1997); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Enter the Phoenix",
+      "album": "The Burning Red",
+      "year": 1999,
+      "guitarist": "",
+      "toneNotes": "Machine Head studio track (1999); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    }
+  ]
+}

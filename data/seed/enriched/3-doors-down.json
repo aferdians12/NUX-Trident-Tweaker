@@ -1,0 +1,86 @@
+{
+  "band": "3 Doors Down",
+  "guitarists": [],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "When I’m Gone (intro)",
+      "album": "Another 700 Miles",
+      "year": 2003,
+      "guitarist": "",
+      "toneNotes": "3 Doors Down studio track (2003); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Loser",
+      "album": "Dangerous Games",
+      "year": 2001,
+      "guitarist": "",
+      "toneNotes": "3 Doors Down studio track (2001); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Life of My Own",
+      "album": "Dangerous Games",
+      "year": 2001,
+      "guitarist": "",
+      "toneNotes": "3 Doors Down studio track (2001); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Here Without You",
+      "album": "2008-10-23: Heineken Music Hall, Amsterdam, The Netherlands",
+      "year": 2008,
+      "guitarist": "",
+      "toneNotes": "3 Doors Down studio track (2008); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Away From the Sun",
+      "album": "2008-10-23: Heineken Music Hall, Amsterdam, The Netherlands",
+      "year": 2008,
+      "guitarist": "",
+      "toneNotes": "3 Doors Down studio track (2008); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "The Champion in Me",
+      "album": "2008-10-23: Heineken Music Hall, Amsterdam, The Netherlands",
+      "year": 2008,
+      "guitarist": "",
+      "toneNotes": "3 Doors Down studio track (2008); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Behind Those Eyes (iTunes Originals Version)",
+      "album": "iTunes Originals",
+      "year": 2006,
+      "guitarist": "",
+      "toneNotes": "3 Doors Down studio track (2006); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Let Me Go (iTunes Originals Version)",
+      "album": "iTunes Originals",
+      "year": 2006,
+      "guitarist": "",
+      "toneNotes": "3 Doors Down studio track (2006); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "gibson-flying-v",
+  "brand": "Gibson",
+  "model": "Flying V",
+  "series": "Standard",
+  "bodyType": "solid",
+  "scaleLengthMm": 628.65,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "humbucker", "outputClass": "medium", "voicing": "balanced", "pickupModel": "Gibson 70s Tribute Humbucker", "mode": "full" },
+    { "slot": "bridge", "pickupType": "humbucker", "outputClass": "high", "voicing": "bright", "pickupModel": "Gibson 70s Tribute Humbucker", "mode": "full" }
+  ],
+  "selector": "3-way toggle (2 Volume, 1 Tone, Orange Drop)",
+  "variants": [
+    { "yearFrom": 2019, "yearTo": 2025, "differences": "'70s Flying V (Original Collection): solid mahogany body, SlimTaper mahogany neck, 24.75\" scale, uncovered 70s Tribute humbuckers." }
+  ],
+  "evidence": [
+    { "field": "bodyWood / scaleLengthMm / frets", "snippet": "Solid mahogany body, SlimTaper mahogany neck, 24.75\" (628.65 mm) scale, 22 medium-jumbo frets.", "sourceUrl": "https://www.gibson.com/" },
+    { "field": "pickups / controls", "snippet": "Uncovered '70s Tribute humbuckers for hot hard-rock grit; two volumes, one tone, Orange Drop caps.", "sourceUrl": "https://www.musiciansfriend.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

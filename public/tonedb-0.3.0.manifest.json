@@ -1,0 +1,50 @@
+{
+  "version": "0.3.0",
+  "schemaVersion": 2,
+  "builtAt": "2026-12-15T10:55:21.362Z",
+  "file": "tonedb-0.3.0.sqlite",
+  "sizeBytes": 585728,
+  "sha256": "cc3702c57008937d21473b26157f4c70c39b963f34b29885ff896c6bf6c10d85",
+  "counts": {
+    "artists": 150,
+    "artistAliases": 271,
+    "bands": 50,
+    "songs": 66,
+    "gearItems": 41,
+    "artistGear": 606,
+    "toneNotes": 8,
+    "gearMap": 30,
+    "descriptorRules": 13,
+    "namCatalog": 3,
+    "sources": 733,
+    "reviewQueue": 77
+  },
+  "sources": [
+    {
+      "name": "Wikidata",
+      "license": "CC0 1.0",
+      "usage": "Canonical entity QIDs"
+    },
+    {
+      "name": "MusicBrainz Core",
+      "license": "CC0 1.0",
+      "usage": "Canonical MBIDs & artist metadata"
+    },
+    {
+      "name": "English Wikipedia",
+      "license": "CC BY-SA 4.0",
+      "usage": "Factual gear mentions (<20-word snippets)"
+    },
+    {
+      "name": "TONE3000 Public Index",
+      "license": "Per-model CC licenses",
+      "usage": "Metadata-only NAM pointers (no .nam files)"
+    }
+  ],
+  "buildStats": {
+    "wikiFetched": 150,
+    "networkRequestsUsed": 0,
+    "snippetVerifiedCount": 560,
+    "snippetDroppedCount": 0
+  }
+}

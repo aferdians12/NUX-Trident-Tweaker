@@ -1,0 +1,163 @@
+{
+  "band": "Mother Love Bone",
+  "guitarists": [
+    {
+      "name": "Stone Gossard",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Stone_Gossard",
+          "evidence": "on guitar. Gossard's main instrument is a Gibson Les Paul equipped with a Bigsby vibrato system."
+        }
+      ],
+      "toneSummary": "Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Capricorn Sister (Shine version)",
+      "album": "Mother Love Bone",
+      "year": 1992,
+      "guitarist": "Stone Gossard",
+      "toneNotes": "Mother Love Bone studio track (1992); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Stone_Gossard",
+          "evidence": "on guitar. Gossard's main instrument is a Gibson Les Paul equipped with a Bigsby vibrato system."
+        }
+      ]
+    },
+    {
+      "title": "Chloe Dancer / Crown of Thorns",
+      "album": "Singles: Original Motion Picture Soundtrack",
+      "year": 2017,
+      "guitarist": "Stone Gossard",
+      "toneNotes": "Mother Love Bone studio track (2017); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Stone_Gossard",
+          "evidence": "on guitar. Gossard's main instrument is a Gibson Les Paul equipped with a Bigsby vibrato system."
+        }
+      ]
+    },
+    {
+      "title": "Come Bite The Apple",
+      "album": "Sister Ass",
+      "year": 1994,
+      "guitarist": "Stone Gossard",
+      "toneNotes": "Mother Love Bone studio track (1994); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Stone_Gossard",
+          "evidence": "on guitar. Gossard's main instrument is a Gibson Les Paul equipped with a Bigsby vibrato system."
+        }
+      ]
+    },
+    {
+      "title": "Mr. Danny Boy",
+      "album": "Sister Ass",
+      "year": 1994,
+      "guitarist": "Stone Gossard",
+      "toneNotes": "Mother Love Bone studio track (1994); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Stone_Gossard",
+          "evidence": "on guitar. Gossard's main instrument is a Gibson Les Paul equipped with a Bigsby vibrato system."
+        }
+      ]
+    },
+    {
+      "title": "Bone China",
+      "album": "Sister Ass",
+      "year": 1994,
+      "guitarist": "Stone Gossard",
+      "toneNotes": "Mother Love Bone studio track (1994); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Stone_Gossard",
+          "evidence": "on guitar. Gossard's main instrument is a Gibson Les Paul equipped with a Bigsby vibrato system."
+        }
+      ]
+    },
+    {
+      "title": "Captain Hi Top",
+      "album": "Stardog",
+      "year": 2015,
+      "guitarist": "Stone Gossard",
+      "toneNotes": "Mother Love Bone studio track (2015); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Stone_Gossard",
+          "evidence": "on guitar. Gossard's main instrument is a Gibson Les Paul equipped with a Bigsby vibrato system."
+        }
+      ]
+    },
+    {
+      "title": "Holy Roller (Davitt session)",
+      "album": "On Earth as It Is: The Complete Works",
+      "year": 2016,
+      "guitarist": "Stone Gossard",
+      "toneNotes": "Mother Love Bone studio track (2016); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Stone_Gossard",
+          "evidence": "on guitar. Gossard's main instrument is a Gibson Les Paul equipped with a Bigsby vibrato system."
+        }
+      ]
+    },
+    {
+      "title": "Lubricated Muscle Drive",
+      "album": "On Earth as It Is: The Complete Works",
+      "year": 2016,
+      "guitarist": "Stone Gossard",
+      "toneNotes": "Mother Love Bone studio track (2016); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Stone_Gossard",
+          "evidence": "on guitar. Gossard's main instrument is a Gibson Les Paul equipped with a Bigsby vibrato system."
+        }
+      ]
+    }
+  ]
+}

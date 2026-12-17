@@ -1,0 +1,317 @@
+{
+  "band": "Incubus",
+  "guitarists": [
+    {
+      "name": "Mike Einziger",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "for carpal tunnel syndrome. He currently uses Fender Telecaster guitars. Einziger is a multi-instrumentalist and, in"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "Light Grenades tour, Einziger was seen using a Gibson SG Junior with P-90's modified with an"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "making of Enjoy Incubus (1997) he switched to Paul Reed Smith (PRS) (Custom 24's). On the"
+        },
+        {
+          "type": "guitar",
+          "name": "Ibanez JEM / JS / RG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "Calhoun. == Equipment == Early on, Einziger played Ibanez guitars, and sometime around the making of"
+        },
+        {
+          "type": "guitar",
+          "name": "Music Man Majesty / JP",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "pickup selector switch. In 2012, he switched to Music Man Albert Lee signature guitars and began"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "He commonly uses Mesa/Boogie Trem-O-Verb 2/12 Combos and Marshall Plexi amplifiers. He uses Electro-Harmonix Micro POG"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "on live versions of \"Drive\". He commonly uses Mesa/Boogie Trem-O-Verb 2/12 Combos and Marshall Plexi amplifiers."
+        }
+      ],
+      "toneSummary": "Early-2000s modern rock wall-of-sound rhythm centered on Marshall 1959 Super Lead Plexi and Mesa/Boogie Dual Rectifier, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "The Mind",
+      "album": "Incubus, Volume 1",
+      "year": 1991,
+      "guitarist": "Mike Einziger",
+      "toneNotes": "Incubus studio track (1991); Early-2000s modern rock wall-of-sound rhythm centered on Marshall 1959 Super Lead Plexi and Mesa/Boogie Dual Rectifier, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "for carpal tunnel syndrome. He currently uses Fender Telecaster guitars. Einziger is a multi-instrumentalist and, in"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "Light Grenades tour, Einziger was seen using a Gibson SG Junior with P-90's modified with an"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "making of Enjoy Incubus (1997) he switched to Paul Reed Smith (PRS) (Custom 24's). On the"
+        }
+      ]
+    },
+    {
+      "title": "The Spirit",
+      "album": "Serious Beats Vol. 2",
+      "year": 1991,
+      "guitarist": "Mike Einziger",
+      "toneNotes": "Incubus studio track (1991); Early-2000s modern rock wall-of-sound rhythm centered on Marshall 1959 Super Lead Plexi and Mesa/Boogie Dual Rectifier, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "for carpal tunnel syndrome. He currently uses Fender Telecaster guitars. Einziger is a multi-instrumentalist and, in"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "Light Grenades tour, Einziger was seen using a Gibson SG Junior with P-90's modified with an"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "making of Enjoy Incubus (1997) he switched to Paul Reed Smith (PRS) (Custom 24's). On the"
+        }
+      ]
+    },
+    {
+      "title": "The Alchemist, Part 2",
+      "album": "Technoworld, Volume 1",
+      "year": 1991,
+      "guitarist": "Mike Einziger",
+      "toneNotes": "Incubus studio track (1991); Early-2000s modern rock wall-of-sound rhythm centered on Marshall 1959 Super Lead Plexi and Mesa/Boogie Dual Rectifier, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "for carpal tunnel syndrome. He currently uses Fender Telecaster guitars. Einziger is a multi-instrumentalist and, in"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "Light Grenades tour, Einziger was seen using a Gibson SG Junior with P-90's modified with an"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "making of Enjoy Incubus (1997) he switched to Paul Reed Smith (PRS) (Custom 24's). On the"
+        }
+      ]
+    },
+    {
+      "title": "Pardon Me",
+      "album": "Promo Only: Modern Rock Radio, November 1999",
+      "year": 1999,
+      "guitarist": "Mike Einziger",
+      "toneNotes": "Incubus studio track (1999); Early-2000s modern rock wall-of-sound rhythm centered on Marshall 1959 Super Lead Plexi and Mesa/Boogie Dual Rectifier, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "for carpal tunnel syndrome. He currently uses Fender Telecaster guitars. Einziger is a multi-instrumentalist and, in"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "Light Grenades tour, Einziger was seen using a Gibson SG Junior with P-90's modified with an"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "making of Enjoy Incubus (1997) he switched to Paul Reed Smith (PRS) (Custom 24's). On the"
+        }
+      ]
+    },
+    {
+      "title": "Love Hurts",
+      "album": "Just the Best 58",
+      "year": 2007,
+      "guitarist": "Mike Einziger",
+      "toneNotes": "Incubus studio track (2007); Early-2000s modern rock wall-of-sound rhythm centered on Marshall 1959 Super Lead Plexi and Mesa/Boogie Dual Rectifier, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "for carpal tunnel syndrome. He currently uses Fender Telecaster guitars. Einziger is a multi-instrumentalist and, in"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "Light Grenades tour, Einziger was seen using a Gibson SG Junior with P-90's modified with an"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "making of Enjoy Incubus (1997) he switched to Paul Reed Smith (PRS) (Custom 24's). On the"
+        }
+      ]
+    },
+    {
+      "title": "Release the Tension",
+      "album": "The Dance Sampler, 6th Chapter",
+      "year": 1992,
+      "guitarist": "Mike Einziger",
+      "toneNotes": "Incubus studio track (1992); Early-2000s modern rock wall-of-sound rhythm centered on Marshall 1959 Super Lead Plexi and Mesa/Boogie Dual Rectifier, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "for carpal tunnel syndrome. He currently uses Fender Telecaster guitars. Einziger is a multi-instrumentalist and, in"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "Light Grenades tour, Einziger was seen using a Gibson SG Junior with P-90's modified with an"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "making of Enjoy Incubus (1997) he switched to Paul Reed Smith (PRS) (Custom 24's). On the"
+        }
+      ]
+    },
+    {
+      "title": "Circles",
+      "album": "Morning View",
+      "year": 2001,
+      "guitarist": "Mike Einziger",
+      "toneNotes": "Incubus studio track (2001); Early-2000s modern rock wall-of-sound rhythm centered on Marshall 1959 Super Lead Plexi and Mesa/Boogie Dual Rectifier, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "for carpal tunnel syndrome. He currently uses Fender Telecaster guitars. Einziger is a multi-instrumentalist and, in"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "Light Grenades tour, Einziger was seen using a Gibson SG Junior with P-90's modified with an"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "making of Enjoy Incubus (1997) he switched to Paul Reed Smith (PRS) (Custom 24's). On the"
+        }
+      ]
+    },
+    {
+      "title": "Blood on the Ground",
+      "album": "Morning View",
+      "year": 2001,
+      "guitarist": "Mike Einziger",
+      "toneNotes": "Incubus studio track (2001); Early-2000s modern rock wall-of-sound rhythm centered on Marshall 1959 Super Lead Plexi and Mesa/Boogie Dual Rectifier, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "for carpal tunnel syndrome. He currently uses Fender Telecaster guitars. Einziger is a multi-instrumentalist and, in"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "Light Grenades tour, Einziger was seen using a Gibson SG Junior with P-90's modified with an"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Einziger",
+          "evidence": "making of Enjoy Incubus (1997) he switched to Paul Reed Smith (PRS) (Custom 24's). On the"
+        }
+      ]
+    }
+  ]
+}

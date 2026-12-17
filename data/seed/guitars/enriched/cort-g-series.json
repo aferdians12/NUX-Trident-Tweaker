@@ -1,0 +1,92 @@
+{
+  "id": "cort-g-series",
+  "brand": "Cort",
+  "model": "G Series",
+  "series": "G",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    {
+      "slot": "neck",
+      "pickupType": "single-coil",
+      "outputClass": "low",
+      "voicing": "bright",
+      "pickupModel": "Cort Voiced Tone VTS-63 / Alnico V",
+      "mode": "full"
+    },
+    {
+      "slot": "middle",
+      "pickupType": "single-coil",
+      "outputClass": "low",
+      "voicing": "bright",
+      "pickupModel": "Cort Voiced Tone VTS-63 / Alnico V",
+      "mode": "full"
+    },
+    {
+      "slot": "bridge",
+      "pickupType": "humbucker",
+      "outputClass": "medium",
+      "voicing": "balanced",
+      "pickupModel": "Cort Voiced Tone VTH-59 / Alnico V",
+      "mode": "full"
+    }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "G250 / G260 Push-Pull Coil-Tap",
+      "positions": [
+        {
+          "slot": "neck",
+          "pickupType": "single-coil",
+          "outputClass": "low",
+          "voicing": "bright",
+          "pickupModel": "Cort Voiced Tone VTS-63",
+          "mode": "full"
+        },
+        {
+          "slot": "middle",
+          "pickupType": "single-coil",
+          "outputClass": "low",
+          "voicing": "bright",
+          "pickupModel": "Cort Voiced Tone VTS-63",
+          "mode": "full"
+        },
+        {
+          "slot": "bridge",
+          "pickupType": "humbucker",
+          "outputClass": "low",
+          "voicing": "bright",
+          "pickupModel": "Cort Voiced Tone VTH-59 (Split)",
+          "mode": "coil-split"
+        }
+      ]
+    }
+  ],
+  "selector": "5-way blade (+ push/pull coil-tap on G250/G260)",
+  "variants": [
+    {
+      "yearFrom": 2018,
+      "yearTo": 2025,
+      "differences": "G250 SE / G260CS: basswood or alder body, Voiced Tone VTH-59/VTS-63 HSS set, push-pull coil tap."
+    },
+    {
+      "yearFrom": 2015,
+      "yearTo": 2025,
+      "differences": "G110: thinner 39mm poplar body with Cort Powersound HSS passive pickups."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "scaleLengthMm",
+      "snippet": "25.5-inch (648 mm) scale length across Cort G110, G250, and G260 HSS models.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4CDsNuxTG1oBIsz385E2RIseyecd6u45pmRmwQZLTVVL-L7UZ1GP1RWDtcsUsPbZAqoaeX1Zlk_5C5Xelcbcwypd60eSelvJSikr5Ix6UKsMeNn4cAbae-A=="
+    },
+    {
+      "field": "defaultPickupConfig",
+      "snippet": "G250 SE and G260CS use Voiced Tone VTH-59 bridge humbucker and VTS-63 single coils.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvRJXCuvt7aOvEEjKtdiPe1i7r-i9kDA0TA4J9Of3iGW6IicPppfQcc0n30cZJJv0dBcv1ZMoxISNtS_jSvFds6bf4Exd9wvUvioC0tXYJjjOUryqfhUz3a1ssdWlgBldxAl2uzl6FbWC2IXZ3oA=="
+    }
+  ],
+  "confidence": "CONFIRMED"
+}

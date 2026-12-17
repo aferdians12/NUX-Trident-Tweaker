@@ -1,0 +1,303 @@
+{
+  "band": "Guns N' Roses",
+  "guitarists": [
+    {
+      "name": "Slash",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "in 2012. In January 2015 Slash received the Les Paul award. == Equipment == Slash owns"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "Velvet Revolver's debut album, Contraband, he used a Vox AC30 amp and small Fender tube amps,"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "the voicings of Slash's favored Marshall Jubilee and Super Lead amps. Slash later clarified he was"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "eponymous debut solo album, he used a Marshall JCM 800, issued as \"#34\", and later, on"
+        },
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "to 3000. In 2007, Jim Dunlop introduced the Crybaby SW-95 Slash Signature Wah, designed after Slash's"
+        }
+      ],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall 1959 Super Lead Plexi with Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Sweet Child O’ Mine",
+      "album": "1992-07-17: God Bless America: RFK Stadium, Washington, DC, USA",
+      "year": 1992,
+      "guitarist": "Slash",
+      "toneNotes": "Guns N' Roses studio track (1992); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall 1959 Super Lead Plexi with Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "in 2012. In January 2015 Slash received the Les Paul award. == Equipment == Slash owns"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "Velvet Revolver's debut album, Contraband, he used a Vox AC30 amp and small Fender tube amps,"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "the voicings of Slash's favored Marshall Jubilee and Super Lead amps. Slash later clarified he was"
+        }
+      ]
+    },
+    {
+      "title": "Mr Brownstone",
+      "album": "1992-07-17: God Bless America: RFK Stadium, Washington, DC, USA",
+      "year": 1992,
+      "guitarist": "Slash",
+      "toneNotes": "Guns N' Roses studio track (1992); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall 1959 Super Lead Plexi with Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "in 2012. In January 2015 Slash received the Les Paul award. == Equipment == Slash owns"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "Velvet Revolver's debut album, Contraband, he used a Vox AC30 amp and small Fender tube amps,"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "the voicings of Slash's favored Marshall Jubilee and Super Lead amps. Slash later clarified he was"
+        }
+      ]
+    },
+    {
+      "title": "Welcome to the Jungle",
+      "album": "1992-07-17: God Bless America: RFK Stadium, Washington, DC, USA",
+      "year": 1992,
+      "guitarist": "Slash",
+      "toneNotes": "Guns N' Roses studio track (1992); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall 1959 Super Lead Plexi with Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "in 2012. In January 2015 Slash received the Les Paul award. == Equipment == Slash owns"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "Velvet Revolver's debut album, Contraband, he used a Vox AC30 amp and small Fender tube amps,"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "the voicings of Slash's favored Marshall Jubilee and Super Lead amps. Slash later clarified he was"
+        }
+      ]
+    },
+    {
+      "title": "Mama Kin",
+      "album": "Tokyo Japan",
+      "year": 2002,
+      "guitarist": "Slash",
+      "toneNotes": "Guns N' Roses studio track (2002); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall 1959 Super Lead Plexi with Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "in 2012. In January 2015 Slash received the Les Paul award. == Equipment == Slash owns"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "Velvet Revolver's debut album, Contraband, he used a Vox AC30 amp and small Fender tube amps,"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "the voicings of Slash's favored Marshall Jubilee and Super Lead amps. Slash later clarified he was"
+        }
+      ]
+    },
+    {
+      "title": "Out ta Get Me",
+      "album": "Guns N’ Roses, Vol. 1",
+      "year": 1993,
+      "guitarist": "Slash",
+      "toneNotes": "Guns N' Roses studio track (1993); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall 1959 Super Lead Plexi with Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "in 2012. In January 2015 Slash received the Les Paul award. == Equipment == Slash owns"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "Velvet Revolver's debut album, Contraband, he used a Vox AC30 amp and small Fender tube amps,"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "the voicings of Slash's favored Marshall Jubilee and Super Lead amps. Slash later clarified he was"
+        }
+      ]
+    },
+    {
+      "title": "It’s So Easy",
+      "album": "Use Your Illusion I & II World Tour – 1992 in Tokyo",
+      "year": 1992,
+      "guitarist": "Slash",
+      "toneNotes": "Guns N' Roses studio track (1992); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall 1959 Super Lead Plexi with Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "in 2012. In January 2015 Slash received the Les Paul award. == Equipment == Slash owns"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "Velvet Revolver's debut album, Contraband, he used a Vox AC30 amp and small Fender tube amps,"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "the voicings of Slash's favored Marshall Jubilee and Super Lead amps. Slash later clarified he was"
+        }
+      ]
+    },
+    {
+      "title": "Don’t Cry",
+      "album": "Use Your Illusion I & II World Tour – 1992 in Tokyo",
+      "year": 1992,
+      "guitarist": "Slash",
+      "toneNotes": "Guns N' Roses studio track (1992); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall 1959 Super Lead Plexi with Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "in 2012. In January 2015 Slash received the Les Paul award. == Equipment == Slash owns"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "Velvet Revolver's debut album, Contraband, he used a Vox AC30 amp and small Fender tube amps,"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "the voicings of Slash's favored Marshall Jubilee and Super Lead amps. Slash later clarified he was"
+        }
+      ]
+    },
+    {
+      "title": "You Could Be Mine",
+      "album": "Use Your Illusion I & II World Tour – 1992 in Tokyo",
+      "year": 1992,
+      "guitarist": "Slash",
+      "toneNotes": "Guns N' Roses studio track (1992); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 and Marshall 1959 Super Lead Plexi with Dunlop Cry Baby Wah.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "in 2012. In January 2015 Slash received the Les Paul award. == Equipment == Slash owns"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "Velvet Revolver's debut album, Contraband, he used a Vox AC30 amp and small Fender tube amps,"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Slash_(musician)",
+          "evidence": "the voicings of Slash's favored Marshall Jubilee and Super Lead amps. Slash later clarified he was"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "band": "Godsmack",
+  "guitarists": [],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Straight Out of Line",
+      "album": "Promo Only: Modern Rock Radio, February 2003",
+      "year": 2003,
+      "guitarist": "",
+      "toneNotes": "Godsmack studio track (2003); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Whatever",
+      "album": "Promo Only: Modern Rock Radio, November 1998",
+      "year": 1998,
+      "guitarist": "",
+      "toneNotes": "Godsmack studio track (1998); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "The Journey",
+      "album": "Awake",
+      "year": 2000,
+      "guitarist": "",
+      "toneNotes": "Godsmack studio track (2000); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "I Stand Alone",
+      "album": "Changes",
+      "year": 2004,
+      "guitarist": "",
+      "toneNotes": "Godsmack studio track (2004); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Trippin’",
+      "album": "Good Times, Bad Times… Ten Years of Godsmack",
+      "year": 2007,
+      "guitarist": "",
+      "toneNotes": "Godsmack studio track (2007); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "The Making of the Oracle",
+      "album": "The Oracle",
+      "year": 2010,
+      "guitarist": "",
+      "toneNotes": "Godsmack studio track (2010); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Bad Religion",
+      "album": "Hartford 2001",
+      "year": 2025,
+      "guitarist": "",
+      "toneNotes": "Godsmack studio track (2025); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Spiral",
+      "album": "Good Times, Bad Times… Ten Years of Godsmack",
+      "year": 2007,
+      "guitarist": "",
+      "toneNotes": "Godsmack studio track (2007); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    }
+  ]
+}

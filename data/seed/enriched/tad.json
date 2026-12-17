@@ -1,0 +1,86 @@
+{
+  "band": "Tad",
+  "guitarists": [],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Sex God Missy",
+      "album": "Sub Pop 200",
+      "year": 1988,
+      "guitarist": "",
+      "toneNotes": "Tad studio track (1988); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Polyesthesia",
+      "album": "Quick And Dirty",
+      "year": 2018,
+      "guitarist": "",
+      "toneNotes": "Tad studio track (2018); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Tool Marks",
+      "album": "Quick And Dirty",
+      "year": 2018,
+      "guitarist": "",
+      "toneNotes": "Tad studio track (2018); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Hedge Hog",
+      "album": "8-Way Santa",
+      "year": 1991,
+      "guitarist": "",
+      "toneNotes": "Tad studio track (1991); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Crane's Cafe",
+      "album": "8-Way Santa",
+      "year": 1991,
+      "guitarist": "",
+      "toneNotes": "Tad studio track (1991); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Ritual Device",
+      "album": "God's Balls",
+      "year": 1989,
+      "guitarist": "",
+      "toneNotes": "Tad studio track (1989); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Nuts 'n' Bolts",
+      "album": "TAD",
+      "year": 2016,
+      "guitarist": "",
+      "toneNotes": "Tad studio track (2016); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Daisy",
+      "album": "God's Balls",
+      "year": 2016,
+      "guitarist": "",
+      "toneNotes": "Tad studio track (2016); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion built around era-typical tube amplification.",
+      "gainLevel": "high",
+      "gear": []
+    }
+  ]
+}

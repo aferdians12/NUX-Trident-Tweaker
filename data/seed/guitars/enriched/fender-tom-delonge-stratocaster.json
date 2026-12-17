@@ -1,0 +1,40 @@
+{
+  "id": "fender-tom-delonge-stratocaster",
+  "brand": "Fender",
+  "model": "Tom DeLonge Stratocaster",
+  "series": "Tom DeLonge Signature",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    {
+      "slot": "bridge",
+      "pickupType": "humbucker",
+      "outputClass": "high",
+      "voicing": "dark",
+      "pickupModel": "Seymour Duncan Invader SH-8",
+      "mode": "full"
+    }
+  ],
+  "selector": "Single bridge pickup (Master Volume w/ treble bleed)",
+  "variants": [
+    {
+      "yearFrom": 2023,
+      "yearTo": 2025,
+      "differences": "2023 reissue: alder body, 25.5-inch scale, 6-saddle string-thru hardtail, SD Invader SH-8, treble bleed."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "scaleLengthMm",
+      "snippet": "25.5-inch (648 mm) scale alder body with 6-saddle string-through hardtail and treble bleed volume.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFatfpe0SMUKzPc5wr-2tlnFgT91JOk0t8jak4tmk1idiyhsHmALHQtC6N3uxm367fMU_4SOhprZ_HNgD8sWrUlqHG52vsttzrrXKUhhU1iOZCo6Y5N5kcHjmqo-18BvoQ3r0M3CZ45wjNqGAK2wg=="
+    },
+    {
+      "field": "defaultPickupConfig",
+      "snippet": "High-output Seymour Duncan Invader SH-8 humbucker in bridge position with 21 medium jumbo frets.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHA-Tok2NRUQzGXYF8M9_iTkF3KCV8-IUDVfppTus3JHR1B5RT9Jo7Tp_RkopHLhG04ZhwkIzCV4d79LWCuo2XeUkn16RaID4Msv2RzYehd2wlBu95QM4IM5Alycks2y6YOI3-AIYX0rEPjMZnyRl09a4259LQykY9E_atKecLnZr-rJXh5msmtAVcI8PCiOVx6KTBR438H"
+    }
+  ],
+  "confidence": "CONFIRMED"
+}

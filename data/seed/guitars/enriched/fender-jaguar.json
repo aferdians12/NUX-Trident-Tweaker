@@ -1,0 +1,37 @@
+{
+  "id": "fender-jaguar",
+  "brand": "Fender",
+  "model": "Jaguar",
+  "series": "Standard",
+  "bodyType": "solid",
+  "scaleLengthMm": 610,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "Jaguar Shielded Single-Coil", "mode": "full" },
+    { "slot": "bridge", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "Jaguar Shielded Single-Coil", "mode": "full" }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "Strangle Bass-Cut Switch Engaged",
+      "positions": [
+        { "slot": "neck", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "Jaguar Shielded Single-Coil (High-Pass Strangle)", "mode": "other" },
+        { "slot": "bridge", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "Jaguar Shielded Single-Coil (High-Pass Strangle)", "mode": "other" }
+      ]
+    },
+    {
+      "name": "Upper Rhythm Circuit (Neck Only, 50k Dark Tone)",
+      "positions": [
+        { "slot": "neck", "pickupType": "single-coil", "outputClass": "low", "voicing": "dark", "pickupModel": "Jaguar Shielded Single-Coil (Rhythm Circuit)", "mode": "other" }
+      ]
+    }
+  ],
+  "selector": "Dual circuit: Lower Neck/Bridge On-Off + Strangle bass-cut slides; Upper Rhythm neck-only circuit",
+  "variants": [
+    { "yearFrom": 1962, "yearTo": 2025, "differences": "Short 24\" (610 mm) scale, alder body, 22 frets, narrow single-coils with toothed shielding claws, Strangle switch." }
+  ],
+  "evidence": [
+    { "field": "scaleLengthMm / bodyWood / frets", "snippet": "Short 24\" (610 mm) scale length, alder body, 22 frets, narrow single-coils with shielding claws.", "sourceUrl": "https://www.fender.com/" },
+    { "field": "selector / strangleSwitch", "snippet": "Lower plate adds Neck On/Off, Bridge On/Off, and Strangle bass-cut high-pass switch for surf jangle.", "sourceUrl": "https://en.wikipedia.org/" }
+  ],
+  "confidence": "CONFIRMED"
+}

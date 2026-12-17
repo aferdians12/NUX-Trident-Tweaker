@@ -1,0 +1,53 @@
+{
+  "id": "fender-jag-stang",
+  "brand": "Fender",
+  "model": "Jag-Stang",
+  "series": "Kurt Cobain Signature",
+  "bodyType": "solid",
+  "scaleLengthMm": 610,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    {
+      "slot": "neck",
+      "pickupType": "single-coil",
+      "outputClass": "low",
+      "voicing": "bright",
+      "pickupModel": "Fender Vintage-Style Jag-Stang Single-Coil",
+      "mode": "full"
+    },
+    {
+      "slot": "bridge",
+      "pickupType": "humbucker",
+      "outputClass": "high",
+      "voicing": "balanced",
+      "pickupModel": "Fender Custom Jag-Stang Humbucker",
+      "mode": "full"
+    }
+  ],
+  "selector": "Dual 3-way Mustang slider switches (on/off/out-of-phase)",
+  "variants": [
+    {
+      "yearFrom": 2021,
+      "yearTo": 2025,
+      "differences": "30th Anniversary / MIM Jag-Stang: alder body, 24-inch scale, vintage single-coil neck + tilted humbucker bridge."
+    },
+    {
+      "yearFrom": 1995,
+      "yearTo": 2005,
+      "differences": "MIJ Jag-Stang: basswood body, 24-inch scale, Mustang Dynamic Vibrato."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "scaleLengthMm",
+      "snippet": "24-inch (610 mm) short scale length on alder or basswood body with Mustang vibrato.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEl9tiq4fG_W_c3NYdrXHVlalys63hw5MppudB44ZnfGkMkAJalzcQGnBnZw6yfot3V6CS2Y-aM0KETNBlu0i-20wRNdqaBqa83I8kDG3udEqE9HdU947Gdn4rtTwz3R1dtnSoz"
+    },
+    {
+      "field": "defaultPickupConfig",
+      "snippet": "Vintage-style single-coil neck and custom tilted high-output bridge humbucker with dual slider switches.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGzN_NFzaRWq8arG4qgWIMcBqIdFGgKJ1hxEUZMTnqiwYK4X1Y262k5_o9yIg49UC-Jbmpu5xzM0mEaVDDrhEdpUy5SByN_ndJaRfLnOPmz7RCTqQo8qg4u5wToRETBU4B_1iytbUE"
+    }
+  ],
+  "confidence": "CONFIRMED"
+}

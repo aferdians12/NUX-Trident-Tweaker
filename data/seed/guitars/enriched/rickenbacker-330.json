@@ -1,0 +1,76 @@
+{
+  "id": "rickenbacker-330",
+  "brand": "Rickenbacker",
+  "model": "330",
+  "series": "300 Series",
+  "bodyType": "semi-hollow",
+  "scaleLengthMm": 629,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    {
+      "slot": "neck",
+      "pickupType": "single-coil",
+      "outputClass": "medium",
+      "voicing": "bright",
+      "pickupModel": "Rickenbacker Hi-Gain Single-Coil",
+      "mode": "full"
+    },
+    {
+      "slot": "bridge",
+      "pickupType": "single-coil",
+      "outputClass": "medium",
+      "voicing": "bright",
+      "pickupModel": "Rickenbacker Hi-Gain Single-Coil",
+      "mode": "full"
+    }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "Vintage Toaster-Top Single-Coil",
+      "positions": [
+        {
+          "slot": "neck",
+          "pickupType": "single-coil",
+          "outputClass": "low",
+          "voicing": "bright",
+          "pickupModel": "Rickenbacker Toaster-Top Single-Coil",
+          "mode": "full"
+        },
+        {
+          "slot": "bridge",
+          "pickupType": "single-coil",
+          "outputClass": "low",
+          "voicing": "bright",
+          "pickupModel": "Rickenbacker Toaster-Top Single-Coil",
+          "mode": "full"
+        }
+      ]
+    }
+  ],
+  "selector": "3-way toggle + fifth blend knob",
+  "variants": [
+    {
+      "yearFrom": 2023,
+      "yearTo": 2025,
+      "differences": "Returned to 21 frets; semi-hollow maple body, 24.75-inch scale, Hi-Gain single-coils, R tailpiece."
+    },
+    {
+      "yearFrom": 1970,
+      "yearTo": 2022,
+      "differences": "24-fret neck era; earlier vintage/reissue runs feature lower-output Toaster-Top single-coils."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "scaleLengthMm",
+      "snippet": "24-3/4 inch (62.9 cm) scale semi-acoustic maple body with set-in maple/walnut neck.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7koYSuHruyqEd0LSrGfvM-CaIcluy7VBNmtwZ_MKQ_fGhrIKP270oj9EqyZWbIjo9GuuYJWBU72qfhkGvXOakbRk8Tw88B5CZJtjI1ZdhYq3w0R6F2YFPwg8hSo6egPh5Iab65A=="
+    },
+    {
+      "field": "defaultPickupConfig",
+      "snippet": "Standard modern Model 330 ships with hotter Hi-Gain single-coils; vintage reissues use Toaster-Tops.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcjIrZVSffXtRDwQnFlNf4TMRoXmD2qjYTLe3aTU94lGy-9AG0LcoyH-RQY72Vk2kPNy70AP9C6DBA5jvAjWC-qTEt209HJdtW0c_qFTwpFyKtCcLlA3EqMTluWFavs5iywyyo"
+    }
+  ],
+  "confidence": "CONFIRMED"
+}

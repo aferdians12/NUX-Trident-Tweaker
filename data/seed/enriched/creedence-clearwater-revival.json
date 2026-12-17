@@ -1,0 +1,86 @@
+{
+  "band": "Creedence Clearwater Revival",
+  "guitarists": [],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Feelin’ Blue",
+      "album": "The Fantastic Creedence Clearwater Story",
+      "year": 1986,
+      "guitarist": "",
+      "toneNotes": "Creedence Clearwater Revival studio track (1986); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Wrote a Song for Everyone",
+      "album": "Platinum",
+      "year": 2001,
+      "guitarist": "",
+      "toneNotes": "Creedence Clearwater Revival studio track (2001); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Commotion",
+      "album": "Proud Mary",
+      "year": 1991,
+      "guitarist": "",
+      "toneNotes": "Creedence Clearwater Revival studio track (1991); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Suzy Q, Part 2",
+      "album": "The Ultimate Creedence Clearwater Revival",
+      "year": 2000,
+      "guitarist": "",
+      "toneNotes": "Creedence Clearwater Revival studio track (2000); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Who’ll Stop the Rain",
+      "album": "C.C.R. Best 20",
+      "year": 1974,
+      "guitarist": "",
+      "toneNotes": "Creedence Clearwater Revival studio track (1974); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Travelin’ Band",
+      "album": "Proud Mary",
+      "year": 1991,
+      "guitarist": "",
+      "toneNotes": "Creedence Clearwater Revival studio track (1991); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Who'll Stop the Rain?",
+      "album": "The Ultimate Creedence Clearwater Revival",
+      "year": 2000,
+      "guitarist": "",
+      "toneNotes": "Creedence Clearwater Revival studio track (2000); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "My Baby Left Me",
+      "album": "Keep On Chooglin’",
+      "year": 1995,
+      "guitarist": "",
+      "toneNotes": "Creedence Clearwater Revival studio track (1995); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    }
+  ]
+}

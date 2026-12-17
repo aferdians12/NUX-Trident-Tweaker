@@ -1,0 +1,324 @@
+{
+  "band": "Alter Bridge",
+  "guitarists": [
+    {
+      "name": "Mark Tremonti",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alter_Bridge",
+          "evidence": "on stage by several guest musicians, including Slash, Paul Reed Smith, Wolfgang Van Halen, and Eric"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Tremonti",
+          "evidence": "11, Tremonti received his first guitar, a Gibson Les Paul copy, having been inspired to play"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Tremonti",
+          "evidence": "Diezel Hagan. After playing a Dumble owned by Paul Reed Smith, Tremonti became \"beyond obsessed\" with"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Tremonti",
+          "evidence": "this time with a body reminiscent of the Gibson Explorer, but it was not put into"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Twin Reverb",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Tremonti",
+          "evidence": "The amps' clean channels are based on the Fender Twin, while the higher-gain lead channels are"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Tremonti",
+          "evidence": "Amps he has used professionally include the Mesa/Boogie Triple Rectifier, Bogner Uberschall and Shiva, and Diezel"
+        },
+        {
+          "type": "amp",
+          "name": "Diezel VH4",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Tremonti",
+          "evidence": "Mesa/Boogie Triple Rectifier, Bogner Uberschall and Shiva, and Diezel Hagan. After playing a Dumble owned by"
+        },
+        {
+          "type": "amp",
+          "name": "Bogner Uberschall",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Tremonti",
+          "evidence": "used professionally include the Mesa/Boogie Triple Rectifier, Bogner Uberschall and Shiva, and Diezel Hagan. After playing"
+        }
+      ],
+      "toneSummary": "Early-2000s modern rock wall-of-sound rhythm centered on Fender Twin Reverb and Mesa/Boogie Dual Rectifier, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Pay No Mind",
+      "album": "Walk the Sky",
+      "year": 2019,
+      "guitarist": "Mark Tremonti",
+      "toneNotes": "Alter Bridge studio track (2019); Early-2000s modern rock wall-of-sound rhythm centered on Fender Twin Reverb and Mesa/Boogie Dual Rectifier, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alter_Bridge",
+          "evidence": "on stage by several guest musicians, including Slash, Paul Reed Smith, Wolfgang Van Halen, and Eric"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Tremonti",
+          "evidence": "11, Tremonti received his first guitar, a Gibson Les Paul copy, having been inspired to play"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Tremonti",
+          "evidence": "Diezel Hagan. After playing a Dumble owned by Paul Reed Smith, Tremonti became \"beyond obsessed\" with"
+        }
+      ]
+    },
+    {
+      "title": "Dying Light",
+      "album": "Walk the Sky",
+      "year": 2019,
+      "guitarist": "Mark Tremonti",
+      "toneNotes": "Alter Bridge studio track (2019); Early-2000s modern rock wall-of-sound rhythm centered on Fender Twin Reverb and Mesa/Boogie Dual Rectifier, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alter_Bridge",
+          "evidence": "on stage by several guest musicians, including Slash, Paul Reed Smith, Wolfgang Van Halen, and Eric"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Tremonti",
+          "evidence": "11, Tremonti received his first guitar, a Gibson Les Paul copy, having been inspired to play"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Tremonti",
+          "evidence": "Diezel Hagan. After playing a Dumble owned by Paul Reed Smith, Tremonti became \"beyond obsessed\" with"
+        }
+      ]
+    },
+    {
+      "title": "The Bitter End",
+      "album": "Walk the Sky",
+      "year": 2019,
+      "guitarist": "Mark Tremonti",
+      "toneNotes": "Alter Bridge studio track (2019); Early-2000s modern rock wall-of-sound rhythm centered on Fender Twin Reverb and Mesa/Boogie Dual Rectifier, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alter_Bridge",
+          "evidence": "on stage by several guest musicians, including Slash, Paul Reed Smith, Wolfgang Van Halen, and Eric"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Tremonti",
+          "evidence": "11, Tremonti received his first guitar, a Gibson Les Paul copy, having been inspired to play"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Tremonti",
+          "evidence": "Diezel Hagan. After playing a Dumble owned by Paul Reed Smith, Tremonti became \"beyond obsessed\" with"
+        }
+      ]
+    },
+    {
+      "title": "Power Down",
+      "album": "Alter Bridge",
+      "year": 2026,
+      "guitarist": "Mark Tremonti",
+      "toneNotes": "Alter Bridge studio track (2026); Early-2000s modern rock wall-of-sound rhythm centered on Fender Twin Reverb and Mesa/Boogie Dual Rectifier, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alter_Bridge",
+          "evidence": "on stage by several guest musicians, including Slash, Paul Reed Smith, Wolfgang Van Halen, and Eric"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Tremonti",
+          "evidence": "11, Tremonti received his first guitar, a Gibson Les Paul copy, having been inspired to play"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Tremonti",
+          "evidence": "Diezel Hagan. After playing a Dumble owned by Paul Reed Smith, Tremonti became \"beyond obsessed\" with"
+        }
+      ]
+    },
+    {
+      "title": "Trust in Me",
+      "album": "Alter Bridge",
+      "year": 2026,
+      "guitarist": "Mark Tremonti",
+      "toneNotes": "Alter Bridge studio track (2026); Early-2000s modern rock wall-of-sound rhythm centered on Fender Twin Reverb and Mesa/Boogie Dual Rectifier, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alter_Bridge",
+          "evidence": "on stage by several guest musicians, including Slash, Paul Reed Smith, Wolfgang Van Halen, and Eric"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Tremonti",
+          "evidence": "11, Tremonti received his first guitar, a Gibson Les Paul copy, having been inspired to play"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Tremonti",
+          "evidence": "Diezel Hagan. After playing a Dumble owned by Paul Reed Smith, Tremonti became \"beyond obsessed\" with"
+        }
+      ]
+    },
+    {
+      "title": "Tested and Able",
+      "album": "Alter Bridge",
+      "year": 2026,
+      "guitarist": "Mark Tremonti",
+      "toneNotes": "Alter Bridge studio track (2026); Early-2000s modern rock wall-of-sound rhythm centered on Fender Twin Reverb and Mesa/Boogie Dual Rectifier, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alter_Bridge",
+          "evidence": "on stage by several guest musicians, including Slash, Paul Reed Smith, Wolfgang Van Halen, and Eric"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Tremonti",
+          "evidence": "11, Tremonti received his first guitar, a Gibson Les Paul copy, having been inspired to play"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Tremonti",
+          "evidence": "Diezel Hagan. After playing a Dumble owned by Paul Reed Smith, Tremonti became \"beyond obsessed\" with"
+        }
+      ]
+    },
+    {
+      "title": "Tear Us Apart",
+      "album": "Walk the Sky",
+      "year": 2019,
+      "guitarist": "Mark Tremonti",
+      "toneNotes": "Alter Bridge studio track (2019); Early-2000s modern rock wall-of-sound rhythm centered on Fender Twin Reverb and Mesa/Boogie Dual Rectifier, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alter_Bridge",
+          "evidence": "on stage by several guest musicians, including Slash, Paul Reed Smith, Wolfgang Van Halen, and Eric"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Tremonti",
+          "evidence": "11, Tremonti received his first guitar, a Gibson Les Paul copy, having been inspired to play"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Tremonti",
+          "evidence": "Diezel Hagan. After playing a Dumble owned by Paul Reed Smith, Tremonti became \"beyond obsessed\" with"
+        }
+      ]
+    },
+    {
+      "title": "Forever Falling",
+      "album": "Walk the Sky",
+      "year": 2019,
+      "guitarist": "Mark Tremonti",
+      "toneNotes": "Alter Bridge studio track (2019); Early-2000s modern rock wall-of-sound rhythm centered on Fender Twin Reverb and Mesa/Boogie Dual Rectifier, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Alter_Bridge",
+          "evidence": "on stage by several guest musicians, including Slash, Paul Reed Smith, Wolfgang Van Halen, and Eric"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Tremonti",
+          "evidence": "11, Tremonti received his first guitar, a Gibson Les Paul copy, having been inspired to play"
+        },
+        {
+          "type": "guitar",
+          "name": "PRS Signature / Custom",
+          "confidence": "CONFIRMED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Tremonti",
+          "evidence": "Diezel Hagan. After playing a Dumble owned by Paul Reed Smith, Tremonti became \"beyond obsessed\" with"
+        }
+      ]
+    }
+  ]
+}

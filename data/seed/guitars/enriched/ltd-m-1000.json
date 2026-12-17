@@ -1,0 +1,32 @@
+{
+  "id": "ltd-m-1000",
+  "brand": "ESP LTD",
+  "model": "M-1000",
+  "series": "1000 Series",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": true,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "active-humbucker", "outputClass": "high", "voicing": "bright", "pickupModel": "EMG 81 / EMG 60 (Active)", "mode": "full" },
+    { "slot": "bridge", "pickupType": "active-humbucker", "outputClass": "high", "voicing": "bright", "pickupModel": "EMG 81 (Active)", "mode": "full" }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "Fishman Fluence Modern Variant (Voice 1/2/3)",
+      "positions": [
+        { "slot": "neck", "pickupType": "active-humbucker", "outputClass": "high", "voicing": "balanced", "pickupModel": "Fishman Fluence Modern Alnico", "mode": "other" },
+        { "slot": "bridge", "pickupType": "active-humbucker", "outputClass": "high", "voicing": "bright", "pickupModel": "Fishman Fluence Modern Ceramic", "mode": "other" }
+      ]
+    }
+  ],
+  "selector": "3-way blade (Master Volume, Master Tone; push-pull on Fishman)",
+  "variants": [
+    { "yearFrom": 2005, "yearTo": 2020, "differences": "Classic M-1000: 25.5\" scale, 24 XJ frets, alder body, Floyd Rose 1000, active EMG 81/81 or 81/60." },
+    { "yearFrom": 2020, "yearTo": 2025, "differences": "Modern M-1000: Extra Thin U maple neck, stainless frets, Floyd Rose 1000SE, Fishman Fluence Modern Alnico/Ceramic." }
+  ],
+  "evidence": [
+    { "field": "scaleLengthMm / frets / bridge", "snippet": "25.5\" scale, alder body, Extra Thin U maple neck, 24 XJ stainless frets, Floyd Rose 1000SE.", "sourceUrl": "https://www.espguitars.com/" },
+    { "field": "variants / pickups", "snippet": "Classic M-1000 uses dual active EMG 81s while modern runs feature Fishman Fluence Modern.", "sourceUrl": "https://www.equipboard.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "danelectro-59m",
+  "brand": "Danelectro",
+  "model": "59M",
+  "series": "Standard / NOS+",
+  "bodyType": "semi-hollow",
+  "scaleLengthMm": 635,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    {
+      "slot": "neck",
+      "pickupType": "single-coil",
+      "outputClass": "low",
+      "voicing": "bright",
+      "pickupModel": "Danelectro Lipstick Single-Coil (NOS+)",
+      "mode": "full"
+    },
+    {
+      "slot": "bridge",
+      "pickupType": "single-coil",
+      "outputClass": "low",
+      "voicing": "bright",
+      "pickupModel": "Danelectro Lipstick Single-Coil (NOS+)",
+      "mode": "full"
+    }
+  ],
+  "selector": "3-way toggle (middle wired in series)",
+  "variants": [
+    {
+      "yearFrom": 2015,
+      "yearTo": 2025,
+      "differences": "59M NOS+: semi-hollow spruce/poplar frame with Masonite top/back, 25-inch scale, dual Lipstick NOS+ single-coils."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "scaleLengthMm",
+      "snippet": "25-inch (635 mm) scale semi-hollowbody with spruce frame and Masonite top and back.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3oKmQb9W4IL3gI3qOgRXznMO8QPAfKL5EsnyPSvZfd_0DJbzfgJHvU670RAWRaUJYgahMnsmT--2C7mn-6TkQImopvEAI8EoDJbyDdBs-xiMcjW2Q99FXkvVN4mYvPdKvjSniYWoNFuWrdCMubp2vHg=="
+    },
+    {
+      "field": "defaultPickupConfig",
+      "snippet": "Dual Lipstick single-coil pickups wired in series in middle position for fatter output.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH71dDpK4sGwLyffkj7i00e3ijTVDv_yeyT5e7CCrk0HcuXvhi7NEL5U_GqUep3ip8sZSZCJ3CHUJOId6TO14OFKTx2PS_fgnlo6KBzAEARQz2Z1OgfNWngi1BMvbj6RNsyUtltsteyBA=="
+    }
+  ],
+  "confidence": "CONFIRMED"
+}

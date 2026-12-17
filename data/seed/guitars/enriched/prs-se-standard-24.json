@@ -1,0 +1,31 @@
+{
+  "id": "prs-se-standard-24",
+  "brand": "PRS",
+  "model": "PRS SE Standard 24",
+  "series": "SE",
+  "bodyType": "solid",
+  "scaleLengthMm": 635,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "humbucker", "outputClass": "medium", "voicing": "balanced", "pickupModel": "PRS 85/15 \"S\" Bass", "mode": "full" },
+    { "slot": "bridge", "pickupType": "humbucker", "outputClass": "medium", "voicing": "balanced", "pickupModel": "PRS 85/15 \"S\" Treble", "mode": "full" }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "Push-Pull Coil-Split Mode",
+      "positions": [
+        { "slot": "neck", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "PRS 85/15 \"S\" Bass", "mode": "coil-split" },
+        { "slot": "bridge", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "PRS 85/15 \"S\" Treble", "mode": "coil-split" }
+      ]
+    }
+  ],
+  "selector": "3-way blade + push-pull tone coil-split",
+  "variants": [
+    { "yearFrom": 2018, "yearTo": 2025, "differences": "All-mahogany body (no maple cap), 85/15 \"S\" pickups, 24 frets, 25\" scale, molded tremolo." }
+  ],
+  "evidence": [
+    { "field": "bodyWood / pickups / controls", "snippet": "All-mahogany body, 24 frets, 85/15 \"S\" pickups, 3-way blade with push-pull tone coil-split.", "sourceUrl": "https://prsguitars.com/" },
+    { "field": "voicing", "snippet": "Indonesian-built 85/15 \"S\" humbuckers delivering clarity, punch, and coil-split versatility.", "sourceUrl": "https://www.guitarworld.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

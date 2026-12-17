@@ -1,0 +1,53 @@
+{
+  "id": "jackson-soloist",
+  "brand": "Jackson",
+  "model": "Soloist",
+  "series": "Pro / American Series",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    {
+      "slot": "neck",
+      "pickupType": "humbucker",
+      "outputClass": "medium",
+      "voicing": "balanced",
+      "pickupModel": "Seymour Duncan '59 SH-1N / Jazz SH-2N",
+      "mode": "full"
+    },
+    {
+      "slot": "bridge",
+      "pickupType": "humbucker",
+      "outputClass": "high",
+      "voicing": "bright",
+      "pickupModel": "Seymour Duncan JB TB-4",
+      "mode": "full"
+    }
+  ],
+  "selector": "5-way or 3-way blade",
+  "variants": [
+    {
+      "yearFrom": 2016,
+      "yearTo": 2025,
+      "differences": "Pro Series SL2 neck-thru maple neck with graphite reinforcement, 12-16 compound ebony board, Floyd Rose 1000."
+    },
+    {
+      "yearFrom": 2022,
+      "yearTo": 2025,
+      "differences": "American Series SL3 adds HSS Seymour Duncan JB/Flat Strat configuration and Floyd Rose 1500."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "scaleLengthMm",
+      "snippet": "25.5-inch scale neck-through-body maple neck with graphite reinforcement and 12-16 inch compound radius ebony fingerboard.",
+      "sourceUrl": "https://www.jacksonguitars.com/en-US/guitars/pro-series/pro-series-soloist-sl2p-mah/2914222585.html"
+    },
+    {
+      "field": "defaultPickupConfig",
+      "snippet": "Direct-mount Seymour Duncan JB TB-4 bridge and '59 SH-1N or Jazz neck humbuckers with Floyd Rose tremolo.",
+      "sourceUrl": "https://www.thomannmusic.com/jackson_pro_soloist_sl2q_mah_tb.htm"
+    }
+  ],
+  "confidence": "CONFIRMED"
+}

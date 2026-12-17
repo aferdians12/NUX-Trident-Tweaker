@@ -1,0 +1,68 @@
+{
+  "band": "Bon Jovi",
+  "guitarists": [],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Real Life",
+      "album": "Promo Only: Mainstream Radio, March 1999",
+      "year": 1999,
+      "guitarist": "",
+      "toneNotes": "Bon Jovi studio track (1999); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Always (radio edit)",
+      "album": "Now That’s What I Call Soft Rock & Power Pop Anthems",
+      "year": 2026,
+      "guitarist": "",
+      "toneNotes": "Bon Jovi studio track (2026); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "It’s My Life",
+      "album": "Platin Das Album der Megastars",
+      "year": 2007,
+      "guitarist": "",
+      "toneNotes": "Bon Jovi studio track (2007); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Red, White and Jersey",
+      "album": "Forever",
+      "year": 2025,
+      "guitarist": "",
+      "toneNotes": "Bon Jovi studio track (2025); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Out of Bounds",
+      "album": "100,000,000 Bon Jovi Fans Can't Be Wrong",
+      "year": 2004,
+      "guitarist": "",
+      "toneNotes": "Bon Jovi studio track (2004); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    },
+    {
+      "title": "Whole Lot of Leaving",
+      "album": "Lost Highway",
+      "year": 2008,
+      "guitarist": "",
+      "toneNotes": "Bon Jovi studio track (2008); Classic rock dynamic breakup and singing midrange sustain built around era-typical tube amplification.",
+      "gainLevel": "crunch",
+      "gear": []
+    }
+  ]
+}

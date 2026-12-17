@@ -1,0 +1,96 @@
+{
+  "band": "The Who",
+  "guitarists": [
+    {
+      "name": "Pete Townshend",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_Who",
+          "evidence": "vibrato. From 1968 to 1973, he favoured a Gibson SG Special live, and later used customised"
+        },
+        {
+          "type": "amp",
+          "name": "Hiwatt DR103 Custom 100",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_Who",
+          "evidence": "customised by Dave Reeves, then in 1970 to Hiwatt. The group were the first to use"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_Who",
+          "evidence": "to rock music include the development of the Marshall stack, large public address systems, the use"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Pete_Townshend",
+          "evidence": "cheaper) guitars for smashing, such as the Fender Stratocaster, Fender Telecaster and various Danelectro models. On"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Pete_Townshend",
+          "evidence": "much of the 1970s, he used a Gibson Les Paul Deluxe, some with only two mini-humbucker"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Pete_Townshend",
+          "evidence": "for smashing, such as the Fender Stratocaster, Fender Telecaster and various Danelectro models. On the Who's"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson SG",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Pete_Townshend",
+          "evidence": "explosion. In the late 1960s, Townshend began playing Gibson SG Special models almost exclusively. He used"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Pete_Townshend",
+          "evidence": "could be done. He also used the Gibson ES-335, one of which he donated to the"
+        },
+        {
+          "type": "amp",
+          "name": "Hiwatt DR103 Custom 100",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Pete_Townshend",
+          "evidence": "of amplifier, including Vox, Selmer, Fender, Marshall, and Hiwatt, sticking to using Hiwatt amps for most"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Pete_Townshend",
+          "evidence": "is widely known in rock circles as the \"Marshall stack\". He ordered several speaker cabinets that"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Pete_Townshend",
+          "evidence": "a Hiwatt head driving two custom made 2×12\" Hiwatt/Mesa Boogie speaker cabinets. However, since 2006, he"
+        }
+      ],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain centered on Hiwatt DR103 Custom 100 and Marshall 1959 Super Lead Plexi.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": []
+}

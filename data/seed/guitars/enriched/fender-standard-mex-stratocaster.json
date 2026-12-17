@@ -1,0 +1,24 @@
+{
+  "id": "fender-standard-mex-stratocaster",
+  "brand": "Fender",
+  "model": "Standard Stratocaster (Mexican)",
+  "series": "Standard (MIM)",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "single-coil", "outputClass": "medium", "voicing": "bright", "pickupModel": "Fender Standard Ceramic Single-Coil", "mode": "full" },
+    { "slot": "middle", "pickupType": "single-coil", "outputClass": "medium", "voicing": "bright", "pickupModel": "Fender Standard Ceramic Single-Coil", "mode": "full" },
+    { "slot": "bridge", "pickupType": "single-coil", "outputClass": "medium", "voicing": "bright", "pickupModel": "Fender Standard Ceramic Single-Coil", "mode": "full" }
+  ],
+  "selector": "5-way blade (master volume, tone neck, tone middle)",
+  "variants": [
+    { "yearFrom": 1991, "yearTo": 2005, "differences": "Early MIM Standard: poplar/alder body, 21 vintage-style frets, thinner tremolo block, ceramic bar-magnet single-coils." },
+    { "yearFrom": 2006, "yearTo": 2018, "differences": "Upgraded MIM Standard: alder body, 21 medium-jumbo frets, high-mass tremolo block, hotter ceramic single-coils." }
+  ],
+  "evidence": [
+    { "field": "scaleLengthMm / frets / pickups / variants", "snippet": "MIM Standard (1991-2018): 25.5\" scale, 21 frets, ceramic bar-magnet single-coils, high-mass block from 2006.", "sourceUrl": "https://www.fuzzfaced.net/" },
+    { "field": "outputClass / voicing", "snippet": "Ceramic pickups deliver hotter output, punchy midrange, and glassy highs compared to vintage Alnico.", "sourceUrl": "https://sun-sounds.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

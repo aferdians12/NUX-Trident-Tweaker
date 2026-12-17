@@ -1,0 +1,289 @@
+{
+  "band": "blink-182",
+  "guitarists": [
+    {
+      "name": "Tom DeLonge",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_DeLonge",
+          "evidence": "early years of Blink-182, DeLonge used a Squier Stratocaster on the band's demos and debut album"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_DeLonge",
+          "evidence": "Box Car Racer, he began using a Gibson ES-335. He removed all electronics from the guitar"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_DeLonge",
+          "evidence": "guitars. ==== Amps and pedals ==== The Mesa/Boogie Triple Rectifier was key to DeLonge's early sound;"
+        }
+      ],
+      "toneSummary": "Early-2000s modern rock wall-of-sound rhythm centered on Mesa/Boogie Dual Rectifier, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Safe Sex",
+      "album": "The Urethra Chronicles",
+      "year": 1999,
+      "guitarist": "Tom DeLonge",
+      "toneNotes": "blink-182 studio track (1999); Early-2000s modern rock wall-of-sound rhythm centered on Mesa/Boogie Dual Rectifier, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_DeLonge",
+          "evidence": "early years of Blink-182, DeLonge used a Squier Stratocaster on the band's demos and debut album"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_DeLonge",
+          "evidence": "Box Car Racer, he began using a Gibson ES-335. He removed all electronics from the guitar"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_DeLonge",
+          "evidence": "guitars. ==== Amps and pedals ==== The Mesa/Boogie Triple Rectifier was key to DeLonge's early sound;"
+        }
+      ]
+    },
+    {
+      "title": "[untitled]",
+      "album": "Dude Ranch",
+      "year": 1997,
+      "guitarist": "Tom DeLonge",
+      "toneNotes": "blink-182 studio track (1997); Early-2000s modern rock wall-of-sound rhythm centered on Mesa/Boogie Dual Rectifier, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_DeLonge",
+          "evidence": "early years of Blink-182, DeLonge used a Squier Stratocaster on the band's demos and debut album"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_DeLonge",
+          "evidence": "Box Car Racer, he began using a Gibson ES-335. He removed all electronics from the guitar"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_DeLonge",
+          "evidence": "guitars. ==== Amps and pedals ==== The Mesa/Boogie Triple Rectifier was key to DeLonge's early sound;"
+        }
+      ]
+    },
+    {
+      "title": "Don’t",
+      "album": "Buddha",
+      "year": 1998,
+      "guitarist": "Tom DeLonge",
+      "toneNotes": "blink-182 studio track (1998); Early-2000s modern rock wall-of-sound rhythm centered on Mesa/Boogie Dual Rectifier, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_DeLonge",
+          "evidence": "early years of Blink-182, DeLonge used a Squier Stratocaster on the band's demos and debut album"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_DeLonge",
+          "evidence": "Box Car Racer, he began using a Gibson ES-335. He removed all electronics from the guitar"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_DeLonge",
+          "evidence": "guitars. ==== Amps and pedals ==== The Mesa/Boogie Triple Rectifier was key to DeLonge's early sound;"
+        }
+      ]
+    },
+    {
+      "title": "Please Take Me Home",
+      "album": "Take Off Your Pants and Jacket",
+      "year": 2001,
+      "guitarist": "Tom DeLonge",
+      "toneNotes": "blink-182 studio track (2001); Early-2000s modern rock wall-of-sound rhythm centered on Mesa/Boogie Dual Rectifier, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_DeLonge",
+          "evidence": "early years of Blink-182, DeLonge used a Squier Stratocaster on the band's demos and debut album"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_DeLonge",
+          "evidence": "Box Car Racer, he began using a Gibson ES-335. He removed all electronics from the guitar"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_DeLonge",
+          "evidence": "guitars. ==== Amps and pedals ==== The Mesa/Boogie Triple Rectifier was key to DeLonge's early sound;"
+        }
+      ]
+    },
+    {
+      "title": "The Rock Show",
+      "album": "Bares Canallas",
+      "year": 2001,
+      "guitarist": "Tom DeLonge",
+      "toneNotes": "blink-182 studio track (2001); Early-2000s modern rock wall-of-sound rhythm centered on Mesa/Boogie Dual Rectifier, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_DeLonge",
+          "evidence": "early years of Blink-182, DeLonge used a Squier Stratocaster on the band's demos and debut album"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_DeLonge",
+          "evidence": "Box Car Racer, he began using a Gibson ES-335. He removed all electronics from the guitar"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_DeLonge",
+          "evidence": "guitars. ==== Amps and pedals ==== The Mesa/Boogie Triple Rectifier was key to DeLonge's early sound;"
+        }
+      ]
+    },
+    {
+      "title": "T.V.",
+      "album": "Buddha",
+      "year": 1994,
+      "guitarist": "Tom DeLonge",
+      "toneNotes": "blink-182 studio track (1994); Early-2000s modern rock wall-of-sound rhythm centered on Mesa/Boogie Dual Rectifier, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_DeLonge",
+          "evidence": "early years of Blink-182, DeLonge used a Squier Stratocaster on the band's demos and debut album"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_DeLonge",
+          "evidence": "Box Car Racer, he began using a Gibson ES-335. He removed all electronics from the guitar"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_DeLonge",
+          "evidence": "guitars. ==== Amps and pedals ==== The Mesa/Boogie Triple Rectifier was key to DeLonge's early sound;"
+        }
+      ]
+    },
+    {
+      "title": "Heart’s All Gone (interlude)",
+      "album": "Neighborhoods",
+      "year": 2011,
+      "guitarist": "Tom DeLonge",
+      "toneNotes": "blink-182 studio track (2011); Early-2000s modern rock wall-of-sound rhythm centered on Mesa/Boogie Dual Rectifier, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_DeLonge",
+          "evidence": "early years of Blink-182, DeLonge used a Squier Stratocaster on the band's demos and debut album"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_DeLonge",
+          "evidence": "Box Car Racer, he began using a Gibson ES-335. He removed all electronics from the guitar"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_DeLonge",
+          "evidence": "guitars. ==== Amps and pedals ==== The Mesa/Boogie Triple Rectifier was key to DeLonge's early sound;"
+        }
+      ]
+    },
+    {
+      "title": "Fighting the Gravity",
+      "album": "Neighborhoods",
+      "year": 2011,
+      "guitarist": "Tom DeLonge",
+      "toneNotes": "blink-182 studio track (2011); Early-2000s modern rock wall-of-sound rhythm centered on Mesa/Boogie Dual Rectifier, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_DeLonge",
+          "evidence": "early years of Blink-182, DeLonge used a Squier Stratocaster on the band's demos and debut album"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson ES-335 / Lucille",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_DeLonge",
+          "evidence": "Box Car Racer, he began using a Gibson ES-335. He removed all electronics from the guitar"
+        },
+        {
+          "type": "amp",
+          "name": "Mesa/Boogie Dual Rectifier",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_DeLonge",
+          "evidence": "guitars. ==== Amps and pedals ==== The Mesa/Boogie Triple Rectifier was key to DeLonge's early sound;"
+        }
+      ]
+    }
+  ]
+}

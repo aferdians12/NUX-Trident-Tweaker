@@ -1,0 +1,328 @@
+{
+  "band": "Temple of the Dog",
+  "guitarists": [
+    {
+      "name": "Mike McCready",
+      "role": "both"
+    },
+    {
+      "name": "Stone Gossard",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "influence. McCready is known to use a Fender Stratocaster, a Gibson Les Paul, and a Gibson"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "known to use a Fender Stratocaster, a Gibson Les Paul, and a Gibson Les Paul Junior."
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "closed-back 4x12 with Celestion Vintage 30s 1963 blonde Fender Bassman 6G6-B through a Savage Audio open-back"
+        },
+        {
+          "type": "cab",
+          "name": "Vox 2x12 Alnico Blue",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "2x12 open-back speaker cab with Celestion G12H30 & Alnico Blue speakers) Satellite Atom 36-watt head through"
+        },
+        {
+          "type": "pedal",
+          "name": "Ibanez Tube Screamer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "Electric Mistress Flanger Xotic EP Boost Ibanez TS-9 Tube Screamer Overdrive Diamond Compressor Line 6 DL-4"
+        },
+        {
+          "type": "pedal",
+          "name": "MXR Phase 90",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "Delay Electro Harmonix POG2 Polyphonic Octave Generator MXR Phase 90 Phaser Radial Engineering JX44 Air Control"
+        },
+        {
+          "type": "pedal",
+          "name": "Shin-ei Uni-Vibe",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "Overdrive Diamond Compressor Line 6 DL-4 Delay MXR Uni-Vibe Earthquaker Devices Afterneath V2 Reverb MXR Carbon"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Stone_Gossard",
+          "evidence": "on guitar. Gossard's main instrument is a Gibson Les Paul equipped with a Bigsby vibrato system."
+        }
+      ],
+      "toneSummary": "Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion centered on Fender Bassman with Ibanez Tube Screamer / MXR Phase 90.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Say Hello 2 Heaven (stereo mix)",
+      "album": "Temple of the Dog",
+      "year": 2016,
+      "guitarist": "Mike McCready",
+      "toneNotes": "Temple of the Dog studio track (2016); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion centered on Fender Bassman with Ibanez Tube Screamer / MXR Phase 90.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "influence. McCready is known to use a Fender Stratocaster, a Gibson Les Paul, and a Gibson"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "known to use a Fender Stratocaster, a Gibson Les Paul, and a Gibson Les Paul Junior."
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "closed-back 4x12 with Celestion Vintage 30s 1963 blonde Fender Bassman 6G6-B through a Savage Audio open-back"
+        }
+      ]
+    },
+    {
+      "title": "Pushin Forward Back (stereo mix)",
+      "album": "Temple of the Dog",
+      "year": 2016,
+      "guitarist": "Mike McCready",
+      "toneNotes": "Temple of the Dog studio track (2016); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion centered on Fender Bassman with Ibanez Tube Screamer / MXR Phase 90.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "influence. McCready is known to use a Fender Stratocaster, a Gibson Les Paul, and a Gibson"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "known to use a Fender Stratocaster, a Gibson Les Paul, and a Gibson Les Paul Junior."
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "closed-back 4x12 with Celestion Vintage 30s 1963 blonde Fender Bassman 6G6-B through a Savage Audio open-back"
+        }
+      ]
+    },
+    {
+      "title": "Call Me a Dog (stereo mix)",
+      "album": "Temple of the Dog",
+      "year": 2016,
+      "guitarist": "Mike McCready",
+      "toneNotes": "Temple of the Dog studio track (2016); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion centered on Fender Bassman with Ibanez Tube Screamer / MXR Phase 90.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "influence. McCready is known to use a Fender Stratocaster, a Gibson Les Paul, and a Gibson"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "known to use a Fender Stratocaster, a Gibson Les Paul, and a Gibson Les Paul Junior."
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "closed-back 4x12 with Celestion Vintage 30s 1963 blonde Fender Bassman 6G6-B through a Savage Audio open-back"
+        }
+      ]
+    },
+    {
+      "title": "Reach Down (outtake)",
+      "album": "Temple of the Dog",
+      "year": 2016,
+      "guitarist": "Mike McCready",
+      "toneNotes": "Temple of the Dog studio track (2016); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion centered on Fender Bassman with Ibanez Tube Screamer / MXR Phase 90.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "influence. McCready is known to use a Fender Stratocaster, a Gibson Les Paul, and a Gibson"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "known to use a Fender Stratocaster, a Gibson Les Paul, and a Gibson Les Paul Junior."
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "closed-back 4x12 with Celestion Vintage 30s 1963 blonde Fender Bassman 6G6-B through a Savage Audio open-back"
+        }
+      ]
+    },
+    {
+      "title": "All Night Thing (stereo mix)",
+      "album": "Temple of the Dog",
+      "year": 2016,
+      "guitarist": "Mike McCready",
+      "toneNotes": "Temple of the Dog studio track (2016); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion centered on Fender Bassman with Ibanez Tube Screamer / MXR Phase 90.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "influence. McCready is known to use a Fender Stratocaster, a Gibson Les Paul, and a Gibson"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "known to use a Fender Stratocaster, a Gibson Les Paul, and a Gibson Les Paul Junior."
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "closed-back 4x12 with Celestion Vintage 30s 1963 blonde Fender Bassman 6G6-B through a Savage Audio open-back"
+        }
+      ]
+    },
+    {
+      "title": "Pushin’ Forward Back (outtake)",
+      "album": "Temple of the Dog",
+      "year": 2016,
+      "guitarist": "Mike McCready",
+      "toneNotes": "Temple of the Dog studio track (2016); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion centered on Fender Bassman with Ibanez Tube Screamer / MXR Phase 90.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "influence. McCready is known to use a Fender Stratocaster, a Gibson Les Paul, and a Gibson"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "known to use a Fender Stratocaster, a Gibson Les Paul, and a Gibson Les Paul Junior."
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "closed-back 4x12 with Celestion Vintage 30s 1963 blonde Fender Bassman 6G6-B through a Savage Audio open-back"
+        }
+      ]
+    },
+    {
+      "title": "Angel Of Fire",
+      "album": "In Memory Of Andy Wood - Words And Music: Communication # 1",
+      "year": 1993,
+      "guitarist": "Mike McCready",
+      "toneNotes": "Temple of the Dog studio track (1993); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion centered on Fender Bassman with Ibanez Tube Screamer / MXR Phase 90.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "influence. McCready is known to use a Fender Stratocaster, a Gibson Les Paul, and a Gibson"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "known to use a Fender Stratocaster, a Gibson Les Paul, and a Gibson Les Paul Junior."
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "closed-back 4x12 with Celestion Vintage 30s 1963 blonde Fender Bassman 6G6-B through a Savage Audio open-back"
+        }
+      ]
+    },
+    {
+      "title": "Times of Trouble (5.1 mix)",
+      "album": "Temple of the Dog",
+      "year": 2016,
+      "guitarist": "Mike McCready",
+      "toneNotes": "Temple of the Dog studio track (2016); Raw 1990s grunge dynamics shifting from chorus-tinged cleans to thick fuzz/overdrive distortion centered on Fender Bassman with Ibanez Tube Screamer / MXR Phase 90.",
+      "gainLevel": "high",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "influence. McCready is known to use a Fender Stratocaster, a Gibson Les Paul, and a Gibson"
+        },
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "known to use a Fender Stratocaster, a Gibson Les Paul, and a Gibson Les Paul Junior."
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mike_McCready",
+          "evidence": "closed-back 4x12 with Celestion Vintage 30s 1963 blonde Fender Bassman 6G6-B through a Savage Audio open-back"
+        }
+      ]
+    }
+  ]
+}

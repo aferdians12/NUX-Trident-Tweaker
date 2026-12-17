@@ -1,0 +1,40 @@
+{
+  "id": "ltd-ec-1000",
+  "brand": "ESP LTD",
+  "model": "EC-1000",
+  "series": "1000 Series",
+  "bodyType": "solid",
+  "scaleLengthMm": 628.65,
+  "activeElectronics": true,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "active-humbucker", "outputClass": "high", "voicing": "balanced", "pickupModel": "EMG 60 (Active)", "mode": "full" },
+    { "slot": "bridge", "pickupType": "active-humbucker", "outputClass": "high", "voicing": "bright", "pickupModel": "EMG 81 (Active)", "mode": "full" }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "Passive Seymour Duncan JB / '59 Variant (w/ Coil-Split)",
+      "positions": [
+        { "slot": "neck", "pickupType": "humbucker", "outputClass": "low", "voicing": "balanced", "pickupModel": "Seymour Duncan '59 (SH-1)", "mode": "other" },
+        { "slot": "bridge", "pickupType": "humbucker", "outputClass": "high", "voicing": "bright", "pickupModel": "Seymour Duncan JB (SH-4)", "mode": "other" }
+      ]
+    },
+    {
+      "name": "Fishman Fluence Modern Variant (Voice 1/2)",
+      "positions": [
+        { "slot": "neck", "pickupType": "active-humbucker", "outputClass": "high", "voicing": "balanced", "pickupModel": "Fishman Fluence Modern Alnico", "mode": "other" },
+        { "slot": "bridge", "pickupType": "active-humbucker", "outputClass": "high", "voicing": "bright", "pickupModel": "Fishman Fluence Modern Ceramic", "mode": "other" }
+      ]
+    }
+  ],
+  "selector": "3-way toggle (2 Volume, 1 Tone; push-pull on SD/Fishman variants)",
+  "variants": [
+    { "yearFrom": 2003, "yearTo": 2025, "differences": "EC-1000 EMG: Set-thru mahogany, 24.75\" scale, 24 XJ frets, active EMG 81/60." },
+    { "yearFrom": 2006, "yearTo": 2025, "differences": "EC-1000 Duncan: Passive Seymour Duncan JB (SH-4) & '59 (SH-1) with push-pull coil-split." },
+    { "yearFrom": 2019, "yearTo": 2025, "differences": "EC-1000 Fluence: Active Fishman Fluence Modern Alnico/Ceramic with push-pull Voice 2." }
+  ],
+  "evidence": [
+    { "field": "scaleLengthMm / frets / construction", "snippet": "24.75\" scale, set-thru mahogany body, 24 extra-jumbo frets, TonePros locking TOM bridge.", "sourceUrl": "https://www.espguitars.com/" },
+    { "field": "variants / pickups", "snippet": "Offered in active EMG 81/60, passive Seymour Duncan JB/'59 coil-split, and Fishman Fluence Modern variants.", "sourceUrl": "https://myguitarnotes.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

@@ -1,0 +1,289 @@
+{
+  "band": "ZZ Top",
+  "guitarists": [
+    {
+      "name": "Billy Gibbons",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billy_Gibbons",
+          "evidence": "the documentary feature film The 1959 Burst alongside Les Paul guitar legends like Slash, Rick Nielsen"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billy_Gibbons",
+          "evidence": "lifiers (his first amp was a Fender Champ), and collects Fender Dual Professionals. Other Fenders he"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JTM45 / Bluesbreaker",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billy_Gibbons",
+          "evidence": "products, including the JCM 900 Dual Reverb, Bluesbreaker, JTM45, Major, and Lead 12. Recently, his live"
+        }
+      ],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain centered on Fender Bassman and Marshall JTM45 / Bluesbreaker.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Trippin’",
+      "album": "XXX",
+      "year": 1999,
+      "guitarist": "Billy Gibbons",
+      "toneNotes": "ZZ Top studio track (1999); Classic rock dynamic breakup and singing midrange sustain centered on Fender Bassman and Marshall JTM45 / Bluesbreaker.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billy_Gibbons",
+          "evidence": "the documentary feature film The 1959 Burst alongside Les Paul guitar legends like Slash, Rick Nielsen"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billy_Gibbons",
+          "evidence": "lifiers (his first amp was a Fender Champ), and collects Fender Dual Professionals. Other Fenders he"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JTM45 / Bluesbreaker",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billy_Gibbons",
+          "evidence": "products, including the JCM 900 Dual Reverb, Bluesbreaker, JTM45, Major, and Lead 12. Recently, his live"
+        }
+      ]
+    },
+    {
+      "title": "Bedroom Thang",
+      "album": "ZZ Top’s First Album",
+      "year": 1990,
+      "guitarist": "Billy Gibbons",
+      "toneNotes": "ZZ Top studio track (1990); Classic rock dynamic breakup and singing midrange sustain centered on Fender Bassman and Marshall JTM45 / Bluesbreaker.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billy_Gibbons",
+          "evidence": "the documentary feature film The 1959 Burst alongside Les Paul guitar legends like Slash, Rick Nielsen"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billy_Gibbons",
+          "evidence": "lifiers (his first amp was a Fender Champ), and collects Fender Dual Professionals. Other Fenders he"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JTM45 / Bluesbreaker",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billy_Gibbons",
+          "evidence": "products, including the JCM 900 Dual Reverb, Bluesbreaker, JTM45, Major, and Lead 12. Recently, his live"
+        }
+      ]
+    },
+    {
+      "title": "Black Fly",
+      "album": "Rhythmeen",
+      "year": 1996,
+      "guitarist": "Billy Gibbons",
+      "toneNotes": "ZZ Top studio track (1996); Classic rock dynamic breakup and singing midrange sustain centered on Fender Bassman and Marshall JTM45 / Bluesbreaker.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billy_Gibbons",
+          "evidence": "the documentary feature film The 1959 Burst alongside Les Paul guitar legends like Slash, Rick Nielsen"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billy_Gibbons",
+          "evidence": "lifiers (his first amp was a Fender Champ), and collects Fender Dual Professionals. Other Fenders he"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JTM45 / Bluesbreaker",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billy_Gibbons",
+          "evidence": "products, including the JCM 900 Dual Reverb, Bluesbreaker, JTM45, Major, and Lead 12. Recently, his live"
+        }
+      ]
+    },
+    {
+      "title": "Rhythmeen",
+      "album": "Rhythmeen",
+      "year": 1996,
+      "guitarist": "Billy Gibbons",
+      "toneNotes": "ZZ Top studio track (1996); Classic rock dynamic breakup and singing midrange sustain centered on Fender Bassman and Marshall JTM45 / Bluesbreaker.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billy_Gibbons",
+          "evidence": "the documentary feature film The 1959 Burst alongside Les Paul guitar legends like Slash, Rick Nielsen"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billy_Gibbons",
+          "evidence": "lifiers (his first amp was a Fender Champ), and collects Fender Dual Professionals. Other Fenders he"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JTM45 / Bluesbreaker",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billy_Gibbons",
+          "evidence": "products, including the JCM 900 Dual Reverb, Bluesbreaker, JTM45, Major, and Lead 12. Recently, his live"
+        }
+      ]
+    },
+    {
+      "title": "Cheap Sunglasses",
+      "album": "50,000,000 Soulwax Fans Can’t Be Wrong",
+      "year": 2005,
+      "guitarist": "Billy Gibbons",
+      "toneNotes": "ZZ Top studio track (2005); Classic rock dynamic breakup and singing midrange sustain centered on Fender Bassman and Marshall JTM45 / Bluesbreaker.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billy_Gibbons",
+          "evidence": "the documentary feature film The 1959 Burst alongside Les Paul guitar legends like Slash, Rick Nielsen"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billy_Gibbons",
+          "evidence": "lifiers (his first amp was a Fender Champ), and collects Fender Dual Professionals. Other Fenders he"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JTM45 / Bluesbreaker",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billy_Gibbons",
+          "evidence": "products, including the JCM 900 Dual Reverb, Bluesbreaker, JTM45, Major, and Lead 12. Recently, his live"
+        }
+      ]
+    },
+    {
+      "title": "Jailhouse Rock",
+      "album": "Fandango!",
+      "year": 2006,
+      "guitarist": "Billy Gibbons",
+      "toneNotes": "ZZ Top studio track (2006); Classic rock dynamic breakup and singing midrange sustain centered on Fender Bassman and Marshall JTM45 / Bluesbreaker.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billy_Gibbons",
+          "evidence": "the documentary feature film The 1959 Burst alongside Les Paul guitar legends like Slash, Rick Nielsen"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billy_Gibbons",
+          "evidence": "lifiers (his first amp was a Fender Champ), and collects Fender Dual Professionals. Other Fenders he"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JTM45 / Bluesbreaker",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billy_Gibbons",
+          "evidence": "products, including the JCM 900 Dual Reverb, Bluesbreaker, JTM45, Major, and Lead 12. Recently, his live"
+        }
+      ]
+    },
+    {
+      "title": "As Time Goes By",
+      "album": "Mescalero",
+      "year": 2003,
+      "guitarist": "Billy Gibbons",
+      "toneNotes": "ZZ Top studio track (2003); Classic rock dynamic breakup and singing midrange sustain centered on Fender Bassman and Marshall JTM45 / Bluesbreaker.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billy_Gibbons",
+          "evidence": "the documentary feature film The 1959 Burst alongside Les Paul guitar legends like Slash, Rick Nielsen"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billy_Gibbons",
+          "evidence": "lifiers (his first amp was a Fender Champ), and collects Fender Dual Professionals. Other Fenders he"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JTM45 / Bluesbreaker",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billy_Gibbons",
+          "evidence": "products, including the JCM 900 Dual Reverb, Bluesbreaker, JTM45, Major, and Lead 12. Recently, his live"
+        }
+      ]
+    },
+    {
+      "title": "Ninja Shack",
+      "album": "XXX",
+      "year": 1999,
+      "guitarist": "Billy Gibbons",
+      "toneNotes": "ZZ Top studio track (1999); Classic rock dynamic breakup and singing midrange sustain centered on Fender Bassman and Marshall JTM45 / Bluesbreaker.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billy_Gibbons",
+          "evidence": "the documentary feature film The 1959 Burst alongside Les Paul guitar legends like Slash, Rick Nielsen"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billy_Gibbons",
+          "evidence": "lifiers (his first amp was a Fender Champ), and collects Fender Dual Professionals. Other Fenders he"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JTM45 / Bluesbreaker",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Billy_Gibbons",
+          "evidence": "products, including the JCM 900 Dual Reverb, Bluesbreaker, JTM45, Major, and Lead 12. Recently, his live"
+        }
+      ]
+    }
+  ]
+}

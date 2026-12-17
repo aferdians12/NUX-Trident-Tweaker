@@ -1,0 +1,61 @@
+{
+  "band": "Red Hot Chili Peppers",
+  "guitarists": [
+    {
+      "name": "John Frusciante",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Frusciante",
+          "evidence": "used guitar, however, is a 1962 Sunburst Fender Stratocaster that was given to him as a"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Jaguar / Mustang",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Frusciante",
+          "evidence": "rejoining the Chili Peppers was a 1962 red Fender Jaguar. His most-often used guitar, however, is"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Frusciante",
+          "evidence": "a pair of Marshall amplifiers in tandem, a Silver Jubilee and a Major. He prefers using"
+        },
+        {
+          "type": "pedal",
+          "name": "Electro-Harmonix Big Muff / Fuzz",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Frusciante",
+          "evidence": "at the end of his signal chain); Electro-Harmonix Big Muff Pi and Holy Grail reverb; MXR"
+        },
+        {
+          "type": "pedal",
+          "name": "Boss CE-1 / CE-2 Chorus",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Frusciante",
+          "evidence": "used the Boss DS-1, DS-2 Turbo Distortion, and CE-1 Chorus Ensemble (used to split his guitar"
+        },
+        {
+          "type": "pedal",
+          "name": "MXR Phase 90",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/John_Frusciante",
+          "evidence": "Big Muff Pi and Holy Grail reverb; MXR Phase 90; and Ibanez WH-10 wah wah. After"
+        }
+      ],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain centered on Marshall JCM800 with Electro-Harmonix Big Muff / Fuzz / Boss CE-1 / CE-2 Chorus.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": []
+}

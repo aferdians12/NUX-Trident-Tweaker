@@ -1,0 +1,86 @@
+{
+  "band": "Three Days Grace",
+  "guitarists": [],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Never Too Late (Pop mix)",
+      "album": "Promo Only: Mainstream Radio, August 2007",
+      "year": 2007,
+      "guitarist": "",
+      "toneNotes": "Three Days Grace studio track (2007); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Lifetime",
+      "album": "Kuschelrock 39",
+      "year": 2025,
+      "guitarist": "",
+      "toneNotes": "Three Days Grace studio track (2025); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Just Like You",
+      "album": "Three Days Grace",
+      "year": 2004,
+      "guitarist": "",
+      "toneNotes": "Three Days Grace studio track (2004); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Making of Just Like You",
+      "album": "Three Days Grace",
+      "year": 2004,
+      "guitarist": "",
+      "toneNotes": "Three Days Grace studio track (2004); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Home",
+      "album": "Three Days Grace",
+      "year": 2004,
+      "guitarist": "",
+      "toneNotes": "Three Days Grace studio track (2004); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Drown (5.1 version)",
+      "album": "Three Days Grace",
+      "year": 2005,
+      "guitarist": "",
+      "toneNotes": "Three Days Grace studio track (2005); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Chalk Outline",
+      "album": "Promo Only: Modern Rock Radio, October 2012",
+      "year": 2012,
+      "guitarist": "",
+      "toneNotes": "Three Days Grace studio track (2012); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "No Tomorrow",
+      "album": "Explosions",
+      "year": 2022,
+      "guitarist": "",
+      "toneNotes": "Three Days Grace studio track (2022); Early-2000s modern rock wall-of-sound rhythm built around era-typical tube amplification, balancing tight palm-muted low end with bright upper-mid cut.",
+      "gainLevel": "high",
+      "gear": []
+    }
+  ]
+}

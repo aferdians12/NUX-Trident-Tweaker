@@ -1,0 +1,45 @@
+{
+  "version": "0.4.0",
+  "schemaVersion": 4,
+  "builtAt": "2026-12-15T13:14:38.182Z",
+  "file": "tonedb-0.4.0.sqlite",
+  "sizeBytes": 3260416,
+  "sha256": "f0dce20d569a1c02a58170bbf7f5feb6fb30a7d2d60f54f627964a7b64208241",
+  "counts": {
+    "collections": 4,
+    "bands": 127,
+    "guitarists": 71,
+    "artists": 193,
+    "songs": 811,
+    "gearLinks": 989,
+    "bandAliases": [
+      {
+        "c": 359
+      },
+      {
+        "c": 81
+      }
+    ],
+    "guitaristAliases": 145,
+    "songAliases": 4222,
+    "confidenceBreakdown": [
+      {
+        "confidence": "CONFIRMED",
+        "c": 95
+      },
+      {
+        "confidence": "INFERRED",
+        "c": 894
+      }
+    ],
+    "unmappedGear": 11,
+    "aliasByType": {
+      "band_seed": 81,
+      "band_auto": 359,
+      "guitarist_auto": 145,
+      "song_auto": 4187
+    },
+    "fallbackMappedCount": 0,
+    "unknownGearRows": 0
+  }
+}

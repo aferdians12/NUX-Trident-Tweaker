@@ -1,0 +1,31 @@
+{
+  "id": "prs-custom-24",
+  "brand": "PRS",
+  "model": "PRS Custom 24",
+  "series": "Core",
+  "bodyType": "solid",
+  "scaleLengthMm": 635,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "humbucker", "outputClass": "medium", "voicing": "balanced", "pickupModel": "PRS 85/15 Bass", "mode": "full" },
+    { "slot": "bridge", "pickupType": "humbucker", "outputClass": "medium", "voicing": "balanced", "pickupModel": "PRS 85/15 Treble", "mode": "full" }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "5-Way Coil-Split Positions (Pos 2 & Pos 4)",
+      "positions": [
+        { "slot": "neck", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "PRS 85/15 Bass", "mode": "coil-split" },
+        { "slot": "bridge", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "PRS 85/15 Treble", "mode": "coil-split" }
+      ]
+    }
+  ],
+  "selector": "5-way blade (includes parallel coil-split positions 2 & 4)",
+  "variants": [
+    { "yearFrom": 2015, "yearTo": 2025, "differences": "PRS 85/15 pickups, 5-way blade switch, Gen III Patented Tremolo, 24 frets, 25\" scale." }
+  ],
+  "evidence": [
+    { "field": "scaleLengthMm / frets / pickups", "snippet": "25\" scale, 24 frets, mahogany back, figured maple top, PRS 85/15 pickups, Gen III tremolo.", "sourceUrl": "https://prsguitars.com/" },
+    { "field": "selector / coil-split", "snippet": "5-way blade offers bridge/neck humbuckers plus parallel coil-split combinations in positions 2 and 4.", "sourceUrl": "https://www.euroguitar.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

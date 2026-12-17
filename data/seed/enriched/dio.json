@@ -1,0 +1,86 @@
+{
+  "band": "Dio",
+  "guitarists": [],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [],
+      "toneSummary": "High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Hungry for Heaven",
+      "album": "The Sound of Winter",
+      "year": 2002,
+      "guitarist": "",
+      "toneNotes": "Dio studio track (2002); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Man on the Silver Mountain",
+      "album": "The Very Beast of Dio",
+      "year": 2000,
+      "guitarist": "",
+      "toneNotes": "Dio studio track (2000); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Jesus, Mary & the Holy Ghost",
+      "album": "Strange Highways",
+      "year": 1993,
+      "guitarist": "",
+      "toneNotes": "Dio studio track (1993); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Guilty",
+      "album": "Killing the Dragon",
+      "year": 2002,
+      "guitarist": "",
+      "toneNotes": "Dio studio track (2002); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "God Hates Heavy Metal",
+      "album": "Angry Machines",
+      "year": 1996,
+      "guitarist": "",
+      "toneNotes": "Dio studio track (1996); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "The Man Who Would Be King",
+      "album": "Master of the Moon",
+      "year": 2004,
+      "guitarist": "",
+      "toneNotes": "Dio studio track (2004); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "The End of the World",
+      "album": "Master of the Moon",
+      "year": 2004,
+      "guitarist": "",
+      "toneNotes": "Dio studio track (2004); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    },
+    {
+      "title": "Death by Love",
+      "album": "Master of the Moon",
+      "year": 2004,
+      "guitarist": "",
+      "toneNotes": "Dio studio track (2004); High-gain metal rhythm and lead voicings built around era-typical tube amplification, emphasizing tight low-end attack and saturated sustain.",
+      "gainLevel": "high",
+      "gear": []
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "band": "Rage Against the Machine",
+  "guitarists": [
+    {
+      "name": "Tom Morello",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "bears the painted text \"Arm the Homeless\"—was a Stratocaster-style custom shop build he commissioned before joining"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "in dropped D, Morello favors a 1982 Fender Telecaster that he traded a Marshall amp head"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "with minimal controls, while Morello instead had a Gibson Explorer-style guitar with \"too many knobs and"
+        },
+        {
+          "type": "amp",
+          "name": "Fender Bassman",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "Other amps Morello has recorded with include a Fender Bassman head and a Vox AC30. Despite"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "with include a Fender Bassman head and a Vox AC30. Despite being known for creating unique"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall 1959 Super Lead Plexi",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "a 1982 Fender Telecaster that he traded a Marshall amp head for. The Tele has a"
+        },
+        {
+          "type": "amp",
+          "name": "Marshall JCM800",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "flags. Morello has played the same 50-watt Marshall JCM800 2205 amplifier head paired with a Peavey"
+        },
+        {
+          "type": "pedal",
+          "name": "Dunlop Cry Baby Wah",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "WH1 Whammy, Boss TR-2 Tremolo and a Dunlop Cry Baby Wah-Wah, all powered by a Voodoo"
+        },
+        {
+          "type": "pedal",
+          "name": "DigiTech Whammy",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "described as a \"molotov cocktail of killer riffs, Whammy pedal abuse and toggle switching.\" Much of"
+        },
+        {
+          "type": "pedal",
+          "name": "MXR Phase 90",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "effects pedals. His long-time setup includes an MXR Phase 90, DOD FX40B Equalizer, Boss DD-2 Digital"
+        }
+      ],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain centered on Fender Bassman and Vox AC30 with Dunlop Cry Baby Wah / DigiTech Whammy.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": [
+    {
+      "title": "People of the Sun",
+      "album": "Renegades",
+      "year": 2000,
+      "guitarist": "Tom Morello",
+      "toneNotes": "Rage Against the Machine studio track (2000); Classic rock dynamic breakup and singing midrange sustain centered on Fender Bassman and Vox AC30 with Dunlop Cry Baby Wah / DigiTech Whammy.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "bears the painted text \"Arm the Homeless\"—was a Stratocaster-style custom shop build he commissioned before joining"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "in dropped D, Morello favors a 1982 Fender Telecaster that he traded a Marshall amp head"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "with minimal controls, while Morello instead had a Gibson Explorer-style guitar with \"too many knobs and"
+        }
+      ]
+    },
+    {
+      "title": "Tire Me",
+      "album": "30 Songs for a Revolution",
+      "year": 2002,
+      "guitarist": "Tom Morello",
+      "toneNotes": "Rage Against the Machine studio track (2002); Classic rock dynamic breakup and singing midrange sustain centered on Fender Bassman and Vox AC30 with Dunlop Cry Baby Wah / DigiTech Whammy.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "bears the painted text \"Arm the Homeless\"—was a Stratocaster-style custom shop build he commissioned before joining"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "in dropped D, Morello favors a 1982 Fender Telecaster that he traded a Marshall amp head"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "with minimal controls, while Morello instead had a Gibson Explorer-style guitar with \"too many knobs and"
+        }
+      ]
+    },
+    {
+      "title": "Wake Up",
+      "album": "America’s Most Wanted",
+      "year": 1994,
+      "guitarist": "Tom Morello",
+      "toneNotes": "Rage Against the Machine studio track (1994); Classic rock dynamic breakup and singing midrange sustain centered on Fender Bassman and Vox AC30 with Dunlop Cry Baby Wah / DigiTech Whammy.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "bears the painted text \"Arm the Homeless\"—was a Stratocaster-style custom shop build he commissioned before joining"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "in dropped D, Morello favors a 1982 Fender Telecaster that he traded a Marshall amp head"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "with minimal controls, while Morello instead had a Gibson Explorer-style guitar with \"too many knobs and"
+        }
+      ]
+    },
+    {
+      "title": "Darkness of Greed",
+      "album": "Headful of Rock",
+      "year": 1993,
+      "guitarist": "Tom Morello",
+      "toneNotes": "Rage Against the Machine studio track (1993); Classic rock dynamic breakup and singing midrange sustain centered on Fender Bassman and Vox AC30 with Dunlop Cry Baby Wah / DigiTech Whammy.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "bears the painted text \"Arm the Homeless\"—was a Stratocaster-style custom shop build he commissioned before joining"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "in dropped D, Morello favors a 1982 Fender Telecaster that he traded a Marshall amp head"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "with minimal controls, while Morello instead had a Gibson Explorer-style guitar with \"too many knobs and"
+        }
+      ]
+    },
+    {
+      "title": "Bombtrack",
+      "album": "Who’s on First?",
+      "year": 1996,
+      "guitarist": "Tom Morello",
+      "toneNotes": "Rage Against the Machine studio track (1996); Classic rock dynamic breakup and singing midrange sustain centered on Fender Bassman and Vox AC30 with Dunlop Cry Baby Wah / DigiTech Whammy.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "bears the painted text \"Arm the Homeless\"—was a Stratocaster-style custom shop build he commissioned before joining"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "in dropped D, Morello favors a 1982 Fender Telecaster that he traded a Marshall amp head"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "with minimal controls, while Morello instead had a Gibson Explorer-style guitar with \"too many knobs and"
+        }
+      ]
+    },
+    {
+      "title": "Street Fighting Man",
+      "album": "Renegades",
+      "year": 2000,
+      "guitarist": "Tom Morello",
+      "toneNotes": "Rage Against the Machine studio track (2000); Classic rock dynamic breakup and singing midrange sustain centered on Fender Bassman and Vox AC30 with Dunlop Cry Baby Wah / DigiTech Whammy.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "bears the painted text \"Arm the Homeless\"—was a Stratocaster-style custom shop build he commissioned before joining"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "in dropped D, Morello favors a 1982 Fender Telecaster that he traded a Marshall amp head"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "with minimal controls, while Morello instead had a Gibson Explorer-style guitar with \"too many knobs and"
+        }
+      ]
+    },
+    {
+      "title": "Without a Face",
+      "album": "Angry Souls",
+      "year": 1997,
+      "guitarist": "Tom Morello",
+      "toneNotes": "Rage Against the Machine studio track (1997); Classic rock dynamic breakup and singing midrange sustain centered on Fender Bassman and Vox AC30 with Dunlop Cry Baby Wah / DigiTech Whammy.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "bears the painted text \"Arm the Homeless\"—was a Stratocaster-style custom shop build he commissioned before joining"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "in dropped D, Morello favors a 1982 Fender Telecaster that he traded a Marshall amp head"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "with minimal controls, while Morello instead had a Gibson Explorer-style guitar with \"too many knobs and"
+        }
+      ]
+    },
+    {
+      "title": "Bullet in the Head",
+      "album": "Forget Your Existence!",
+      "year": 1994,
+      "guitarist": "Tom Morello",
+      "toneNotes": "Rage Against the Machine studio track (1994); Classic rock dynamic breakup and singing midrange sustain centered on Fender Bassman and Vox AC30 with Dunlop Cry Baby Wah / DigiTech Whammy.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Fender Stratocaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "bears the painted text \"Arm the Homeless\"—was a Stratocaster-style custom shop build he commissioned before joining"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "in dropped D, Morello favors a 1982 Fender Telecaster that he traded a Marshall amp head"
+        },
+        {
+          "type": "guitar",
+          "name": "ESP / Gibson Explorer",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Morello",
+          "evidence": "with minimal controls, while Morello instead had a Gibson Explorer-style guitar with \"too many knobs and"
+        }
+      ]
+    }
+  ]
+}

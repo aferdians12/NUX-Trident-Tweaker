@@ -1,0 +1,22 @@
+{
+  "id": "squier-affinity-telecaster",
+  "brand": "Squier",
+  "model": "Affinity Series Telecaster",
+  "series": "Affinity",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "single-coil", "outputClass": "medium", "voicing": "balanced", "pickupModel": "Squier Ceramic Single-Coil Tele", "mode": "full" },
+    { "slot": "bridge", "pickupType": "single-coil", "outputClass": "medium", "voicing": "bright", "pickupModel": "Squier Ceramic Single-Coil Tele", "mode": "full" }
+  ],
+  "selector": "3-way blade (master volume, master tone)",
+  "variants": [
+    { "yearFrom": 2021, "yearTo": 2025, "differences": "Current generation: thin lightweight poplar body, 21 medium-jumbo frets, 6-saddle strings-through-body bridge, ceramic Tele single-coils." }
+  ],
+  "evidence": [
+    { "field": "scaleLengthMm / frets / bridge / pickups", "snippet": "25.5\" scale, poplar body, 21 medium-jumbo frets, ceramic single-coil Tele pickups, 6-saddle strings-through-body bridge.", "sourceUrl": "https://www.fender.com/" },
+    { "field": "outputClass / voicing", "snippet": "Ceramic single-coil Tele pickups offer higher output, punchier midrange, and bright attack.", "sourceUrl": "https://www.guitarcenter.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

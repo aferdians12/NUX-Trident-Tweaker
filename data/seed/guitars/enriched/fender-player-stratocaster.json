@@ -1,0 +1,24 @@
+{
+  "id": "fender-player-stratocaster",
+  "brand": "Fender",
+  "model": "Player Stratocaster",
+  "series": "Player",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "Player Series Alnico 5 Strat", "mode": "full" },
+    { "slot": "middle", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "Player Series Alnico 5 Strat", "mode": "full" },
+    { "slot": "bridge", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "Player Series Alnico 5 Strat", "mode": "full" }
+  ],
+  "selector": "5-way blade (master volume, 2 tone)",
+  "variants": [
+    { "yearFrom": 2018, "yearTo": 2024, "differences": "Player Series (MIM): Alder body, Modern C neck, 22 medium-jumbo frets, Alnico 5 single-coils, 2-point tremolo." },
+    { "yearFrom": 2024, "yearTo": 2025, "differences": "Player II update: rolled fingerboard edges, ClassicGear tuners, optional chambered ash/mahogany bodies." }
+  ],
+  "evidence": [
+    { "field": "scaleLengthMm / frets / pickups / bridge", "snippet": "25.5\" (648 mm) scale, 22 medium-jumbo frets, Player Series Alnico V single-coils, 2-point tremolo.", "sourceUrl": "https://www.fender.com/" },
+    { "field": "voicing / controls", "snippet": "Crystalline highs, musical mids, tight lows; master volume and dedicated bridge tone control.", "sourceUrl": "https://guitar.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

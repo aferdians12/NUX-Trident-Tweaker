@@ -1,0 +1,303 @@
+{
+  "band": "Radiohead",
+  "guitarists": [
+    {
+      "name": "Jonny Greenwood",
+      "role": "both"
+    }
+  ],
+  "eras": [
+    {
+      "label": "Classic / Signature Era",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "work with the Smile, he plays a Gibson Les Paul and a Fender Precision Bass, using"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "Fender 85. He has long used a Fender Telecaster Plus, a model of Telecaster with Lace"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "education. With Radiohead, Greenwood's main amplifiers are a Vox AC30 and a Fender 85. He has"
+        },
+        {
+          "type": "pedal",
+          "name": "DigiTech Whammy",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "\"My Iron Lung\" riff, he uses a DigiTech Whammy pedal to pitch-shift his guitar by one"
+        },
+        {
+          "type": "pedal",
+          "name": "Roland / Boss Tape Echo / Delay",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "lo-fi\" sound. He has used a Roland RE-201 Space Echo unit on several albums. On \"Identikit\""
+        }
+      ],
+      "toneSummary": "Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 with DigiTech Whammy / Roland / Boss Tape Echo / Delay.",
+      "gainLevel": "crunch"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Idioteque",
+      "album": "No Radioactivo 9° Aniversario",
+      "year": 2001,
+      "guitarist": "Jonny Greenwood",
+      "toneNotes": "Radiohead studio track (2001); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 with DigiTech Whammy / Roland / Boss Tape Echo / Delay.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "work with the Smile, he plays a Gibson Les Paul and a Fender Precision Bass, using"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "Fender 85. He has long used a Fender Telecaster Plus, a model of Telecaster with Lace"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "education. With Radiohead, Greenwood's main amplifiers are a Vox AC30 and a Fender 85. He has"
+        }
+      ]
+    },
+    {
+      "title": "No Surprises",
+      "album": "Go to Sleep",
+      "year": 2003,
+      "guitarist": "Jonny Greenwood",
+      "toneNotes": "Radiohead studio track (2003); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 with DigiTech Whammy / Roland / Boss Tape Echo / Delay.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "work with the Smile, he plays a Gibson Les Paul and a Fender Precision Bass, using"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "Fender 85. He has long used a Fender Telecaster Plus, a model of Telecaster with Lace"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "education. With Radiohead, Greenwood's main amplifiers are a Vox AC30 and a Fender 85. He has"
+        }
+      ]
+    },
+    {
+      "title": "Creep",
+      "album": "Go to Sleep",
+      "year": 2003,
+      "guitarist": "Jonny Greenwood",
+      "toneNotes": "Radiohead studio track (2003); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 with DigiTech Whammy / Roland / Boss Tape Echo / Delay.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "work with the Smile, he plays a Gibson Les Paul and a Fender Precision Bass, using"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "Fender 85. He has long used a Fender Telecaster Plus, a model of Telecaster with Lace"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "education. With Radiohead, Greenwood's main amplifiers are a Vox AC30 and a Fender 85. He has"
+        }
+      ]
+    },
+    {
+      "title": "Wish You Were Here",
+      "album": "Go to Sleep",
+      "year": 2003,
+      "guitarist": "Jonny Greenwood",
+      "toneNotes": "Radiohead studio track (2003); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 with DigiTech Whammy / Roland / Boss Tape Echo / Delay.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "work with the Smile, he plays a Gibson Les Paul and a Fender Precision Bass, using"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "Fender 85. He has long used a Fender Telecaster Plus, a model of Telecaster with Lace"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "education. With Radiohead, Greenwood's main amplifiers are a Vox AC30 and a Fender 85. He has"
+        }
+      ]
+    },
+    {
+      "title": "Lucky",
+      "album": "Go to Sleep",
+      "year": 2003,
+      "guitarist": "Jonny Greenwood",
+      "toneNotes": "Radiohead studio track (2003); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 with DigiTech Whammy / Roland / Boss Tape Echo / Delay.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "work with the Smile, he plays a Gibson Les Paul and a Fender Precision Bass, using"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "Fender 85. He has long used a Fender Telecaster Plus, a model of Telecaster with Lace"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "education. With Radiohead, Greenwood's main amplifiers are a Vox AC30 and a Fender 85. He has"
+        }
+      ]
+    },
+    {
+      "title": "Street Spirit",
+      "album": "1995‐12‐12: Warehouse, Toronto, ON, Canada",
+      "year": 1995,
+      "guitarist": "Jonny Greenwood",
+      "toneNotes": "Radiohead studio track (1995); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 with DigiTech Whammy / Roland / Boss Tape Echo / Delay.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "work with the Smile, he plays a Gibson Les Paul and a Fender Precision Bass, using"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "Fender 85. He has long used a Fender Telecaster Plus, a model of Telecaster with Lace"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "education. With Radiohead, Greenwood's main amplifiers are a Vox AC30 and a Fender 85. He has"
+        }
+      ]
+    },
+    {
+      "title": "Paranoid Android",
+      "album": "Bittersweet Distractions",
+      "year": 2010,
+      "guitarist": "Jonny Greenwood",
+      "toneNotes": "Radiohead studio track (2010); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 with DigiTech Whammy / Roland / Boss Tape Echo / Delay.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "work with the Smile, he plays a Gibson Les Paul and a Fender Precision Bass, using"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "Fender 85. He has long used a Fender Telecaster Plus, a model of Telecaster with Lace"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "education. With Radiohead, Greenwood's main amplifiers are a Vox AC30 and a Fender 85. He has"
+        }
+      ]
+    },
+    {
+      "title": "My Iron Lung",
+      "album": "1996‐07‐13: Planet Acoustic: T in the Park, Glasgow, UK",
+      "year": 1996,
+      "guitarist": "Jonny Greenwood",
+      "toneNotes": "Radiohead studio track (1996); Classic rock dynamic breakup and singing midrange sustain centered on Vox AC30 with DigiTech Whammy / Roland / Boss Tape Echo / Delay.",
+      "gainLevel": "crunch",
+      "gear": [
+        {
+          "type": "guitar",
+          "name": "Gibson Les Paul",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "work with the Smile, he plays a Gibson Les Paul and a Fender Precision Bass, using"
+        },
+        {
+          "type": "guitar",
+          "name": "Fender Telecaster",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "Fender 85. He has long used a Fender Telecaster Plus, a model of Telecaster with Lace"
+        },
+        {
+          "type": "amp",
+          "name": "Vox AC30",
+          "confidence": "INFERRED",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Greenwood",
+          "evidence": "education. With Radiohead, Greenwood's main amplifiers are a Vox AC30 and a Fender 85. He has"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "fender-jim-root-telecaster",
+  "brand": "Fender",
+  "model": "Jim Root Telecaster",
+  "series": "Jim Root Signature",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": true,
+  "defaultPickupConfig": [
+    {
+      "slot": "neck",
+      "pickupType": "active-humbucker",
+      "outputClass": "high",
+      "voicing": "balanced",
+      "pickupModel": "EMG 60",
+      "mode": "full"
+    },
+    {
+      "slot": "bridge",
+      "pickupType": "active-humbucker",
+      "outputClass": "high",
+      "voicing": "bright",
+      "pickupModel": "EMG 81",
+      "mode": "full"
+    }
+  ],
+  "selector": "3-way blade (Master Volume only, no tone knob)",
+  "variants": [
+    {
+      "yearFrom": 2007,
+      "yearTo": 2025,
+      "differences": "Mahogany slab body, 25.5-inch scale, string-thru hardtail, active EMG 81/60 (Daemonum is aftermarket)."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "scaleLengthMm",
+      "snippet": "25.5-inch (648 mm) scale mahogany body with 6-saddle string-through-body hardtail and Master Volume only.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHN4GDNxhxkQgdLuQBSynGLZvWf4MHdLd94OcU32KnGPxeUd3X8gGNdH6YtLH3Z_OcjR0xiHoqYKvWsEY_tsrlv3xjlDC24QvSEXL7VfGZtpYUr5qR_qizpBmHX7OvAmYbZ1D6-ndoKnR8="
+    },
+    {
+      "field": "defaultPickupConfig",
+      "snippet": "Stock Fender Jim Root Telecaster ships with active EMG 81 bridge and EMG 60 neck.",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpBTeWe2pD70Wn5yLW17kS15uTnwKUk6VVGPgNVBDBlWUoXvLjTYqVUJQc_gZgba6ofdnJ3rocdB5G1yMwiVozeEpTXRpT0enLuunh2Oqu6ugvEgocsrTX8HpNA7H2E--7sbWO9Bx6RSPiBl-dJIeEk5U="
+    }
+  ],
+  "confidence": "CONFIRMED"
+}

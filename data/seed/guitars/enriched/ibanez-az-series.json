@@ -1,0 +1,31 @@
+{
+  "id": "ibanez-az-series",
+  "brand": "Ibanez",
+  "model": "AZ Series",
+  "series": "AZ",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    { "slot": "neck", "pickupType": "humbucker", "outputClass": "medium", "voicing": "balanced", "pickupModel": "Seymour Duncan Hyperion (Alnico V)", "mode": "full" },
+    { "slot": "bridge", "pickupType": "humbucker", "outputClass": "medium", "voicing": "bright", "pickupModel": "Seymour Duncan Hyperion (Alnico V)", "mode": "full" }
+  ],
+  "alternatePickupConfigs": [
+    {
+      "name": "dyna-MIX 9/10 Alter Switch Power-Tap Mode",
+      "positions": [
+        { "slot": "neck", "pickupType": "single-coil", "outputClass": "low", "voicing": "bright", "pickupModel": "Seymour Duncan Hyperion (Power Tap)", "mode": "coil-split" },
+        { "slot": "bridge", "pickupType": "single-coil", "outputClass": "medium", "voicing": "bright", "pickupModel": "Seymour Duncan Hyperion (Power Tap)", "mode": "coil-split" }
+      ]
+    }
+  ],
+  "selector": "5-way blade + Alter Switch mini-toggle (dyna-MIX 9 HSS / dyna-MIX 10 HH)",
+  "variants": [
+    { "yearFrom": 2018, "yearTo": 2025, "differences": "AZ2402/AZ2204 Prestige & Premium: Roasted S-TECH maple neck, 25.5\" scale, 22-24 stainless steel frets, SD Hyperion Alnico V." }
+  ],
+  "evidence": [
+    { "field": "pickups / switching", "snippet": "Moderate-output Alnico V Seymour Duncan Hyperion pickups paired with dyna-MIX 9/10 Alter Switch Power Tap.", "sourceUrl": "https://www.ibanez.com/" },
+    { "field": "voicing / neck", "snippet": "Roasted S-TECH maple neck and Hyperion pickups preserve fundamental clarity and dynamic pick attack.", "sourceUrl": "https://www.seymourduncan.com/" }
+  ],
+  "confidence": "CONFIRMED"
+}

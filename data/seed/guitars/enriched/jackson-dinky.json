@@ -1,0 +1,53 @@
+{
+  "id": "jackson-dinky",
+  "brand": "Jackson",
+  "model": "Dinky",
+  "series": "Pro / JS Series",
+  "bodyType": "solid",
+  "scaleLengthMm": 648,
+  "activeElectronics": false,
+  "defaultPickupConfig": [
+    {
+      "slot": "neck",
+      "pickupType": "humbucker",
+      "outputClass": "medium",
+      "voicing": "balanced",
+      "pickupModel": "Seymour Duncan '59 SH-1N",
+      "mode": "full"
+    },
+    {
+      "slot": "bridge",
+      "pickupType": "humbucker",
+      "outputClass": "high",
+      "voicing": "bright",
+      "pickupModel": "Seymour Duncan JB TB-4",
+      "mode": "full"
+    }
+  ],
+  "selector": "5-way or 3-way blade",
+  "variants": [
+    {
+      "yearFrom": 2015,
+      "yearTo": 2025,
+      "differences": "Pro Series DK2: bolt-on alder body, Seymour Duncan JB/'59, Floyd Rose FRT-O2000 double-locking tremolo."
+    },
+    {
+      "yearFrom": 2014,
+      "yearTo": 2025,
+      "differences": "JS32 Dinky: poplar or basswood body, Jackson High-Output ceramic humbuckers, Floyd Rose Licensed tremolo."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "scaleLengthMm",
+      "snippet": "25.5-inch scale bolt-on maple Speed Neck with 12-16 inch compound radius and 24 jumbo frets.",
+      "sourceUrl": "https://www.jacksonguitars.com/en-US/guitars/pro-series/pro-series-dinky-dk2/2914102503.html"
+    },
+    {
+      "field": "defaultPickupConfig",
+      "snippet": "DK2 Pro pairs Seymour Duncan JB TB-4 bridge and '59 SH-1N neck; JS32 uses Jackson High-Output ceramics.",
+      "sourceUrl": "https://www.gear4music.com/Guitar-and-Bass/Jackson-Pro-Series-Dinky-DK2-Gloss-Black/1F9I"
+    }
+  ],
+  "confidence": "CONFIRMED"
+}
