@@ -207,15 +207,15 @@ export const TopBar: React.FC = () => {
                 onClick={() => setMobilePresetsOpen(true)}
                 className={`${
                   isPhoneLandscape
-                    ? "min-w-[36px] min-h-[36px] px-2"
+                    ? "min-h-[34px] px-2"
                     : isPhonePortrait
-                      ? "min-w-[40px] min-h-[40px] px-2"
+                      ? "min-h-[40px] px-2.5"
                       : "min-w-[44px] min-h-[44px] px-2"
-                } rounded-lg bg-[#161A22] hover:bg-white/[0.1] border border-white/[0.1] text-[#E2E8F0] flex items-center justify-center gap-1`}
+                } rounded-lg bg-[#161A22] hover:bg-white/[0.1] border border-white/[0.12] text-[#E2E8F0] flex items-center justify-center gap-1.5`}
               >
-                <ListMusic className="w-4 h-4 text-sky-300" />
-                <span className="hidden sm:inline lg:inline text-[11px] font-medium">
-                  {isPhoneLandscape ? "" : "Presets"}
+                <ListMusic className="w-4 h-4 text-sky-300 shrink-0" />
+                <span className="text-[11px] font-semibold">
+                  {isPhonePortrait || isPhoneLandscape ? "Patches" : "Presets"}
                 </span>
               </button>
             )}
@@ -237,7 +237,7 @@ export const TopBar: React.FC = () => {
                     setConnectModalOpen(true);
                   }
                 }}
-                className={`${isPhoneLandscape ? "hidden" : "flex"} lg:ml-auto items-center gap-1 px-2 py-0.5 rounded text-[10px] font-medium border transition-colors ${
+                className={`${isPhoneLandscape || isPhonePortrait ? "hidden" : "flex"} lg:ml-auto items-center gap-1 px-2 py-0.5 rounded text-[10px] font-medium border transition-colors ${
                   connected && deviceMode === "hardware"
                     ? "bg-emerald-500/15 border-emerald-500/35 text-emerald-200"
                     : "bg-slate-500/15 border-white/[0.12] text-[#CBD5E1] hover:border-amber-400/40 hover:text-amber-200"

@@ -3,6 +3,7 @@ import {
   AudioWaveform,
   Bookmark,
   GitBranch,
+  ListMusic,
   MessageSquare,
   Sliders,
   Volume2,
@@ -29,6 +30,8 @@ export const MobileBottomNav: React.FC = () => {
   const {
     activeView,
     setActiveView,
+    mobilePresetsOpen,
+    setMobilePresetsOpen,
     activePreset,
     setPatchLevel,
     setDlyRvbRouting,
@@ -37,6 +40,8 @@ export const MobileBottomNav: React.FC = () => {
     useShallow((s) => ({
       activeView: s.activeView,
       setActiveView: s.setActiveView,
+      mobilePresetsOpen: s.mobilePresetsOpen,
+      setMobilePresetsOpen: s.setMobilePresetsOpen,
       activePreset: s.activePreset,
       setPatchLevel: s.setPatchLevel,
       setDlyRvbRouting: s.setDlyRvbRouting,
@@ -131,8 +136,28 @@ export const MobileBottomNav: React.FC = () => {
       <nav
         aria-label="Mobile workspace navigation"
         className="grid gap-1 px-2 py-1"
-        style={{ gridTemplateColumns: `repeat(${items.length}, minmax(0, 1fr))` }}
+        style={{ gridTemplateColumns: `repeat(${items.length + 1}, minmax(0, 1fr))` }}
       >
+        <button
+          type="button"
+          data-testid="bottom-nav-presets-btn"
+          aria-label="Patches and Presets"
+          aria-expanded={mobilePresetsOpen}
+          onClick={() => {
+            setActiveView("editor");
+            setMobilePresetsOpen(true);
+          }}
+          className={`relative min-h-[48px] rounded-xl flex flex-col items-center justify-center gap-0.5 transition-colors ${
+            mobilePresetsOpen
+              ? "bg-amber-500/20 text-amber-300 border border-amber-400/35"
+              : "text-[#CBD5E1] hover:text-white border border-transparent"
+          }`}
+        >
+          <ListMusic className="w-4 h-4 text-sky-300" />
+          <span className="text-[10.5px] font-medium leading-none truncate max-w-full px-1">
+            Patches
+          </span>
+        </button>
         {items.map((item) => {
           const Icon = item.icon;
           const active = activeView === item.id;
