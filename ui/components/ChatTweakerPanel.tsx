@@ -251,7 +251,7 @@ export const ChatTweakerPanel: React.FC = () => {
           <div>
             <h1 className="text-lg font-semibold text-[#F1F5F9] flex flex-wrap items-center gap-2">
               <MessageSquare className="w-5 h-5 text-violet-400" />
-              <span>AI Tone Tweaker (Beta)</span>
+              <span>AI Search (Beta)</span>
               <span
                 data-testid="ai-provider-status-badge"
                 className="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-violet-500/15 border border-violet-500/35 text-violet-200"

@@ -150,8 +150,9 @@ export const CabContextMenu: React.FC<CabContextMenuProps> = ({
   const irLoaded = isCabIrLoaded(modelId, irName);
   const currentMicVal = micSpec ? (values[micSpec.key] ?? micSpec.defaultValue) : 0;
 
-  // Clamp menu inside viewport
-  const left = Math.max(8, Math.min(x, (typeof window !== "undefined" ? window.innerWidth : 1280) - 245));
+  // Center on touch/mobile viewports so menu is never cropped; clamp at (x, y) on desktop
+  const isCompactViewport = typeof window !== "undefined" && (window.innerWidth < 1024 || navigator.maxTouchPoints > 0);
+  const left = Math.max(8, Math.min(x, (typeof window !== "undefined" ? window.innerWidth : 1280) - 252));
   const top = Math.max(8, Math.min(y, (typeof window !== "undefined" ? window.innerHeight : 800) - 340));
 
   useEffect(() => {
@@ -198,20 +199,38 @@ export const CabContextMenu: React.FC<CabContextMenuProps> = ({
     }
   };
 
-  return (
+  const menuBody = (
     <div
       ref={menuRef}
       role="menu"
       aria-label="Cabinet options"
       data-testid="cab-context-menu"
       onKeyDown={handleMenuKeyDown}
-      className="fixed z-50 w-60 rounded-lg border border-white/15 bg-[#12161F] shadow-2xl py-1.5 text-xs text-slate-200 select-none"
-      style={{ left, top }}
+      className={
+        isCompactViewport
+          ? "w-full max-w-xs max-h-[82dvh] overflow-y-auto rounded-2xl border border-white/15 bg-[#12161F] shadow-2xl py-2 text-xs text-slate-200 select-none"
+          : "fixed z-50 w-60 max-h-[80dvh] overflow-y-auto rounded-lg border border-white/15 bg-[#12161F] shadow-2xl py-1.5 text-xs text-slate-200 select-none"
+      }
+      style={isCompactViewport ? undefined : { left, top }}
     >
+      {isCompactViewport && (
+        <div className="px-3.5 pb-2 mb-1 border-b border-white/10 flex items-center justify-between">
+          <span className="text-xs font-semibold text-slate-100">Cabinet Options</span>
+          <button
+            type="button"
+            aria-label="Close cabinet options"
+            onClick={onClose}
+            className="min-w-[32px] min-h-[32px] rounded-lg flex items-center justify-center text-slate-400 hover:text-white hover:bg-white/10"
+          >
+            <X className="w-3.5 h-3.5" />
+          </button>
+        </div>
+      )}
       {/* User IR Submenu (Unit IR list + Upload IR) */}
       <div
         className="relative"
         onMouseEnter={() => {
+          if (isCompactViewport) return;
           if (userIrCloseTimerRef.current !== null) {
             window.clearTimeout(userIrCloseTimerRef.current);
             userIrCloseTimerRef.current = null;
@@ -220,6 +239,7 @@ export const CabContextMenu: React.FC<CabContextMenuProps> = ({
           setMicSubOpen(false);
         }}
         onMouseLeave={() => {
+          if (isCompactViewport) return;
           if (userIrCloseTimerRef.current !== null) {
             window.clearTimeout(userIrCloseTimerRef.current);
           }
@@ -255,12 +275,12 @@ export const CabContextMenu: React.FC<CabContextMenuProps> = ({
         </button>
 
         {userIrSubOpen && (
-          <div className="absolute left-full top-0 pl-1.5 z-50">
+          <div className={isCompactViewport ? "pl-3 pr-1.5 py-1 border-l border-white/15 ml-3 my-0.5" : "absolute left-full top-0 pl-1.5 z-50"}>
             <div
               role="menu"
               aria-label="User IR options"
               data-testid="cab-menu-user-ir-submenu"
-              className="w-60 rounded-lg border border-white/15 bg-[#12161F] shadow-2xl py-1.5"
+              className={isCompactViewport ? "w-full rounded-md bg-white/[0.03] py-1" : "w-60 rounded-lg border border-white/15 bg-[#12161F] shadow-2xl py-1.5"}
             >
             <div className="px-3 py-0.5 text-[10px] font-mono uppercase tracking-wider text-slate-400">
               User IR on Unit
@@ -359,6 +379,7 @@ export const CabContextMenu: React.FC<CabContextMenuProps> = ({
         <div
           className="relative"
           onMouseEnter={() => {
+            if (isCompactViewport) return;
             if (micCloseTimerRef.current !== null) {
               window.clearTimeout(micCloseTimerRef.current);
               micCloseTimerRef.current = null;
@@ -367,6 +388,7 @@ export const CabContextMenu: React.FC<CabContextMenuProps> = ({
             setUserIrSubOpen(false);
           }}
           onMouseLeave={() => {
+            if (isCompactViewport) return;
             if (micCloseTimerRef.current !== null) {
               window.clearTimeout(micCloseTimerRef.current);
             }
@@ -399,12 +421,12 @@ export const CabContextMenu: React.FC<CabContextMenuProps> = ({
           </button>
 
           {micSubOpen && (
-            <div className="absolute left-full top-0 pl-1.5 z-50">
+            <div className={isCompactViewport ? "pl-3 pr-1.5 py-1 border-l border-white/15 ml-3 my-0.5" : "absolute left-full top-0 pl-1.5 z-50"}>
               <div
                 role="menu"
                 aria-label="Mic options"
                 data-testid="cab-menu-mic-submenu"
-                className="w-48 rounded-lg border border-white/15 bg-[#12161F] shadow-2xl py-1.5"
+                className={isCompactViewport ? "w-full rounded-md bg-white/[0.03] py-1" : "w-48 rounded-lg border border-white/15 bg-[#12161F] shadow-2xl py-1.5"}
               >
               {posSpec && (
                 <button
@@ -534,6 +556,21 @@ export const CabContextMenu: React.FC<CabContextMenuProps> = ({
       )}
     </div>
   );
+
+  if (isCompactViewport) {
+    return (
+      <div
+        className="fixed inset-0 z-50 bg-black/65 backdrop-blur-sm flex items-center justify-center p-4"
+        onMouseDown={(e) => {
+          if (e.target === e.currentTarget) onClose();
+        }}
+      >
+        {menuBody}
+      </div>
+    );
+  }
+
+  return menuBody;
 };
 
 interface CabSettingsDrawerProps {
@@ -571,26 +608,28 @@ export const CabSettingsDrawer: React.FC<CabSettingsDrawerProps> = ({
       aria-modal="true"
       aria-label="Cabinet Settings"
       data-testid="cab-settings-drawer"
-      className="fixed inset-0 z-50 bg-black/60 flex items-end sm:items-center justify-center sm:justify-end"
+      className="fixed inset-0 z-50 bg-black/65 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4"
       onMouseDown={(e) => {
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="w-full sm:max-w-md max-h-[85vh] sm:max-h-full sm:h-full rounded-t-2xl sm:rounded-none bg-[#11151E] border-t sm:border-t-0 sm:border-l border-white/15 p-5 overflow-y-auto space-y-4 text-slate-100 shadow-2xl">
-        <div className="flex items-center justify-between border-b border-white/10 pb-3">
+      <div className="w-full max-w-md max-h-[86dvh] flex flex-col rounded-2xl bg-[#11151E] border border-white/15 text-slate-100 shadow-2xl overflow-hidden">
+        <div className="px-4 sm:px-5 py-3 border-b border-white/10 flex items-center justify-between bg-[#161B26] shrink-0">
           <div>
             <h3 className="text-sm font-semibold">Cabinet Settings</h3>
-            <p className="text-[11px] text-slate-400">Schema-bound controls (synced to store & device)</p>
+            <p className="text-[11px] text-slate-400">Schema-bound controls (synced to store &amp; device)</p>
           </div>
           <button
             type="button"
             onClick={onClose}
             aria-label="Close cab settings"
-            className="p-1.5 rounded hover:bg-white/10 text-slate-300"
+            className="min-w-[36px] min-h-[36px] rounded-lg flex items-center justify-center hover:bg-white/10 text-slate-300"
           >
             <X className="w-4 h-4" />
           </button>
         </div>
+
+        <div className="flex-1 min-h-0 overflow-y-auto p-4 sm:p-5 space-y-4">
 
         <div className="flex items-center justify-between gap-3 bg-white/[0.03] p-3 rounded-lg border border-white/10">
           <span className="text-xs font-medium">Cabinet Bypass</span>
@@ -666,6 +705,7 @@ export const CabSettingsDrawer: React.FC<CabSettingsDrawerProps> = ({
               </div>
             );
           })}
+        </div>
         </div>
       </div>
     </div>

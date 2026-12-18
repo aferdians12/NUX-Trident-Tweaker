@@ -1,0 +1,45 @@
+{
+    "guitarists":  [
+                       {
+                           "name":  "Yngwie Malmsteen",
+                           "role":  "lead"
+                       }
+                   ],
+    "eras":  [
+                 {
+                     "gear":  [
+                                  {
+                                      "name":  "Marshall 1959 Super Lead Plexi",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "DOD YJM308",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Fender Stratocaster",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  }
+                              ],
+                     "label":  "Signature Era"
+                 }
+             ],
+    "songs":  [
+                  {
+                      "title":  "Black Star"
+                  },
+                  {
+                      "title":  "Far Beyond the Sun"
+                  },
+                  {
+                      "title":  "Rising Force"
+                  },
+                  {
+                      "title":  "Trilogy Suite Op. 5"
+                  }
+              ],
+    "band":  "Yngwie Malmsteen"
+}

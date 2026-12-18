@@ -1,0 +1,42 @@
+{
+    "guitarists":  [
+                       {
+                           "name":  "Paul Gilbert",
+                           "role":  "lead"
+                       }
+                   ],
+    "eras":  [
+                 {
+                     "gear":  [
+                                  {
+                                      "name":  "Marshall Vintage Modern",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Marshall JCM800",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Ibanez PGM",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  }
+                              ],
+                     "label":  "Signature Era"
+                 }
+             ],
+    "songs":  [
+                  {
+                      "title":  "Technical Difficulties"
+                  },
+                  {
+                      "title":  "Scarified"
+                  },
+                  {
+                      "title":  "Green-Tinted Sixties Mind"
+                  }
+              ],
+    "band":  "Paul Gilbert"
+}

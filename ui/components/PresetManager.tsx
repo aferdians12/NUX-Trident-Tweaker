@@ -305,8 +305,20 @@ export const PresetManager: React.FC = () => {
             </div>
           </div>
 
-          <div ref={listContainerRef} className="flex-1 overflow-y-auto p-1.5 space-y-0.5">
-            {filtered.map((p) => {
+          <div ref={listContainerRef} className="flex-1 min-h-0 overflow-y-auto p-1.5 space-y-0.5">
+            {filtered.length === 0 ? (
+              <div className="p-4 text-center text-xs text-[#94A3B8] space-y-1">
+                <div className="font-medium text-[#CBD5E1]">
+                  {presetList.length === 0 ? "No patches loaded yet" : `No patches match "${query}"`}
+                </div>
+                {presetList.length === 0 && (
+                  <p className="text-[11px] text-[#64748B]">
+                    Connect your NUX Trident via USB OTG to load all 96 patches, or tap Imp above to open a .json / .tridentpatch file.
+                  </p>
+                )}
+              </div>
+            ) : (
+            filtered.map((p) => {
               const isActive = slotKnown && p.slot === activeSlot;
               const isDraft = isActive && draftName !== null && draftName !== savedName;
               const shownName = isActive && draftName ? draftName : p.name;
@@ -366,7 +378,8 @@ export const PresetManager: React.FC = () => {
                   )}
                 </div>
               );
-            })}
+            })
+            )}
           </div>
         </>
       ) : (
@@ -417,7 +430,7 @@ export const PresetManager: React.FC = () => {
           if (e.target === e.currentTarget) setMobilePresetsOpen(false);
         }}
       >
-        <div className="w-full max-h-[82vh] rounded-t-2xl bg-[#13161B] border-t border-white/[0.15] shadow-[0_-20px_50px_rgba(0,0,0,0.75)] flex flex-col overflow-hidden">
+        <div className="w-full max-h-[85dvh] rounded-t-2xl bg-[#13161B] border-t border-white/[0.15] shadow-[0_-20px_50px_rgba(0,0,0,0.75)] flex flex-col overflow-hidden">
           {innerContent}
         </div>
       </div>

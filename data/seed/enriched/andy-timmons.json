@@ -1,0 +1,42 @@
+{
+    "guitarists":  [
+                       {
+                           "name":  "Andy Timmons",
+                           "role":  "lead"
+                       }
+                   ],
+    "eras":  [
+                 {
+                     "gear":  [
+                                  {
+                                      "name":  "Mesa/Boogie Lone Star",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Mesa/Boogie Stiletto",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Ibanez AT100",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  }
+                              ],
+                     "label":  "Signature Era"
+                 }
+             ],
+    "songs":  [
+                  {
+                      "title":  "Electric Gypsy"
+                  },
+                  {
+                      "title":  "Cry for You"
+                  },
+                  {
+                      "title":  "Resolution"
+                  }
+              ],
+    "band":  "Andy Timmons"
+}

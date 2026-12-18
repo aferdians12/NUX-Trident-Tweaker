@@ -163,12 +163,12 @@ const GuitaristSilhouette: React.FC<{ id: StudioAtmosphereId; color: string }> =
 };
 
 const GENERATED_ART_MAP: Record<StudioAtmosphereId, string> = {
-  metal: "/studio-art/metal.jpg",
-  "hair-metal": "/studio-art/hair-metal.jpg",
-  rock: "/studio-art/rock.jpg",
-  blues: "/studio-art/blues.jpg",
-  "clean-jazz": "/studio-art/clean-jazz.jpg",
-  acoustic: "/studio-art/acoustic.jpg",
+  metal: "/studio-art/metal.webp",
+  "hair-metal": "/studio-art/hair-metal.webp",
+  rock: "/studio-art/rock.webp",
+  blues: "/studio-art/blues.webp",
+  "clean-jazz": "/studio-art/clean-jazz.webp",
+  acoustic: "/studio-art/acoustic.webp",
 };
 
 export const StudioBackdropOverlay: React.FC<{

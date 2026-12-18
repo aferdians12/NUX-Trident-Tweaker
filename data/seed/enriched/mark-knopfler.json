@@ -1,0 +1,50 @@
+{
+    "guitarists":  [
+                       {
+                           "name":  "Mark Knopfler",
+                           "role":  "lead"
+                       }
+                   ],
+    "eras":  [
+                 {
+                     "gear":  [
+                                  {
+                                      "name":  "Soldano SLO-100",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Fender Vibrolux",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Fender Stratocaster",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Gibson Les Paul",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  }
+                              ],
+                     "label":  "Signature Era"
+                 }
+             ],
+    "songs":  [
+                  {
+                      "title":  "Sultans of Swing"
+                  },
+                  {
+                      "title":  "Money for Nothing"
+                  },
+                  {
+                      "title":  "Brothers in Arms"
+                  },
+                  {
+                      "title":  "Romeo and Juliet"
+                  }
+              ],
+    "band":  "Mark Knopfler"
+}

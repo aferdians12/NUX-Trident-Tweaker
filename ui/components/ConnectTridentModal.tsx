@@ -41,14 +41,14 @@ export const ConnectTridentModal: React.FC<ConnectTridentModalProps> = ({
       aria-modal="true"
       aria-label="Connect your NUX Trident"
       data-testid="connect-trident-modal"
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#05070B]/88 backdrop-blur-md select-none"
+      className="fixed inset-0 z-50 flex items-center justify-center p-2.5 sm:p-4 bg-[#05070B]/88 backdrop-blur-md select-none"
     >
-      <div className="relative w-full max-w-xl rounded-2xl overflow-hidden border border-amber-500/20 bg-[#0B0E14] shadow-[0_36px_110px_rgba(0,0,0,0.92)]">
+      <div className="relative w-full max-w-xl max-h-[88dvh] flex flex-col overflow-hidden rounded-2xl border border-amber-500/20 bg-[#0B0E14] shadow-[0_36px_110px_rgba(0,0,0,0.92)]">
         {/* Studio Dark Atmospheric Wallpaper + Warm Tube Glow & Cool Console Ambient Lights */}
         <div
           aria-hidden="true"
           className="absolute inset-0 bg-cover bg-center opacity-30 pointer-events-none scale-105"
-          style={{ backgroundImage: "url('/studio-art/rock.jpg')" }}
+          style={{ backgroundImage: "url('/studio-art/rock.webp')" }}
         />
         <div
           aria-hidden="true"
@@ -106,7 +106,8 @@ export const ConnectTridentModal: React.FC<ConnectTridentModalProps> = ({
         </div>
 
         {/* Studio Dark Rig Illustration: Glowing Tube Stack + Workstation -> USB/OTG -> NUX Trident */}
-        <div className="relative z-10 px-6 py-2">
+        <div className="relative z-10 flex-1 min-h-0 overflow-y-auto">
+        <div className="px-4 sm:px-6 py-2">
           <div className="relative rounded-xl bg-[#070A10]/88 border border-white/[0.09] p-4 overflow-hidden shadow-inner">
             <div
               aria-hidden="true"
@@ -357,8 +358,10 @@ export const ConnectTridentModal: React.FC<ConnectTridentModalProps> = ({
               </div>
             </div>
           </div>
+        </div>
+        </div>
 
-          <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
+        <div className="relative z-10 shrink-0 px-4 sm:px-6 py-3 border-t border-white/[0.08] bg-[#090C12]/95 flex flex-wrap items-center justify-between gap-2 text-xs">
             <button
               type="button"
               data-testid="connect-modal-dismiss-btn"
@@ -392,7 +395,6 @@ export const ConnectTridentModal: React.FC<ConnectTridentModalProps> = ({
               </button>
             </div>
           </div>
-        </div>
       </div>
     </div>
   );

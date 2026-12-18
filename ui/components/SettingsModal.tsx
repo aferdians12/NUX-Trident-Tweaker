@@ -43,6 +43,8 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
     toggleSimpleView,
     lowPowerMode,
     toggleLowPowerMode,
+    orientationLock,
+    setOrientationLock,
     lightExtrasEnabled,
     toggleLightExtra,
     toggleProtocolLog,
@@ -154,23 +156,23 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
       aria-modal="true"
       aria-label="Settings"
       data-testid="settings-popover"
-      className="fixed inset-0 z-50 bg-black/65 backdrop-blur-sm flex items-center justify-center p-4"
+      className="fixed inset-0 z-50 bg-black/65 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4"
     >
-      <div className="w-full max-w-[600px] rounded-xl bg-[#1A1E26] border border-white/[0.12] shadow-[0_28px_70px_rgba(0,0,0,0.75)] overflow-hidden text-xs text-[#E2E8F0]">
+      <div className="w-full max-w-[600px] max-h-[88dvh] flex flex-col rounded-xl bg-[#1A1E26] border border-white/[0.12] shadow-[0_28px_70px_rgba(0,0,0,0.75)] overflow-hidden text-xs text-[#E2E8F0]">
         {/* Header */}
-        <div className="px-5 py-3.5 border-b border-white/[0.08] flex items-center justify-between bg-[#212630]">
+        <div className="px-4 sm:px-5 py-3 border-b border-white/[0.08] flex items-center justify-between bg-[#212630] shrink-0">
           <h2 className="text-sm font-semibold text-[#F8FAFC]">Settings</h2>
           <button
             type="button"
             aria-label="Close Settings"
             onClick={onClose}
-            className="p-1 rounded text-[#94A3B8] hover:text-white hover:bg-white/[0.08]"
+            className="min-w-[36px] min-h-[36px] rounded flex items-center justify-center text-[#94A3B8] hover:text-white hover:bg-white/[0.08]"
           >
             <X className="w-4 h-4" />
           </button>
         </div>
 
-        <div className="p-5 space-y-5 max-h-[78vh] overflow-y-auto">
+        <div className="p-4 sm:p-5 space-y-5 flex-1 min-h-0 overflow-y-auto">
           {/* 0. Web MIDI Connection Check (Phase 1 PWA Diagnostics) */}
           <section
             data-testid="connection-check-section"
@@ -817,19 +819,39 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
               </div>
             </div>
 
-            <div className="flex items-center gap-2">
-              <label htmlFor="settings-lang" className="text-[#94A3B8]">
-                Language
-              </label>
-              <select
-                id="settings-lang"
-                value={language}
-                onChange={(e) => setLanguage(e.target.value)}
-                className="px-2.5 py-1 rounded bg-[#13161C] border border-white/[0.1] text-xs text-[#F1F5F9]"
-              >
-                <option value="English">English</option>
-                <option value="Bahasa Indonesia">Bahasa Indonesia</option>
-              </select>
+            <div className="flex flex-wrap items-center gap-3">
+              <div className="flex items-center gap-2">
+                <label htmlFor="settings-orientation" className="text-[#94A3B8]">
+                  Orientation
+                </label>
+                <select
+                  id="settings-orientation"
+                  data-testid="settings-orientation-select"
+                  value={orientationLock}
+                  onChange={(e) =>
+                    setOrientationLock(e.target.value as "portrait" | "landscape" | "auto")
+                  }
+                  className="px-2.5 py-1 rounded bg-[#13161C] border border-white/[0.1] text-xs text-[#F1F5F9]"
+                >
+                  <option value="portrait">Portrait (Locked)</option>
+                  <option value="landscape">Landscape (Locked)</option>
+                  <option value="auto">Auto (System)</option>
+                </select>
+              </div>
+              <div className="flex items-center gap-2">
+                <label htmlFor="settings-lang" className="text-[#94A3B8]">
+                  Language
+                </label>
+                <select
+                  id="settings-lang"
+                  value={language}
+                  onChange={(e) => setLanguage(e.target.value)}
+                  className="px-2.5 py-1 rounded bg-[#13161C] border border-white/[0.1] text-xs text-[#F1F5F9]"
+                >
+                  <option value="English">English</option>
+                  <option value="Bahasa Indonesia">Bahasa Indonesia</option>
+                </select>
+              </div>
             </div>
           </section>
 
@@ -845,7 +867,20 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
               <strong className="text-[#CBD5E1]">Why this app exists:</strong> so guitarists can edit presets, amps, cabinets and effects on their NUX Trident straight from a phone or tablet over USB OTG, with no PC needed at home, at rehearsal or on stage.
             </p>
             <p>
-              <strong className="text-[#CBD5E1]">Open source:</strong> free software released under the MIT License.
+              <strong className="text-[#CBD5E1]">Open source:</strong> free software dual-licensed under the MIT License and Apache License 2.0.
+            </p>
+            <p>
+              <strong className="text-[#CBD5E1]">GitHub:</strong>{" "}
+              <a
+                href="https://github.com/aferdians12/NUX-Trident-Tweaker"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="about-github-link"
+                className="inline-flex items-center gap-1 text-sky-300 hover:text-sky-200 underline"
+              >
+                <span>github.com/aferdians12/NUX-Trident-Tweaker</span>
+                <ExternalLink className="w-3 h-3" />
+              </a>
             </p>
             <p>
               <strong className="text-[#CBD5E1]">No association with NUX:</strong> this is an independent community project. It is not affiliated with, endorsed by or sponsored by NUX or Cherub Technology Co., Ltd.

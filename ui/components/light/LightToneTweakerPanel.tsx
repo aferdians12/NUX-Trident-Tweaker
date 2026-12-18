@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { Check, MessageSquare, Sparkles, Undo2 } from "lucide-react";
 import { clonePreset, Preset, SignalBlockId } from "@core/index";
+import { getPlatformFlags } from "@config/platform.android";
 import { useEditorStore } from "@ui/store/useEditorStore";
 import { recordExtraLoadCost } from "@ui/store/perfMetrics";
 import {
@@ -114,6 +115,7 @@ interface LightToneTweakerPanelProps {
 export const LightToneTweakerPanel: React.FC<LightToneTweakerPanelProps> = ({
   guitarGateEnabled = true,
 }) => {
+  const isAndroid = getPlatformFlags().target === "android";
   const { activePreset, applyGeneratedPreset, undo, past } = useEditorStore();
   const [input, setInput] = useState("");
   const [preview, setPreview] = useState<LightTweakPreview | null>(null);
@@ -146,10 +148,10 @@ export const LightToneTweakerPanel: React.FC<LightToneTweakerPanelProps> = ({
       <div className="flex items-center justify-between gap-2">
         <div className="flex items-center gap-2">
           <MessageSquare className="w-4 h-4 text-violet-300" />
-          <h2 className="text-sm font-semibold text-[#F8FAFC]">AI Tone Tweaker (Beta)</h2>
+          <h2 className="text-sm font-semibold text-[#F8FAFC]">AI Search (Beta)</h2>
         </div>
         <div className="flex items-center gap-2">
-          {loadInfo && (
+          {!isAndroid && loadInfo && (
             <span className="text-[10px] font-mono text-[#64748B]">{loadInfo}</span>
           )}
           <span className="px-2 py-0.5 rounded bg-violet-500/15 border border-violet-500/35 text-[10px] text-violet-200">

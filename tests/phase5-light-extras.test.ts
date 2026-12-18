@@ -27,6 +27,10 @@ describe("Phase 5: Light Extras, Lite Data Packs & Independent Flags", () => {
 
     const songOrArtistHits = searchLiteTonePack(pack.entries, "Kurt Cobain");
     expect(songOrArtistHits.some((e) => e.band === "Nirvana")).toBe(true);
+
+    expect(searchLiteTonePack(pack.entries, "")).toHaveLength(0);
+    expect(searchLiteTonePack(pack.entries, "Joe Satriani").some((e) => e.band === "Joe Satriani")).toBe(true);
+    expect(searchLiteTonePack(pack.entries, "Steve Vai").some((e) => e.band === "Steve Vai")).toBe(true);
   });
 
   it("validates imported patch JSON with Zod PresetSchema", () => {

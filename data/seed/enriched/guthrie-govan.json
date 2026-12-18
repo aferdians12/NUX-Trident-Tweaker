@@ -1,0 +1,50 @@
+{
+    "guitarists":  [
+                       {
+                           "name":  "Guthrie Govan",
+                           "role":  "lead"
+                       }
+                   ],
+    "eras":  [
+                 {
+                     "gear":  [
+                                  {
+                                      "name":  "Marshall JCM800",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Victory V30",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Cornford MK50H",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Charvel Signature",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  }
+                              ],
+                     "label":  "Signature Era"
+                 }
+             ],
+    "songs":  [
+                  {
+                      "title":  "Waves"
+                  },
+                  {
+                      "title":  "Fives"
+                  },
+                  {
+                      "title":  "Wonderful Slippery Thing"
+                  },
+                  {
+                      "title":  "Erotic Cakes"
+                  }
+              ],
+    "band":  "Guthrie Govan"
+}

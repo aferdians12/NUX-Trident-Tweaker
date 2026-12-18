@@ -1,0 +1,53 @@
+{
+    "guitarists":  [
+                       {
+                           "name":  "Eric Clapton",
+                           "role":  "lead"
+                       }
+                   ],
+    "eras":  [
+                 {
+                     "gear":  [
+                                  {
+                                      "name":  "Marshall JTM45",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Fender Twin Reverb",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Gibson Les Paul",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Fender Stratocaster",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  }
+                              ],
+                     "label":  "Signature Era"
+                 }
+             ],
+    "songs":  [
+                  {
+                      "title":  "Layla"
+                  },
+                  {
+                      "title":  "Crossroads"
+                  },
+                  {
+                      "title":  "Sunshine of Your Love"
+                  },
+                  {
+                      "title":  "Tears in Heaven"
+                  },
+                  {
+                      "title":  "Wonderful Tonight"
+                  }
+              ],
+    "band":  "Eric Clapton"
+}

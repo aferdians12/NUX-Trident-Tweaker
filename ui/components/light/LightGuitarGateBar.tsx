@@ -268,7 +268,7 @@ export const LightGuitarGateBar: React.FC<LightGuitarGateBarProps> = ({ value, o
                   });
                 }
               }}
-              className="min-h-[36px] px-2 py-1 rounded-lg bg-[#11141B] border border-white/[0.08] text-[11px] text-[#E2E8F0]"
+              className="w-full max-w-full min-w-0 min-h-[36px] px-2 py-1 rounded-lg bg-[#11141B] border border-white/[0.08] text-[11px] text-[#E2E8F0]"
             >
               {GUITARS.map((g) => (
                 <option key={g.id} value={g.id}>

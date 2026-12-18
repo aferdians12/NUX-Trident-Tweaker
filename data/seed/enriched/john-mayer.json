@@ -1,0 +1,50 @@
+{
+    "guitarists":  [
+                       {
+                           "name":  "John Mayer",
+                           "role":  "lead"
+                       }
+                   ],
+    "eras":  [
+                 {
+                     "gear":  [
+                                  {
+                                      "name":  "Fender Twin Reverb",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Two-Rock",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Ibanez TS10",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Klon Centaur",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  }
+                              ],
+                     "label":  "Signature Era"
+                 }
+             ],
+    "songs":  [
+                  {
+                      "title":  "Slow Dancing in a Burning Room"
+                  },
+                  {
+                      "title":  "Gravity"
+                  },
+                  {
+                      "title":  "Neon"
+                  },
+                  {
+                      "title":  "Vultures"
+                  }
+              ],
+    "band":  "John Mayer"
+}

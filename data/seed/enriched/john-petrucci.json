@@ -1,0 +1,45 @@
+{
+    "guitarists":  [
+                       {
+                           "name":  "John Petrucci",
+                           "role":  "lead"
+                       }
+                   ],
+    "eras":  [
+                 {
+                     "gear":  [
+                                  {
+                                      "name":  "Mesa/Boogie Mark IIC+",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Mesa/Boogie Dual Rectifier",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Ernie Ball Music Man JP",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  }
+                              ],
+                     "label":  "Signature Era"
+                 }
+             ],
+    "songs":  [
+                  {
+                      "title":  "Glasgow Kiss"
+                  },
+                  {
+                      "title":  "Pull Me Under"
+                  },
+                  {
+                      "title":  "Metropolis Pt. 1"
+                  },
+                  {
+                      "title":  "The Spirit Carries On"
+                  }
+              ],
+    "band":  "John Petrucci"
+}

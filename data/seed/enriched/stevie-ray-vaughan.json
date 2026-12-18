@@ -1,0 +1,53 @@
+{
+    "guitarists":  [
+                       {
+                           "name":  "Stevie Ray Vaughan",
+                           "role":  "lead"
+                       }
+                   ],
+    "eras":  [
+                 {
+                     "gear":  [
+                                  {
+                                      "name":  "Fender Twin Reverb",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Fender Super Reverb",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Ibanez TS808 Tube Screamer",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Fender Stratocaster",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  }
+                              ],
+                     "label":  "Signature Era"
+                 }
+             ],
+    "songs":  [
+                  {
+                      "title":  "Pride and Joy"
+                  },
+                  {
+                      "title":  "Texas Flood"
+                  },
+                  {
+                      "title":  "Little Wing"
+                  },
+                  {
+                      "title":  "Riviera Paradise"
+                  },
+                  {
+                      "title":  "Lenny"
+                  }
+              ],
+    "band":  "Stevie Ray Vaughan"
+}

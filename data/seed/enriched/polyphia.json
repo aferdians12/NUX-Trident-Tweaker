@@ -1,0 +1,45 @@
+{
+    "guitarists":  [
+                       {
+                           "name":  "Tim Henson, Scott LePage",
+                           "role":  "lead"
+                       }
+                   ],
+    "eras":  [
+                 {
+                     "gear":  [
+                                  {
+                                      "name":  "Matchless",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Fender Deluxe Reverb",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Ibanez TOD10",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  }
+                              ],
+                     "label":  "Signature Era"
+                 }
+             ],
+    "songs":  [
+                  {
+                      "title":  "Playing God"
+                  },
+                  {
+                      "title":  "G.O.A.T."
+                  },
+                  {
+                      "title":  "Ego Death"
+                  },
+                  {
+                      "title":  "Champagne"
+                  }
+              ],
+    "band":  "Polyphia"
+}

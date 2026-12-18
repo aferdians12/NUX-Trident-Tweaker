@@ -53,7 +53,9 @@ export const SignalChain: React.FC = () => {
       toggleKeepAwake: s.toggleKeepAwake,
     }))
   );
-  const { isTouchLayout } = useViewportMode();
+  const { mode, isTouchLayout } = useViewportMode();
+  const isPhonePortrait = mode === "phone-portrait";
+  const isPhoneLandscape = mode === "phone-landscape";
   const displayPresetName = draftName ?? activePreset.name;
   const isDraftName = draftName !== null && draftName !== savedName;
   const [dragIndex, setDragIndex] = useState<number | null>(null);
@@ -134,14 +136,20 @@ export const SignalChain: React.FC = () => {
   return (
     <section
       aria-label="Pedalboard and amp rack signal chain"
-      className="px-5 pt-2.5 pb-3 bg-[#101217] border-b border-black/70 overflow-x-auto shrink-0"
+      className={`${
+        isPhoneLandscape
+          ? "px-2.5 pt-1 pb-1.5"
+          : isPhonePortrait
+            ? "px-2.5 pt-1.5 pb-2"
+            : "px-5 pt-2.5 pb-3"
+      } bg-[#101217] border-b border-black/70 overflow-x-auto shrink-0`}
     >
       {/* Official Centered Warm Amber Preset Title ("01A Glassy Twin") + Stage Mode Controls */}
-      <div className="text-center mb-2 flex flex-wrap items-center justify-center gap-2">
+      <div className={`text-center ${isPhoneLandscape ? "mb-1" : isPhonePortrait ? "mb-1.5" : "mb-2"} flex flex-wrap items-center justify-center gap-2`}>
         <span
           data-testid="signalchain-preset-title"
           title={fullDraftTitle ?? undefined}
-          className="text-[15px] font-bold tracking-wide text-amber-400"
+          className={`${isPhoneLandscape || isPhonePortrait ? "text-xs" : "text-[15px]"} font-bold tracking-wide text-amber-400`}
         >
           {slotKnown ? formatSlotLabel(activeSlot) : "Edit Mode"} {displayPresetName}
         </span>
@@ -257,10 +265,14 @@ export const SignalChain: React.FC = () => {
                     title={`${display.primaryName} — Click to edit, double-click or press B to bypass, drag to reorder`}
                     className={`rounded-lg border flex items-center justify-center transition-all snap-start ${
                       stageMode
-                        ? "w-[96px] h-[68px]"
-                        : isTouchLayout
-                          ? "w-[80px] h-[56px]"
-                          : "w-[68px] h-[50px]"
+                        ? isPhoneLandscape
+                          ? "w-[82px] h-[50px]"
+                          : "w-[96px] h-[68px]"
+                        : isPhoneLandscape
+                          ? "w-[68px] h-[44px]"
+                          : isTouchLayout
+                            ? "w-[74px] h-[52px]"
+                            : "w-[68px] h-[50px]"
                     } ${
                       isSelected
                         ? "bg-[#222936] border-[#38BDF8] shadow-[0_0_16px_rgba(56,189,248,0.35)] scale-105"

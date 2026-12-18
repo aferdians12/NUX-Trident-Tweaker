@@ -1,0 +1,53 @@
+{
+    "guitarists":  [
+                       {
+                           "name":  "Steve Vai",
+                           "role":  "lead"
+                       }
+                   ],
+    "eras":  [
+                 {
+                     "gear":  [
+                                  {
+                                      "name":  "Carvin Legacy",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Bogner Ecstasy",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Boss DS-1",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Ibanez JEM",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  }
+                              ],
+                     "label":  "Signature Era"
+                 }
+             ],
+    "songs":  [
+                  {
+                      "title":  "For the Love of God"
+                  },
+                  {
+                      "title":  "Tender Surrender"
+                  },
+                  {
+                      "title":  "Bad Horsie"
+                  },
+                  {
+                      "title":  "Whispering a Prayer"
+                  },
+                  {
+                      "title":  "Eugene\u0027s Trick Bag"
+                  }
+              ],
+    "band":  "Steve Vai"
+}

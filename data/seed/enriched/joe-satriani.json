@@ -1,0 +1,53 @@
+{
+    "guitarists":  [
+                       {
+                           "name":  "Joe Satriani",
+                           "role":  "lead"
+                       }
+                   ],
+    "eras":  [
+                 {
+                     "gear":  [
+                                  {
+                                      "name":  "Marshall JVM410HJS",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Peavey 5150",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Vox Satchurator",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Ibanez JS",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  }
+                              ],
+                     "label":  "Signature Era"
+                 }
+             ],
+    "songs":  [
+                  {
+                      "title":  "Surfing with the Alien"
+                  },
+                  {
+                      "title":  "Always with Me, Always with You"
+                  },
+                  {
+                      "title":  "Summer Song"
+                  },
+                  {
+                      "title":  "Satch Boogie"
+                  },
+                  {
+                      "title":  "Cryin\u0027"
+                  }
+              ],
+    "band":  "Joe Satriani"
+}

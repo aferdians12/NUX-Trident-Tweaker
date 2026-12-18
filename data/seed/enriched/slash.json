@@ -1,0 +1,45 @@
+{
+    "guitarists":  [
+                       {
+                           "name":  "Slash",
+                           "role":  "lead"
+                       }
+                   ],
+    "eras":  [
+                 {
+                     "gear":  [
+                                  {
+                                      "name":  "Marshall JCM800 2203",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Marshall Silver Jubilee",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Gibson Les Paul",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  }
+                              ],
+                     "label":  "Signature Era"
+                 }
+             ],
+    "songs":  [
+                  {
+                      "title":  "Sweet Child o\u0027 Mine"
+                  },
+                  {
+                      "title":  "November Rain"
+                  },
+                  {
+                      "title":  "Anastasia"
+                  },
+                  {
+                      "title":  "Paradise City"
+                  }
+              ],
+    "band":  "Slash"
+}

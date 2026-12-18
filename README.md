@@ -28,17 +28,17 @@ Editing a NUX Trident normally needs a computer. Trident Tweaker lets guitarists
 - Automatic backup before every write, plus manual backup and restore.
 - Reconnect handling: unplug the cable and a popup tells you; unsaved edits are kept as a local draft and never written to the device until you press Save.
 - Touch-first UI: large knobs, fine-adjust by long press, tap a value to type it, haptic tick per step, stage mode.
-- Beta extras: AI Chat tone tweaker (offline keyword mode or cloud), Tone Match with a small bundled band database, guitar-aware compensation (you pick your guitar once and it is remembered).
+- Beta extras: AI Chat tone tweaker (offline keyword mode or cloud), Tone Match with a small bundled band database, guitar-aware compensation.
 
 ## Screenshots
 
-| Connect | Model picker | Guitar choice |
-|---|---|---|
-| <img src="docs/screenshots/01-connect.png" width="300"> | <img src="docs/screenshots/03-model-picker.png" width="300"> | <img src="docs/screenshots/04-guitar-picker.png" width="300"> |
-
-| Phone editor | Phone presets |
+| Connect | Model picker |
 |---|---|
-| <img src="docs/screenshots/05-editor-phone.png" width="200"> | <img src="docs/screenshots/06-presets-phone.png" width="200"> |
+| <img src="docs/screenshots/01-connect.png" width="300"> | <img src="docs/screenshots/03-model-picker.png" width="300"> | <img 
+
+| Phone portrait | Phone landscape | Phone presets |
+|---|---|---|
+| <img src="docs/screenshots/05-editor-phone.png" width="200"> | <img src="docs/screenshots/07-editor-phone-landscape.png" width="320"> | <img src="docs/screenshots/06-presets-phone.png" width="200"> |
 
 ## Install (Android)
 
@@ -50,7 +50,10 @@ Requires Android 7.0 (API 24) or newer with USB host support. The APK is **debug
 
 ### Tested hardware
 
-Tested on a Lenovo Tab TB321FU (Android 16) with a real NUX Trident over USB OTG: connect, read presets and live editing. Other phones, tablets and firmware versions are untested. Reports are welcome via issues.
+- **Lenovo Tab TB321FU** (Android 16) with a real NUX Trident over USB OTG: connect, read presets, and live editing.
+- **Xiaomi 14T Pro** (`2407FPN8EG`, Android 16): native APK UI, portrait/landscape orientation lock, bottom navigation, and menus verified on device.
+
+Other phones, tablets and firmware versions are untested. Reports are welcome via issues.
 
 ## Build from source
 
@@ -98,8 +101,12 @@ Issues and pull requests are welcome. Please run `npm run typecheck` and `npm te
 
 ## License
 
-[MIT](LICENSE)
+Dual-licensed under [MIT](LICENSE) or [Apache 2.0](LICENSE-APACHE).
 
 ## Disclaimer
 
-Trident Tweaker is an independent project with **no association with NUX or Cherub Technology Co., Ltd.** "NUX" and "Trident" are trademarks of their respective owners. All product, amplifier, cabinet, effect and brand names mentioned in the app are trademarks of their respective owners and are used only to identify the hardware models emulated by the unit. Tone matching produces approximations, never exact clones. Use at your own risk; the authors are not liable for any damage to your device or presets.
+This is an unofficial, independent, community-developed project created strictly for interoperability (enabling mobile control and extra utility features for the NUX Trident hardware).
+
+It is **not** affiliated with, endorsed by, or sponsored by NUX or Cherub Technology Co., Ltd. All trademarks, product names, and brand names mentioned belong to their respective owners.
+
+No proprietary binaries, firmware, or copyrighted visual assets from the official NUX software are distributed in this repository. Use at your own risk.

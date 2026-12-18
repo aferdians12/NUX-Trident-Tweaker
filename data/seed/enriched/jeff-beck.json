@@ -1,0 +1,50 @@
+{
+    "guitarists":  [
+                       {
+                           "name":  "Jeff Beck",
+                           "role":  "lead"
+                       }
+                   ],
+    "eras":  [
+                 {
+                     "gear":  [
+                                  {
+                                      "name":  "Marshall JCM2000",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Fender Pro Junior",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Klon Centaur",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  },
+                                  {
+                                      "name":  "Fender Stratocaster",
+                                      "confidence":  "INFERRED",
+                                      "type":  "gear"
+                                  }
+                              ],
+                     "label":  "Signature Era"
+                 }
+             ],
+    "songs":  [
+                  {
+                      "title":  "Cause We\u0027ve Ended as Lovers"
+                  },
+                  {
+                      "title":  "Nadia"
+                  },
+                  {
+                      "title":  "Freeway Jam"
+                  },
+                  {
+                      "title":  "Where Were You"
+                  }
+              ],
+    "band":  "Jeff Beck"
+}

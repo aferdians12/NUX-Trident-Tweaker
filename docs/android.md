@@ -11,7 +11,8 @@ Trident Tweaker runs on Android as an **editor-first, installable Progressive We
 ## Tested Environments & Status
 | Device / Environment | OS / Browser | Status |
 |---|---|---|
-| **Lenovo Tab (`TB321FU`)** | Android **16** · Chrome **158.0.8127.107** | PWA install & ADB reverse verified; **USB OTG + NUX Trident hardware Web MIDI is UNVERIFIED until tested on the physical unit** |
+| **Xiaomi 14T Pro (`2407FPN8EG`)** | Android **16** · Native Tauri 2 APK | Native APK UI, portrait/landscape orientation lock, sticky bottom nav, and menus verified on device |
+| **Lenovo Tab (`TB321FU`)** | Android **16** · Native Tauri 2 APK | USB OTG + NUX Trident hardware MIDI verified (read active preset, scan slots, live two-way edit) |
 | **Desktop / CI (Playwright Chromium)** | Portrait `390×844` & Landscape `844×390` | Verified offline PWA, touch UI, reliability flows, and performance budgets in Mock Mode |
 
 ---

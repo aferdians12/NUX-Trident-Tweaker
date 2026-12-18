@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { AudioWaveform, Check, Search } from "lucide-react";
 import { clonePreset, createDefaultBlockState } from "@core/index";
+import { getPlatformFlags } from "@config/platform.android";
 import { useEditorStore } from "@ui/store/useEditorStore";
 import { recordExtraLoadCost } from "@ui/store/perfMetrics";
 import {
@@ -43,7 +44,7 @@ function editDistance(a: string, b: string): number {
 
 export function searchLiteTonePack(entries: LiteToneEntry[], query: string): LiteToneEntry[] {
   const q = query.trim().toLowerCase();
-  if (!q) return entries.slice(0, 20);
+  if (!q) return [];
   const tokens = q.split(/\s+/).filter(Boolean);
 
   const scored: Array<{ entry: LiteToneEntry; score: number }> = [];
@@ -80,6 +81,7 @@ interface LightMatchTonePanelProps {
 export const LightMatchTonePanel: React.FC<LightMatchTonePanelProps> = ({
   guitarGateEnabled = true,
 }) => {
+  const isAndroid = getPlatformFlags().target === "android";
   const { activePreset, applyGeneratedPreset } = useEditorStore();
   const [entries, setEntries] = useState<LiteToneEntry[]>(cachedLitePack ?? []);
   const [loading, setLoading] = useState(!cachedLitePack);
@@ -145,7 +147,7 @@ export const LightMatchTonePanel: React.FC<LightMatchTonePanelProps> = ({
           <AudioWaveform className="w-4 h-4 text-sky-300" />
           <h2 className="text-sm font-semibold text-[#F8FAFC]">Match Tone (Beta)</h2>
         </div>
-        {loadInfo && <span className="text-[10px] font-mono text-[#64748B]">{loadInfo}</span>}
+        {!isAndroid && loadInfo && <span className="text-[10px] font-mono text-[#64748B]">{loadInfo}</span>}
       </div>
 
       {guitarGateEnabled &&
@@ -171,6 +173,17 @@ export const LightMatchTonePanel: React.FC<LightMatchTonePanelProps> = ({
       ) : error ? (
         <div className="p-3 rounded-lg bg-amber-500/10 border border-amber-500/30 text-xs text-amber-200">
           Lite pack unavailable offline ({error}). The core editor continues to work normally.
+        </div>
+      ) : query.trim().length === 0 ? (
+        <div className="p-6 rounded-xl bg-[#161A23] border border-dashed border-white/[0.1] text-center space-y-1">
+          <div className="text-xs font-medium text-[#CBD5E1]">Search for a band, guitarist, or song</div>
+          <p className="text-[11px] text-[#64748B]">
+            Type an artist (e.g. Joe Satriani, Steve Vai, Metallica, John Mayer) to find matching Trident amp &amp; cab settings.
+          </p>
+        </div>
+      ) : results.length === 0 ? (
+        <div className="p-4 rounded-xl bg-[#161A23] border border-white/[0.08] text-center text-xs text-[#94A3B8]">
+          No tones found for &ldquo;{query.trim()}&rdquo;.
         </div>
       ) : (
         <div className="space-y-2">

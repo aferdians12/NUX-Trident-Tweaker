@@ -14,8 +14,8 @@ test.describe("Phase 5: Light Extras Mobile Verification", () => {
     await expect(page.getByTestId("topbar-slot-label")).toHaveText("01A");
     await expect(page.getByTestId("usb-connecting-banner")).toBeHidden();
 
-    // Open AI Chat / Tone Tweaker tab
-    await page.getByRole("button", { name: "AI Chat" }).click();
+    // Open AI Search / Tone Tweaker tab
+    await page.getByRole("button", { name: "AI Search" }).click();
     await expect(page.getByText("Loading module...")).toBeHidden();
     await page.screenshot({ path: path.join(SHOTS_DIR, "mobile-tone-tweaker.png") });
 
@@ -33,7 +33,7 @@ test.describe("Phase 5: Light Extras Mobile Verification", () => {
     await page.getByRole("button", { name: "OK" }).click();
 
     await page.getByRole("button", { name: "Editor" }).click();
-    await expect(page.getByRole("button", { name: "AI Chat" })).toBeHidden();
+    await expect(page.getByRole("button", { name: "AI Search" })).toBeHidden();
     await expect(page.getByRole("button", { name: "Tone Match" })).toBeHidden();
     await page.screenshot({ path: path.join(SHOTS_DIR, "mobile-core-only.png") });
   });

@@ -17,6 +17,8 @@ interface AndroidNativeBridge {
   writeAutoBackupFile?(filename: string, jsonContent: string): boolean;
   saveSecretKey?(vendor: string, apiKey: string): boolean;
   hasSecretKey?(vendor: string): boolean;
+  setOrientationLock?(mode: string): void;
+  getOrientationLock?(): string;
 }
 
 function getBridge(): AndroidNativeBridge | null {
@@ -73,6 +75,17 @@ export function chooseAndroidAutoBackupFolder(): boolean {
   if (!b?.chooseAutoBackupFolder) return false;
   b.chooseAutoBackupFolder();
   return true;
+}
+
+export type OrientationLockMode = "portrait" | "landscape" | "auto";
+
+export function setAndroidOrientationLock(mode: OrientationLockMode): boolean {
+  const b = getBridge();
+  if (b?.setOrientationLock) {
+    b.setOrientationLock(mode);
+    return true;
+  }
+  return false;
 }
 
 export function getAndroidAutoBackupFolderUri(): string {

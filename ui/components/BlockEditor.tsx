@@ -1,6 +1,6 @@
 import React, { Suspense, useEffect, useMemo, useState } from "react";
 import { useShallow } from "zustand/react/shallow";
-import { Power, Info, Search, ChevronDown, Users, BookOpen, X, Lightbulb } from "lucide-react";
+import { Power, Info, Search, ChevronDown, Users, BookOpen, X, Lightbulb, Settings } from "lucide-react";
 import {
   BLOCK_CATALOG,
   formatGearDisplay,
@@ -270,25 +270,44 @@ export const BlockEditor: React.FC = () => {
             </div>
           </div>
 
-          {/* Searchable Model Picker */}
-          {meta.models.length > 1 && (
-            <div className="relative shrink-0">
-              <button
-                type="button"
-                disabled={stageLocked}
-                aria-expanded={pickerOpen}
-                aria-label="Open model picker"
-                onClick={() => setPickerOpen((o) => !o)}
-                className="min-h-[44px] lg:min-h-0 px-3 py-1.5 rounded-lg bg-[#1A1F29] hover:bg-[#232A38] border border-white/[0.12] text-xs font-medium text-[#F1F5F9] flex items-center gap-2 min-w-[215px] justify-between transition-colors disabled:opacity-45"
-              >
-                <span className="flex items-center gap-2 truncate">
-                  <MiniSkinThumbnail skin={activeSkin} active={blockState.enabled} className="w-6 h-4" />
-                  <span className="truncate">
-                    {blockState.modelId}. {display.primaryName}
+          {/* Searchable Model Picker + Cab Options Gear */}
+          {(meta.models.length > 1 || selectedBlock === "CAB") && (
+            <div className="relative shrink-0 flex items-center gap-2">
+              {meta.models.length > 1 && (
+                <button
+                  type="button"
+                  disabled={stageLocked}
+                  aria-expanded={pickerOpen}
+                  aria-label="Open model picker"
+                  onClick={() => setPickerOpen((o) => !o)}
+                  className="min-h-[44px] lg:min-h-0 px-3 py-1.5 rounded-lg bg-[#1A1F29] hover:bg-[#232A38] border border-white/[0.12] text-xs font-medium text-[#F1F5F9] flex items-center gap-2 min-w-[200px] sm:min-w-[215px] justify-between transition-colors disabled:opacity-45"
+                >
+                  <span className="flex items-center gap-2 truncate">
+                    <MiniSkinThumbnail skin={activeSkin} active={blockState.enabled} className="w-6 h-4" />
+                    <span className="truncate">
+                      {blockState.modelId}. {display.primaryName}
+                    </span>
                   </span>
-                </span>
-                <ChevronDown className="w-3.5 h-3.5 text-[#8A94A6] shrink-0" />
-              </button>
+                  <ChevronDown className="w-3.5 h-3.5 text-[#8A94A6] shrink-0" />
+                </button>
+              )}
+
+              {selectedBlock === "CAB" && (
+                <button
+                  type="button"
+                  data-testid="cab-options-btn"
+                  disabled={stageLocked}
+                  aria-label="Cabinet options"
+                  title="Cabinet options & settings"
+                  onClick={(e) => {
+                    const rect = e.currentTarget.getBoundingClientRect();
+                    setCabMenuPos({ x: rect.left, y: rect.bottom + 6 });
+                  }}
+                  className="min-w-[44px] min-h-[44px] lg:min-w-0 lg:min-h-0 p-2 lg:p-1.5 rounded-lg bg-[#1A1F29] hover:bg-[#232A38] border border-white/[0.12] text-[#CBD5E1] hover:text-amber-300 flex items-center justify-center transition-colors disabled:opacity-45"
+                >
+                  <Settings className="w-4 h-4" />
+                </button>
+              )}
 
               {pickerOpen && (
                 <div
