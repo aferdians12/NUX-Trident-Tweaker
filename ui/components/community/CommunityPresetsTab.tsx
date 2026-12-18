@@ -245,7 +245,7 @@ export const CommunityPresetsTab: React.FC<CommunityPresetsTabProps> = ({
   };
 
   return (
-    <div className="space-y-4">
+    <div className="space-y-4 w-full max-w-full min-w-0">
       {/* Disclaimer Banner */}
       {!disclaimerDismissed && (
         <div className="flex items-start justify-between gap-3 rounded-lg bg-[#18202C] border border-[#2C3748] px-3.5 py-2.5 text-xs text-[#94A3B8]">
@@ -269,8 +269,8 @@ export const CommunityPresetsTab: React.FC<CommunityPresetsTabProps> = ({
       )}
 
       {/* Top Controls Bar */}
-      <div className="flex flex-wrap items-center gap-2">
-        <div className="relative flex-1 min-w-[180px]">
+      <div className="flex flex-wrap items-center gap-2 min-w-0">
+        <div className="relative w-full sm:flex-1 min-w-0">
           <Search className="w-3.5 h-3.5 text-[#64748B] absolute left-3 top-1/2 -translate-y-1/2" />
           <input
             type="text"
@@ -285,7 +285,7 @@ export const CommunityPresetsTab: React.FC<CommunityPresetsTabProps> = ({
           value={genre}
           onChange={(e) => setGenre(e.target.value)}
           aria-label="Genre filter"
-          className="rounded-lg bg-[#161B23] border border-[#2B3342] px-2.5 py-1.5 text-xs text-[#E2E8F0] focus:outline-none focus:border-[#3B82F6]"
+          className="min-w-0 flex-1 sm:flex-none rounded-lg bg-[#161B23] border border-[#2B3342] px-2.5 py-1.5 text-xs text-[#E2E8F0] focus:outline-none focus:border-[#3B82F6]"
         >
           {GENRE_FILTERS.map((g) => (
             <option key={g} value={g}>
@@ -298,7 +298,7 @@ export const CommunityPresetsTab: React.FC<CommunityPresetsTabProps> = ({
           value={sort}
           onChange={(e) => setSort(e.target.value as PresetSortOrder)}
           aria-label="Sort presets"
-          className="rounded-lg bg-[#161B23] border border-[#2B3342] px-2.5 py-1.5 text-xs text-[#E2E8F0] focus:outline-none focus:border-[#3B82F6]"
+          className="min-w-0 flex-1 sm:flex-none rounded-lg bg-[#161B23] border border-[#2B3342] px-2.5 py-1.5 text-xs text-[#E2E8F0] focus:outline-none focus:border-[#3B82F6]"
         >
             <option value="newest">{isId ? "Terbaru" : "Newest"}</option>
             <option value="highest_rated">{isId ? "Rating Tertinggi" : "Highest Rated"}</option>
@@ -329,16 +329,16 @@ export const CommunityPresetsTab: React.FC<CommunityPresetsTabProps> = ({
         </button>
 
         {userId ? (
-          <div className="flex items-center gap-1.5">
+          <div className="flex items-center gap-1.5 min-w-0 max-w-full">
             <NotificationsBell />
-            <div className="flex items-center gap-1.5 rounded-lg bg-[#161B23] border border-[#2B3342] px-2 py-1 text-xs text-[#CBD5E1]">
+            <div className="flex items-center gap-1.5 rounded-lg bg-[#161B23] border border-[#2B3342] px-2 py-1 text-xs text-[#CBD5E1] min-w-0">
               <AvatarBadge src={userAvatarUrl} name={userLabel} sizeClass="w-5 h-5 text-[10px]" />
-              <span className="max-w-[120px] truncate">{userLabel || "Signed in"}</span>
+              <span className="max-w-[110px] truncate">{userLabel || "Signed in"}</span>
               <button
                 type="button"
                 onClick={() => void handleSignOut()}
                 title="Sign Out"
-                className="p-0.5 text-[#8D99AE] hover:text-red-300"
+                className="p-0.5 text-[#8D99AE] hover:text-red-300 shrink-0"
               >
                 <LogOut className="w-3.5 h-3.5" />
               </button>
@@ -393,14 +393,14 @@ export const CommunityPresetsTab: React.FC<CommunityPresetsTabProps> = ({
             return (
               <div
                 key={item.id}
-                className="rounded-xl bg-[#161B23] border border-[#28303E] hover:border-[#3A465C] p-3.5 flex flex-col justify-between gap-3 transition-colors"
+                className="min-w-0 rounded-xl bg-[#161B23] border border-[#28303E] hover:border-[#3A465C] p-3.5 flex flex-col justify-between gap-3 transition-colors"
               >
                 <div
-                  className="cursor-pointer space-y-1.5"
+                  className="cursor-pointer space-y-1.5 min-w-0"
                   onClick={() => setSelectedPreset(item)}
                 >
-                  <div className="flex items-start justify-between gap-2">
-                    <h3 className="text-sm font-semibold text-[#F1F5F9] line-clamp-1">
+                  <div className="flex flex-wrap items-start justify-between gap-1.5 min-w-0">
+                    <h3 className="text-sm font-semibold text-[#F1F5F9] break-words min-w-0 flex-1">
                       {item.title}
                     </h3>
                     <div className="flex items-center gap-1.5 shrink-0">
@@ -438,19 +438,19 @@ export const CommunityPresetsTab: React.FC<CommunityPresetsTabProps> = ({
                   </div>
                 </div>
 
-                <div className="flex items-center gap-2 pt-2 border-t border-[#222936]">
+                <div className="flex flex-wrap items-center gap-2 pt-2 border-t border-[#222936]">
                   <button
                     type="button"
                     disabled={isLoadingThis}
                     onClick={() => void handleLoadCardPreset(item)}
-                    className="flex-1 flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-[#3B82F6] hover:bg-[#2563EB] disabled:opacity-60 text-white text-xs font-medium"
+                    className="flex-1 min-w-[120px] flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-[#3B82F6] hover:bg-[#2563EB] disabled:opacity-60 text-white text-xs font-medium"
                   >
                     {isLoadingThis ? (
-                      <Loader2 className="w-3.5 h-3.5 animate-spin" />
+                      <Loader2 className="w-3.5 h-3.5 animate-spin shrink-0" />
                     ) : (
-                      <Upload className="w-3.5 h-3.5" />
+                      <Upload className="w-3.5 h-3.5 shrink-0" />
                     )}
-                    Load to Trident
+                    <span className="truncate">Load to Trident</span>
                   </button>
                   <button
                     type="button"
@@ -458,10 +458,10 @@ export const CommunityPresetsTab: React.FC<CommunityPresetsTabProps> = ({
                       onSaveCopy(item);
                       setStatusMsg(`Saved "${item.title}" to Saved Presets.`);
                     }}
-                    className="flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-[#1F2633] hover:bg-[#283142] border border-[#323C4D] text-[#CBD5E1] text-xs"
+                    className="flex items-center justify-center gap-1 px-2.5 py-1.5 rounded-lg bg-[#1F2633] hover:bg-[#283142] border border-[#323C4D] text-[#CBD5E1] text-xs shrink-0"
                   >
-                    <Save className="w-3.5 h-3.5" />
-                    Save Copy
+                    <Save className="w-3.5 h-3.5 shrink-0" />
+                    <span>Save Copy</span>
                   </button>
                 </div>
               </div>

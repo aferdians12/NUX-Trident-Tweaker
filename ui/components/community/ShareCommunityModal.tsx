@@ -187,12 +187,12 @@ export const ShareCommunityModal: React.FC<ShareCommunityModalProps> = ({
       aria-modal="true"
       aria-label="Share Preset to Community"
       data-testid="share-community-modal"
-      className="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4"
+      className="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-3"
       onMouseDown={(e) => {
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="w-full max-w-lg max-h-[88dvh] flex flex-col rounded-2xl bg-[#141821] border border-white/[0.12] shadow-2xl overflow-hidden text-xs text-[#E2E8F0]">
+      <div className="w-[min(calc(100%-24px),520px)] max-h-[90dvh] flex flex-col rounded-2xl bg-[#141821] border border-white/[0.12] shadow-2xl overflow-hidden text-xs text-[#E2E8F0]">
         <div className="px-5 py-3.5 bg-[#1B202C] border-b border-white/[0.08] flex items-center justify-between shrink-0">
           <h2 className="text-sm font-semibold text-[#F8FAFC]">Share to Community</h2>
           <button
@@ -368,7 +368,7 @@ export const ShareCommunityModal: React.FC<ShareCommunityModalProps> = ({
           onClick={() => !publishing && setIrAgreementModalOpen(false)}
         >
           <div
-            className="w-full max-w-md rounded-2xl bg-[#141820] border border-amber-500/35 p-5 space-y-4 shadow-2xl"
+            className="w-[min(calc(100%-24px),460px)] max-h-[90dvh] overflow-y-auto rounded-2xl bg-[#141820] border border-amber-500/35 p-5 space-y-4 shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-start gap-2.5">

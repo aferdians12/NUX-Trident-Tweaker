@@ -370,11 +370,11 @@ export const CommunityPresetDetailModal: React.FC<CommunityPresetDetailModalProp
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-4"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-3"
       onClick={onClose}
     >
       <div
-        className="w-full max-w-2xl max-h-[90vh] flex flex-col rounded-xl bg-[#161B23] border border-[#2B3342] shadow-2xl overflow-hidden"
+        className="w-[min(calc(100%-24px),672px)] max-h-[90dvh] flex flex-col rounded-xl bg-[#161B23] border border-[#2B3342] shadow-2xl overflow-hidden"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
@@ -775,7 +775,7 @@ export const CommunityPresetDetailModal: React.FC<CommunityPresetDetailModalProp
             onClick={() => setReportOpen(false)}
           >
             <div
-              className="w-full max-w-md rounded-xl bg-[#161B23] border border-[#2B3342] p-5 space-y-4 shadow-2xl"
+              className="w-[min(calc(100%-24px),460px)] max-h-[90dvh] overflow-y-auto rounded-xl bg-[#161B23] border border-[#2B3342] p-5 space-y-4 shadow-2xl"
               onClick={(e) => e.stopPropagation()}
             >
               <div className="flex items-center justify-between">

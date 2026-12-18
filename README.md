@@ -44,7 +44,7 @@ Editing a NUX Trident normally needs a computer. Trident Tweaker lets guitarists
 ## Install (Android)
 
 1. Download the APK from the [latest release](../../releases/latest):
-   - **Universal (Recommended for most users):** [`TridentTweaker-0.1.2-beta-universal.apk`](../../releases/latest/download/TridentTweaker-0.1.2-beta-universal.apk)
+   - **Universal (Recommended for most users):** [`TridentTweaker-0.1.3-beta-universal.apk`](../../releases/latest/download/TridentTweaker-0.1.3-beta-universal.apk)
    - **Slim ABI-specific builds:** `arm64-v8a` (most modern phones), `armeabi-v7a`, `x86`, `x86_64`
 2. Open it on your device and allow "Install unknown apps" for your browser or file manager when asked.
 3. Plug the Trident into your phone or tablet with a USB-C OTG cable, power the unit on, and open the app.

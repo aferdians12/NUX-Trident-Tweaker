@@ -51,6 +51,9 @@ class MainActivity : TauriActivity() {
     super.onWebViewCreate(webView)
     appWebView = webView
     webView.setBackgroundColor(Color.parseColor("#111419"))
+    // Clamp WebView textZoom so enlarged Android system fonts stay readable without breaking tight layouts
+    val clampedTextZoom = (resources.configuration.fontScale * 100f).toInt().coerceIn(85, 115)
+    webView.settings.textZoom = clampedTextZoom
     WebView.setWebContentsDebuggingEnabled(true)
     val b = TridentAndroidBridge(this, webView)
     bridge = b

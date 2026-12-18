@@ -70,12 +70,12 @@ export const CommunityAuthModal: React.FC<CommunityAuthModalProps> = ({
       aria-modal="true"
       aria-label="Sign in to Community Presets"
       data-testid="community-auth-modal"
-      className="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4"
+      className="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-3"
       onMouseDown={(e) => {
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="w-full max-w-md rounded-2xl bg-[#141821] border border-white/[0.12] shadow-2xl overflow-hidden text-xs text-[#E2E8F0]">
+      <div className="w-[min(calc(100%-24px),460px)] max-h-[90dvh] overflow-y-auto rounded-2xl bg-[#141821] border border-white/[0.12] shadow-2xl text-xs text-[#E2E8F0]">
         <div className="px-5 py-3.5 bg-[#1B202C] border-b border-white/[0.08] flex items-center justify-between">
           <div className="flex items-center gap-2">
             <LogIn className="w-4 h-4 text-sky-400" />

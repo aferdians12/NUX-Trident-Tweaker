@@ -150,7 +150,7 @@ export const NotificationsBell: React.FC<NotificationsBellProps> = ({ compact = 
           onClick={() => setOpen(false)}
         >
           <div
-            className="w-full max-w-md max-h-[80vh] flex flex-col rounded-xl bg-[#161B23] border border-[#2B3342] shadow-2xl overflow-hidden"
+            className="w-[min(calc(100%-24px),460px)] max-h-[85dvh] flex flex-col rounded-xl bg-[#161B23] border border-[#2B3342] shadow-2xl overflow-hidden"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between px-4 py-3 border-b border-[#262E3D]">

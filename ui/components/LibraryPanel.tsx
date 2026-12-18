@@ -212,35 +212,35 @@ export const LibraryPanel: React.FC = () => {
   };
 
   return (
-    <main className="flex-1 min-h-0 overflow-y-auto bg-[#111419]">
+    <main className="flex-1 min-h-0 w-full max-w-full overflow-y-auto overflow-x-hidden bg-[#111419]">
       {/* Sticky Top Tab Bar */}
-      <div className="sticky top-0 z-20 bg-[#111419]/95 backdrop-blur-md border-b border-white/[0.08] px-4 md:px-5 py-2.5">
-        <div className="max-w-5xl mx-auto flex items-center justify-center sm:justify-start">
-          <div className="inline-flex rounded-lg bg-[#161B23] border border-[#28303E] p-1 min-w-0">
+      <div className="sticky top-0 z-20 w-full bg-[#111419]/95 backdrop-blur-md border-b border-white/[0.08] px-3 sm:px-4 md:px-5 py-2.5">
+        <div className="max-w-5xl w-full mx-auto flex items-center justify-center sm:justify-start">
+          <div className="w-full sm:w-auto grid grid-cols-2 rounded-lg bg-[#161B23] border border-[#28303E] p-1 gap-1 min-w-0">
             <button
               type="button"
               onClick={() => setActiveTab("saved")}
-              className={`flex items-center gap-1 px-3 py-1.5 rounded-md text-xs font-medium whitespace-nowrap transition-colors ${
+              className={`min-w-0 flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-md text-xs font-medium text-center leading-tight transition-colors ${
                 activeTab === "saved"
                   ? "bg-[#3B82F6] text-white shadow-sm"
                   : "text-[#94A3B8] hover:text-[#E2E8F0]"
               }`}
             >
               <Bookmark className="w-3.5 h-3.5 shrink-0" />
-              <span>{isId ? "Preset Tersimpan" : "Saved Presets"}</span>
+              <span className="break-words">{isId ? "Preset Tersimpan" : "Saved Presets"}</span>
             </button>
             <button
               type="button"
               onClick={() => setActiveTab("community")}
-              className={`flex items-center gap-1 px-3 py-1.5 rounded-md text-xs font-medium whitespace-nowrap transition-colors ${
+              className={`min-w-0 flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-md text-xs font-medium text-center leading-tight transition-colors ${
                 activeTab === "community"
                   ? "bg-[#3B82F6] text-white shadow-sm"
                   : "text-[#94A3B8] hover:text-[#E2E8F0]"
               }`}
             >
               <Globe className="w-3.5 h-3.5 shrink-0" />
-              <span>Community</span>
-              <span className="px-1 py-0.2 rounded bg-amber-500/20 border border-amber-400/40 text-[9px] font-bold tracking-wider text-amber-200">
+              <span className="break-words">Community</span>
+              <span className="px-1 py-0.2 rounded bg-amber-500/20 border border-amber-400/40 text-[9px] font-bold tracking-wider text-amber-200 shrink-0">
                 BETA
               </span>
             </button>
@@ -248,7 +248,7 @@ export const LibraryPanel: React.FC = () => {
         </div>
       </div>
 
-      <div className="max-w-5xl mx-auto p-4 md:p-5 space-y-4">
+      <div className="max-w-5xl w-full mx-auto p-3 sm:p-4 md:p-5 space-y-4">
 
         {activeTab === "community" ? (
           <CommunityPresetsTab
@@ -261,19 +261,19 @@ export const LibraryPanel: React.FC = () => {
           <>
         {/* Header */}
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <h1 className="text-lg font-semibold text-[#F1F5F9] flex items-center gap-2">
-              <Bookmark className="w-5 h-5 text-amber-400" />
-              <span>{isId ? "Daftar Preset & Riwayat Versi" : "Preset Library & Version History"}</span>
+          <div className="min-w-0">
+            <h1 className="text-lg font-semibold text-[#F1F5F9] flex items-center gap-2 flex-wrap">
+              <Bookmark className="w-5 h-5 text-amber-400 shrink-0" />
+              <span className="break-words">{isId ? "Daftar Preset & Riwayat Versi" : "Preset Library & Version History"}</span>
             </h1>
-            <p className="text-xs text-[#94A3B8] mt-0.5">
+            <p className="text-xs text-[#94A3B8] mt-0.5 break-words">
               {isId
                 ? "Kelola favorit, tag, riwayat versi, dan bundle JSON untuk dibagikan."
                 : "Organize favorites, tags, version snapshots, and shareable JSON bundles."}
             </p>
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
             <button
               type="button"
               onClick={() => handleExportAll()}
@@ -305,9 +305,9 @@ export const LibraryPanel: React.FC = () => {
         </div>
 
         {notice && (
-          <div className="px-3.5 py-2 rounded-lg bg-emerald-500/12 border border-emerald-500/30 text-xs text-emerald-200 flex items-center justify-between">
-            <span>{notice}</span>
-            <button type="button" onClick={() => setNotice(null)} className="underline">
+          <div className="px-3.5 py-2 rounded-lg bg-emerald-500/12 border border-emerald-500/30 text-xs text-emerald-200 flex flex-wrap items-center justify-between gap-2">
+            <span className="min-w-0 break-words">{notice}</span>
+            <button type="button" onClick={() => setNotice(null)} className="underline shrink-0">
               Dismiss
             </button>
           </div>
@@ -370,7 +370,7 @@ export const LibraryPanel: React.FC = () => {
 
         {/* Filter Bar */}
         <div className="flex flex-wrap items-center gap-2">
-          <div className="relative flex-1 min-w-48">
+          <div className="relative flex-1 min-w-[140px] w-full sm:w-auto">
             <Search className="w-3.5 h-3.5 text-[#64748B] absolute left-2.5 top-2.5" />
             <input
               type="text"
@@ -429,8 +429,8 @@ export const LibraryPanel: React.FC = () => {
                 data-testid="library-entry-card"
                 className="p-3.5 rounded-xl bg-[#161B22] border border-[#262E3B] space-y-2.5"
               >
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <div className="flex items-center gap-2">
+                <div className="flex flex-wrap items-center justify-between gap-2 min-w-0">
+                  <div className="flex flex-wrap items-center gap-2 min-w-0 flex-1">
                     <button
                       type="button"
                       aria-label={`Toggle favorite for ${entry.name}`}
@@ -438,7 +438,7 @@ export const LibraryPanel: React.FC = () => {
                         library.toggleFavorite(entry.id);
                         refresh();
                       }}
-                      className="text-[#64748B] hover:text-amber-400"
+                      className="text-[#64748B] hover:text-amber-400 shrink-0"
                     >
                       <Star
                         className={`w-4 h-4 ${
@@ -446,13 +446,13 @@ export const LibraryPanel: React.FC = () => {
                         }`}
                       />
                     </button>
-                    <span className="text-sm font-semibold text-[#F1F5F9]">
+                    <span className="text-sm font-semibold text-[#F1F5F9] break-words min-w-0">
                       {entry.name}
                     </span>
-                    <span className="text-[11px] font-mono text-[#8E98A8]">
+                    <span className="text-[11px] font-mono text-[#8E98A8] shrink-0">
                       v{entry.versions.length}
                     </span>
-                    <div className="flex flex-wrap gap-1">
+                    <div className="flex flex-wrap gap-1 min-w-0">
                       {entry.tags.map((t) => (
                         <span
                           key={t}

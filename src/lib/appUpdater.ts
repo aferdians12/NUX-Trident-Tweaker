@@ -1,4 +1,4 @@
-export const CURRENT_APP_VERSION = "0.1.2-beta";
+export const CURRENT_APP_VERSION = "0.1.3-beta";
 
 const GITHUB_LATEST_RELEASE_URL =
   "https://api.github.com/repos/aferdians12/NUX-Trident-Tweaker/releases/latest";
