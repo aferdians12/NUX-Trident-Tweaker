@@ -9,11 +9,10 @@ import {
   Volume2,
 } from "lucide-react";
 import { useShallow } from "zustand/react/shallow";
-import { getPlatformFlags } from "@config/platform.android";
 import { useViewportMode } from "@ui/hooks/useViewportMode";
 import { useEditorStore } from "@ui/store/useEditorStore";
 
-type ViewId = "editor" | "tone-match" | "research" | "closed-loop" | "chat" | "library" | "nam";
+type ViewId = "editor" | "tone-match" | "closed-loop" | "chat" | "library" | "nam";
 
 interface NavItem {
   id: ViewId;
@@ -25,7 +24,6 @@ interface NavItem {
 
 export const MobileBottomNav: React.FC = () => {
   const { mode } = useViewportMode();
-  const flags = getPlatformFlags();
 
   const {
     activeView,
@@ -50,8 +48,6 @@ export const MobileBottomNav: React.FC = () => {
   );
 
   if (mode !== "phone-portrait") return null;
-
-  const isAndroid = flags.target === "android";
 
   const items: NavItem[] = [
     { id: "editor", shortLabel: "Editor", ariaLabel: "Editor", icon: Sliders },
@@ -78,9 +74,6 @@ export const MobileBottomNav: React.FC = () => {
         ]
       : []),
     { id: "library", shortLabel: "Library", ariaLabel: "Library", icon: Bookmark },
-    ...(!isAndroid && flags.off.webResearch
-      ? [{ id: "research" as ViewId, shortLabel: "Research", ariaLabel: "Research", icon: Sliders }]
-      : []),
   ];
 
   return (

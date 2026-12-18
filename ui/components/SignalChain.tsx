@@ -53,7 +53,7 @@ export const SignalChain: React.FC = () => {
       toggleKeepAwake: s.toggleKeepAwake,
     }))
   );
-  const { mode, isTouchLayout } = useViewportMode();
+  const { mode, isTouchLayout, isPhone } = useViewportMode();
   const isPhonePortrait = mode === "phone-portrait";
   const isPhoneLandscape = mode === "phone-landscape";
   const displayPresetName = draftName ?? activePreset.name;
@@ -141,8 +141,8 @@ export const SignalChain: React.FC = () => {
           ? "px-2.5 pt-1 pb-1.5"
           : isPhonePortrait
             ? "px-2.5 pt-1.5 pb-2"
-            : "px-5 pt-2.5 pb-3"
-      } bg-[#101217] border-b border-black/70 overflow-x-auto shrink-0`}
+            : "px-5 pt-2.5 pb-3 overflow-x-auto"
+      } bg-[#101217] border-b border-black/70 shrink-0`}
     >
       {/* Official Centered Warm Amber Preset Title ("01A Glassy Twin") + Stage Mode Controls */}
       <div className={`text-center ${isPhoneLandscape ? "mb-1" : isPhonePortrait ? "mb-1.5" : "mb-2"} flex flex-wrap items-center justify-center gap-2`}>
@@ -206,18 +206,26 @@ export const SignalChain: React.FC = () => {
         )}
       </div>
 
-      {/* Horizontal Glowing Cyan Signal Cable + 10 Hardware-Silhouette Blocks */}
+      {/* Glowing Cyan Signal Cable + 10 Hardware-Silhouette Blocks (2x5 grid on phone, 1x10 row on tablet/desktop) */}
       <div
         className={`relative w-full max-w-5xl mx-auto ${
-          isTouchLayout ? "min-w-max snap-x snap-mandatory px-1" : "min-w-[880px]"
+          isPhone ? "" : isTouchLayout ? "min-w-max snap-x snap-mandatory px-1" : "min-w-[880px]"
         }`}
       >
-        <div
-          aria-hidden="true"
-          className="signal-cable-line absolute left-3 right-3 top-[26px] h-[2px] rounded-full pointer-events-none"
-        />
+        {!isPhone && (
+          <div
+            aria-hidden="true"
+            className="signal-cable-line absolute left-3 right-3 top-[26px] h-[2px] rounded-full pointer-events-none"
+          />
+        )}
 
-        <div className="relative flex items-center justify-between gap-2">
+        <div
+          className={`relative ${
+            isPhone
+              ? "grid grid-cols-5 gap-x-1.5 gap-y-2"
+              : "flex items-center justify-between gap-2"
+          }`}
+        >
           {order.map((blockId, idx) => {
             const meta = BLOCK_CATALOG[blockId];
             const state = activePreset.blocks[blockId];
@@ -254,7 +262,7 @@ export const SignalChain: React.FC = () => {
                 onDragEnd={() => setDragIndex(null)}
                 className="group relative flex flex-col items-center gap-1 select-none"
               >
-                <div className="relative">
+                <div className={`relative ${isPhone ? "w-full" : ""}`}>
                   <button
                     type="button"
                     aria-pressed={isSelected}
@@ -264,12 +272,12 @@ export const SignalChain: React.FC = () => {
                     onKeyDown={(e) => handleKeyNav(e, idx, blockId)}
                     title={`${display.primaryName} — Click to edit, double-click or press B to bypass, drag to reorder`}
                     className={`rounded-lg border flex items-center justify-center transition-all snap-start ${
-                      stageMode
+                      isPhone
                         ? isPhoneLandscape
-                          ? "w-[82px] h-[50px]"
-                          : "w-[96px] h-[68px]"
-                        : isPhoneLandscape
-                          ? "w-[68px] h-[44px]"
+                          ? "w-full h-[42px]"
+                          : "w-full h-[50px]"
+                        : stageMode
+                          ? "w-[96px] h-[68px]"
                           : isTouchLayout
                             ? "w-[74px] h-[52px]"
                             : "w-[68px] h-[50px]"
@@ -296,14 +304,14 @@ export const SignalChain: React.FC = () => {
                     title={state.enabled ? `Bypass ${meta.fullName}` : `Enable ${meta.fullName}`}
                     onClick={() => toggleBlockEnabled(blockId)}
                     className={`absolute -top-1.5 -right-1.5 rounded-full border flex items-center justify-center transition-opacity disabled:opacity-40 ${
-                      isTouchLayout ? "w-7 h-7" : "w-4 h-4"
+                      isPhone ? "w-5 h-5" : isTouchLayout ? "w-7 h-7" : "w-4 h-4"
                     } ${
                       state.enabled
                         ? "bg-emerald-500 border-[#0D1016] text-[#08100C] opacity-90 group-hover:opacity-100"
                         : "bg-[#1E2430] border-white/20 text-[#94A3B8] opacity-85 group-hover:opacity-100"
                     }`}
                   >
-                    <Power className={isTouchLayout ? "w-3.5 h-3.5" : "w-2.5 h-2.5"} />
+                    <Power className={isPhone ? "w-2.5 h-2.5" : isTouchLayout ? "w-3.5 h-3.5" : "w-2.5 h-2.5"} />
                   </button>
                 </div>
 

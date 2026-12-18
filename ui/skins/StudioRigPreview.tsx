@@ -119,11 +119,11 @@ export const StudioRigPreview: React.FC<StudioRigPreviewProps> = ({
   };
 
   return (
-    <div className="relative flex flex-col items-end select-none">
+    <div className="relative flex flex-col items-center lg:items-end w-full lg:w-auto select-none">
       <svg
         ref={svgRef}
         viewBox="0 0 320 220"
-        className="w-[270px] sm:w-[300px] h-auto drop-shadow-[0_18px_28px_rgba(0,0,0,0.75)]"
+        className="w-full max-w-[225px] sm:max-w-[300px] h-auto drop-shadow-[0_18px_28px_rgba(0,0,0,0.75)]"
         role="img"
         aria-label={`Studio rig preview: ${ampDisplayName} head over ${cabDisplayName} cabinet with ${micLabel} microphone`}
       >
@@ -332,9 +332,37 @@ export const StudioRigPreview: React.FC<StudioRigPreviewProps> = ({
         </g>
       </svg>
 
-      {/* Plain-text real gear identity caption under the rig (never inside artwork) */}
-      <div className="text-[10px] text-[#CBD5E1]/85 bg-black/45 px-2.5 py-1 rounded border border-white/[0.08] -mt-1">
-        {ampDisplayName} → {cabDisplayName} ({micLabel})
+      {/* Plain-text real gear identity caption + easy tap mic position controls */}
+      <div className="flex flex-wrap items-center justify-center gap-2 -mt-1">
+        <div className="text-[10px] text-[#CBD5E1]/90 bg-black/45 px-2.5 py-1 rounded border border-white/[0.08]">
+          {ampDisplayName} → {cabDisplayName} ({micLabel})
+        </div>
+        {onChangeMicPosition && (
+          <div
+            role="group"
+            aria-label="Mic position"
+            className="inline-flex items-center rounded-lg bg-[#10141D] border border-white/[0.1] p-0.5 text-[10px]"
+          >
+            {[
+              { val: 0, label: "Edge" },
+              { val: 1, label: "Mid" },
+              { val: 2, label: "Center" },
+            ].map((opt) => (
+              <button
+                key={opt.val}
+                type="button"
+                onClick={() => onChangeMicPosition(opt.val)}
+                className={`min-h-[28px] px-2 rounded-md font-medium transition-colors ${
+                  resolvedPos === opt.val
+                    ? "bg-sky-500/25 text-sky-200 border border-sky-400/40"
+                    : "text-[#94A3B8] hover:text-white border border-transparent"
+                }`}
+              >
+                {opt.label}
+              </button>
+            ))}
+          </div>
+        )}
       </div>
     </div>
   );

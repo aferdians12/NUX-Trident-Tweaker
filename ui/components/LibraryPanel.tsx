@@ -1,27 +1,41 @@
-import React, { useMemo, useRef, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
 import {
   Bookmark,
   Copy,
   Download,
   FolderOpen,
+  Globe,
   History,
   Plus,
   Search,
+  Share2,
   Star,
   Tag,
   Trash2,
   Upload,
 } from "lucide-react";
-import { LibraryEntry, PresetLibraryStore } from "@core/index";
+import { LibraryEntry, Preset, PresetLibraryStore } from "@core/index";
 import { useEditorStore } from "@ui/store/useEditorStore";
+import { CommunityPreset, getSession } from "../../src/lib/communityApi";
+import { supabase } from "../../src/lib/supabase";
+import { CommunityAuthModal } from "./community/CommunityAuthModal";
+import { CommunityPresetsTab } from "./community/CommunityPresetsTab";
+import { ShareCommunityModal } from "./community/ShareCommunityModal";
 
 export const LibraryPanel: React.FC = () => {
-  const { activePreset, applyGeneratedPreset } = useEditorStore();
+  const {
+    activePreset,
+    applyGeneratedPreset,
+    requestExternalPresetApply,
+    libraryTab: activeTab,
+    setLibraryTab: setActiveTab,
+  } = useEditorStore();
   const storeRef = useRef<PresetLibraryStore | null>(null);
   if (!storeRef.current) {
     storeRef.current = new PresetLibraryStore({ persist: true });
   }
   const library = storeRef.current;
+  const isId = useEditorStore((s) => s.language === "id");
 
   const [revision, setRevision] = useState(0);
   const [searchQuery, setSearchQuery] = useState("");
@@ -35,7 +49,77 @@ export const LibraryPanel: React.FC = () => {
   const [notice, setNotice] = useState<string | null>(null);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
 
+  const [sharePreset, setSharePreset] = useState<Preset | null>(null);
+  const [pendingSharePreset, setPendingSharePreset] = useState<Preset | null>(null);
+  const [authModalOpen, setAuthModalOpen] = useState(false);
+  const [defaultAuthorName, setDefaultAuthorName] = useState<string>("");
+  const [communityRefreshKey, setCommunityRefreshKey] = useState(0);
+
   const fileInputRef = useRef<HTMLInputElement | null>(null);
+
+  useEffect(() => {
+    const {
+      data: { subscription },
+    } = supabase.auth.onAuthStateChange((_event, session) => {
+      if (session?.user) {
+        setAuthModalOpen(false);
+      }
+    });
+    return () => subscription.unsubscribe();
+  }, []);
+
+  const openShareForPreset = async (presetToShare: Preset) => {
+    const session = await getSession();
+    if (!session) {
+      setPendingSharePreset(presetToShare);
+      setAuthModalOpen(true);
+      return;
+    }
+    const name =
+      (session.user.user_metadata?.full_name as string | undefined) ||
+      session.user.email?.split("@")[0] ||
+      "";
+    setDefaultAuthorName(name);
+    setSharePreset(presetToShare);
+  };
+
+  const handleLoadCommunityPreset = (presetData: Preset, loadedIrName?: string) => {
+    const nextPreset: Preset = loadedIrName
+      ? {
+          ...presetData,
+          irName: loadedIrName,
+          blocks: {
+            ...presetData.blocks,
+            CAB: {
+              ...presetData.blocks.CAB,
+              modelId: 29,
+            },
+          },
+        }
+      : presetData;
+    requestExternalPresetApply({
+      preset: nextPreset,
+      sourceLabel: "Community",
+      writeToDevice: false,
+    });
+    setNotice(
+      loadedIrName
+        ? `Ready to load community preset "${nextPreset.name}" with IR "${loadedIrName}".`
+        : `Ready to load community preset "${nextPreset.name}".`
+    );
+  };
+
+  const handleSaveCommunityCopy = (item: CommunityPreset) => {
+    const presetData = item.preset_data as unknown as Preset;
+    library.savePreset({
+      name: item.title || presetData.name,
+      preset: presetData,
+      tags: [item.genre.toLowerCase(), "community"],
+      notes: item.description || `Shared by ${item.author_name}`,
+    });
+    refresh();
+    setNotice(`Saved a copy of "${item.title}" to Saved Presets.`);
+  };
 
   const entries = useMemo(() => {
     void revision;
@@ -128,17 +212,64 @@ export const LibraryPanel: React.FC = () => {
   };
 
   return (
-    <main className="flex-1 min-h-0 overflow-y-auto p-4 md:p-5 bg-[#111419]">
-      <div className="max-w-5xl mx-auto space-y-4">
+    <main className="flex-1 min-h-0 overflow-y-auto bg-[#111419]">
+      {/* Sticky Top Tab Bar */}
+      <div className="sticky top-0 z-20 bg-[#111419]/95 backdrop-blur-md border-b border-white/[0.08] px-4 md:px-5 py-2.5">
+        <div className="max-w-5xl mx-auto flex items-center justify-center sm:justify-start">
+          <div className="inline-flex rounded-lg bg-[#161B23] border border-[#28303E] p-1 min-w-0">
+            <button
+              type="button"
+              onClick={() => setActiveTab("saved")}
+              className={`flex items-center gap-1 px-3 py-1.5 rounded-md text-xs font-medium whitespace-nowrap transition-colors ${
+                activeTab === "saved"
+                  ? "bg-[#3B82F6] text-white shadow-sm"
+                  : "text-[#94A3B8] hover:text-[#E2E8F0]"
+              }`}
+            >
+              <Bookmark className="w-3.5 h-3.5 shrink-0" />
+              <span>{isId ? "Preset Tersimpan" : "Saved Presets"}</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => setActiveTab("community")}
+              className={`flex items-center gap-1 px-3 py-1.5 rounded-md text-xs font-medium whitespace-nowrap transition-colors ${
+                activeTab === "community"
+                  ? "bg-[#3B82F6] text-white shadow-sm"
+                  : "text-[#94A3B8] hover:text-[#E2E8F0]"
+              }`}
+            >
+              <Globe className="w-3.5 h-3.5 shrink-0" />
+              <span>Community</span>
+              <span className="px-1 py-0.2 rounded bg-amber-500/20 border border-amber-400/40 text-[9px] font-bold tracking-wider text-amber-200">
+                BETA
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div className="max-w-5xl mx-auto p-4 md:p-5 space-y-4">
+
+        {activeTab === "community" ? (
+          <CommunityPresetsTab
+            key={communityRefreshKey}
+            onLoadPreset={handleLoadCommunityPreset}
+            onSaveCopy={handleSaveCommunityCopy}
+            onShareActive={() => void openShareForPreset(activePreset)}
+          />
+        ) : (
+          <>
         {/* Header */}
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <h1 className="text-lg font-semibold text-[#F1F5F9] flex items-center gap-2">
               <Bookmark className="w-5 h-5 text-amber-400" />
-              <span>Preset Library &amp; Version History</span>
+              <span>{isId ? "Daftar Preset & Riwayat Versi" : "Preset Library & Version History"}</span>
             </h1>
             <p className="text-xs text-[#94A3B8] mt-0.5">
-              Organize favorites, tags, version snapshots, and shareable JSON bundles.
+              {isId
+                ? "Kelola favorit, tag, riwayat versi, dan bundle JSON untuk dibagikan."
+                : "Organize favorites, tags, version snapshots, and shareable JSON bundles."}
             </p>
           </div>
 
@@ -360,6 +491,15 @@ export const LibraryPanel: React.FC = () => {
                     </button>
                     <button
                       type="button"
+                      onClick={() => void openShareForPreset(entry.preset)}
+                      title="Share to Community"
+                      className="px-2 py-1 rounded bg-[#1F2633] hover:bg-[#283142] border border-[#323C4D] text-[#93C5FD] flex items-center gap-1"
+                    >
+                      <Share2 className="w-3.5 h-3.5" />
+                      <span>Share</span>
+                    </button>
+                    <button
+                      type="button"
                       onClick={() => void handleCopyShareJson(entry)}
                       title="Copy Share JSON"
                       className="px-2 py-1 rounded bg-[#1F2633] hover:bg-[#283142] border border-[#323C4D] text-[#CBD5E1]"
@@ -433,7 +573,37 @@ export const LibraryPanel: React.FC = () => {
             ))}
           </div>
         )}
+          </>
+        )}
       </div>
+
+      <ShareCommunityModal
+        open={Boolean(sharePreset)}
+        preset={sharePreset}
+        defaultAuthorName={defaultAuthorName}
+        onClose={() => setSharePreset(null)}
+        onPublished={() => {
+          setSharePreset(null);
+          setCommunityRefreshKey((k) => k + 1);
+          setActiveTab("community");
+          setNotice("Preset published to Community!");
+        }}
+      />
+
+      <CommunityAuthModal
+        open={authModalOpen}
+        onClose={() => {
+          setAuthModalOpen(false);
+          setPendingSharePreset(null);
+        }}
+        onAuthenticated={() => {
+          if (pendingSharePreset) {
+            const next = pendingSharePreset;
+            setPendingSharePreset(null);
+            void openShareForPreset(next);
+          }
+        }}
+      />
     </main>
   );
 };

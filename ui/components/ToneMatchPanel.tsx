@@ -24,7 +24,7 @@ import { useGuitarStore } from "../state/guitarStore";
 import { applyGuitarCompensation } from "../../matching/guitar/compensate";
 
 export const ToneMatchPanel: React.FC = () => {
-  const { activeSlot, connected, readOnly, applyGeneratedPreset } = useEditorStore();
+  const { activeSlot, connected, readOnly, requestExternalPresetApply } = useEditorStore();
   const { activeGuitar, applyCompensation } = useGuitarStore();
   const fileInputRef = useRef<HTMLInputElement>(null);
 
@@ -230,7 +230,13 @@ export const ToneMatchPanel: React.FC = () => {
               <div className="flex items-center gap-2">
                 <button
                   type="button"
-                  onClick={() => applyGeneratedPreset(match.preset, false)}
+                  onClick={() =>
+                    requestExternalPresetApply({
+                      preset: match.preset,
+                      sourceLabel: "Tone Match",
+                      writeToDevice: false,
+                    })
+                  }
                   className="px-3 py-2 rounded-md bg-[#232A36] hover:bg-[#2C3545] border border-[#364152] text-xs font-semibold text-[#F1F5F9] flex items-center gap-1.5"
                 >
                   <Sliders className="w-3.5 h-3.5 text-amber-400" />
@@ -244,7 +250,13 @@ export const ToneMatchPanel: React.FC = () => {
                       ? "Hardware is in Phase A Read-Only mode"
                       : "Apply preset and save to active slot (auto-backs up previous slot first)"
                   }
-                  onClick={() => applyGeneratedPreset(match.preset, true)}
+                  onClick={() =>
+                    requestExternalPresetApply({
+                      preset: match.preset,
+                      sourceLabel: "Tone Match",
+                      writeToDevice: true,
+                    })
+                  }
                   className="px-3.5 py-2 rounded-md bg-amber-500 hover:bg-amber-400 text-[#111419] text-xs font-semibold flex items-center gap-1.5 disabled:opacity-40 disabled:cursor-not-allowed"
                 >
                   <Send className="w-3.5 h-3.5" />

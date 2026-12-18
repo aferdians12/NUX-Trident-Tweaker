@@ -82,7 +82,7 @@ export const LightMatchTonePanel: React.FC<LightMatchTonePanelProps> = ({
   guitarGateEnabled = true,
 }) => {
   const isAndroid = getPlatformFlags().target === "android";
-  const { activePreset, applyGeneratedPreset } = useEditorStore();
+  const { activePreset, requestExternalPresetApply } = useEditorStore();
   const [entries, setEntries] = useState<LiteToneEntry[]>(cachedLitePack ?? []);
   const [loading, setLoading] = useState(!cachedLitePack);
   const [error, setError] = useState<string | null>(null);
@@ -134,7 +134,12 @@ export const LightMatchTonePanel: React.FC<LightMatchTonePanelProps> = ({
         next.blocks.AMP.params.knob3 = Math.max(0, Math.min(100, next.blocks.AMP.params.knob3 + c.gainDelta));
       }
     }
-    await applyGeneratedPreset(next, true, true);
+    requestExternalPresetApply({
+      preset: next,
+      sourceLabel: "Tone Match",
+      writeToDevice: true,
+      fromTweaker: true,
+    });
   };
 
   return (

@@ -27,8 +27,9 @@ Editing a NUX Trident normally needs a computer. Trident Tweaker lets guitarists
 - Preset list and switching, rename, save to slot, undo/redo, "Unsaved changes" state.
 - Automatic backup before every write, plus manual backup and restore.
 - Reconnect handling: unplug the cable and a popup tells you; unsaved edits are kept as a local draft and never written to the device until you press Save.
-- Touch-first UI: large knobs, fine-adjust by long press, tap a value to type it, haptic tick per step, stage mode.
-- Beta extras: AI Chat tone tweaker (offline keyword mode or cloud), Tone Match with a small bundled band database, guitar-aware compensation.
+- Touch-first UI: large knobs, fine-adjust by long press, tap a value to type it, haptic tick per step, stage mode, English & Bahasa Indonesia UI.
+- **Community Presets (Beta)**: share & load community presets and custom IRs (`.wav` auto-trimmed & deduplicated), Google OAuth / Email sign-in, 1–5 star ratings, emoji reactions, threaded comment replies, and custom IR copyright agreement/reporting.
+- Beta extras (off by default, toggleable in Settings): AI Search (offline keyword mode or cloud) and Tone Match with guitar-aware compensation.
 
 ## Screenshots
 
@@ -36,9 +37,9 @@ Editing a NUX Trident normally needs a computer. Trident Tweaker lets guitarists
 |---|---|
 | <img src="docs/screenshots/01-connect.png" width="300"> | <img src="docs/screenshots/03-model-picker.png" width="300"> | <img 
 
-| Phone portrait | Phone landscape | Phone presets |
+| Phone portrait | Community Presets (Beta) | Phone landscape |
 |---|---|---|
-| <img src="docs/screenshots/05-editor-phone.png" width="200"> | <img src="docs/screenshots/07-editor-phone-landscape.png" width="320"> | <img src="docs/screenshots/06-presets-phone.png" width="200"> |
+| <img src="docs/screenshots/05-editor-phone.png" width="200"> | <img src="docs/screenshots/08-community-phone.png" width="200"> | <img src="docs/screenshots/07-editor-phone-landscape.png" width="320"> |
 
 ## Install (Android)
 

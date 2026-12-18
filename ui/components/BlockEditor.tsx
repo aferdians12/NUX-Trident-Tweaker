@@ -54,6 +54,8 @@ export const BlockEditor: React.FC = () => {
     beginnerHints,
     simpleView,
     stageLocked,
+    blockEditorOpen,
+    setBlockEditorOpen,
     canUndo,
     canRedo,
     undo,
@@ -75,6 +77,8 @@ export const BlockEditor: React.FC = () => {
       beginnerHints: s.beginnerHints,
       simpleView: s.simpleView,
       stageLocked: s.stageLocked,
+      blockEditorOpen: s.blockEditorOpen,
+      setBlockEditorOpen: s.setBlockEditorOpen,
       canUndo: s.past.length > 0,
       canRedo: s.future.length > 0,
       undo: s.undo,
@@ -96,6 +100,7 @@ export const BlockEditor: React.FC = () => {
   const [pasteDiffOpen, setPasteDiffOpen] = useState(false);
   const [irModalOpen, setIrModalOpen] = useState(false);
   const [droppedIrFile, setDroppedIrFile] = useState<File | null>(null);
+  const [detailsExpanded, setDetailsExpanded] = useState(false);
 
   // Reset transient panel state whenever patchRevision or selectedBlock changes
   useEffect(() => {
@@ -103,6 +108,7 @@ export const BlockEditor: React.FC = () => {
     setPickerOpen(false);
     setPickerSearch("");
     setCabMenuPos(null);
+    setDetailsExpanded(false);
   }, [patchRevision, selectedBlock]);
 
   const meta = BLOCK_CATALOG[selectedBlock];
@@ -218,15 +224,201 @@ export const BlockEditor: React.FC = () => {
 
   const studioAtmosphere = useMemo(() => getStudioAtmosphere(ampEntry), [ampEntry]);
 
+  const detailsCard = detailEntry ? (
+    <div
+      data-testid="model-details-panel"
+      className="rounded-xl bg-[#12151C]/90 backdrop-blur-md border border-white/[0.09] text-xs overflow-hidden"
+    >
+      <div className="px-3.5 py-2.5 flex items-center justify-between gap-2">
+        <button
+          type="button"
+          data-testid="model-details-toggle"
+          aria-expanded={detailsExpanded || Boolean(inspectedEntry)}
+          onClick={() => setDetailsExpanded((v) => !v)}
+          className="flex-1 min-w-0 flex items-center justify-between gap-2 text-left"
+        >
+          <div className="flex items-center gap-2 min-w-0">
+            <BookOpen className="w-3.5 h-3.5 text-amber-400 shrink-0" />
+            <span className="font-semibold text-[#F1F5F9] truncate">
+              Model Details: {detailDisplay.primaryName}
+            </span>
+          </div>
+          <ChevronDown
+            className={`w-4 h-4 text-[#94A3B8] shrink-0 transition-transform ${
+              detailsExpanded || inspectedEntry ? "rotate-180" : ""
+            }`}
+          />
+        </button>
+        {inspectedEntry &&
+          inspectedEntry.blockId === selectedBlock &&
+          inspectedEntry.modelId !== blockState.modelId && (
+            <button
+              type="button"
+              onClick={() => setInspectedEntry(null)}
+              className="text-[11px] text-[#94A3B8] hover:text-white flex items-center gap-1 shrink-0"
+            >
+              <X className="w-3 h-3" />
+              <span>Active</span>
+            </button>
+          )}
+      </div>
+
+      {(detailsExpanded || Boolean(inspectedEntry)) && (
+        <div className="px-3.5 pb-3 pt-2 border-t border-white/[0.07] grid grid-cols-1 md:grid-cols-2 gap-3">
+          <div className="space-y-1.5">
+            <div className="text-[#94A3B8] text-[11px]">{detailDisplay.secondaryLine}</div>
+            <div className="text-[#CBD5E1]">
+              <span className="text-[#8A94A6]">Era:</span> {detailEntry.era} ·{" "}
+              <span className="text-[#8A94A6]">Type:</span>{" "}
+              <span className="capitalize">{detailEntry.type}</span>
+            </div>
+            <div className="flex flex-wrap gap-1.5">
+              {detailEntry.genre.map((g) => (
+                <span
+                  key={g}
+                  className="px-2 py-0.5 rounded-full bg-white/[0.05] border border-white/[0.08] text-[10px] text-[#CBD5E1]"
+                >
+                  {g}
+                </span>
+              ))}
+            </div>
+            <div className="text-[11px] text-[#94A3B8]">
+              <span className="text-[#E2E8F0] font-medium">
+                Controls ({detailParams.length}):
+              </span>{" "}
+              {detailParams.map((p) => p.label).join(", ")}
+            </div>
+          </div>
+
+          <div className="space-y-1">
+            <div className="text-[11px] font-medium text-[#94A3B8] flex items-center gap-1.5">
+              <Users className="w-3.5 h-3.5 text-sky-400" />
+              <span>Notable Users</span>
+            </div>
+            <div className="text-[#CBD5E1]">
+              {detailEntry.knownUsers.length > 0
+                ? detailEntry.knownUsers.join(", ")
+                : "No specific artist reference listed for this model."}
+            </div>
+          </div>
+        </div>
+      )}
+    </div>
+  ) : null;
+
+  const modelPickerNode = pickerOpen ? (
+    <div
+      data-testid="searchable-model-picker"
+      className={
+        isTouchDevice
+          ? "fixed inset-0 z-50 bg-[#12161E] flex flex-col p-3.5 space-y-2.5"
+          : "absolute right-0 mt-1.5 w-80 sm:w-96 rounded-xl bg-[#161B24]/98 backdrop-blur-xl border border-white/[0.12] shadow-[0_24px_60px_rgba(0,0,0,0.75)] z-50 p-2.5 space-y-2"
+      }
+    >
+      {isTouchDevice && (
+        <div className="flex items-center justify-between pb-1 border-b border-white/[0.08]">
+          <span className="text-sm font-semibold text-[#F8FAFC]">
+            Select {meta.fullName} Model
+          </span>
+          <button
+            type="button"
+            aria-label="Close model picker"
+            onClick={() => setPickerOpen(false)}
+            className="min-w-[44px] min-h-[44px] rounded-lg flex items-center justify-center text-[#94A3B8] hover:text-white hover:bg-white/[0.08]"
+          >
+            <X className="w-5 h-5" />
+          </button>
+        </div>
+      )}
+      <div className="relative shrink-0">
+        <Search className="w-3.5 h-3.5 text-[#64748B] absolute left-2.5 top-3" />
+        <input
+          type="text"
+          aria-label="Search models by real name, NUX name, brand, or alias"
+          value={pickerSearch}
+          onChange={(e) => setPickerSearch(e.target.value)}
+          placeholder="Search real name, NUX name, alias..."
+          autoFocus={!isTouchDevice}
+          className="w-full min-h-[44px] lg:min-h-0 pl-8 pr-2.5 py-2 rounded-lg bg-[#0D1016] border border-white/[0.08] text-xs text-[#F1F5F9] focus:outline-none focus:border-amber-400"
+        />
+      </div>
+
+      <div
+        className={`overflow-y-auto space-y-1 pr-0.5 ${
+          isTouchDevice ? "flex-1" : "max-h-72"
+        }`}
+      >
+        {filteredModels.length === 0 ? (
+          <div className="p-3 text-center text-xs text-[#64748B]">
+            No models match &ldquo;{pickerSearch}&rdquo;
+          </div>
+        ) : (
+          filteredModels.map((entry) => {
+            const fmt = formatGearDisplay(entry, namingMode);
+            const thumbSkin = resolveEffectiveSkin(entry);
+            const selected = entry.modelId === blockState.modelId;
+            return (
+              <div
+                key={entry.modelId}
+                className={`rounded-lg border flex items-center gap-1 transition-colors ${
+                  selected
+                    ? "bg-[#2B72C6]/25 border-[#2B72C6]"
+                    : "bg-white/[0.02] border-transparent hover:bg-white/[0.06]"
+                }`}
+              >
+                <button
+                  type="button"
+                  onClick={() => {
+                    void setBlockModel(selectedBlock, entry.modelId);
+                    setInspectedEntry(null);
+                    setPickerOpen(false);
+                    setPickerSearch("");
+                  }}
+                  className="flex-1 min-w-0 text-left p-2 flex items-center gap-2.5"
+                >
+                  <MiniSkinThumbnail skin={thumbSkin} className="w-9 h-6" />
+                  <div className="min-w-0 flex-1">
+                    <div className="flex items-center justify-between gap-1">
+                      <span className="text-xs font-semibold text-[#F1F5F9] truncate">
+                        {entry.modelId}. {fmt.primaryName}
+                      </span>
+                    </div>
+                    <div className="text-[10px] text-[#94A3B8] truncate">
+                      {fmt.secondaryLine}
+                    </div>
+                  </div>
+                </button>
+
+                <button
+                  type="button"
+                  aria-label={`View details for ${fmt.primaryName}`}
+                  title="View Model Details"
+                  onClick={() => {
+                    setInspectedEntry(entry);
+                    setPickerOpen(false);
+                  }}
+                  className="p-2 mr-1 rounded text-[#8A94A6] hover:text-amber-300 hover:bg-white/[0.08] shrink-0"
+                >
+                  <Info className="w-3.5 h-3.5" />
+                </button>
+              </div>
+            );
+          })
+        )}
+      </div>
+    </div>
+  ) : null;
+
   return (
     <section
       aria-label={`${meta.fullName} editor`}
       className="flex-1 min-w-0 overflow-y-auto transition-colors duration-300 motion-reduce:transition-none"
-      style={{ background: isPhone || simpleView ? "#12151C" : studioAtmosphere.wallBg }}
+      style={{ background: simpleView ? "#12151C" : studioAtmosphere.wallBg }}
     >
       <div className="relative min-h-full flex flex-col">
-        {!isPhone && !simpleView && <StudioBackdropOverlay atmosphere={studioAtmosphere} />}
-      {/* Upper Studio Wall: Model Header + Wide Control Faceplate */}
+        {!simpleView && <StudioBackdropOverlay atmosphere={studioAtmosphere} />}
+      {/* Upper Studio Wall (desktop/tablet inline; on phone hidden until user taps a block or amp/cab) */}
+      {!isPhone && (
       <div className="relative z-10 px-3 lg:px-5 pt-3 lg:pt-4 pb-4 lg:pb-5 max-w-5xl w-full mx-auto space-y-3 lg:space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-2.5 lg:gap-3">
           <div className="flex items-center gap-2.5 lg:gap-3 min-w-0">
@@ -309,108 +501,7 @@ export const BlockEditor: React.FC = () => {
                 </button>
               )}
 
-              {pickerOpen && (
-                <div
-                  data-testid="searchable-model-picker"
-                  className={
-                    isTouchDevice
-                      ? "fixed inset-0 z-50 bg-[#12161E] flex flex-col p-3.5 space-y-2.5"
-                      : "absolute right-0 mt-1.5 w-80 sm:w-96 rounded-xl bg-[#161B24]/98 backdrop-blur-xl border border-white/[0.12] shadow-[0_24px_60px_rgba(0,0,0,0.75)] z-50 p-2.5 space-y-2"
-                  }
-                >
-                  {isTouchDevice && (
-                    <div className="flex items-center justify-between pb-1 border-b border-white/[0.08]">
-                      <span className="text-sm font-semibold text-[#F8FAFC]">
-                        Select {meta.fullName} Model
-                      </span>
-                      <button
-                        type="button"
-                        aria-label="Close model picker"
-                        onClick={() => setPickerOpen(false)}
-                        className="min-w-[44px] min-h-[44px] rounded-lg flex items-center justify-center text-[#94A3B8] hover:text-white hover:bg-white/[0.08]"
-                      >
-                        <X className="w-5 h-5" />
-                      </button>
-                    </div>
-                  )}
-                  <div className="relative shrink-0">
-                    <Search className="w-3.5 h-3.5 text-[#64748B] absolute left-2.5 top-3" />
-                    <input
-                      type="text"
-                      aria-label="Search models by real name, NUX name, brand, or alias"
-                      value={pickerSearch}
-                      onChange={(e) => setPickerSearch(e.target.value)}
-                      placeholder="Search real name, NUX name, alias..."
-                      autoFocus={!isTouchDevice}
-                      className="w-full min-h-[44px] lg:min-h-0 pl-8 pr-2.5 py-2 rounded-lg bg-[#0D1016] border border-white/[0.08] text-xs text-[#F1F5F9] focus:outline-none focus:border-amber-400"
-                    />
-                  </div>
-
-                  <div
-                    className={`overflow-y-auto space-y-1 pr-0.5 ${
-                      isTouchDevice ? "flex-1" : "max-h-72"
-                    }`}
-                  >
-                    {filteredModels.length === 0 ? (
-                      <div className="p-3 text-center text-xs text-[#64748B]">
-                        No models match &ldquo;{pickerSearch}&rdquo;
-                      </div>
-                    ) : (
-                      filteredModels.map((entry) => {
-                        const fmt = formatGearDisplay(entry, namingMode);
-                        const thumbSkin = resolveEffectiveSkin(entry);
-                        const selected = entry.modelId === blockState.modelId;
-                        return (
-                          <div
-                            key={entry.modelId}
-                            className={`rounded-lg border flex items-center gap-1 transition-colors ${
-                              selected
-                                ? "bg-[#2B72C6]/25 border-[#2B72C6]"
-                                : "bg-white/[0.02] border-transparent hover:bg-white/[0.06]"
-                            }`}
-                          >
-                            <button
-                              type="button"
-                              onClick={() => {
-                                void setBlockModel(selectedBlock, entry.modelId);
-                                setInspectedEntry(null);
-                                setPickerOpen(false);
-                                setPickerSearch("");
-                              }}
-                              className="flex-1 min-w-0 text-left p-2 flex items-center gap-2.5"
-                            >
-                              <MiniSkinThumbnail skin={thumbSkin} className="w-9 h-6" />
-                              <div className="min-w-0 flex-1">
-                                <div className="flex items-center justify-between gap-1">
-                                  <span className="text-xs font-semibold text-[#F1F5F9] truncate">
-                                    {entry.modelId}. {fmt.primaryName}
-                                  </span>
-                                </div>
-                                <div className="text-[10px] text-[#94A3B8] truncate">
-                                  {fmt.secondaryLine}
-                                </div>
-                              </div>
-                            </button>
-
-                            <button
-                              type="button"
-                              aria-label={`View details for ${fmt.primaryName}`}
-                              title="View Model Details"
-                              onClick={() => {
-                                setInspectedEntry(entry);
-                                setPickerOpen(false);
-                              }}
-                              className="p-2 mr-1 rounded text-[#8A94A6] hover:text-amber-300 hover:bg-white/[0.08] shrink-0"
-                            >
-                              <Info className="w-3.5 h-3.5" />
-                            </button>
-                          </div>
-                        );
-                      })
-                    )}
-                  </div>
-                </div>
-              )}
+              {modelPickerNode}
             </div>
           )}
         </div>
@@ -423,26 +514,7 @@ export const BlockEditor: React.FC = () => {
           </div>
         )}
 
-        {/* Cab Status & Global Cab-Sim Routing Notice */}
-        {selectedBlock === "CAB" && (
-          <div
-            data-testid="cab-status-strip"
-            className={`px-3 py-2 rounded-lg border text-xs flex flex-wrap items-center justify-between gap-2 ${
-              blockState.enabled
-                ? "bg-emerald-500/10 border-emerald-500/30 text-emerald-100"
-                : "bg-amber-500/15 border-amber-500/40 text-amber-100"
-            }`}
-          >
-            <span className="font-semibold">
-              {blockState.enabled
-                ? "Cab: ON"
-                : "Cab: BYPASSED (cab edits are inaudible while bypassed — click Power On to enable)"}
-            </span>
-            <span className="text-[11px] opacity-85">
-              Note: Hardware global Cab Sim / Dry Out routing (0x14) can also bypass cab simulation on the unit.
-            </span>
-          </div>
-        )}
+        {/* Cab Status & Global Cab-Sim Routing Notice removed per user request */}
 
         {/* Wide Procedural Control Faceplate */}
         <SkinEnclosure
@@ -480,17 +552,20 @@ export const BlockEditor: React.FC = () => {
           }
         />
       </div>
+      )}
 
       {/* Lower Studio Hardwood Floor Stage: POWER AMP Tube Module + Live Studio Rig Preview + Model Details */}
       <div
-        className="relative z-10 flex-1 border-t border-black/60 px-5 py-5 transition-colors duration-300 motion-reduce:transition-none"
-        style={{ background: studioAtmosphere.floorBg }}
+        className={`relative z-10 flex-1 border-t border-black/60 ${
+          isPhone ? "px-3 py-1.5 flex flex-col justify-between" : "px-5 py-5"
+        } transition-colors duration-300 motion-reduce:transition-none`}
+        style={{ background: isPhone ? "transparent" : studioAtmosphere.floorBg }}
       >
-        <div className="max-w-5xl mx-auto space-y-5">
+        <div className="max-w-5xl mx-auto w-full space-y-2 lg:space-y-5">
           {/* Studio Floor Scene: Left POWER AMP Tube Unit + Right Amp/Cab/Mic Rig */}
-          <div className="flex flex-wrap items-end justify-between gap-6">
-            <div className="flex flex-col gap-3">
-              {(powerAmpParams.length > 0 || isAmpBlock) && (
+          <div className="flex flex-col lg:flex-row flex-wrap items-center lg:items-end justify-between gap-2 lg:gap-6">
+            {!isPhone && (powerAmpParams.length > 0 || isAmpBlock) && (
+              <div className="flex flex-col gap-3 w-full lg:w-auto items-center lg:items-start">
                 <PowerAmpModule
                   key={`poweramp:${blockState.modelId}:${patchRevision}`}
                   specs={powerAmpParams}
@@ -505,101 +580,178 @@ export const BlockEditor: React.FC = () => {
                     if (!stageLocked) void setParameter(selectedBlock, key, nextVal);
                   }}
                 />
-              )}
-            </div>
+              </div>
+            )}
 
-            {!isPhone && !simpleView && (
-              <StudioRigPreview
-                key={`rig:${activePreset.blocks.AMP.modelId}:${activePreset.blocks.CAB.modelId}:${patchRevision}`}
-                ampSkin={ampSkin}
-                cabSkin={cabSkin}
-                ampDisplayName={ampDisp}
-                cabDisplayName={cabDisp}
-                micLabel={micLabel}
-                micPositionLabel={micPosLabel}
-                micPosValue={activePreset.blocks.CAB.params.knob2 ?? 1}
-                onChangeMicPosition={(nextVal) => {
-                  if (!stageLocked) void setParameter("CAB", "knob2", nextVal);
-                }}
-                ampEnabled={activePreset.blocks.AMP.enabled}
-                cabEnabled={activePreset.blocks.CAB.enabled}
-                onSelectAmp={() => selectBlock("AMP")}
-                onSelectCab={() => selectBlock("CAB")}
-              />
+            {(!simpleView || isPhone) && (
+              <div className={isPhone ? "w-full flex flex-col items-center gap-1" : ""}>
+                {isPhone && (
+                  <div className="text-[10.5px] text-[#CBD5E1]/90 bg-black/45 px-2.5 py-0.5 rounded-full border border-white/[0.1]">
+                    Tap Amp, Cab, or any block above to edit
+                  </div>
+                )}
+                <StudioRigPreview
+                  key={`rig:${activePreset.blocks.AMP.modelId}:${activePreset.blocks.CAB.modelId}:${patchRevision}`}
+                  ampSkin={ampSkin}
+                  cabSkin={cabSkin}
+                  ampDisplayName={ampDisp}
+                  cabDisplayName={cabDisp}
+                  micLabel={micLabel}
+                  micPositionLabel={micPosLabel}
+                  micPosValue={activePreset.blocks.CAB.params.knob2 ?? 1}
+                  onChangeMicPosition={(nextVal) => {
+                    if (!stageLocked) void setParameter("CAB", "knob2", nextVal);
+                  }}
+                  ampEnabled={activePreset.blocks.AMP.enabled}
+                  cabEnabled={activePreset.blocks.CAB.enabled}
+                  onSelectAmp={() => selectBlock("AMP")}
+                  onSelectCab={() => selectBlock("CAB")}
+                />
+              </div>
             )}
           </div>
 
-          {/* Balanced 2-Column Model Details Card */}
-          {detailEntry && (
-            <div
-              data-testid="model-details-panel"
-              className="p-3.5 rounded-xl bg-[#12151C]/90 backdrop-blur-md border border-white/[0.09] space-y-2.5 text-xs"
-            >
-              <div className="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-white/[0.07]">
-                <div className="flex flex-wrap items-center gap-2">
-                  <BookOpen className="w-3.5 h-3.5 text-amber-400" />
-                  <span className="font-semibold text-[#F1F5F9]">
-                    Model Details: {detailDisplay.primaryName}
-                  </span>
-                  <span className="text-[#94A3B8]">{detailDisplay.secondaryLine}</span>
-                </div>
-
-                {inspectedEntry &&
-                  inspectedEntry.blockId === selectedBlock &&
-                  inspectedEntry.modelId !== blockState.modelId && (
-                    <button
-                      type="button"
-                      onClick={() => setInspectedEntry(null)}
-                      className="text-[11px] text-[#94A3B8] hover:text-white flex items-center gap-1"
-                    >
-                      <X className="w-3 h-3" />
-                      <span>Back to active model</span>
-                    </button>
-                  )}
-              </div>
-
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div className="space-y-1.5">
-                  <div className="text-[#CBD5E1]">
-                    <span className="text-[#8A94A6]">Era:</span> {detailEntry.era} ·{" "}
-                    <span className="text-[#8A94A6]">Type:</span>{" "}
-                    <span className="capitalize">{detailEntry.type}</span>
-                  </div>
-                  <div className="flex flex-wrap gap-1.5">
-                    {detailEntry.genre.map((g) => (
-                      <span
-                        key={g}
-                        className="px-2 py-0.5 rounded-full bg-white/[0.05] border border-white/[0.08] text-[10px] text-[#CBD5E1]"
-                      >
-                        {g}
-                      </span>
-                    ))}
-                  </div>
-                  <div className="text-[11px] text-[#94A3B8]">
-                    <span className="text-[#E2E8F0] font-medium">
-                      Controls ({detailParams.length}):
-                    </span>{" "}
-                    {detailParams.map((p) => p.label).join(", ")}
-                  </div>
-                </div>
-
-                <div className="space-y-1">
-                  <div className="text-[11px] font-medium text-[#94A3B8] flex items-center gap-1.5">
-                    <Users className="w-3.5 h-3.5 text-sky-400" />
-                    <span>Notable Users</span>
-                  </div>
-                  <div className="text-[#CBD5E1]">
-                    {detailEntry.knownUsers.length > 0
-                      ? detailEntry.knownUsers.join(", ")
-                      : "No specific artist reference listed for this model."}
-                  </div>
-                </div>
-              </div>
-            </div>
-          )}
+          {detailsCard}
         </div>
       </div>
       </div>
+
+      {/* Mobile On-Demand Block Settings Popup (triggered by tapping any block, Amp, or Cab) */}
+      {isPhone && blockEditorOpen && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label={`${meta.fullName} settings`}
+          data-testid="mobile-block-editor-popup"
+          className="fixed inset-0 z-40 bg-black/75 backdrop-blur-sm flex items-center justify-center p-2.5"
+          onMouseDown={(e) => {
+            if (e.target === e.currentTarget) setBlockEditorOpen(false);
+          }}
+        >
+          <div className="w-full max-w-lg max-h-[88dvh] flex flex-col rounded-2xl bg-[#131720] border border-white/[0.14] shadow-2xl overflow-hidden">
+            <div className="px-3.5 py-2.5 bg-[#1B202C] border-b border-white/[0.08] flex items-center justify-between gap-2 shrink-0">
+              <div className="flex items-center gap-2 min-w-0">
+                <span className="px-2 py-0.5 rounded bg-sky-500/20 border border-sky-400/35 text-[10px] font-bold text-sky-200 shrink-0">
+                  {selectedBlock === "NG" ? "NR" : meta.shortName}
+                </span>
+                <span className="text-xs font-semibold text-[#F8FAFC] truncate">
+                  {display.primaryName}
+                </span>
+              </div>
+              <button
+                type="button"
+                aria-label="Close block settings"
+                data-testid="close-block-popup-btn"
+                onClick={() => setBlockEditorOpen(false)}
+                className="min-w-[36px] min-h-[36px] rounded-lg flex items-center justify-center text-[#94A3B8] hover:text-white hover:bg-white/[0.08]"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+
+            <div className="flex-1 min-h-0 overflow-y-auto p-3 space-y-3">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <button
+                  type="button"
+                  disabled={stageLocked}
+                  onClick={() => toggleBlockEnabled(selectedBlock)}
+                  className={`min-h-[40px] px-3 py-1 rounded-full border text-xs font-semibold flex items-center gap-1.5 shrink-0 disabled:opacity-40 ${
+                    blockState.enabled
+                      ? "bg-emerald-500/15 border-emerald-500/35 text-emerald-300"
+                      : "bg-white/[0.04] border-white/[0.12] text-[#8A94A6]"
+                  }`}
+                >
+                  <Power className="w-3.5 h-3.5" />
+                  <span>{blockState.enabled ? "Active" : "Bypassed"}</span>
+                </button>
+
+                <div className="flex items-center gap-1.5 flex-1 justify-end min-w-0">
+                  {meta.models.length > 1 && (
+                    <button
+                      type="button"
+                      disabled={stageLocked}
+                      aria-expanded={pickerOpen}
+                      aria-label="Open model picker"
+                      onClick={() => setPickerOpen((o) => !o)}
+                      className="min-h-[40px] px-2.5 py-1 rounded-lg bg-[#1A1F29] border border-white/[0.12] text-xs font-medium text-[#F1F5F9] flex items-center gap-2 max-w-[210px] justify-between"
+                    >
+                      <span className="truncate">
+                        {blockState.modelId}. {display.primaryName}
+                      </span>
+                      <ChevronDown className="w-3.5 h-3.5 text-[#8A94A6] shrink-0" />
+                    </button>
+                  )}
+                  {selectedBlock === "CAB" && (
+                    <button
+                      type="button"
+                      data-testid="cab-options-btn"
+                      disabled={stageLocked}
+                      aria-label="Cabinet options"
+                      onClick={(e) => {
+                        const rect = e.currentTarget.getBoundingClientRect();
+                        setCabMenuPos({ x: rect.left, y: rect.bottom + 6 });
+                      }}
+                      className="min-w-[40px] min-h-[40px] p-2 rounded-lg bg-[#1A1F29] border border-white/[0.12] text-[#CBD5E1] hover:text-amber-300 flex items-center justify-center shrink-0"
+                    >
+                      <Settings className="w-4 h-4" />
+                    </button>
+                  )}
+                </div>
+              </div>
+
+              <SkinEnclosure
+                key={`popup:${selectedBlock}:${blockState.modelId}:${patchRevision}`}
+                skin={activeSkin}
+                enabled={blockState.enabled}
+                specs={mainFaceplateParams}
+                values={blockState.params}
+                blockId={selectedBlock}
+                modelId={blockState.modelId}
+                unknownParamKeys={unknownParamKeys}
+                onRetryUnknown={() => void recheckActivePreset()}
+                onChangeParam={(key, nextVal) => {
+                  if (!stageLocked) void setParameter(selectedBlock, key, nextVal);
+                }}
+                onToggleEnabled={() => {
+                  if (!stageLocked) void toggleBlockEnabled(selectedBlock);
+                }}
+                canUndo={canUndo}
+                canRedo={canRedo}
+                onUndo={undo}
+                onRedo={redo}
+                onOpenCabContextMenu={
+                  selectedBlock === "CAB"
+                    ? (x, y) => setCabMenuPos({ x, y })
+                    : undefined
+                }
+              />
+
+              {(powerAmpParams.length > 0 || isAmpBlock) && (
+                <div className="flex justify-center">
+                  <PowerAmpModule
+                    key={`popup-poweramp:${blockState.modelId}:${patchRevision}`}
+                    specs={powerAmpParams}
+                    values={blockState.params}
+                    skin={activeSkin}
+                    enabled={blockState.enabled}
+                    blockId={selectedBlock}
+                    modelId={blockState.modelId}
+                    unknownParamKeys={unknownParamKeys}
+                    onRetryUnknown={() => void recheckActivePreset()}
+                    onChangeParam={(key, nextVal) => {
+                      if (!stageLocked) void setParameter(selectedBlock, key, nextVal);
+                    }}
+                  />
+                </div>
+              )}
+
+              {detailsCard}
+            </div>
+          </div>
+        </div>
+      )}
+
+      {isPhone && modelPickerNode}
 
       {/* Phase 3: Cabinet Context Menu, Settings Drawer & Paste Diff Preview */}
       {selectedBlock === "CAB" && cabMenuPos && (

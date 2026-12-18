@@ -3,5 +3,5 @@
   "identifier": "default",
   "description": "Default desktop capabilities for TridentAI",
   "windows": ["main"],
-  "permissions": ["core:default"]
+  "permissions": ["core:default", "deep-link:default", "opener:default"]
 }

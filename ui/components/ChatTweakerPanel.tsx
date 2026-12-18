@@ -48,7 +48,7 @@ const QUICK_PROMPTS = [
 export const ChatTweakerPanel: React.FC = () => {
   const {
     activePreset,
-    applyGeneratedPreset,
+    requestExternalPresetApply,
     undo,
     past,
     llmConfig,
@@ -195,7 +195,12 @@ export const ChatTweakerPanel: React.FC = () => {
       applyCompensation && target.preview.intent === "CREATE_TONE"
         ? applyGuitarCompensation(basePreset, activeGuitar.profile).preset
         : basePreset;
-    await applyGeneratedPreset(finalPreset, true, true);
+    requestExternalPresetApply({
+      preset: finalPreset,
+      sourceLabel: "AI Search",
+      writeToDevice: true,
+      fromTweaker: true,
+    });
 
     const appliedCalls = target.preview.diffs
       .filter((d) => target.selectedDiffIndices.includes(d.index))

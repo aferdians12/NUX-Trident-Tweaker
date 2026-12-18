@@ -116,7 +116,7 @@ export const LightToneTweakerPanel: React.FC<LightToneTweakerPanelProps> = ({
   guitarGateEnabled = true,
 }) => {
   const isAndroid = getPlatformFlags().target === "android";
-  const { activePreset, applyGeneratedPreset, undo, past } = useEditorStore();
+  const { activePreset, requestExternalPresetApply, undo, past } = useEditorStore();
   const [input, setInput] = useState("");
   const [preview, setPreview] = useState<LightTweakPreview | null>(null);
   const [guitarSel, setGuitarSel] = useGuitarSelection();
@@ -136,7 +136,12 @@ export const LightToneTweakerPanel: React.FC<LightToneTweakerPanelProps> = ({
 
   const handleConfirmApply = async () => {
     if (!preview) return;
-    await applyGeneratedPreset(preview.nextPreset, true, true);
+    requestExternalPresetApply({
+      preset: preview.nextPreset,
+      sourceLabel: "AI Search",
+      writeToDevice: true,
+      fromTweaker: true,
+    });
     setPreview(null);
   };
 

@@ -17,6 +17,7 @@ import { PresetManager } from "./components/PresetManager";
 import { GlobalBar } from "./components/GlobalBar";
 import { ProtocolLogPanel } from "./components/ProtocolLogPanel";
 import { ConnectTridentModal } from "./components/ConnectTridentModal";
+import { initAuthDeepLinkListener } from "../src/lib/communityApi";
 
 declare const __PLATFORM_TARGET__: "desktop" | "android";
 declare const __CORE_ONLY__: boolean;
@@ -28,10 +29,6 @@ const flags = getPlatformFlags();
 const LazyToneMatchPanel =
   __PLATFORM_TARGET__ !== "android"
     ? React.lazy(() => import("./components/ToneMatchPanel").then((m) => ({ default: m.ToneMatchPanel })))
-    : null;
-const LazyArtistResearchPanel =
-  __PLATFORM_TARGET__ !== "android"
-    ? React.lazy(() => import("./components/ArtistResearchPanel").then((m) => ({ default: m.ArtistResearchPanel })))
     : null;
 const LazyClosedLoopPanel =
   __PLATFORM_TARGET__ !== "android"
@@ -102,16 +99,95 @@ export const App: React.FC = () => {
     pendingSwitchSlot,
     pendingSwitchName,
     resolveSwitchConflict,
+    communityLoginNotice,
+    setCommunityLoginNotice,
+    pendingExternalPreset,
+    confirmExternalPresetApply,
+    cancelExternalPresetApply,
+    activePreset,
+    activeSlot,
     recoverableDraft,
     restoreRecoverableDraft,
     dismissRecoverableDraft,
     activeView,
+    setActiveView,
     lightExtrasEnabled,
     lowPowerMode,
+    language,
   } = useEditorStore();
 
   const [cableUnpluggedAlert, setCableUnpluggedAlert] = useState(false);
+  const [exitConfirmOpen, setExitConfirmOpen] = useState(false);
   const wasHardwareConnectedRef = useRef(false);
+  const viewHistoryRef = useRef<Array<typeof activeView>>([]);
+  const prevViewRef = useRef<typeof activeView>(activeView);
+  const poppingBackRef = useRef(false);
+
+  useEffect(() => {
+    if (prevViewRef.current !== activeView) {
+      if (!poppingBackRef.current) {
+        viewHistoryRef.current.push(prevViewRef.current);
+        if (viewHistoryRef.current.length > 20) {
+          viewHistoryRef.current.shift();
+        }
+      }
+      poppingBackRef.current = false;
+      prevViewRef.current = activeView;
+    }
+  }, [activeView]);
+
+  useEffect(() => {
+    const win = window as unknown as {
+      __handleAndroidBack?: () => void;
+      __TRIDENT_ANDROID__?: { exitApp?: () => void };
+    };
+    win.__handleAndroidBack = () => {
+      if (exitConfirmOpen) {
+        setExitConfirmOpen(false);
+        return;
+      }
+      const ev = new CustomEvent("trident-android-back", { cancelable: true });
+      window.dispatchEvent(ev);
+      if (ev.defaultPrevented) return;
+
+      const s = useEditorStore.getState();
+      if (s.pendingExternalPreset) {
+        s.cancelExternalPresetApply();
+        return;
+      }
+      if (s.communityLoginNotice) {
+        s.setCommunityLoginNotice(null);
+        return;
+      }
+      if (s.connectModalOpen) {
+        s.setConnectModalOpen(false);
+        return;
+      }
+      if (s.mobilePresetsOpen) {
+        s.setMobilePresetsOpen(false);
+        return;
+      }
+      if (s.blockEditorOpen) {
+        s.setBlockEditorOpen(false);
+        return;
+      }
+      const prev = viewHistoryRef.current.pop();
+      if (prev && prev !== s.activeView) {
+        poppingBackRef.current = true;
+        setActiveView(prev);
+        return;
+      }
+      if (s.activeView !== "editor") {
+        poppingBackRef.current = true;
+        setActiveView("editor");
+        return;
+      }
+      setExitConfirmOpen(true);
+    };
+    return () => {
+      delete win.__handleAndroidBack;
+    };
+  }, [exitConfirmOpen, setActiveView]);
 
   useEffect(() => {
     if (connected && deviceMode === "hardware") {
@@ -144,6 +220,31 @@ export const App: React.FC = () => {
       });
     }
   }, [probeUsbTrident, switchToHardwareLive, setConnectModalOpen]);
+
+  useEffect(() => {
+    let unlisten: (() => void) | undefined;
+    void initAuthDeepLinkListener(
+      (session) => {
+        if (!session) return;
+        const name =
+          (session.user?.user_metadata?.full_name as string | undefined) ||
+          session.user?.email ||
+          "Guitarist";
+        const store = useEditorStore.getState();
+        store.setLibraryTab("community");
+        store.setActiveView("library");
+        store.setCommunityLoginNotice(`Signed in as ${name}`);
+      },
+      (err) => {
+        useEditorStore.getState().setCommunityLoginNotice(`Sign-in error: ${err.message}`);
+      },
+    ).then((fn) => {
+      unlisten = fn;
+    });
+    return () => {
+      unlisten?.();
+    };
+  }, []);
 
   useEffect(() => {
     if (!isAndroidNativeBridgeAvailable()) return;
@@ -210,7 +311,7 @@ export const App: React.FC = () => {
       data-low-power={lowPowerMode ? "true" : undefined}
       className="h-full w-full flex flex-col bg-[#121418] text-[#E8ECF2] overflow-hidden"
     >
-      <TopBar />
+      {activeView !== "library" && <TopBar />}
 
       {!connectModalOpen && (connecting || syncingDevice || reconnecting) && (
         <div
@@ -515,7 +616,6 @@ export const App: React.FC = () => {
             const isOff =
               flags.target === "android" &&
               ((activeView === "closed-loop" && !flags.off.closedLoop) ||
-                (activeView === "research" && !flags.off.webResearch) ||
                 (activeView === "nam" && !flags.off.namRuntime));
             if (isOff) {
               return (
@@ -537,7 +637,6 @@ export const App: React.FC = () => {
               }
               return LazyToneMatchPanel ? <LazyToneMatchPanel /> : null;
             }
-            if (activeView === "research") return LazyArtistResearchPanel ? <LazyArtistResearchPanel /> : null;
             if (activeView === "closed-loop") return LazyClosedLoopPanel ? <LazyClosedLoopPanel /> : null;
             if (activeView === "chat") {
               if (!lightExtrasEnabled.toneTweaker) return null;
@@ -553,8 +652,121 @@ export const App: React.FC = () => {
       )}
 
       <ProtocolLogPanel />
-      <GlobalBar />
+      {activeView !== "library" && <GlobalBar />}
       <MobileBottomNav />
+      {communityLoginNotice && (() => {
+        const isErr = communityLoginNotice.startsWith("Sign-in error:");
+        return (
+          <div
+            className="fixed inset-0 z-[70] flex items-center justify-center bg-black/70 p-4"
+            onClick={() => setCommunityLoginNotice(null)}
+          >
+            <div
+              className="w-full max-w-sm rounded-xl bg-[#161B23] border border-[#2B3342] p-5 text-center space-y-3 shadow-2xl"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <div
+                className={`mx-auto w-10 h-10 rounded-full flex items-center justify-center text-lg font-bold ${
+                  isErr
+                    ? "bg-red-500/20 text-red-300 border border-red-500/40"
+                    : "bg-emerald-500/20 text-emerald-300 border border-emerald-500/40"
+                }`}
+              >
+                {isErr ? "!" : "✓"}
+              </div>
+              <h3 className="text-sm font-semibold text-[#F1F5F9]">
+                {isErr ? "Sign-In Failed" : "Login Successful"}
+              </h3>
+              <p className="text-xs text-[#94A3B8]">{communityLoginNotice}</p>
+              <button
+                type="button"
+                onClick={() => setCommunityLoginNotice(null)}
+                className="w-full py-2 rounded-lg bg-[#3B82F6] hover:bg-[#2563EB] text-white text-xs font-semibold"
+              >
+                Continue to Community
+              </button>
+            </div>
+          </div>
+        );
+      })()}
+      {pendingExternalPreset && (
+        <div
+          className="fixed inset-0 z-[75] flex items-center justify-center bg-black/75 p-4"
+          onClick={cancelExternalPresetApply}
+        >
+          <div
+            className="w-full max-w-sm rounded-xl bg-[#161B23] border border-[#2B3342] p-5 space-y-3.5 shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <h3 className="text-sm font-semibold text-[#F1F5F9]">
+              {language === "id" ? "Ganti Patch Saat Ini?" : "Replace Current Patch?"}
+            </h3>
+            <p className="text-xs text-[#94A3B8] leading-relaxed">
+              {language === "id"
+                ? `Memuat "${pendingExternalPreset.preset.name}" dari ${pendingExternalPreset.sourceLabel} akan mengganti patch yang sedang dipilih (${String(Math.floor(activeSlot / 3) + 1).padStart(2, "0")}${["A", "B", "C"][activeSlot % 3]} ${activePreset.name}).`
+                : `Loading "${pendingExternalPreset.preset.name}" from ${pendingExternalPreset.sourceLabel} will replace your currently selected patch (${String(Math.floor(activeSlot / 3) + 1).padStart(2, "0")}${["A", "B", "C"][activeSlot % 3]} ${activePreset.name}).`}
+            </p>
+            <div className="flex items-center gap-2 pt-1">
+              <button
+                type="button"
+                onClick={cancelExternalPresetApply}
+                className="flex-1 py-2 rounded-lg bg-[#1F2633] hover:bg-[#283142] border border-[#323C4D] text-xs font-medium text-[#E2E8F0]"
+              >
+                {language === "id" ? "Batal" : "Cancel"}
+              </button>
+              <button
+                type="button"
+                onClick={() => void confirmExternalPresetApply()}
+                className="flex-1 py-2 rounded-lg bg-[#3B82F6] hover:bg-[#2563EB] text-xs font-semibold text-white"
+              >
+                {language === "id" ? "Ganti & Buka Editor" : "Replace & Open Editor"}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+      {exitConfirmOpen && (
+        <div
+          className="fixed inset-0 z-[80] flex items-center justify-center bg-black/75 p-4"
+          onClick={() => setExitConfirmOpen(false)}
+        >
+          <div
+            className="w-full max-w-xs rounded-xl bg-[#161B23] border border-[#2B3342] p-5 text-center space-y-4 shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <h3 className="text-sm font-semibold text-[#F1F5F9]">
+              {language === "id" ? "Keluar dari Aplikasi?" : "Exit App?"}
+            </h3>
+            <p className="text-xs text-[#94A3B8]">
+              {language === "id"
+                ? "Apakah Anda yakin ingin menutup TRIDENT TWEAKER?"
+                : "Are you sure you want to close TRIDENT TWEAKER?"}
+            </p>
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={() => setExitConfirmOpen(false)}
+                className="flex-1 py-2 rounded-lg bg-[#1F2633] hover:bg-[#283142] border border-[#323C4D] text-xs font-medium text-[#E2E8F0]"
+              >
+                {language === "id" ? "Batal" : "Cancel"}
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  const win = window as unknown as {
+                    __TRIDENT_ANDROID__?: { exitApp?: () => void };
+                  };
+                  win.__TRIDENT_ANDROID__?.exitApp?.();
+                  setExitConfirmOpen(false);
+                }}
+                className="flex-1 py-2 rounded-lg bg-rose-600 hover:bg-rose-500 text-xs font-semibold text-white"
+              >
+                {language === "id" ? "Keluar" : "Exit"}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
       <ConnectTridentModal
         open={connectModalOpen}
         usbDetected={usbTridentDetected}

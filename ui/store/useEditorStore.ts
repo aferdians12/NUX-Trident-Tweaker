@@ -134,18 +134,28 @@ export interface EditorState {
 
   protocolLogs: ProtocolLogEntry[];
   protocolLogOpen: boolean;
-  activeView: "editor" | "tone-match" | "research" | "closed-loop" | "chat" | "library" | "nam";
+  activeView: "editor" | "tone-match" | "closed-loop" | "chat" | "library" | "nam";
   namingMode: NamingDisplayMode;
   beginnerHints: boolean;
   simpleView: boolean;
   lowPowerMode: boolean;
   orientationLock: OrientationLockMode;
+  language: "en" | "id";
+  libraryTab: "saved" | "community";
+  communityLoginNotice: string | null;
+  pendingExternalPreset: {
+    preset: Preset;
+    sourceLabel: string;
+    writeToDevice: boolean;
+    fromTweaker?: boolean;
+  } | null;
   stageMode: boolean;
   stageLocked: boolean;
   keepAwake: boolean;
   mobilePresetsOpen: boolean;
   sidebarCollapsed: boolean;
   connectModalOpen: boolean;
+  blockEditorOpen: boolean;
   lightExtrasEnabled: {
     toneTweaker: boolean;
     guitarGate: boolean;
@@ -207,19 +217,31 @@ export interface EditorState {
   resolveDeviceConflict: (action: "load_device" | "keep_local") => void;
   toggleProtocolLog: () => void;
   clearProtocolLogs: () => void;
-  setActiveView: (view: "editor" | "tone-match" | "research" | "closed-loop" | "chat" | "library" | "nam") => void;
+  setActiveView: (view: "editor" | "tone-match" | "closed-loop" | "chat" | "library" | "nam") => void;
   setNamingMode: (mode: NamingDisplayMode) => void;
   toggleBeginnerHints: () => void;
   toggleSimpleView: () => void;
   toggleLowPowerMode: () => void;
   setOrientationLock: (mode: OrientationLockMode) => void;
   toggleOrientationLock: () => void;
+  setLanguage: (lang: "en" | "id") => void;
+  setLibraryTab: (tab: "saved" | "community") => void;
+  setCommunityLoginNotice: (msg: string | null) => void;
+  requestExternalPresetApply: (req: {
+    preset: Preset;
+    sourceLabel: string;
+    writeToDevice?: boolean;
+    fromTweaker?: boolean;
+  }) => void;
+  confirmExternalPresetApply: () => Promise<void>;
+  cancelExternalPresetApply: () => void;
   toggleStageMode: () => void;
   setStageLocked: (locked: boolean) => void;
   toggleKeepAwake: () => void;
   setMobilePresetsOpen: (open: boolean) => void;
   toggleSidebarCollapsed: () => void;
   setConnectModalOpen: (open: boolean) => void;
+  setBlockEditorOpen: (open: boolean) => void;
   toggleLightExtra: (key: "toneTweaker" | "guitarGate" | "matchTone" | "patchSharing") => void;
   setLlmConfig: (patch: Partial<LlmProviderConfig>) => void;
   toggleTrainingOptIn: () => void;
@@ -342,20 +364,39 @@ export function createEditorStore(initialAdapter?: DeviceAdapter) {
       } catch {}
       return "portrait";
     })(),
+    language: (() => {
+      try {
+        const saved = localStorage.getItem("trident.language.v1");
+        if (saved === "id" || saved === "en") return saved;
+      } catch {}
+      return "en";
+    })(),
+    libraryTab: "saved",
+    communityLoginNotice: null,
+    pendingExternalPreset: null,
     stageMode: false,
     stageLocked: false,
     keepAwake: false,
     mobilePresetsOpen: false,
     sidebarCollapsed: false,
     connectModalOpen: true,
+    blockEditorOpen: false,
     lightExtrasEnabled: (() => {
       const f = getPlatformFlags();
-      return {
-        toneTweaker: f.light.toneTweaker,
+      const defaults = {
+        toneTweaker: false,
         guitarGate: f.light.guitarGateLite,
-        matchTone: f.light.matchToneLite,
+        matchTone: false,
         patchSharing: f.light.patchSharing,
       };
+      try {
+        const raw = localStorage.getItem("trident.lightExtras.v2");
+        if (raw) {
+          const saved = JSON.parse(raw) as Partial<typeof defaults>;
+          return { ...defaults, ...saved };
+        }
+      } catch {}
+      return defaults;
     })(),
       llmConfig: { ...DEFAULT_LLM_CONFIG },
     trainingOptIn: false,
@@ -1060,7 +1101,7 @@ export function createEditorStore(initialAdapter?: DeviceAdapter) {
       }
     },
 
-    selectBlock: (blockId) => set({ selectedBlock: blockId }),
+    selectBlock: (blockId) => set({ selectedBlock: blockId, blockEditorOpen: true }),
 
     setParameter: async (blockId, paramKey, rawValue) => {
       const state = get();
@@ -1798,9 +1839,9 @@ export function createEditorStore(initialAdapter?: DeviceAdapter) {
           lowPowerMode: false,
           simpleView: false,
           lightExtrasEnabled: {
-            toneTweaker: f.light.toneTweaker,
+            toneTweaker: false,
             guitarGate: f.light.guitarGateLite,
-            matchTone: f.light.matchToneLite,
+            matchTone: false,
             patchSharing: f.light.patchSharing,
           },
         };
@@ -1821,6 +1862,35 @@ export function createEditorStore(initialAdapter?: DeviceAdapter) {
         setAndroidOrientationLock(next);
         return { orientationLock: next };
       }),
+    setLanguage: (lang) => {
+      try {
+        localStorage.setItem("trident.language.v1", lang);
+      } catch {}
+      set({ language: lang });
+    },
+    setLibraryTab: (tab) => set({ libraryTab: tab }),
+    setCommunityLoginNotice: (msg) => set({ communityLoginNotice: msg }),
+    requestExternalPresetApply: (req) =>
+      set({
+        pendingExternalPreset: {
+          preset: req.preset,
+          sourceLabel: req.sourceLabel,
+          writeToDevice: req.writeToDevice ?? false,
+          fromTweaker: req.fromTweaker,
+        },
+      }),
+    confirmExternalPresetApply: async () => {
+      const pending = get().pendingExternalPreset;
+      if (!pending) return;
+      set({ pendingExternalPreset: null });
+      await get().applyGeneratedPreset(
+        pending.preset,
+        pending.writeToDevice,
+        pending.fromTweaker,
+      );
+      set({ activeView: "editor" });
+    },
+    cancelExternalPresetApply: () => set({ pendingExternalPreset: null }),
     toggleStageMode: () =>
       set((s) => ({
         stageMode: !s.stageMode,
@@ -1831,13 +1901,18 @@ export function createEditorStore(initialAdapter?: DeviceAdapter) {
     setMobilePresetsOpen: (open: boolean) => set({ mobilePresetsOpen: open }),
     toggleSidebarCollapsed: () => set((s) => ({ sidebarCollapsed: !s.sidebarCollapsed })),
     setConnectModalOpen: (open: boolean) => set({ connectModalOpen: open }),
+    setBlockEditorOpen: (open: boolean) => set({ blockEditorOpen: open }),
     toggleLightExtra: (key) =>
-      set((s) => ({
-        lightExtrasEnabled: {
+      set((s) => {
+        const next = {
           ...s.lightExtrasEnabled,
           [key]: !s.lightExtrasEnabled[key],
-        },
-      })),
+        };
+        try {
+          localStorage.setItem("trident.lightExtras.v2", JSON.stringify(next));
+        } catch {}
+        return { lightExtrasEnabled: next };
+      }),
 
     retryReadPresetSlot: async (slot) => {
       const { adapter, presetList } = get();

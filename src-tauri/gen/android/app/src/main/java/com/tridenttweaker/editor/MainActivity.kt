@@ -6,11 +6,13 @@ import android.content.pm.ActivityInfo
 import android.graphics.Color
 import android.os.Bundle
 import android.webkit.WebView
+import androidx.activity.OnBackPressedCallback
 import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsControllerCompat
 
 class MainActivity : TauriActivity() {
   private var bridge: TridentAndroidBridge? = null
+  private var appWebView: WebView? = null
 
   override fun onCreate(savedInstanceState: Bundle?) {
     val prefs = getSharedPreferences("trident_secure_prefs", Context.MODE_PRIVATE)
@@ -30,10 +32,24 @@ class MainActivity : TauriActivity() {
       isAppearanceLightStatusBars = false
       isAppearanceLightNavigationBars = false
     }
+    onBackPressedDispatcher.addCallback(this, object : OnBackPressedCallback(true) {
+      override fun handleOnBackPressed() {
+        val wv = appWebView
+        if (wv != null) {
+          wv.post {
+            wv.evaluateJavascript("window.__handleAndroidBack && window.__handleAndroidBack()", null)
+          }
+        } else {
+          isEnabled = false
+          onBackPressedDispatcher.onBackPressed()
+        }
+      }
+    })
   }
 
   override fun onWebViewCreate(webView: WebView) {
     super.onWebViewCreate(webView)
+    appWebView = webView
     webView.setBackgroundColor(Color.parseColor("#111419"))
     WebView.setWebContentsDebuggingEnabled(true)
     val b = TridentAndroidBridge(this, webView)

@@ -59,13 +59,14 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
     protocolLogs,
     switchToHardwareReadOnly,
     switchToHardwareLive,
+    language,
+    setLanguage,
   } = useEditorStore();
 
   const [recLevelDb, setRecLevelDb] = useState(0);
   const [playLevelDb, setPlayLevelDb] = useState(0);
   const [routingMode, setRoutingMode] = useState<UsbRoutingMode>("normal");
   const [knobMode, setKnobMode] = useState<KnobControlMode>("straight");
-  const [language, setLanguage] = useState("English");
   const [apiKeyInput, setApiKeyInput] = useState("");
   const [keyStatus, setKeyStatus] = useState<string | null>(null);
   const [connReport, setConnReport] = useState<WebMidiDiagnosticReport | null>(null);
@@ -88,6 +89,16 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
       void runConnectionCheck();
     }
   }, [open, runConnectionCheck]);
+
+  useEffect(() => {
+    if (!open) return;
+    const onBack = (e: Event) => {
+      e.preventDefault();
+      onClose();
+    };
+    window.addEventListener("trident-android-back", onBack);
+    return () => window.removeEventListener("trident-android-back", onBack);
+  }, [open, onClose]);
 
   const handleExportConnectionReport = () => {
     if (!connReport) return;
@@ -840,16 +851,16 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
               </div>
               <div className="flex items-center gap-2">
                 <label htmlFor="settings-lang" className="text-[#94A3B8]">
-                  Language
+                  {language === "id" ? "Bahasa" : "Language"}
                 </label>
                 <select
                   id="settings-lang"
                   value={language}
-                  onChange={(e) => setLanguage(e.target.value)}
+                  onChange={(e) => setLanguage(e.target.value === "id" ? "id" : "en")}
                   className="px-2.5 py-1 rounded bg-[#13161C] border border-white/[0.1] text-xs text-[#F1F5F9]"
                 >
-                  <option value="English">English</option>
-                  <option value="Bahasa Indonesia">Bahasa Indonesia</option>
+                  <option value="en">English</option>
+                  <option value="id">Bahasa Indonesia</option>
                 </select>
               </div>
             </div>
@@ -857,17 +868,29 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
 
           <section data-testid="about-section" className="p-3.5 rounded-xl bg-[#13161C] border border-white/[0.08] space-y-2 text-[11px] leading-relaxed text-[#94A3B8]">
             <div className="flex items-center gap-2">
-              <h3 className="text-xs font-semibold text-[#F8FAFC]">About TRIDENT TWEAKER</h3>
+              <h3 className="text-xs font-semibold text-[#F8FAFC]">
+                {language === "id" ? "Tentang TRIDENT TWEAKER" : "About TRIDENT TWEAKER"}
+              </h3>
               <span className="px-1.5 py-0.5 rounded bg-amber-500/20 border border-amber-400/40 text-[9px] font-bold tracking-wider text-amber-200">
                 BETA
               </span>
               <span className="font-mono text-[#64748B]">v0.1.0-beta</span>
             </div>
             <p>
-              <strong className="text-[#CBD5E1]">Why this app exists:</strong> so guitarists can edit presets, amps, cabinets and effects on their NUX Trident straight from a phone or tablet over USB OTG, with no PC needed at home, at rehearsal or on stage.
+              <strong className="text-[#CBD5E1]">
+                {language === "id" ? "Tujuan aplikasi ini:" : "Why this app exists:"}
+              </strong>{" "}
+              {language === "id"
+                ? "memudahkan gitaris mengedit preset, amp, kabinet, dan efek di NUX Trident langsung dari HP atau tablet lewat USB OTG, tanpa perlu PC di rumah, studio latihan, maupun panggung."
+                : "so guitarists can edit presets, amps, cabinets and effects on their NUX Trident straight from a phone or tablet over USB OTG, with no PC needed at home, at rehearsal or on stage."}
             </p>
             <p>
-              <strong className="text-[#CBD5E1]">Open source:</strong> free software dual-licensed under the MIT License and Apache License 2.0.
+              <strong className="text-[#CBD5E1]">
+                {language === "id" ? "Sumber terbuka:" : "Open source:"}
+              </strong>{" "}
+              {language === "id"
+                ? "perangkat lunak gratis dengan lisensi ganda MIT License dan Apache License 2.0."
+                : "free software dual-licensed under the MIT License and Apache License 2.0."}
             </p>
             <p>
               <strong className="text-[#CBD5E1]">GitHub:</strong>{" "}

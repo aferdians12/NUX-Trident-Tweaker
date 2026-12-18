@@ -130,6 +130,13 @@ class TridentAndroidBridge(
   fun isSupported(): Boolean = midiManager != null
 
   @JavascriptInterface
+  fun exitApp() {
+    activity.runOnUiThread {
+      activity.finishAffinity()
+    }
+  }
+
+  @JavascriptInterface
   fun hapticTick() {
     mainHandler.post {
       val performed = webView.performHapticFeedback(

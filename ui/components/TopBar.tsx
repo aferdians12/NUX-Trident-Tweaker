@@ -11,14 +11,12 @@ import {
   Settings,
   Sliders,
   AudioWaveform,
-  Search,
   Activity,
   MessageSquare,
   Bookmark,
   Cpu,
   Loader2,
   ListMusic,
-  Maximize2,
 } from "lucide-react";
 import { useShallow } from "zustand/react/shallow";
 import { formatSlotLabel } from "@core/index";
@@ -27,7 +25,7 @@ import { useViewportMode } from "@ui/hooks/useViewportMode";
 import { useEditorStore } from "@ui/store/useEditorStore";
 import { SettingsModal } from "./SettingsModal";
 
-type ViewId = "editor" | "tone-match" | "research" | "closed-loop" | "chat" | "library" | "nam";
+type ViewId = "editor" | "tone-match" | "closed-loop" | "chat" | "library" | "nam";
 
 const WORKSPACE_TABS: Array<{
   id: ViewId;
@@ -36,7 +34,6 @@ const WORKSPACE_TABS: Array<{
 }> = [
   { id: "editor", label: "Editor", icon: Sliders },
   { id: "tone-match", label: "Tone Match (Beta)", icon: AudioWaveform },
-  { id: "research", label: "Research", icon: Search },
   { id: "closed-loop", label: "Closed-Loop", icon: Activity },
   { id: "chat", label: "AI Search (Beta)", icon: MessageSquare },
   { id: "library", label: "Library", icon: Bookmark },
@@ -80,12 +77,11 @@ export const TopBar: React.FC = () => {
     setActiveView,
     mobilePresetsOpen,
     setMobilePresetsOpen,
-    stageMode,
-    toggleStageMode,
     stageLocked,
     lightExtrasEnabled,
     usbTridentDetected,
     setConnectModalOpen,
+    language,
   } = useEditorStore(
     useShallow((s) => ({
       connected: s.connected,
@@ -123,15 +119,15 @@ export const TopBar: React.FC = () => {
       setActiveView: s.setActiveView,
       mobilePresetsOpen: s.mobilePresetsOpen,
       setMobilePresetsOpen: s.setMobilePresetsOpen,
-      stageMode: s.stageMode,
-      toggleStageMode: s.toggleStageMode,
       stageLocked: s.stageLocked,
       lightExtrasEnabled: s.lightExtrasEnabled,
       usbTridentDetected: s.usbTridentDetected,
       setConnectModalOpen: s.setConnectModalOpen,
+      language: s.language,
     }))
   );
-  const { mode, isTouchLayout, isLandscape } = useViewportMode();
+  const isId = language === "id";
+  const { mode } = useViewportMode();
   const isPhonePortrait = mode === "phone-portrait";
   const isPhoneLandscape = mode === "phone-landscape";
   const platformFlags = getPlatformFlags();
@@ -144,7 +140,6 @@ export const TopBar: React.FC = () => {
     }
     if (platformFlags.target !== "android") return true;
     if (tab.id === "closed-loop") return platformFlags.off.closedLoop;
-    if (tab.id === "research") return platformFlags.off.webResearch;
     if (tab.id === "nam") return platformFlags.off.namRuntime;
     return true;
   });
@@ -156,14 +151,22 @@ export const TopBar: React.FC = () => {
     syncStatus === "synced"
       ? "Synced"
       : syncStatus === "sending"
-        ? "Sending"
+        ? isId
+          ? "Mengirim"
+          : "Sending"
         : syncStatus === "reconnecting"
-          ? "Reconnecting"
+          ? isId
+            ? "Menyambung..."
+            : "Reconnecting"
           : syncStatus === "out_of_sync"
-            ? "Out of sync"
+            ? isId
+              ? "Belum Sync"
+              : "Out of sync"
             : syncStatus === "read_only"
               ? "Read-only"
-              : "Disconnected";
+              : isId
+                ? "Terputus"
+                : "Disconnected";
 
   const syncBadgeClass =
     syncStatus === "synced"
@@ -191,29 +194,8 @@ export const TopBar: React.FC = () => {
                 : "min-h-[46px] px-2 lg:px-3 py-1 lg:py-0 flex-wrap lg:flex-nowrap gap-1.5 lg:gap-2.5"
           } flex items-center justify-between border-b border-black/40`}
         >
-          {/* Left: Brand aligned over Left Preset Sidebar (compact on phone/tablet + Presets trigger) */}
+          {/* Left: Brand aligned over Left Preset Sidebar */}
           <div className="flex items-center gap-1.5 lg:gap-2 shrink-0 lg:w-60">
-            {isTouchLayout && (
-              <button
-                type="button"
-                data-testid="mobile-presets-btn"
-                aria-label="Open preset list"
-                aria-expanded={mobilePresetsOpen}
-                onClick={() => setMobilePresetsOpen(true)}
-                className={`${
-                  isPhoneLandscape
-                    ? "min-h-[34px] px-2"
-                    : isPhonePortrait
-                      ? "min-h-[40px] px-2.5"
-                      : "min-w-[44px] min-h-[44px] px-2"
-                } rounded-lg bg-[#161A22] hover:bg-white/[0.1] border border-white/[0.12] text-[#E2E8F0] flex items-center justify-center gap-1.5`}
-              >
-                <ListMusic className="w-4 h-4 text-sky-300 shrink-0" />
-                <span className="text-[11px] font-semibold">
-                  {isPhonePortrait || isPhoneLandscape ? "Patches" : "Presets"}
-                </span>
-              </button>
-            )}
             <img
               src="/trident-logo.png"
               alt="TRIDENT TWEAKER logo"
@@ -385,6 +367,16 @@ export const TopBar: React.FC = () => {
               aria-label="Workspace tabs"
               className="flex items-center gap-1 bg-[#141820] border border-white/[0.08] rounded-lg p-0.5 shrink-0"
             >
+              <button
+                type="button"
+                data-testid="landscape-presets-btn"
+                aria-label="Patches and Presets"
+                aria-expanded={mobilePresetsOpen}
+                onClick={() => setMobilePresetsOpen(true)}
+                className="min-h-[32px] px-2 rounded-md text-[10.5px] font-medium flex items-center gap-1 text-[#CBD5E1] hover:text-white shrink-0"
+              >
+                <ListMusic className="w-3.5 h-3.5 text-sky-300" />
+              </button>
               {visibleTabs.map((tab) => {
                 const Icon = tab.icon;
                 const active = activeView === tab.id;
@@ -471,14 +463,22 @@ export const TopBar: React.FC = () => {
                 )}
                 <span>
                   {connecting
-                    ? "Connecting..."
+                    ? isId
+                      ? "Menghubungkan..."
+                      : "Connecting..."
                     : syncingDevice
                       ? "Syncing..."
                       : connected && deviceMode === "hardware"
-                        ? "USB Connected"
+                        ? isId
+                          ? "USB Terhubung"
+                          : "USB Connected"
                         : usbTridentDetected
-                          ? "Trident Ready"
-                          : "Connect USB"}
+                          ? isId
+                            ? "Trident Siap"
+                            : "Trident Ready"
+                          : isId
+                            ? "Hubungkan USB"
+                            : "Connect USB"}
                 </span>
               </button>
             </div>
@@ -496,24 +496,6 @@ export const TopBar: React.FC = () => {
               <span>{syncBadgeLabel}</span>
               {experimentalWrites && <span className="text-amber-300">· EXP</span>}
             </span>
-
-            {(isTouchLayout || isLandscape) && (
-              <button
-                type="button"
-                data-testid="stage-mode-toggle-btn"
-                aria-pressed={stageMode}
-                onClick={toggleStageMode}
-                title="Toggle Landscape Stage Mode"
-                className={`lg:hidden ${isPhoneLandscape ? "min-h-[34px]" : "min-h-[36px]"} px-2 py-1 rounded text-[11px] font-medium border flex items-center gap-1 ${
-                  stageMode
-                    ? "bg-amber-500/20 border-amber-500/45 text-amber-200"
-                    : "bg-[#1B1F26] border-white/[0.1] text-[#CBD5E1]"
-                }`}
-              >
-                <Maximize2 className="w-3.5 h-3.5" />
-                {!isPhoneLandscape && <span className="hidden sm:inline">Stage</span>}
-              </button>
-            )}
 
             <button
               type="button"

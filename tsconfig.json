@@ -28,5 +28,5 @@
       "@config/*": ["config/*"]
     }
   },
-  "include": ["core", "device", "analysis", "research", "matching", "data", "ui", "tests", "config"]
+  "include": ["core", "device", "analysis", "research", "matching", "data", "ui", "tests", "config", "src"]
 }

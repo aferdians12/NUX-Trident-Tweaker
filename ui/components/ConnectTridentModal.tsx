@@ -1,6 +1,7 @@
 import React from "react";
 import { Cable, CheckCircle2, Loader2, PlugZap, Power, RefreshCw, Sparkles, X } from "lucide-react";
 import { ClassifiedConnectionError } from "@device/index";
+import { useEditorStore } from "@ui/store/useEditorStore";
 
 interface ConnectTridentModalProps {
   open: boolean;
@@ -31,6 +32,7 @@ export const ConnectTridentModal: React.FC<ConnectTridentModalProps> = ({
   onRescan,
   onDismiss,
 }) => {
+  const isId = useEditorStore((s) => s.language === "id");
   if (!open) return null;
 
   const isBusy = connecting || syncing;
@@ -85,12 +87,22 @@ export const ConnectTridentModal: React.FC<ConnectTridentModalProps> = ({
                 Studio Hardware Link
               </div>
               <h2 className="text-lg font-bold tracking-tight text-[#F8FAFC]">
-                {wasDisconnected && !usbDetected ? "USB Cable Disconnected" : "Connect Your Device"}
+                {wasDisconnected && !usbDetected
+                  ? isId
+                    ? "Kabel USB Terputus"
+                    : "USB Cable Disconnected"
+                  : isId
+                    ? "Hubungkan Perangkat Anda"
+                    : "Connect Your Device"}
               </h2>
               <p className="text-xs text-[#94A3B8]">
                 {wasDisconnected && !usbDetected
-                  ? "Plug your USB-C OTG cable back in to reconnect. Unsaved edits are preserved."
-                  : "Plug in your NUX Trident over USB or USB-C OTG for live two-way tone control."}
+                  ? isId
+                    ? "Colokkan kembali kabel USB-C OTG untuk menyambung ulang. Perubahan yang belum di-Save tetap tersimpan."
+                    : "Plug your USB-C OTG cable back in to reconnect. Unsaved edits are preserved."
+                  : isId
+                    ? "Hubungkan NUX Trident lewat USB atau USB-C OTG untuk kontrol tone dua arah secara langsung."
+                    : "Plug in your NUX Trident over USB or USB-C OTG for live two-way tone control."}
               </p>
             </div>
           </div>
@@ -368,7 +380,7 @@ export const ConnectTridentModal: React.FC<ConnectTridentModalProps> = ({
               onClick={onDismiss}
               className="min-h-[42px] px-3.5 rounded-xl bg-white/[0.05] hover:bg-white/[0.1] border border-white/[0.1] text-[#CBD5E1] font-medium transition-colors"
             >
-              Explore Offline
+              {isId ? "Mode Offline" : "Explore Offline"}
             </button>
 
             <div className="flex items-center gap-2">
@@ -391,7 +403,15 @@ export const ConnectTridentModal: React.FC<ConnectTridentModalProps> = ({
                 className="min-h-[42px] px-4 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-[#0B0E14] font-bold flex items-center gap-1.5 shadow-[0_8px_24px_rgba(245,158,11,0.28)] transition-all disabled:opacity-50"
               >
                 {usbDetected ? <PlugZap className="w-4 h-4" /> : <Sparkles className="w-4 h-4" />}
-                <span>{usbDetected ? "Connect & Sync" : "Connect Device"}</span>
+                <span>
+                  {usbDetected
+                    ? isId
+                      ? "Hubungkan & Sync"
+                      : "Connect & Sync"
+                    : isId
+                      ? "Hubungkan Perangkat"
+                      : "Connect Device"}
+                </span>
               </button>
             </div>
           </div>

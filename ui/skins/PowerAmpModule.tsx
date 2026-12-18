@@ -30,9 +30,10 @@ export const PowerAmpModule: React.FC<PowerAmpModuleProps> = ({
   onRetryUnknown,
   onChangeParam,
 }) => {
-  if (specs.length === 0 && blockId !== "AMP") return null;
+  if (specs.length === 0) return null;
 
   const biasSpec = specs.find((s) => /bias/i.test(s.label));
+  const hasBias = Boolean(biasSpec);
   const isBiasUnknown = Boolean(
     biasSpec && blockId && unknownParamKeys.includes(`${blockId}.${biasSpec.key}`),
   );
@@ -58,22 +59,24 @@ export const PowerAmpModule: React.FC<PowerAmpModuleProps> = ({
         enabled ? "opacity-100" : "opacity-50"
       }`}
     >
-      {/* Procedural Transformers + Bias-Driven TubeRow */}
-      <div className="flex items-end gap-2 ml-3 -mb-0.5">
-        <svg viewBox="0 0 32 36" width="32" height="36" aria-hidden="true">
-          <rect x="0" y="6" width="32" height="30" rx="2" fill="#171A20" stroke="#334155" strokeWidth="1" />
-        </svg>
-        <TubeRow
-          modelId={modelId}
-          enabled={enabled}
-          biasSpec={biasSpec}
-          biasValue={biasValue}
-          biasUnknown={isBiasUnknown}
-        />
-        <svg viewBox="0 0 32 36" width="32" height="36" aria-hidden="true">
-          <rect x="0" y="6" width="32" height="30" rx="2" fill="#171A20" stroke="#334155" strokeWidth="1" />
-        </svg>
-      </div>
+      {/* Procedural Transformers + Bias-Driven TubeRow (only when amp model has Bias) */}
+      {hasBias && (
+        <div data-testid="power-amp-tubes" className="flex items-end gap-2 ml-3 -mb-0.5">
+          <svg viewBox="0 0 32 36" width="32" height="36" aria-hidden="true">
+            <rect x="0" y="6" width="32" height="30" rx="2" fill="#171A20" stroke="#334155" strokeWidth="1" />
+          </svg>
+          <TubeRow
+            modelId={modelId}
+            enabled={enabled}
+            biasSpec={biasSpec}
+            biasValue={biasValue}
+            biasUnknown={isBiasUnknown}
+          />
+          <svg viewBox="0 0 32 36" width="32" height="36" aria-hidden="true">
+            <rect x="0" y="6" width="32" height="30" rx="2" fill="#171A20" stroke="#334155" strokeWidth="1" />
+          </svg>
+        </div>
+      )}
 
       {/* Dark Brushed Chassis Box */}
       <div className="px-4 py-3 rounded-lg bg-[#1C2028] border border-white/[0.14] shadow-[0_14px_28px_rgba(0,0,0,0.65)] flex items-center gap-4">

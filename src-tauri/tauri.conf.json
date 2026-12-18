@@ -22,7 +22,7 @@
       }
     ],
     "security": {
-      "csp": "default-src 'self' http://tauri.localhost https://tauri.localhost; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' http://tauri.localhost https://tauri.localhost; connect-src 'self' ipc: http://ipc.localhost http://tauri.localhost https://tauri.localhost http://127.0.0.1:8787 ws://localhost:5173 https://generativelanguage.googleapis.com https://api.openai.com; img-src 'self' data: blob: http://tauri.localhost https://tauri.localhost; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com http://tauri.localhost https://tauri.localhost; font-src 'self' data: https://fonts.gstatic.com http://tauri.localhost https://tauri.localhost; media-src 'self' blob:"
+      "csp": "default-src 'self' http://tauri.localhost https://tauri.localhost; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' http://tauri.localhost https://tauri.localhost; connect-src 'self' ipc: http://ipc.localhost http://tauri.localhost https://tauri.localhost http://127.0.0.1:8787 ws://localhost:5173 https://generativelanguage.googleapis.com https://api.openai.com https://*.supabase.co wss://*.supabase.co; img-src 'self' data: blob: http://tauri.localhost https://tauri.localhost https://*.googleusercontent.com https://*.ggpht.com https://*.supabase.co; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com http://tauri.localhost https://tauri.localhost; font-src 'self' data: https://fonts.gstatic.com http://tauri.localhost https://tauri.localhost; media-src 'self' blob:"
     }
   },
   "bundle": {
@@ -36,6 +36,19 @@
     "windows": {
       "webviewInstallMode": {
         "type": "downloadBootstrapper"
+      }
+    }
+  },
+  "plugins": {
+    "deep-link": {
+      "mobile": [
+        {
+          "scheme": ["nuxtrident"],
+          "host": "auth"
+        }
+      ],
+      "desktop": {
+        "schemes": ["nuxtrident"]
       }
     }
   }
