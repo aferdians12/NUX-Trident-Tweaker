@@ -277,7 +277,7 @@ export const PROTOCOL_WRITE_CAPABILITIES: Record<
 /** Phase B write frame builders (strictly from docs/protocol/PROTOCOL.md; zero checksum byte). */
 export const TridentWriteRequests = {
   selectPreset(slot: number, channel = 0): Uint8Array {
-    const clamped = Math.max(0, Math.min(95, Math.round(slot)));
+    const clamped = Math.max(0, Math.min(127, Math.round(slot)));
     return new Uint8Array([0xc0 | (channel & 0x0f), clamped & 0x7f]);
   },
   controlChange(cc: number, value: number, channel = 0): Uint8Array {

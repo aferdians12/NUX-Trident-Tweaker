@@ -366,13 +366,7 @@ export function createEditorStore(initialAdapter?: DeviceAdapter) {
       } catch {}
       return "portrait";
     })(),
-    language: (() => {
-      try {
-        const saved = localStorage.getItem("trident.language.v1");
-        if (saved === "id" || saved === "en") return saved;
-      } catch {}
-      return "en";
-    })(),
+    language: "en",
     libraryTab: "saved",
     communityLoginNotice: null,
     pendingNotificationPresetId: null,

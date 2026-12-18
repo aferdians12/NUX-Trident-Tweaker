@@ -968,7 +968,7 @@ export class TridentMidiAdapter implements DeviceAdapter {
 
   async selectPreset(slot: number): Promise<Preset> {
     this.assertConnected();
-    const clamped = Math.max(0, Math.min(95, Math.round(slot)));
+    const clamped = Math.max(0, Math.min(127, Math.round(slot)));
     if (!this.readOnly) {
       this.assertWriteAllowed("selectPreset");
       this.setSyncStatus("sending");

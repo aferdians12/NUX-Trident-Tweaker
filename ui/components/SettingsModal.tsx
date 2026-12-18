@@ -39,8 +39,6 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
     setNamingMode,
     beginnerHints,
     toggleBeginnerHints,
-    simpleView,
-    toggleSimpleView,
     lowPowerMode,
     toggleLowPowerMode,
     orientationLock,
@@ -59,8 +57,6 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
     protocolLogs,
     switchToHardwareReadOnly,
     switchToHardwareLive,
-    language,
-    setLanguage,
   } = useEditorStore();
 
   const [recLevelDb, setRecLevelDb] = useState(0);
@@ -511,28 +507,6 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
 
             <div className="flex items-center justify-between gap-3 p-3 rounded-lg bg-[#13161C] border border-white/[0.07]">
               <div>
-                <div className="font-semibold text-[#F8FAFC]">Simple view</div>
-                <div className="text-[11px] text-[#8A94A6]">
-                  Use the lightweight Classic skin everywhere (no backdrop artwork or heavy SVG).
-                </div>
-              </div>
-              <button
-                type="button"
-                role="switch"
-                data-testid="simple-view-toggle"
-                aria-checked={simpleView}
-                aria-label="Toggle Simple view"
-                onClick={toggleSimpleView}
-                className={`w-10 h-5 rounded-full p-0.5 transition-colors flex items-center ${
-                  simpleView ? "bg-amber-400 justify-end" : "bg-[#2C3442] justify-start"
-                }`}
-              >
-                <span className="w-4 h-4 rounded-full bg-white shadow" />
-              </button>
-            </div>
-
-            <div className="flex items-center justify-between gap-3 p-3 rounded-lg bg-[#13161C] border border-white/[0.07]">
-              <div>
                 <div className="font-semibold text-[#F8FAFC]">Low power mode</div>
                 <div className="text-[11px] text-[#8A94A6]">
                   Classic skin, no animations, and lazy extras turned off for maximum battery.
@@ -826,7 +800,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
                 </button>
               </div>
               <div className="text-[#64748B] font-mono">
-                Version: TRIDENT TWEAKER 0.1.0-beta (Beta) · Protocol: NUX NME-5 v2.0.1
+                Version: TRIDENT TWEAKER 0.1.2-beta (Beta) · Protocol: NUX NME-5 v2.0.1
               </div>
             </div>
 
@@ -849,48 +823,22 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
                   <option value="auto">Auto (System)</option>
                 </select>
               </div>
-              <div className="flex items-center gap-2">
-                <label htmlFor="settings-lang" className="text-[#94A3B8]">
-                  {language === "id" ? "Bahasa" : "Language"}
-                </label>
-                <select
-                  id="settings-lang"
-                  value={language}
-                  onChange={(e) => setLanguage(e.target.value === "id" ? "id" : "en")}
-                  className="px-2.5 py-1 rounded bg-[#13161C] border border-white/[0.1] text-xs text-[#F1F5F9]"
-                >
-                  <option value="en">English</option>
-                  <option value="id">Bahasa Indonesia</option>
-                </select>
-              </div>
             </div>
           </section>
 
           <section data-testid="about-section" className="p-3.5 rounded-xl bg-[#13161C] border border-white/[0.08] space-y-2 text-[11px] leading-relaxed text-[#94A3B8]">
             <div className="flex items-center gap-2">
-              <h3 className="text-xs font-semibold text-[#F8FAFC]">
-                {language === "id" ? "Tentang TRIDENT TWEAKER" : "About TRIDENT TWEAKER"}
-              </h3>
+              <h3 className="text-xs font-semibold text-[#F8FAFC]">About TRIDENT TWEAKER</h3>
               <span className="px-1.5 py-0.5 rounded bg-amber-500/20 border border-amber-400/40 text-[9px] font-bold tracking-wider text-amber-200">
                 BETA
               </span>
-              <span className="font-mono text-[#64748B]">v0.1.1-beta</span>
+              <span className="font-mono text-[#64748B]">v0.1.2-beta</span>
             </div>
             <p>
-              <strong className="text-[#CBD5E1]">
-                {language === "id" ? "Tujuan aplikasi ini:" : "Why this app exists:"}
-              </strong>{" "}
-              {language === "id"
-                ? "memudahkan gitaris mengedit preset, amp, kabinet, dan efek di NUX Trident langsung dari HP atau tablet lewat USB OTG, tanpa perlu PC di rumah, studio latihan, maupun panggung."
-                : "so guitarists can edit presets, amps, cabinets and effects on their NUX Trident straight from a phone or tablet over USB OTG, with no PC needed at home, at rehearsal or on stage."}
+              <strong className="text-[#CBD5E1]">Why this app exists:</strong> so guitarists can edit presets, amps, cabinets and effects on their NUX Trident straight from a phone or tablet over USB OTG, with no PC needed at home, at rehearsal or on stage.
             </p>
             <p>
-              <strong className="text-[#CBD5E1]">
-                {language === "id" ? "Sumber terbuka:" : "Open source:"}
-              </strong>{" "}
-              {language === "id"
-                ? "perangkat lunak gratis dengan lisensi ganda MIT License dan Apache License 2.0."
-                : "free software dual-licensed under the MIT License and Apache License 2.0."}
+              <strong className="text-[#CBD5E1]">Open source:</strong> free software dual-licensed under the MIT License and Apache License 2.0.
             </p>
             <p>
               <strong className="text-[#CBD5E1]">GitHub:</strong>{" "}

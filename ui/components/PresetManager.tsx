@@ -12,7 +12,12 @@ import {
   RotateCcw,
   X,
 } from "lucide-react";
-import { BLOCK_CATALOG, formatGearDisplay, formatSlotLabel, getGearEntry } from "@core/index";
+import {
+  BLOCK_CATALOG,
+  formatGearDisplay,
+  formatSlotLabel,
+  getGearEntry,
+} from "@core/index";
 import { exportBackupViaAndroidSaf, isAndroidNativeBridgeAvailable } from "@device/index";
 import { getPlatformFlags } from "@config/platform.android";
 import { sharePresetJson } from "@ui/pwa/patchSharing";
@@ -88,13 +93,13 @@ export const PresetManager: React.FC = () => {
   const filtered = [...presetList]
     .sort((a, b) => a.slot - b.slot)
     .filter((p) => {
-    if (!query.trim()) return true;
-    const q = query.toLowerCase();
-    return (
-      p.name.toLowerCase().includes(q) ||
-      formatSlotLabel(p.slot).toLowerCase().includes(q)
-    );
-  });
+      if (!query.trim()) return true;
+      const q = query.toLowerCase();
+      return (
+        p.name.toLowerCase().includes(q) ||
+        formatSlotLabel(p.slot).toLowerCase().includes(q)
+      );
+    });
 
   const handleDuplicate = async () => {
     const nextSlot = (activeSlot + 1) % Math.max(1, presetList.length);
@@ -299,21 +304,21 @@ export const PresetManager: React.FC = () => {
                 aria-label="Filter presets"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Search slot or name..."
+                placeholder="Search slot (01A) or name..."
                 className="w-full pl-8 pr-2.5 py-1.5 rounded-lg bg-[#151922] border border-white/[0.07] text-xs text-[#F1F5F9] placeholder-[#64748B] focus:outline-none focus:border-amber-500/60"
               />
             </div>
           </div>
 
-          <div ref={listContainerRef} className="flex-1 min-h-0 overflow-y-auto p-1.5 space-y-0.5">
+          <div ref={listContainerRef} className="flex-1 min-h-0 overflow-y-auto p-2 space-y-1">
             {filtered.length === 0 ? (
               <div className="p-4 text-center text-xs text-[#94A3B8] space-y-1">
                 <div className="font-medium text-[#CBD5E1]">
-                  {presetList.length === 0 ? "No patches loaded yet" : `No patches match "${query}"`}
+                  {presetList.length === 0 ? "No presets loaded yet" : `No presets match "${query}"`}
                 </div>
                 {presetList.length === 0 && (
                   <p className="text-[11px] text-[#64748B]">
-                    Connect your NUX Trident via USB OTG to load all 96 patches, or tap Imp above to open a .json / .tridentpatch file.
+                    Connect your NUX Trident via USB OTG to load all 96 presets, or tap Imp above to open a .json / .tridentpatch file.
                   </p>
                 )}
               </div>
@@ -327,6 +332,14 @@ export const PresetManager: React.FC = () => {
               const ampDisplayName = ampEntry
                 ? formatGearDisplay(ampEntry, namingMode).primaryName
                 : ampModel?.name ?? "AMP";
+              const cabEntry = getGearEntry("CAB", p.cabModelId);
+              const cabModel = BLOCK_CATALOG.CAB.models.find((m) => m.id === p.cabModelId);
+              const cabDisplayName =
+                p.cabModelId === 29
+                  ? "User IR"
+                  : cabEntry
+                    ? formatGearDisplay(cabEntry, namingMode).primaryName
+                    : cabModel?.name ?? "CAB";
               return (
                 <div key={p.slot} data-slot={p.slot} className="flex items-center gap-1">
                   <button
@@ -336,21 +349,23 @@ export const PresetManager: React.FC = () => {
                       void selectPreset(p.slot);
                       if (isTouchLayout) setMobilePresetsOpen(false);
                     }}
-                    className={`flex-1 min-w-0 min-h-[48px] lg:min-h-0 px-2.5 py-2 lg:py-1.5 rounded-sm text-left flex items-center gap-2.5 transition-colors ${
+                    className={`flex-1 min-w-0 min-h-[48px] px-2.5 py-2 rounded-lg text-left flex items-center gap-2.5 border transition-colors ${
                       isActive
-                        ? "bg-[#2B72C6] text-white font-semibold"
-                        : "hover:bg-white/[0.05] text-[#D1D7E0]"
+                        ? "bg-[#245BA0] border-[#4B8CE0]/60 text-white shadow-sm"
+                        : "bg-[#151922]/70 hover:bg-[#1B212E] border-white/[0.04] text-[#D1D7E0]"
                     }`}
                   >
                     <span
-                      className={`font-mono text-[11px] tabular-nums shrink-0 ${
-                        isActive ? "text-white font-bold" : "text-[#8A94A6]"
+                      className={`font-mono text-[10.5px] tabular-nums px-1.5 py-0.5 rounded border shrink-0 ${
+                        isActive
+                          ? "bg-white/15 border-white/25 text-white font-bold"
+                          : "bg-[#0E1218] border-white/[0.08] text-[#94A3B8]"
                       }`}
                     >
                       {formatSlotLabel(p.slot)}
                     </span>
                     <div className="min-w-0 flex-1">
-                      <div className="text-xs truncate flex items-center gap-1.5">
+                      <div className="text-xs font-medium truncate flex items-center gap-1.5">
                         <span className="truncate">{shownName}</span>
                         {isDraft && (
                           <span
@@ -361,8 +376,8 @@ export const PresetManager: React.FC = () => {
                           </span>
                         )}
                       </div>
-                      <div className={`text-[10px] truncate ${isActive ? "text-blue-100/80" : "text-[#64748B]"}`}>
-                        {ampDisplayName}
+                      <div className={`text-[10px] truncate mt-0.5 ${isActive ? "text-blue-100/85" : "text-[#64748B]"}`}>
+                        {ampDisplayName} → {cabDisplayName}
                       </div>
                     </div>
                   </button>
