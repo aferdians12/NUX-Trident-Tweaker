@@ -509,21 +509,7 @@ export const TopBar: React.FC = () => {
               <RefreshCw className="w-3.5 h-3.5" />
             </button>
 
-            <NotificationsBell compact />
-
-            {/* Settings Gear (opens official-style Settings Modal) */}
-            <button
-              type="button"
-              aria-expanded={settingsOpen}
-              aria-label="Settings"
-              title="Settings"
-              onClick={() => setSettingsOpen(true)}
-              className="p-1.5 rounded bg-[#1B1F26] hover:bg-white/[0.1] border border-white/[0.1] text-[#CBD5E1] hover:text-white transition-colors"
-            >
-              <Settings className="w-3.5 h-3.5" />
-            </button>
-
-            {/* USB Connection Indicator (far right, mirroring official green-check USB icon) */}
+            {/* USB Connection Indicator */}
             <button
               type="button"
               onClick={() =>
@@ -540,6 +526,20 @@ export const TopBar: React.FC = () => {
               ) : (
                 <Plug className="w-3.5 h-3.5 text-slate-400" />
               )}
+            </button>
+
+            <NotificationsBell compact />
+
+            {/* Settings Gear (far right, opens official-style Settings Modal) */}
+            <button
+              type="button"
+              aria-expanded={settingsOpen}
+              aria-label="Settings"
+              title="Settings"
+              onClick={() => setSettingsOpen(true)}
+              className="p-1.5 rounded bg-[#1B1F26] hover:bg-white/[0.1] border border-white/[0.1] text-[#CBD5E1] hover:text-white transition-colors"
+            >
+              <Settings className="w-3.5 h-3.5" />
             </button>
           </div>
         </div>

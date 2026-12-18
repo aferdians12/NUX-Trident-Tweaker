@@ -1,0 +1,436 @@
+{
+  "bots": [
+    {
+      "key": "riffrunner",
+      "displayName": "RiffRunner",
+      "email": "bot1@seed.local"
+    },
+    {
+      "key": "stratvibes",
+      "displayName": "StratVibes",
+      "email": "bot2@seed.local"
+    },
+    {
+      "key": "djentlab",
+      "displayName": "DjentLab",
+      "email": "bot3@seed.local"
+    },
+    {
+      "key": "bedroomtone",
+      "displayName": "BedroomTone",
+      "email": "bot4@seed.local"
+    },
+    {
+      "key": "pedalnerd",
+      "displayName": "PedalNerd",
+      "email": "bot5@seed.local"
+    }
+  ],
+  "presets": [
+    {
+      "botKey": "riffrunner",
+      "title": "80s UK Rock Crunch",
+      "genre": "Rock",
+      "description": "Classic JCM800 rhythm crunch pushed with a Tube Screamer. Great with Les Paul bridge humbucker.",
+      "preset_data": {
+        "schemaVersion": 1,
+        "slot": 0,
+        "name": "80s UK Crunch",
+        "signalOrder": ["NG", "BST", "FX", "SR", "AMP", "CAB", "EQ", "MOD", "DLY", "RVB"],
+        "blocks": {
+          "NG": { "id": "NG", "enabled": true, "modelId": 1, "params": { "knob1": 28, "knob2": 45 } },
+          "BST": { "id": "BST", "enabled": true, "modelId": 4, "params": { "knob1": 68, "knob2": 55, "knob3": 24 } },
+          "FX": { "id": "FX", "enabled": false, "modelId": 1, "params": { "knob1": 45, "knob2": 50 } },
+          "SR": { "id": "SR", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50 } },
+          "AMP": { "id": "AMP", "enabled": true, "modelId": 12, "params": { "knob1": 0, "knob2": 66, "knob3": 58, "knob4": 52, "knob5": 62, "knob6": 58, "knob7": 55, "knob8": 54, "knob9": 50 } },
+          "CAB": { "id": "CAB", "enabled": true, "modelId": 10, "params": { "knob1": 0, "knob2": 1, "knob3": 50, "knob4": 22, "knob5": 68 } },
+          "EQ": { "id": "EQ", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50, "knob3": 50, "knob4": 50, "knob5": 50, "knob6": 50, "knob7": 50, "knob8": 50 } },
+          "MOD": { "id": "MOD", "enabled": false, "modelId": 1, "params": { "knob1": 35, "knob2": 50 } },
+          "DLY": { "id": "DLY", "enabled": false, "modelId": 1, "params": { "knob1": 30, "knob2": 35, "knob3": 35 } },
+          "RVB": { "id": "RVB", "enabled": true, "modelId": 4, "params": { "knob1": 24, "knob2": 32, "knob3": 50 } }
+        },
+        "patchLevel": 52,
+        "dlyRvbRouting": "serial",
+        "irName": ""
+      }
+    },
+    {
+      "botKey": "riffrunner",
+      "title": "Classic Stadium Drive",
+      "genre": "Rock",
+      "description": "Open 70s arena rock Plexi with a touch of room reverb. Roll back guitar volume for clean.",
+      "preset_data": {
+        "schemaVersion": 1,
+        "slot": 0,
+        "name": "Stadium Drive",
+        "signalOrder": ["NG", "BST", "FX", "SR", "AMP", "CAB", "EQ", "MOD", "DLY", "RVB"],
+        "blocks": {
+          "NG": { "id": "NG", "enabled": true, "modelId": 1, "params": { "knob1": 22, "knob2": 40 } },
+          "BST": { "id": "BST", "enabled": false, "modelId": 4, "params": { "knob1": 50, "knob2": 50, "knob3": 30 } },
+          "FX": { "id": "FX", "enabled": false, "modelId": 1, "params": { "knob1": 45, "knob2": 50 } },
+          "SR": { "id": "SR", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50 } },
+          "AMP": { "id": "AMP", "enabled": true, "modelId": 10, "params": { "knob1": 68, "knob2": 62, "knob3": 54, "knob4": 58, "knob5": 64, "knob6": 60, "knob7": 50, "knob8": 50 } },
+          "CAB": { "id": "CAB", "enabled": true, "modelId": 10, "params": { "knob1": 1, "knob2": 1, "knob3": 52, "knob4": 18, "knob5": 70 } },
+          "EQ": { "id": "EQ", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50, "knob3": 50, "knob4": 50, "knob5": 50, "knob6": 50, "knob7": 50, "knob8": 50 } },
+          "MOD": { "id": "MOD", "enabled": false, "modelId": 1, "params": { "knob1": 35, "knob2": 50 } },
+          "DLY": { "id": "DLY", "enabled": true, "modelId": 1, "params": { "knob1": 22, "knob2": 42, "knob3": 28 } },
+          "RVB": { "id": "RVB", "enabled": true, "modelId": 4, "params": { "knob1": 28, "knob2": 40, "knob3": 50 } }
+        },
+        "patchLevel": 50,
+        "dlyRvbRouting": "serial",
+        "irName": ""
+      }
+    },
+    {
+      "botKey": "riffrunner",
+      "title": "Vintage Hard Solo",
+      "genre": "Rock",
+      "description": "Singing lead tone with Tape Echo and Plate reverb in parallel so notes stay clear.",
+      "preset_data": {
+        "schemaVersion": 1,
+        "slot": 0,
+        "name": "Vintage Solo",
+        "signalOrder": ["NG", "BST", "FX", "SR", "AMP", "CAB", "EQ", "MOD", "DLY", "RVB"],
+        "blocks": {
+          "NG": { "id": "NG", "enabled": true, "modelId": 1, "params": { "knob1": 30, "knob2": 40 } },
+          "BST": { "id": "BST", "enabled": true, "modelId": 7, "params": { "knob1": 64, "knob2": 54, "knob3": 36 } },
+          "FX": { "id": "FX", "enabled": false, "modelId": 1, "params": { "knob1": 45, "knob2": 50 } },
+          "SR": { "id": "SR", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50 } },
+          "AMP": { "id": "AMP", "enabled": true, "modelId": 12, "params": { "knob1": 0, "knob2": 72, "knob3": 60, "knob4": 54, "knob5": 66, "knob6": 58, "knob7": 54, "knob8": 50, "knob9": 52 } },
+          "CAB": { "id": "CAB", "enabled": true, "modelId": 10, "params": { "knob1": 0, "knob2": 2, "knob3": 54, "knob4": 20, "knob5": 68 } },
+          "EQ": { "id": "EQ", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50, "knob3": 50, "knob4": 50, "knob5": 50, "knob6": 50, "knob7": 50, "knob8": 50 } },
+          "MOD": { "id": "MOD", "enabled": false, "modelId": 1, "params": { "knob1": 35, "knob2": 50 } },
+          "DLY": { "id": "DLY", "enabled": true, "modelId": 3, "params": { "knob1": 36, "knob2": 48, "knob3": 38 } },
+          "RVB": { "id": "RVB", "enabled": true, "modelId": 2, "params": { "knob1": 30, "knob2": 45 } }
+        },
+        "patchLevel": 54,
+        "dlyRvbRouting": "parallel",
+        "irName": ""
+      }
+    },
+    {
+      "botKey": "stratvibes",
+      "title": "Sparkle Blackface Clean",
+      "genre": "Clean / Jazz",
+      "description": "Sparkly Fender Twin clean with subtle comp and spring reverb. Built for neck single-coil.",
+      "preset_data": {
+        "schemaVersion": 1,
+        "slot": 0,
+        "name": "Sparkle Clean",
+        "signalOrder": ["NG", "BST", "FX", "SR", "AMP", "CAB", "EQ", "MOD", "DLY", "RVB"],
+        "blocks": {
+          "NG": { "id": "NG", "enabled": true, "modelId": 1, "params": { "knob1": 18, "knob2": 50 } },
+          "BST": { "id": "BST", "enabled": false, "modelId": 4, "params": { "knob1": 50, "knob2": 50, "knob3": 20 } },
+          "FX": { "id": "FX", "enabled": true, "modelId": 1, "params": { "knob1": 42, "knob2": 58 } },
+          "SR": { "id": "SR", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50 } },
+          "AMP": { "id": "AMP", "enabled": true, "modelId": 5, "params": { "knob1": 0, "knob2": 1, "knob3": 32, "knob4": 54, "knob5": 48, "knob6": 64, "knob7": 58, "knob8": 50 } },
+          "CAB": { "id": "CAB", "enabled": true, "modelId": 5, "params": { "knob1": 2, "knob2": 1, "knob3": 52, "knob4": 18, "knob5": 78 } },
+          "EQ": { "id": "EQ", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50, "knob3": 50, "knob4": 50, "knob5": 50, "knob6": 50, "knob7": 50, "knob8": 50 } },
+          "MOD": { "id": "MOD", "enabled": false, "modelId": 1, "params": { "knob1": 35, "knob2": 50 } },
+          "DLY": { "id": "DLY", "enabled": false, "modelId": 1, "params": { "knob1": 25, "knob2": 35, "knob3": 30 } },
+          "RVB": { "id": "RVB", "enabled": true, "modelId": 1, "params": { "knob1": 36, "knob2": 44 } }
+        },
+        "patchLevel": 50,
+        "dlyRvbRouting": "serial",
+        "irName": ""
+      }
+    },
+    {
+      "botKey": "stratvibes",
+      "title": "Austin Blues Bite",
+      "genre": "Blues",
+      "description": "Deluxe Reverb pushed by a T Screamer with level high and drive low. Snappy Strat blues tone.",
+      "preset_data": {
+        "schemaVersion": 1,
+        "slot": 0,
+        "name": "Austin Bite",
+        "signalOrder": ["NG", "BST", "FX", "SR", "AMP", "CAB", "EQ", "MOD", "DLY", "RVB"],
+        "blocks": {
+          "NG": { "id": "NG", "enabled": true, "modelId": 1, "params": { "knob1": 20, "knob2": 45 } },
+          "BST": { "id": "BST", "enabled": true, "modelId": 4, "params": { "knob1": 74, "knob2": 56, "knob3": 26 } },
+          "FX": { "id": "FX", "enabled": false, "modelId": 1, "params": { "knob1": 45, "knob2": 50 } },
+          "SR": { "id": "SR", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50 } },
+          "AMP": { "id": "AMP", "enabled": true, "modelId": 2, "params": { "knob1": 0, "knob2": 52, "knob3": 56, "knob4": 54, "knob5": 60, "knob6": 58, "knob7": 50 } },
+          "CAB": { "id": "CAB", "enabled": true, "modelId": 2, "params": { "knob1": 1, "knob2": 1, "knob3": 52, "knob4": 20, "knob5": 74 } },
+          "EQ": { "id": "EQ", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50, "knob3": 50, "knob4": 50, "knob5": 50, "knob6": 50, "knob7": 50, "knob8": 50 } },
+          "MOD": { "id": "MOD", "enabled": false, "modelId": 1, "params": { "knob1": 35, "knob2": 50 } },
+          "DLY": { "id": "DLY", "enabled": false, "modelId": 1, "params": { "knob1": 24, "knob2": 32, "knob3": 25 } },
+          "RVB": { "id": "RVB", "enabled": true, "modelId": 1, "params": { "knob1": 32, "knob2": 40 } }
+        },
+        "patchLevel": 52,
+        "dlyRvbRouting": "serial",
+        "irName": ""
+      }
+    },
+    {
+      "botKey": "stratvibes",
+      "title": "Quacky Strat Groove",
+      "genre": "Pop / Indie",
+      "description": "Tight compressed clean for position 4 Strat funk chords and pop rhythm.",
+      "preset_data": {
+        "schemaVersion": 1,
+        "slot": 0,
+        "name": "Strat Groove",
+        "signalOrder": ["NG", "BST", "FX", "SR", "AMP", "CAB", "EQ", "MOD", "DLY", "RVB"],
+        "blocks": {
+          "NG": { "id": "NG", "enabled": true, "modelId": 1, "params": { "knob1": 20, "knob2": 50 } },
+          "BST": { "id": "BST", "enabled": false, "modelId": 4, "params": { "knob1": 50, "knob2": 50, "knob3": 20 } },
+          "FX": { "id": "FX", "enabled": true, "modelId": 1, "params": { "knob1": 58, "knob2": 64 } },
+          "SR": { "id": "SR", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50 } },
+          "AMP": { "id": "AMP", "enabled": true, "modelId": 1, "params": { "knob1": 0, "knob2": 1, "knob3": 26, "knob4": 50, "knob5": 48, "knob6": 66, "knob7": 54 } },
+          "CAB": { "id": "CAB", "enabled": true, "modelId": 1, "params": { "knob1": 2, "knob2": 1, "knob3": 50, "knob4": 18, "knob5": 82 } },
+          "EQ": { "id": "EQ", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50, "knob3": 50, "knob4": 50, "knob5": 50, "knob6": 50, "knob7": 50, "knob8": 50 } },
+          "MOD": { "id": "MOD", "enabled": true, "modelId": 1, "params": { "knob1": 22, "knob2": 48 } },
+          "DLY": { "id": "DLY", "enabled": false, "modelId": 1, "params": { "knob1": 20, "knob2": 30, "knob3": 25 } },
+          "RVB": { "id": "RVB", "enabled": true, "modelId": 4, "params": { "knob1": 22, "knob2": 28, "knob3": 50 } }
+        },
+        "patchLevel": 50,
+        "dlyRvbRouting": "serial",
+        "irName": ""
+      }
+    },
+    {
+      "botKey": "djentlab",
+      "title": "Tight Prog Riff",
+      "genre": "Metal",
+      "description": "Tight low-end high-gain rhythm with fast noise gate and TS boost. Tested on drop C.",
+      "preset_data": {
+        "schemaVersion": 1,
+        "slot": 0,
+        "name": "Tight Prog",
+        "signalOrder": ["NG", "BST", "FX", "SR", "AMP", "CAB", "EQ", "MOD", "DLY", "RVB"],
+        "blocks": {
+          "NG": { "id": "NG", "enabled": true, "modelId": 1, "params": { "knob1": 62, "knob2": 25 } },
+          "BST": { "id": "BST", "enabled": true, "modelId": 4, "params": { "knob1": 72, "knob2": 60, "knob3": 10 } },
+          "FX": { "id": "FX", "enabled": false, "modelId": 1, "params": { "knob1": 45, "knob2": 50 } },
+          "SR": { "id": "SR", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50 } },
+          "AMP": { "id": "AMP", "enabled": true, "modelId": 14, "params": { "knob1": 68, "knob2": 54, "knob3": 44, "knob4": 58, "knob5": 64, "knob6": 62, "knob7": 54, "knob8": 44, "knob9": 52 } },
+          "CAB": { "id": "CAB", "enabled": true, "modelId": 14, "params": { "knob1": 0, "knob2": 1, "knob3": 52, "knob4": 28, "knob5": 64 } },
+          "EQ": { "id": "EQ", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50, "knob3": 50, "knob4": 50, "knob5": 50, "knob6": 50, "knob7": 50, "knob8": 50 } },
+          "MOD": { "id": "MOD", "enabled": false, "modelId": 1, "params": { "knob1": 35, "knob2": 50 } },
+          "DLY": { "id": "DLY", "enabled": false, "modelId": 1, "params": { "knob1": 25, "knob2": 35, "knob3": 30 } },
+          "RVB": { "id": "RVB", "enabled": false, "modelId": 4, "params": { "knob1": 15, "knob2": 20, "knob3": 50 } }
+        },
+        "patchLevel": 52,
+        "dlyRvbRouting": "serial",
+        "irName": ""
+      }
+    },
+    {
+      "botKey": "djentlab",
+      "title": "Heavy Palm Mute",
+      "genre": "Metal",
+      "description": "Thick scooped 2000s metal rhythm. Cuts nicely if you nudge mids up to 48.",
+      "preset_data": {
+        "schemaVersion": 1,
+        "slot": 0,
+        "name": "Heavy Chug",
+        "signalOrder": ["NG", "BST", "FX", "SR", "AMP", "CAB", "EQ", "MOD", "DLY", "RVB"],
+        "blocks": {
+          "NG": { "id": "NG", "enabled": true, "modelId": 1, "params": { "knob1": 54, "knob2": 32 } },
+          "BST": { "id": "BST", "enabled": true, "modelId": 4, "params": { "knob1": 68, "knob2": 54, "knob3": 15 } },
+          "FX": { "id": "FX", "enabled": false, "modelId": 1, "params": { "knob1": 45, "knob2": 50 } },
+          "SR": { "id": "SR", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50 } },
+          "AMP": { "id": "AMP", "enabled": true, "modelId": 15, "params": { "knob1": 74, "knob2": 52, "knob3": 58, "knob4": 42, "knob5": 62, "knob6": 64, "knob7": 50 } },
+          "CAB": { "id": "CAB", "enabled": true, "modelId": 15, "params": { "knob1": 0, "knob2": 1, "knob3": 54, "knob4": 26, "knob5": 64 } },
+          "EQ": { "id": "EQ", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50, "knob3": 50, "knob4": 50, "knob5": 50, "knob6": 50, "knob7": 50, "knob8": 50 } },
+          "MOD": { "id": "MOD", "enabled": false, "modelId": 1, "params": { "knob1": 35, "knob2": 50 } },
+          "DLY": { "id": "DLY", "enabled": false, "modelId": 1, "params": { "knob1": 25, "knob2": 35, "knob3": 30 } },
+          "RVB": { "id": "RVB", "enabled": true, "modelId": 4, "params": { "knob1": 18, "knob2": 22, "knob3": 50 } }
+        },
+        "patchLevel": 52,
+        "dlyRvbRouting": "serial",
+        "irName": ""
+      }
+    },
+    {
+      "botKey": "djentlab",
+      "title": "Liquid High-Gain Solo",
+      "genre": "Metal",
+      "description": "Liquid legato lead with Red Dirt boost and parallel Tape Echo + Plate.",
+      "preset_data": {
+        "schemaVersion": 1,
+        "slot": 0,
+        "name": "Liquid Solo",
+        "signalOrder": ["NG", "BST", "FX", "SR", "AMP", "CAB", "EQ", "MOD", "DLY", "RVB"],
+        "blocks": {
+          "NG": { "id": "NG", "enabled": true, "modelId": 1, "params": { "knob1": 48, "knob2": 35 } },
+          "BST": { "id": "BST", "enabled": true, "modelId": 7, "params": { "knob1": 62, "knob2": 52, "knob3": 30 } },
+          "FX": { "id": "FX", "enabled": false, "modelId": 1, "params": { "knob1": 45, "knob2": 50 } },
+          "SR": { "id": "SR", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50 } },
+          "AMP": { "id": "AMP", "enabled": true, "modelId": 14, "params": { "knob1": 76, "knob2": 56, "knob3": 58, "knob4": 50, "knob5": 60, "knob6": 62, "knob7": 58, "knob8": 46, "knob9": 54 } },
+          "CAB": { "id": "CAB", "enabled": true, "modelId": 14, "params": { "knob1": 0, "knob2": 2, "knob3": 54, "knob4": 25, "knob5": 66 } },
+          "EQ": { "id": "EQ", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50, "knob3": 50, "knob4": 50, "knob5": 50, "knob6": 50, "knob7": 50, "knob8": 50 } },
+          "MOD": { "id": "MOD", "enabled": false, "modelId": 1, "params": { "knob1": 35, "knob2": 50 } },
+          "DLY": { "id": "DLY", "enabled": true, "modelId": 3, "params": { "knob1": 34, "knob2": 46, "knob3": 38 } },
+          "RVB": { "id": "RVB", "enabled": true, "modelId": 2, "params": { "knob1": 28, "knob2": 42 } }
+        },
+        "patchLevel": 54,
+        "dlyRvbRouting": "parallel",
+        "irName": ""
+      }
+    },
+    {
+      "botKey": "bedroomtone",
+      "title": "Floating Cloud Wash",
+      "genre": "Ambient",
+      "description": "Lush stereo chorus + modulation delay + shimmer reverb for swells and atmospheric pads.",
+      "preset_data": {
+        "schemaVersion": 1,
+        "slot": 0,
+        "name": "Cloud Wash",
+        "signalOrder": ["NG", "BST", "FX", "SR", "AMP", "CAB", "EQ", "MOD", "DLY", "RVB"],
+        "blocks": {
+          "NG": { "id": "NG", "enabled": true, "modelId": 1, "params": { "knob1": 15, "knob2": 55 } },
+          "BST": { "id": "BST", "enabled": false, "modelId": 4, "params": { "knob1": 50, "knob2": 50, "knob3": 20 } },
+          "FX": { "id": "FX", "enabled": false, "modelId": 1, "params": { "knob1": 45, "knob2": 50 } },
+          "SR": { "id": "SR", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50 } },
+          "AMP": { "id": "AMP", "enabled": true, "modelId": 1, "params": { "knob1": 0, "knob2": 1, "knob3": 28, "knob4": 50, "knob5": 45, "knob6": 62, "knob7": 55 } },
+          "CAB": { "id": "CAB", "enabled": true, "modelId": 1, "params": { "knob1": 2, "knob2": 1, "knob3": 50, "knob4": 12, "knob5": 85 } },
+          "EQ": { "id": "EQ", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50, "knob3": 50, "knob4": 50, "knob5": 50, "knob6": 50, "knob7": 50, "knob8": 50 } },
+          "MOD": { "id": "MOD", "enabled": true, "modelId": 2, "params": { "knob1": 32, "knob2": 56, "knob3": 52, "knob4": 50, "knob5": 55, "knob6": 0 } },
+          "DLY": { "id": "DLY", "enabled": true, "modelId": 2, "params": { "knob1": 45, "knob2": 58, "knob3": 52, "knob4": 48 } },
+          "RVB": { "id": "RVB", "enabled": true, "modelId": 3, "params": { "knob1": 54, "knob2": 72, "knob3": 48 } }
+        },
+        "patchLevel": 50,
+        "dlyRvbRouting": "parallel",
+        "irName": ""
+      }
+    },
+    {
+      "botKey": "bedroomtone",
+      "title": "Lo-Fi Reel Trails",
+      "genre": "Ambient",
+      "description": "Warm Twin clean with long tape repeats and plate reverb. Great for indie arpeggios.",
+      "preset_data": {
+        "schemaVersion": 1,
+        "slot": 0,
+        "name": "Lo-Fi Trails",
+        "signalOrder": ["NG", "BST", "FX", "SR", "AMP", "CAB", "EQ", "MOD", "DLY", "RVB"],
+        "blocks": {
+          "NG": { "id": "NG", "enabled": true, "modelId": 1, "params": { "knob1": 16, "knob2": 50 } },
+          "BST": { "id": "BST", "enabled": false, "modelId": 4, "params": { "knob1": 50, "knob2": 50, "knob3": 20 } },
+          "FX": { "id": "FX", "enabled": false, "modelId": 1, "params": { "knob1": 45, "knob2": 50 } },
+          "SR": { "id": "SR", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50 } },
+          "AMP": { "id": "AMP", "enabled": true, "modelId": 5, "params": { "knob1": 0, "knob2": 1, "knob3": 30, "knob4": 52, "knob5": 50, "knob6": 62, "knob7": 56, "knob8": 50 } },
+          "CAB": { "id": "CAB", "enabled": true, "modelId": 5, "params": { "knob1": 1, "knob2": 1, "knob3": 50, "knob4": 16, "knob5": 80 } },
+          "EQ": { "id": "EQ", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50, "knob3": 50, "knob4": 50, "knob5": 50, "knob6": 50, "knob7": 50, "knob8": 50 } },
+          "MOD": { "id": "MOD", "enabled": false, "modelId": 1, "params": { "knob1": 35, "knob2": 50 } },
+          "DLY": { "id": "DLY", "enabled": true, "modelId": 3, "params": { "knob1": 48, "knob2": 56, "knob3": 46 } },
+          "RVB": { "id": "RVB", "enabled": true, "modelId": 2, "params": { "knob1": 42, "knob2": 54 } }
+        },
+        "patchLevel": 50,
+        "dlyRvbRouting": "parallel",
+        "irName": ""
+      }
+    },
+    {
+      "botKey": "bedroomtone",
+      "title": "Touch-Sensitive Grit",
+      "genre": "Pop / Indie",
+      "description": "Dynamic Deluxe Reverb right on the edge. Clean when picked lightly, gritty when dug in.",
+      "preset_data": {
+        "schemaVersion": 1,
+        "slot": 0,
+        "name": "Touch Grit",
+        "signalOrder": ["NG", "BST", "FX", "SR", "AMP", "CAB", "EQ", "MOD", "DLY", "RVB"],
+        "blocks": {
+          "NG": { "id": "NG", "enabled": true, "modelId": 1, "params": { "knob1": 18, "knob2": 50 } },
+          "BST": { "id": "BST", "enabled": false, "modelId": 4, "params": { "knob1": 50, "knob2": 50, "knob3": 20 } },
+          "FX": { "id": "FX", "enabled": false, "modelId": 1, "params": { "knob1": 45, "knob2": 50 } },
+          "SR": { "id": "SR", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50 } },
+          "AMP": { "id": "AMP", "enabled": true, "modelId": 2, "params": { "knob1": 0, "knob2": 58, "knob3": 50, "knob4": 54, "knob5": 56, "knob6": 54, "knob7": 50 } },
+          "CAB": { "id": "CAB", "enabled": true, "modelId": 2, "params": { "knob1": 1, "knob2": 1, "knob3": 50, "knob4": 18, "knob5": 75 } },
+          "EQ": { "id": "EQ", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50, "knob3": 50, "knob4": 50, "knob5": 50, "knob6": 50, "knob7": 50, "knob8": 50 } },
+          "MOD": { "id": "MOD", "enabled": false, "modelId": 1, "params": { "knob1": 35, "knob2": 50 } },
+          "DLY": { "id": "DLY", "enabled": true, "modelId": 1, "params": { "knob1": 28, "knob2": 36, "knob3": 30 } },
+          "RVB": { "id": "RVB", "enabled": true, "modelId": 1, "params": { "knob1": 34, "knob2": 40 } }
+        },
+        "patchLevel": 50,
+        "dlyRvbRouting": "serial",
+        "irName": ""
+      }
+    },
+    {
+      "botKey": "pedalnerd",
+      "title": "Smooth ODS Sing",
+      "genre": "Blues",
+      "description": "Smooth mid-focused fusion/blues lead with Red Comp and a hint of analog delay.",
+      "preset_data": {
+        "schemaVersion": 1,
+        "slot": 0,
+        "name": "Smooth ODS",
+        "signalOrder": ["NG", "BST", "FX", "SR", "AMP", "CAB", "EQ", "MOD", "DLY", "RVB"],
+        "blocks": {
+          "NG": { "id": "NG", "enabled": true, "modelId": 1, "params": { "knob1": 22, "knob2": 45 } },
+          "BST": { "id": "BST", "enabled": true, "modelId": 4, "params": { "knob1": 58, "knob2": 54, "knob3": 32 } },
+          "FX": { "id": "FX", "enabled": true, "modelId": 1, "params": { "knob1": 36, "knob2": 54 } },
+          "SR": { "id": "SR", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50 } },
+          "AMP": { "id": "AMP", "enabled": true, "modelId": 8, "params": { "knob1": 58, "knob2": 52, "knob3": 62, "knob4": 54, "knob5": 60, "knob6": 58, "knob7": 50 } },
+          "CAB": { "id": "CAB", "enabled": true, "modelId": 8, "params": { "knob1": 1, "knob2": 1, "knob3": 52, "knob4": 18, "knob5": 72 } },
+          "EQ": { "id": "EQ", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50, "knob3": 50, "knob4": 50, "knob5": 50, "knob6": 50, "knob7": 50, "knob8": 50 } },
+          "MOD": { "id": "MOD", "enabled": false, "modelId": 1, "params": { "knob1": 35, "knob2": 50 } },
+          "DLY": { "id": "DLY", "enabled": true, "modelId": 1, "params": { "knob1": 30, "knob2": 40, "knob3": 34 } },
+          "RVB": { "id": "RVB", "enabled": true, "modelId": 2, "params": { "knob1": 28, "knob2": 38 } }
+        },
+        "patchLevel": 52,
+        "dlyRvbRouting": "parallel",
+        "irName": ""
+      }
+    },
+    {
+      "botKey": "pedalnerd",
+      "title": "Warm Fusion Comp",
+      "genre": "Clean / Jazz",
+      "description": "80s JC-120 stereo chorus clean with gentle compression. Zero breakup, huge stereo width.",
+      "preset_data": {
+        "schemaVersion": 1,
+        "slot": 0,
+        "name": "Warm Fusion",
+        "signalOrder": ["NG", "BST", "FX", "SR", "AMP", "CAB", "EQ", "MOD", "DLY", "RVB"],
+        "blocks": {
+          "NG": { "id": "NG", "enabled": true, "modelId": 1, "params": { "knob1": 15, "knob2": 50 } },
+          "BST": { "id": "BST", "enabled": false, "modelId": 4, "params": { "knob1": 50, "knob2": 50, "knob3": 20 } },
+          "FX": { "id": "FX", "enabled": true, "modelId": 1, "params": { "knob1": 46, "knob2": 60 } },
+          "SR": { "id": "SR", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50 } },
+          "AMP": { "id": "AMP", "enabled": true, "modelId": 1, "params": { "knob1": 0, "knob2": 1, "knob3": 24, "knob4": 54, "knob5": 52, "knob6": 58, "knob7": 54 } },
+          "CAB": { "id": "CAB", "enabled": true, "modelId": 1, "params": { "knob1": 2, "knob2": 1, "knob3": 50, "knob4": 14, "knob5": 84 } },
+          "EQ": { "id": "EQ", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50, "knob3": 50, "knob4": 50, "knob5": 50, "knob6": 50, "knob7": 50, "knob8": 50 } },
+          "MOD": { "id": "MOD", "enabled": true, "modelId": 1, "params": { "knob1": 38, "knob2": 52 } },
+          "DLY": { "id": "DLY", "enabled": true, "modelId": 1, "params": { "knob1": 24, "knob2": 34, "knob3": 26 } },
+          "RVB": { "id": "RVB", "enabled": true, "modelId": 2, "params": { "knob1": 32, "knob2": 42 } }
+        },
+        "patchLevel": 50,
+        "dlyRvbRouting": "parallel",
+        "irName": ""
+      }
+    },
+    {
+      "botKey": "pedalnerd",
+      "title": "Natural Piezo Body",
+      "genre": "Bass / Acoustic",
+      "description": "Balanced clean preamp with room reverb for piezo or mellow neck-pickup fingerstyle.",
+      "preset_data": {
+        "schemaVersion": 1,
+        "slot": 0,
+        "name": "Natural Body",
+        "signalOrder": ["NG", "BST", "FX", "SR", "AMP", "CAB", "EQ", "MOD", "DLY", "RVB"],
+        "blocks": {
+          "NG": { "id": "NG", "enabled": true, "modelId": 1, "params": { "knob1": 15, "knob2": 50 } },
+          "BST": { "id": "BST", "enabled": false, "modelId": 4, "params": { "knob1": 50, "knob2": 50, "knob3": 20 } },
+          "FX": { "id": "FX", "enabled": true, "modelId": 1, "params": { "knob1": 34, "knob2": 56 } },
+          "SR": { "id": "SR", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50 } },
+          "AMP": { "id": "AMP", "enabled": true, "modelId": 1, "params": { "knob1": 0, "knob2": 1, "knob3": 20, "knob4": 56, "knob5": 44, "knob6": 62, "knob7": 54 } },
+          "CAB": { "id": "CAB", "enabled": false, "modelId": 1, "params": { "knob1": 2, "knob2": 1, "knob3": 50, "knob4": 12, "knob5": 85 } },
+          "EQ": { "id": "EQ", "enabled": false, "modelId": 1, "params": { "knob1": 50, "knob2": 50, "knob3": 50, "knob4": 50, "knob5": 50, "knob6": 50, "knob7": 50, "knob8": 50 } },
+          "MOD": { "id": "MOD", "enabled": false, "modelId": 1, "params": { "knob1": 30, "knob2": 45 } },
+          "DLY": { "id": "DLY", "enabled": false, "modelId": 1, "params": { "knob1": 20, "knob2": 30, "knob3": 22 } },
+          "RVB": { "id": "RVB", "enabled": true, "modelId": 4, "params": { "knob1": 34, "knob2": 42, "knob3": 50 } }
+        },
+        "patchLevel": 50,
+        "dlyRvbRouting": "serial",
+        "irName": ""
+      }
+    }
+  ]
+}
