@@ -259,7 +259,10 @@ export const CommunityPresetDetailModal: React.FC<CommunityPresetDetailModalProp
     setErrorMsg(null);
     setSubmittingComment(true);
     try {
-      const created = await addComment(preset.id, trimmed, undefined, null);
+      const created = await addComment(preset.id, trimmed, undefined, null, {
+        presetOwnerId: preset.user_id,
+        presetTitle: preset.title,
+      });
       setComments((prev) => [...prev, created]);
       setCommentBody("");
       onRated();
@@ -281,7 +284,12 @@ export const CommunityPresetDetailModal: React.FC<CommunityPresetDetailModalProp
     setErrorMsg(null);
     setSubmittingComment(true);
     try {
-      const created = await addComment(preset.id, trimmed, undefined, parentId);
+      const parentComment = comments.find((c) => c.id === parentId);
+      const created = await addComment(preset.id, trimmed, undefined, parentId, {
+        presetOwnerId: preset.user_id,
+        presetTitle: preset.title,
+        parentAuthorId: parentComment?.user_id,
+      });
       setComments((prev) => [...prev, created]);
       setReplyBody("");
       setReplyingToId(null);
@@ -301,7 +309,10 @@ export const CommunityPresetDetailModal: React.FC<CommunityPresetDetailModalProp
     setErrorMsg(null);
     setReactingEmoji(emoji);
     try {
-      const added = await toggleReaction(preset.id, emoji);
+      const added = await toggleReaction(preset.id, emoji, {
+        presetOwnerId: preset.user_id,
+        presetTitle: preset.title,
+      });
       setReactions((prev) =>
         prev.map((r) =>
           r.emoji === emoji

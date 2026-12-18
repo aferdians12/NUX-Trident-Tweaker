@@ -21,8 +21,11 @@ import android.util.Base64
 import android.view.HapticFeedbackConstants
 import android.webkit.JavascriptInterface
 import android.webkit.WebView
+import androidx.core.content.FileProvider
 import org.json.JSONArray
 import org.json.JSONObject
+import java.io.File
+import java.io.FileOutputStream
 import java.io.OutputStreamWriter
 import java.net.HttpURLConnection
 import java.net.URL
@@ -133,6 +136,89 @@ class TridentAndroidBridge(
   fun exitApp() {
     activity.runOnUiThread {
       activity.finishAffinity()
+    }
+  }
+
+  @JavascriptInterface
+  fun getDeviceAbi(): String {
+    return Build.SUPPORTED_ABIS.firstOrNull() ?: "universal"
+  }
+
+  @JavascriptInterface
+  fun downloadAndInstallUpdate(apkUrl: String, fileName: String) {
+    ioExecutor.execute {
+      try {
+        val safeName = fileName.replace(Regex("[^a-zA-Z0-9._-]"), "_")
+        val outFile = File(activity.cacheDir, if (safeName.endsWith(".apk")) safeName else "$safeName.apk")
+        var currentUrl = apkUrl
+        var conn: HttpURLConnection? = null
+        for (redirect in 0..5) {
+          val c = URL(currentUrl).openConnection() as HttpURLConnection
+          c.instanceFollowRedirects = false
+          c.connectTimeout = 15000
+          c.readTimeout = 30000
+          c.setRequestProperty("User-Agent", "NUX-Trident-Tweaker-Android")
+          val code = c.responseCode
+          if (code in 300..399) {
+            val loc = c.getHeaderField("Location")
+            c.disconnect()
+            if (loc.isNullOrBlank()) throw Exception("Invalid redirect")
+            currentUrl = loc
+            continue
+          }
+          conn = c
+          break
+        }
+        val activeConn = conn ?: throw Exception("Too many redirects")
+        if (activeConn.responseCode !in 200..299) {
+          val code = activeConn.responseCode
+          activeConn.disconnect()
+          throw Exception("HTTP $code")
+        }
+        val total = activeConn.contentLengthLong
+        activeConn.inputStream.use { input ->
+          FileOutputStream(outFile).use { output ->
+            val buf = ByteArray(16384)
+            var downloaded = 0L
+            var lastEmit = 0L
+            while (true) {
+              val read = input.read(buf)
+              if (read <= 0) break
+              output.write(buf, 0, read)
+              downloaded += read
+              val now = System.currentTimeMillis()
+              if (now - lastEmit > 250) {
+                lastEmit = now
+                val pct = if (total > 0) ((downloaded * 100) / total).toInt().coerceIn(0, 100) else -1
+                emitUpdateStatus("downloading", pct, "")
+              }
+            }
+          }
+        }
+        activeConn.disconnect()
+        emitUpdateStatus("installing", 100, "")
+        mainHandler.post {
+          val uri = FileProvider.getUriForFile(activity, "${activity.packageName}.fileprovider", outFile)
+          val intent = Intent(Intent.ACTION_VIEW).apply {
+            setDataAndType(uri, "application/vnd.android.package-archive")
+            addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_ACTIVITY_NEW_TASK)
+          }
+          activity.startActivity(intent)
+        }
+      } catch (e: Exception) {
+        emitUpdateStatus("error", 0, e.message ?: "Download failed")
+      }
+    }
+  }
+
+  private fun emitUpdateStatus(state: String, progress: Int, message: String) {
+    val payload = JSONObject().apply {
+      put("state", state)
+      put("progress", progress)
+      put("message", message)
+    }.toString()
+    mainHandler.post {
+      webView.evaluateJavascript("window.__onAndroidUpdateProgress && window.__onAndroidUpdateProgress($payload);", null)
     }
   }
 

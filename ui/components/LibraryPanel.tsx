@@ -100,7 +100,7 @@ export const LibraryPanel: React.FC = () => {
     requestExternalPresetApply({
       preset: nextPreset,
       sourceLabel: "Community",
-      writeToDevice: false,
+      writeToDevice: true,
     });
     setNotice(
       loadedIrName

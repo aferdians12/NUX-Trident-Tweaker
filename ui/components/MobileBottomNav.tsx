@@ -134,7 +134,7 @@ export const MobileBottomNav: React.FC = () => {
         <button
           type="button"
           data-testid="bottom-nav-presets-btn"
-          aria-label="Patches and Presets"
+          aria-label="Preset"
           aria-expanded={mobilePresetsOpen}
           onClick={() => {
             setActiveView("editor");
@@ -148,7 +148,7 @@ export const MobileBottomNav: React.FC = () => {
         >
           <ListMusic className="w-4 h-4 text-sky-300" />
           <span className="text-[10.5px] font-medium leading-none truncate max-w-full px-1">
-            Patches
+            Preset
           </span>
         </button>
         {items.map((item) => {

@@ -874,7 +874,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
               <span className="px-1.5 py-0.5 rounded bg-amber-500/20 border border-amber-400/40 text-[9px] font-bold tracking-wider text-amber-200">
                 BETA
               </span>
-              <span className="font-mono text-[#64748B]">v0.1.0-beta</span>
+              <span className="font-mono text-[#64748B]">v0.1.1-beta</span>
             </div>
             <p>
               <strong className="text-[#CBD5E1]">

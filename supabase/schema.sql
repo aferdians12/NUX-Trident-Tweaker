@@ -56,6 +56,20 @@ create table if not exists public.reports (
   created_at timestamptz not null default now()
 );
 
+create table if not exists public.notifications (
+  id uuid primary key default gen_random_uuid(),
+  recipient_id uuid references auth.users not null,
+  actor_id uuid references auth.users not null,
+  actor_name text not null,
+  actor_avatar_url text,
+  preset_id uuid references public.presets(id) on delete cascade not null,
+  preset_title text not null,
+  kind text not null check (kind in ('comment', 'reply', 'reaction')),
+  preview text,
+  is_read boolean not null default false,
+  created_at timestamptz not null default now()
+);
+
 -- 2. Indexes
 create index if not exists idx_presets_ir_hash on public.presets (ir_hash);
 create index if not exists idx_presets_genre on public.presets (genre);
@@ -63,6 +77,7 @@ create index if not exists idx_presets_created_at_desc on public.presets (create
 create index if not exists idx_comments_preset_id on public.comments (preset_id);
 create index if not exists idx_ratings_preset_id on public.ratings (preset_id);
 create index if not exists idx_reactions_preset_id on public.reactions (preset_id);
+create index if not exists idx_notifications_recipient_created on public.notifications (recipient_id, created_at desc);
 
 -- 3. Stats View
 create or replace view public.presets_with_stats as
@@ -81,6 +96,7 @@ alter table public.presets enable row level security;
 alter table public.comments enable row level security;
 alter table public.ratings enable row level security;
 alter table public.reactions enable row level security;
+alter table public.notifications enable row level security;
 alter table public.reports enable row level security;
 
 -- Presets policies
@@ -175,6 +191,32 @@ create policy "reactions_auth_delete"
   on public.reactions for delete
   to authenticated
   using (auth.uid() = user_id);
+
+-- Notifications policies
+drop policy if exists "notifications_recipient_select" on public.notifications;
+create policy "notifications_recipient_select"
+  on public.notifications for select
+  to authenticated
+  using (auth.uid() = recipient_id);
+
+drop policy if exists "notifications_actor_insert" on public.notifications;
+create policy "notifications_actor_insert"
+  on public.notifications for insert
+  to authenticated
+  with check (auth.uid() = actor_id);
+
+drop policy if exists "notifications_recipient_update" on public.notifications;
+create policy "notifications_recipient_update"
+  on public.notifications for update
+  to authenticated
+  using (auth.uid() = recipient_id)
+  with check (auth.uid() = recipient_id);
+
+drop policy if exists "notifications_recipient_delete" on public.notifications;
+create policy "notifications_recipient_delete"
+  on public.notifications for delete
+  to authenticated
+  using (auth.uid() = recipient_id);
 
 -- Reports policies (authenticated INSERT only, no public SELECT)
 drop policy if exists "reports_auth_insert" on public.reports;

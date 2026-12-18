@@ -24,6 +24,7 @@ import { getPlatformFlags } from "@config/platform.android";
 import { useViewportMode } from "@ui/hooks/useViewportMode";
 import { useEditorStore } from "@ui/store/useEditorStore";
 import { SettingsModal } from "./SettingsModal";
+import { NotificationsBell } from "./community/NotificationsBell";
 
 type ViewId = "editor" | "tone-match" | "closed-loop" | "chat" | "library" | "nam";
 
@@ -370,7 +371,7 @@ export const TopBar: React.FC = () => {
               <button
                 type="button"
                 data-testid="landscape-presets-btn"
-                aria-label="Patches and Presets"
+                aria-label="Preset"
                 aria-expanded={mobilePresetsOpen}
                 onClick={() => setMobilePresetsOpen(true)}
                 className="min-h-[32px] px-2 rounded-md text-[10.5px] font-medium flex items-center gap-1 text-[#CBD5E1] hover:text-white shrink-0"
@@ -507,6 +508,8 @@ export const TopBar: React.FC = () => {
             >
               <RefreshCw className="w-3.5 h-3.5" />
             </button>
+
+            <NotificationsBell compact />
 
             {/* Settings Gear (opens official-style Settings Modal) */}
             <button

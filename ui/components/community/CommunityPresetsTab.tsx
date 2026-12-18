@@ -24,6 +24,7 @@ import {
 import { addLocalIrEntry, uint8ToBase64 } from "@data/irLibrary";
 import {
   CommunityPreset,
+  fetchPresetById,
   fetchPresets,
   getSession,
   PresetSortOrder,
@@ -32,6 +33,7 @@ import {
 import { isSupabaseConfigured, supabase } from "../../../src/lib/supabase";
 import { useEditorStore } from "@ui/store/useEditorStore";
 import { AvatarBadge } from "./AvatarBadge";
+import { NotificationsBell } from "./NotificationsBell";
 import { CommunityAuthModal } from "./CommunityAuthModal";
 import { CommunityPresetDetailModal } from "./CommunityPresetDetailModal";
 import { COMMUNITY_GENRES } from "./ShareCommunityModal";
@@ -69,6 +71,26 @@ export const CommunityPresetsTab: React.FC<CommunityPresetsTabProps> = ({
 
   const [authOpen, setAuthOpen] = useState(false);
   const [selectedPreset, setSelectedPreset] = useState<CommunityPreset | null>(null);
+  const pendingNotificationPresetId = useEditorStore(
+    (s) => s.pendingNotificationPresetId,
+  );
+  const setPendingNotificationPresetId = useEditorStore(
+    (s) => s.setPendingNotificationPresetId,
+  );
+
+  useEffect(() => {
+    if (!pendingNotificationPresetId) return;
+    const targetId = pendingNotificationPresetId;
+    setPendingNotificationPresetId(null);
+    const localMatch = presets.find((p) => p.id === targetId);
+    if (localMatch) {
+      setSelectedPreset(localMatch);
+      return;
+    }
+    void fetchPresetById(targetId).then((fetched) => {
+      if (fetched) setSelectedPreset(fetched);
+    });
+  }, [pendingNotificationPresetId, setPendingNotificationPresetId, presets]);
 
   const [disclaimerDismissed, setDisclaimerDismissed] = useState<boolean>(() => {
     try {
@@ -307,17 +329,20 @@ export const CommunityPresetsTab: React.FC<CommunityPresetsTabProps> = ({
         </button>
 
         {userId ? (
-          <div className="flex items-center gap-1.5 rounded-lg bg-[#161B23] border border-[#2B3342] px-2 py-1 text-xs text-[#CBD5E1]">
-            <AvatarBadge src={userAvatarUrl} name={userLabel} sizeClass="w-5 h-5 text-[10px]" />
-            <span className="max-w-[120px] truncate">{userLabel || "Signed in"}</span>
-            <button
-              type="button"
-              onClick={() => void handleSignOut()}
-              title="Sign Out"
-              className="p-0.5 text-[#8D99AE] hover:text-red-300"
-            >
-              <LogOut className="w-3.5 h-3.5" />
-            </button>
+          <div className="flex items-center gap-1.5">
+            <NotificationsBell />
+            <div className="flex items-center gap-1.5 rounded-lg bg-[#161B23] border border-[#2B3342] px-2 py-1 text-xs text-[#CBD5E1]">
+              <AvatarBadge src={userAvatarUrl} name={userLabel} sizeClass="w-5 h-5 text-[10px]" />
+              <span className="max-w-[120px] truncate">{userLabel || "Signed in"}</span>
+              <button
+                type="button"
+                onClick={() => void handleSignOut()}
+                title="Sign Out"
+                className="p-0.5 text-[#8D99AE] hover:text-red-300"
+              >
+                <LogOut className="w-3.5 h-3.5" />
+              </button>
+            </div>
           </div>
         ) : (
           <button

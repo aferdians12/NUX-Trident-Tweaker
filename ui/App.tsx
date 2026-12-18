@@ -17,7 +17,9 @@ import { PresetManager } from "./components/PresetManager";
 import { GlobalBar } from "./components/GlobalBar";
 import { ProtocolLogPanel } from "./components/ProtocolLogPanel";
 import { ConnectTridentModal } from "./components/ConnectTridentModal";
+import { AppUpdateModal } from "./components/AppUpdateModal";
 import { initAuthDeepLinkListener } from "../src/lib/communityApi";
+import { checkForAppUpdate, type AppUpdateInfo } from "../src/lib/appUpdater";
 
 declare const __PLATFORM_TARGET__: "desktop" | "android";
 declare const __CORE_ONLY__: boolean;
@@ -118,6 +120,7 @@ export const App: React.FC = () => {
 
   const [cableUnpluggedAlert, setCableUnpluggedAlert] = useState(false);
   const [exitConfirmOpen, setExitConfirmOpen] = useState(false);
+  const [availableUpdate, setAvailableUpdate] = useState<AppUpdateInfo | null>(null);
   const wasHardwareConnectedRef = useRef(false);
   const viewHistoryRef = useRef<Array<typeof activeView>>([]);
   const prevViewRef = useRef<typeof activeView>(activeView);
@@ -220,6 +223,15 @@ export const App: React.FC = () => {
       });
     }
   }, [probeUsbTrident, switchToHardwareLive, setConnectModalOpen]);
+
+  useEffect(() => {
+    const timer = window.setTimeout(() => {
+      void checkForAppUpdate().then((info) => {
+        if (info) setAvailableUpdate(info);
+      });
+    }, 3000);
+    return () => window.clearTimeout(timer);
+  }, []);
 
   useEffect(() => {
     let unlisten: (() => void) | undefined;
@@ -767,6 +779,7 @@ export const App: React.FC = () => {
           </div>
         </div>
       )}
+      <AppUpdateModal updateInfo={availableUpdate} onClose={() => setAvailableUpdate(null)} />
       <ConnectTridentModal
         open={connectModalOpen}
         usbDetected={usbTridentDetected}

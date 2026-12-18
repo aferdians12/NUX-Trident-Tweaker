@@ -44,6 +44,20 @@ export interface CommunityReactionSummary {
   reactedByMe: boolean;
 }
 
+export interface CommunityNotification {
+  id: string;
+  recipient_id: string;
+  actor_id: string;
+  actor_name: string;
+  actor_avatar_url: string | null;
+  preset_id: string;
+  preset_title: string;
+  kind: "comment" | "reply" | "reaction";
+  preview: string | null;
+  is_read: boolean;
+  created_at: string;
+}
+
 export type PresetSortOrder = "newest" | "highest_rated";
 
 function isTauriRuntime(): boolean {
@@ -192,6 +206,17 @@ export async function fetchPresets(params: {
   return (data ?? []) as CommunityPreset[];
 }
 
+export async function fetchPresetById(presetId: string): Promise<CommunityPreset | null> {
+  assertSupabaseConfigured();
+  const { data, error } = await supabase
+    .from("presets_with_stats")
+    .select("*")
+    .eq("id", presetId)
+    .maybeSingle();
+  if (error) throw error;
+  return (data as CommunityPreset | null) ?? null;
+}
+
 export async function checkIrExists(hash: string): Promise<string | null> {
   assertSupabaseConfigured();
   const { data, error } = await supabase
@@ -282,11 +307,43 @@ export async function fetchComments(presetId: string): Promise<CommunityComment[
   return (data ?? []) as CommunityComment[];
 }
 
+async function createNotificationSafe(params: {
+  recipientId: string;
+  actorId: string;
+  actorName: string;
+  actorAvatarUrl: string | null;
+  presetId: string;
+  presetTitle: string;
+  kind: "comment" | "reply" | "reaction";
+  preview?: string | null;
+}): Promise<void> {
+  if (!params.recipientId || params.recipientId === params.actorId) return;
+  try {
+    await supabase.from("notifications").insert({
+      recipient_id: params.recipientId,
+      actor_id: params.actorId,
+      actor_name: params.actorName,
+      actor_avatar_url: params.actorAvatarUrl,
+      preset_id: params.presetId,
+      preset_title: params.presetTitle,
+      kind: params.kind,
+      preview: params.preview ? params.preview.slice(0, 120) : null,
+    });
+  } catch {
+    // non-blocking notification insert
+  }
+}
+
 export async function addComment(
   presetId: string,
   body: string,
   authorName?: string,
   parentId?: string | null,
+  notifyMeta?: {
+    presetOwnerId?: string;
+    presetTitle?: string;
+    parentAuthorId?: string;
+  },
 ): Promise<CommunityComment> {
   assertSupabaseConfigured();
   const session = await getSession();
@@ -316,6 +373,36 @@ export async function addComment(
     .select("*")
     .single();
   if (error) throw error;
+
+  const presetTitle = notifyMeta?.presetTitle || "Preset";
+  if (parentId && notifyMeta?.parentAuthorId) {
+    void createNotificationSafe({
+      recipientId: notifyMeta.parentAuthorId,
+      actorId: session.user.id,
+      actorName: fallbackAuthor,
+      actorAvatarUrl: avatarUrl,
+      presetId,
+      presetTitle,
+      kind: "reply",
+      preview: body.trim(),
+    });
+  }
+  if (
+    notifyMeta?.presetOwnerId &&
+    notifyMeta.presetOwnerId !== notifyMeta?.parentAuthorId
+  ) {
+    void createNotificationSafe({
+      recipientId: notifyMeta.presetOwnerId,
+      actorId: session.user.id,
+      actorName: fallbackAuthor,
+      actorAvatarUrl: avatarUrl,
+      presetId,
+      presetTitle,
+      kind: "comment",
+      preview: body.trim(),
+    });
+  }
+
   return data as CommunityComment;
 }
 
@@ -344,6 +431,10 @@ export async function fetchReactions(
 export async function toggleReaction(
   presetId: string,
   emoji: ReactionEmoji,
+  notifyMeta?: {
+    presetOwnerId?: string;
+    presetTitle?: string;
+  },
 ): Promise<boolean> {
   assertSupabaseConfigured();
   const session = await getSession();
@@ -370,7 +461,59 @@ export async function toggleReaction(
     emoji,
   });
   if (insErr) throw insErr;
+
+  if (notifyMeta?.presetOwnerId) {
+    const actorName =
+      (session.user.user_metadata?.full_name as string | undefined) ||
+      session.user.email?.split("@")[0] ||
+      "Guitarist";
+    const actorAvatarUrl =
+      (session.user.user_metadata?.avatar_url as string | undefined) ||
+      (session.user.user_metadata?.picture as string | undefined) ||
+      null;
+    void createNotificationSafe({
+      recipientId: notifyMeta.presetOwnerId,
+      actorId: session.user.id,
+      actorName,
+      actorAvatarUrl,
+      presetId,
+      presetTitle: notifyMeta.presetTitle || "Preset",
+      kind: "reaction",
+      preview: emoji,
+    });
+  }
+
   return true;
+}
+
+export async function fetchNotifications(): Promise<CommunityNotification[]> {
+  if (!isSupabaseConfigured) return [];
+  const session = await getSession();
+  if (!session?.user) return [];
+  const { data, error } = await supabase
+    .from("notifications")
+    .select("*")
+    .eq("recipient_id", session.user.id)
+    .order("created_at", { ascending: false })
+    .limit(30);
+  if (error) throw error;
+  return (data ?? []) as CommunityNotification[];
+}
+
+export async function markNotificationRead(id: string): Promise<void> {
+  if (!isSupabaseConfigured) return;
+  await supabase.from("notifications").update({ is_read: true }).eq("id", id);
+}
+
+export async function markAllNotificationsRead(): Promise<void> {
+  if (!isSupabaseConfigured) return;
+  const session = await getSession();
+  if (!session?.user) return;
+  await supabase
+    .from("notifications")
+    .update({ is_read: true })
+    .eq("recipient_id", session.user.id)
+    .eq("is_read", false);
 }
 
 export async function upsertRating(presetId: string, score: number): Promise<void> {

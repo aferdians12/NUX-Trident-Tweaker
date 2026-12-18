@@ -143,6 +143,7 @@ export interface EditorState {
   language: "en" | "id";
   libraryTab: "saved" | "community";
   communityLoginNotice: string | null;
+  pendingNotificationPresetId: string | null;
   pendingExternalPreset: {
     preset: Preset;
     sourceLabel: string;
@@ -227,6 +228,7 @@ export interface EditorState {
   setLanguage: (lang: "en" | "id") => void;
   setLibraryTab: (tab: "saved" | "community") => void;
   setCommunityLoginNotice: (msg: string | null) => void;
+  setPendingNotificationPresetId: (id: string | null) => void;
   requestExternalPresetApply: (req: {
     preset: Preset;
     sourceLabel: string;
@@ -373,6 +375,7 @@ export function createEditorStore(initialAdapter?: DeviceAdapter) {
     })(),
     libraryTab: "saved",
     communityLoginNotice: null,
+    pendingNotificationPresetId: null,
     pendingExternalPreset: null,
     stageMode: false,
     stageLocked: false,
@@ -1870,6 +1873,7 @@ export function createEditorStore(initialAdapter?: DeviceAdapter) {
     },
     setLibraryTab: (tab) => set({ libraryTab: tab }),
     setCommunityLoginNotice: (msg) => set({ communityLoginNotice: msg }),
+    setPendingNotificationPresetId: (id) => set({ pendingNotificationPresetId: id }),
     requestExternalPresetApply: (req) =>
       set({
         pendingExternalPreset: {
