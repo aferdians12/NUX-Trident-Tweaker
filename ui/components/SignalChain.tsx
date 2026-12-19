@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { useShallow } from "zustand/react/shallow";
 import { Lock, Power, Sun, Unlock } from "lucide-react";
+import { triggerHaptic } from "../utils/haptics";
 import {
   BLOCK_CATALOG,
   formatGearDisplay,
@@ -106,9 +107,7 @@ export const SignalChain: React.FC = () => {
     unlockTimerRef.current = setTimeout(() => {
       setUnlockProgress(false);
       setStageLocked(false);
-      try {
-        navigator.vibrate?.(15);
-      } catch {}
+      triggerHaptic(15);
     }, 600);
   };
 

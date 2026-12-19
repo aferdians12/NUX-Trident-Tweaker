@@ -50,6 +50,7 @@ class MainActivity : TauriActivity() {
   override fun onWebViewCreate(webView: WebView) {
     super.onWebViewCreate(webView)
     appWebView = webView
+    webView.isHapticFeedbackEnabled = true
     webView.setBackgroundColor(Color.parseColor("#111419"))
     // Clamp WebView textZoom so enlarged Android system fonts stay readable without breaking tight layouts
     val clampedTextZoom = (resources.configuration.fontScale * 100f).toInt().coerceIn(85, 115)

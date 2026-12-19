@@ -14,6 +14,10 @@ import android.net.Uri
 import android.os.Build
 import android.os.Handler
 import android.os.Looper
+import android.os.VibrationAttributes
+import android.os.VibrationEffect
+import android.os.Vibrator
+import android.os.VibratorManager
 import android.provider.DocumentsContract
 import android.security.keystore.KeyGenParameterSpec
 import android.security.keystore.KeyProperties
@@ -43,6 +47,15 @@ class TridentAndroidBridge(
   private val mainHandler = Handler(Looper.getMainLooper())
   private val ioExecutor = Executors.newSingleThreadExecutor()
   private val midiManager = activity.getSystemService(Context.MIDI_SERVICE) as? MidiManager
+  private val vibrator: Vibrator? by lazy {
+    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+      val vm = activity.getSystemService(Context.VIBRATOR_MANAGER_SERVICE) as? VibratorManager
+      vm?.defaultVibrator
+    } else {
+      @Suppress("DEPRECATION")
+      activity.getSystemService(Context.VIBRATOR_SERVICE) as? Vibrator
+    }
+  }
 
   private var openDevice: MidiDevice? = null
   private var openInputPort: MidiInputPort? = null
@@ -224,13 +237,57 @@ class TridentAndroidBridge(
 
   @JavascriptInterface
   fun hapticTick() {
+    performNativeHaptic(12)
+  }
+
+  @JavascriptInterface
+  fun hapticPulse(durationMs: Int) {
+    performNativeHaptic(durationMs)
+  }
+
+  private fun performNativeHaptic(durationMs: Int) {
+    val ms = durationMs.coerceIn(8, 40).toLong()
+    val vib = vibrator
+    if (vib != null && vib.hasVibrator()) {
+      try {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+          val effect = if (
+            Build.VERSION.SDK_INT >= Build.VERSION_CODES.R &&
+            ms <= 14 &&
+            vib.areAllEffectsSupported(VibrationEffect.EFFECT_TICK) == Vibrator.VIBRATION_EFFECT_SUPPORT_YES
+          ) {
+            VibrationEffect.createPredefined(VibrationEffect.EFFECT_TICK)
+          } else {
+            VibrationEffect.createOneShot(ms, VibrationEffect.DEFAULT_AMPLITUDE)
+          }
+
+          if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            val attrs = VibrationAttributes.Builder()
+              .setUsage(VibrationAttributes.USAGE_TOUCH)
+              .build()
+            vib.vibrate(effect, attrs)
+          } else {
+            vib.vibrate(effect)
+          }
+          return
+        } else {
+          @Suppress("DEPRECATION")
+          vib.vibrate(ms)
+          return
+        }
+      } catch (_: Exception) {
+        // Fall back to View haptic feedback below
+      }
+    }
+
     mainHandler.post {
+      webView.isHapticFeedbackEnabled = true
       val performed = webView.performHapticFeedback(
-        HapticFeedbackConstants.CLOCK_TICK,
-        HapticFeedbackConstants.FLAG_IGNORE_GLOBAL_SETTING
+        HapticFeedbackConstants.KEYBOARD_TAP,
+        HapticFeedbackConstants.FLAG_IGNORE_VIEW_SETTING
       )
       if (!performed) {
-        webView.performHapticFeedback(HapticFeedbackConstants.KEYBOARD_TAP)
+        webView.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK)
       }
     }
   }

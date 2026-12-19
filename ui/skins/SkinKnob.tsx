@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import { ParameterSpec, SkinBrief } from "@core/index";
+import { triggerHaptic } from "../utils/haptics";
 
 interface SkinKnobProps {
   spec: ParameterSpec;
@@ -60,21 +61,6 @@ export const SkinKnob: React.FC<SkinKnobProps> = ({
   const clampStep = (v: number) => {
     const stepped = Math.round((v - spec.min) / spec.step) * spec.step + spec.min;
     return Math.max(spec.min, Math.min(spec.max, Math.round(stepped * 1000) / 1000));
-  };
-
-  const triggerHaptic = (ms = 6) => {
-    try {
-      const androidBridge = (
-        window as unknown as { __TRIDENT_ANDROID__?: { hapticTick?: () => void } }
-      ).__TRIDENT_ANDROID__;
-      if (androidBridge?.hapticTick) {
-        androidBridge.hapticTick();
-        return;
-      }
-      navigator.vibrate?.(ms);
-    } catch {
-      // Ignore unsupported vibration
-    }
   };
 
   const clearLongPress = () => {
