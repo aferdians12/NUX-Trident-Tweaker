@@ -13,7 +13,11 @@ import { describeSignalChain } from "../../src/lib/tridentHardwareAdapter";
 import { GuitarGateBar } from "./GuitarGateBar";
 import { useGuitarStore } from "../state/guitarStore";
 import { useEditorStore } from "@ui/store/useEditorStore";
-import { ARTIST_BACKDROPS, setPendingSignatureBackdrop } from "../../src/data/artistBackdrops";
+import {
+  ARTIST_BACKDROPS,
+  fetchOnlineArtistBackdrop,
+  setPendingSignatureBackdrop,
+} from "../../src/data/artistBackdrops";
 
 function resolveArtistBackdrop(result: SmartToneResult | null, prompt: string) {
   if (!result || result.variations.length === 0) return null;
@@ -217,7 +221,31 @@ export const SmartTonePanel: React.FC = () => {
     }
   };
 
-  const activeBackdrop = resolveArtistBackdrop(result, prompt);
+  const localBackdrop = resolveArtistBackdrop(result, prompt);
+  const [remoteBackdrop, setRemoteBackdrop] = useState<{ src: string; alt: string } | null>(null);
+
+  useEffect(() => {
+    if (localBackdrop || !result || result.variations.length === 0) {
+      setRemoteBackdrop(null);
+      return;
+    }
+    // Try online Wikimedia Commons fallback for newly-added DB artists without a bundled WebP
+    const firstArtist = result.variations.find((v) => v.id.startsWith("artist-"));
+    if (!firstArtist) {
+      setRemoteBackdrop(null);
+      return;
+    }
+    const query = prompt.trim() || firstArtist.title;
+    let cancelled = false;
+    void fetchOnlineArtistBackdrop(query).then((hit) => {
+      if (!cancelled) setRemoteBackdrop(hit);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [localBackdrop, result, prompt]);
+
+  const activeBackdrop = localBackdrop ?? remoteBackdrop;
 
   return (
     <div

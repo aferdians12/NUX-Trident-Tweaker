@@ -216,23 +216,41 @@ function levenshtein(a: string, b: string): number {
   return prev[b.length];
 }
 
-function keywordMatches(normalizedPrompt: string, tokens: string[], keyword: string): boolean {
+function escapeRegExp(s: string): string {
+  return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+function keywordMatchesExact(normalizedPrompt: string, keyword: string): boolean {
   const kw = keyword.toLowerCase().trim();
   if (!kw) return false;
-  if (normalizedPrompt.includes(kw)) return true;
 
-  // Joined-word match (e.g. "greenday" matches "green day", "pinkfloyd" matches "pink floyd")
+  // Word-boundary exact match so short words like "dio", "king", "creed", "white",
+  // "cream", "izzy", "andra", "hole" do NOT falsely match inside other band names
+  // (e.g. "audioslave", "breaking benjamin", "creedence", "whitesnake", "screaming trees").
+  const pattern = new RegExp(`(?:^|[^a-z0-9])${escapeRegExp(kw)}(?:$|[^a-z0-9])`);
+  if (pattern.test(normalizedPrompt)) return true;
+
+  // Joined-word match (e.g. "greenday" matches "green day", "dreamtheater" matches "dream theater")
   if (kw.includes(" ")) {
     const compactKw = kw.replace(/\s+/g, "");
-    const compactPrompt = normalizedPrompt.replace(/\s+/g, "");
-    if (compactKw.length >= 5 && compactPrompt.includes(compactKw)) return true;
+    if (compactKw.length >= 6) {
+      const tokens = normalizedPrompt.split(/[^a-z0-9]+/).filter(Boolean);
+      if (tokens.some((t) => t === compactKw)) return true;
+    }
   }
+  return false;
+}
 
-  // Single-word typo tolerance via Levenshtein distance
-  if (!kw.includes(" ") && kw.length >= 4) {
+function keywordMatches(normalizedPrompt: string, tokens: string[], keyword: string): boolean {
+  if (keywordMatchesExact(normalizedPrompt, keyword)) return true;
+
+  const kw = keyword.toLowerCase().trim();
+  // Single-word typo tolerance via Levenshtein distance (require length >= 5 so 4-letter
+  // band words like "park" don't collide with modifiers like "dark")
+  if (!kw.includes(" ") && kw.length >= 5) {
     const maxDist = kw.length >= 7 ? 2 : 1;
     for (const tok of tokens) {
-      if (tok.length < 4) continue;
+      if (tok.length < 5) continue;
       if (levenshtein(tok, kw) <= maxDist) return true;
     }
   }
@@ -422,17 +440,32 @@ export function autoCorrectTonePrompt(rawInput: string): string {
   }
 
   const kb = memoryKb.length > 0 ? memoryKb : ((defaultKbJson.entries ?? []) as ToneKbEntry[]);
+  const normalizedRaw = normalizeText(text);
+
+  // Protect any word that is part of an exact multi-word phrase or single-word keyword in the KB
+  // so e.g. "dream" inside "Dream Theater" is never rewritten to "dreamy" or "cream".
+  const protectedWords = new Set<string>();
   const singleKeywords = new Set<string>();
   for (const entry of kb) {
     for (const kw of entry.keywords) {
       const k = kw.trim().toLowerCase();
-      if (!k.includes(" ") && k.length >= 4) singleKeywords.add(k);
+      if (!k) continue;
+      if (k.includes(" ")) {
+        if (keywordMatchesExact(normalizedRaw, k)) {
+          for (const part of k.split(/\s+/)) {
+            const c = part.replace(/[^a-z0-9]/g, "");
+            if (c) protectedWords.add(c);
+          }
+        }
+      } else if (k.length >= 5) {
+        singleKeywords.add(k);
+      }
     }
   }
 
   const correctedTokens = text.split(/\s+/).map((tok) => {
     const clean = tok.toLowerCase().replace(/[^a-z0-9]/g, "");
-    if (clean.length < 4 || singleKeywords.has(clean)) return tok;
+    if (clean.length < 5 || singleKeywords.has(clean) || protectedWords.has(clean)) return tok;
 
     let bestWord: string | null = null;
     let bestDist = clean.length >= 7 ? 2 : 1;
@@ -508,8 +541,16 @@ export function generateSmartToneVariations(
 ): SmartToneResult {
   ensureToneKbStarted();
 
-  const correctedPrompt = autoCorrectTonePrompt(prompt);
   const kb = memoryKb.length > 0 ? memoryKb : ((defaultKbJson.entries ?? []) as ToneKbEntry[]);
+  const normalizedRaw = normalizeText(prompt);
+  // If raw input already has an exact artist_ref match, keep it untouched so autocorrect
+  // cannot corrupt valid multi-word band names (e.g. "Dream Theater" -> "dreamy theater").
+  const hasRawExactArtist = kb.some(
+    (entry) =>
+      entry.category === "artist_ref" &&
+      entry.keywords.some((kw) => keywordMatchesExact(normalizedRaw, kw)),
+  );
+  const correctedPrompt = hasRawExactArtist ? prompt.trim() : autoCorrectTonePrompt(prompt);
   const language = detectLanguage(correctedPrompt);
   const normalized = normalizeText(correctedPrompt);
   const tokens = normalized ? normalized.split(" ") : [];
@@ -522,20 +563,29 @@ export function generateSmartToneVariations(
   const intensity = detectIntensity(normalized, kb);
 
   const matchedArchetypes: ToneKbEntry[] = [];
-  const matchedArtists: ToneKbEntry[] = [];
+  const exactMatchedArtists: ToneKbEntry[] = [];
+  const fuzzyMatchedArtists: ToneKbEntry[] = [];
   const matchedModifiers: ToneKbEntry[] = [];
   const matchedWorkarounds: ToneKbEntry[] = [];
 
   for (const entry of kb) {
     if (entry.category === "negation" || entry.category === "intensity") continue;
-    const matched = entry.keywords.some((kw) => keywordMatches(normalized, tokens, kw));
-    if (!matched) continue;
+    const exactMatch = entry.keywords.some((kw) => keywordMatchesExact(normalized, kw));
+    const fuzzyMatch = !exactMatch && entry.keywords.some((kw) => keywordMatches(normalized, tokens, kw));
+    if (!exactMatch && !fuzzyMatch) continue;
 
-    if (entry.category === "artist_ref") matchedArtists.push(entry);
-    else if (entry.category === "base_archetype") matchedArchetypes.push(entry);
+    if (entry.category === "artist_ref") {
+      if (exactMatch) exactMatchedArtists.push(entry);
+      else fuzzyMatchedArtists.push(entry);
+    } else if (entry.category === "base_archetype") matchedArchetypes.push(entry);
     else if (entry.category === "workaround_rule") matchedWorkarounds.push(entry);
     else if (entry.category === "modifier") matchedModifiers.push(entry);
   }
+
+  // Only fall back to fuzzy Levenshtein artist matches when there is NO exact artist hit.
+  // Prevents false collisions like "creed" -> Radiohead's "creep" (distance 1).
+  const matchedArtists =
+    exactMatchedArtists.length > 0 ? exactMatchedArtists : fuzzyMatchedArtists;
 
   // Do NOT force fake results when the KB did not recognize any artist, archetype, modifier, or workaround
   if (

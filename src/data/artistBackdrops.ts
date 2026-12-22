@@ -172,7 +172,7 @@ export const ARTIST_BACKDROPS: ArtistBackdropEntry[] = [
     alt: "Def Leppard",
   },
   {
-    test: /\b(kiss|ace\s+frehley)\b/i,
+    test: /\b(ace\s+frehley|detroit\s+rock\s+city|rock\s+and\s+roll\s+all\s+nite|shock\s+me\s+kiss|(?<!glasgow\s)kiss)\b/i,
     src: "/artist-bg/kiss.webp",
     alt: "KISS",
   },
@@ -497,7 +497,7 @@ export const ARTIST_BACKDROPS: ArtistBackdropEntry[] = [
     alt: "Puddle of Mudd",
   },
   {
-    test: /\b(artist-hole|\bhole\b)\b/i,
+    test: /\b(artist-hole|courtney\s+love|live\s+through\s+this|(?<!black\s)hole)\b/i,
     src: "/artist-bg/hole.webp",
     alt: "Hole",
   },
@@ -706,14 +706,179 @@ export const ARTIST_BACKDROPS: ArtistBackdropEntry[] = [
     src: "/artist-bg/nick-johnston.webp",
     alt: "Nick Johnston",
   },
+  {
+    test: /\b(noah|peter\s?pan|lukman\s+noah|lukman\s+peterpan|ada\s+apa\s+denganmu|bintang\s+di\s+surga|mungkin\s+nanti|separuh\s+aku)\b/i,
+    src: "/artist-bg/noah.webp",
+    alt: "NOAH / Peterpan",
+  },
+  {
+    test: /\b(the\s+s\.?i\.?g\.?i\.?t\.?|sigit|black\s+amplifier|soul\s+sister\s+sigit)\b/i,
+    src: "/artist-bg/the-sigit.webp",
+    alt: "The S.I.G.I.T.",
+  },
+  {
+    test: /\b(burger\s?kill|eben\s+burgerkill|agung\s+hellfrog|tiga\s+titik\s+hitam)\b/i,
+    src: "/artist-bg/burgerkill.webp",
+    alt: "Burgerkill",
+  },
+  {
+    test: /\b(dead\s?squad|stevi[e]?\s+item|manufaktur\s+replika\s+baptis|horror\s+vision)\b/i,
+    src: "/artist-bg/deadsquad.webp",
+    alt: "DeadSquad",
+  },
+  {
+    test: /\b(efek\s+rumah\s+kaca|\berk\b|cholil\s+mahmud|desember\s+erk|cinta\s+melulu)\b/i,
+    src: "/artist-bg/efek-rumah-kaca.webp",
+    alt: "Efek Rumah Kaca",
+  },
+  {
+    test: /\b(nidji|laskar\s+pelangi|hapus\s+aku|biarlah\s+nidji)\b/i,
+    src: "/artist-bg/nidji.webp",
+    alt: "Nidji",
+  },
+  {
+    test: /\b(30\s+seconds\s+to\s+mars|thirty\s+seconds\s+to\s+mars|30stm|the\s+kill|from\s+yesterday|this\s+is\s+war)\b/i,
+    src: "/artist-bg/30stm.webp",
+    alt: "Thirty Seconds to Mars",
+  },
+  {
+    test: /\b(simple\s?plan|jeff\s+stinco|welcome\s+to\s+my\s+life|im\s+just\s+a\s+kid)\b/i,
+    src: "/artist-bg/simple-plan.webp",
+    alt: "Simple Plan",
+  },
+  {
+    test: /\b(good\s?charlotte|benji\s+madden|the\s+anthem|lifestyles\s+of\s+the\s+rich)\b/i,
+    src: "/artist-bg/good-charlotte.webp",
+    alt: "Good Charlotte",
+  },
+  {
+    test: /\b(yellow\s?card|ryan\s+key|ocean\s+avenue|way\s+away)\b/i,
+    src: "/artist-bg/yellowcard.webp",
+    alt: "Yellowcard",
+  },
+  {
+    test: /\b(taking\s+back\s+sunday|\btbs\b|makedamnsure|make\s+damn\s+sure|cute\s+without\s+the\s+e)\b/i,
+    src: "/artist-bg/taking-back-sunday.webp",
+    alt: "Taking Back Sunday",
+  },
 ];
 
 const SLOT_BACKDROPS_KEY = "trident_signature_backdrops_v1";
+const REMOTE_BACKDROPS_KEY = "trident_remote_backdrops_v1";
 let pendingSignatureBackdrop: { src: string; alt: string } | null = null;
+const inflightRemoteLookups = new Map<string, Promise<{ src: string; alt: string } | null>>();
 
 export function findArtistBackdrop(text: string): ArtistBackdropEntry | null {
   if (!text) return null;
   return ARTIST_BACKDROPS.find((entry) => entry.test.test(text)) ?? null;
+}
+
+function loadRemoteCache(): Record<string, { src: string; alt: string } | null> {
+  try {
+    const raw = localStorage.getItem(REMOTE_BACKDROPS_KEY);
+    return raw ? (JSON.parse(raw) as Record<string, { src: string; alt: string } | null>) : {};
+  } catch {
+    return {};
+  }
+}
+
+function saveRemoteCache(cache: Record<string, { src: string; alt: string } | null>): void {
+  try {
+    const keys = Object.keys(cache);
+    if (keys.length > 80) {
+      delete cache[keys[0]];
+    }
+    localStorage.setItem(REMOTE_BACKDROPS_KEY, JSON.stringify(cache));
+  } catch {
+    // Ignore storage errors
+  }
+}
+
+/**
+ * Fallback online artist photo lookup via Wikimedia Commons API (CORS-friendly with origin=*).
+ * Used only when a newly-added Supabase artist has no bundled local /artist-bg/*.webp yet.
+ */
+export async function fetchOnlineArtistBackdrop(
+  artistQuery: string,
+): Promise<{ src: string; alt: string } | null> {
+  const clean = artistQuery.trim().replace(/\s+/g, " ");
+  if (!clean || clean.length < 3) return null;
+  const cacheKey = clean.toLowerCase();
+
+  const cache = loadRemoteCache();
+  if (cacheKey in cache) {
+    return cache[cacheKey];
+  }
+
+  const inflight = inflightRemoteLookups.get(cacheKey);
+  if (inflight) return inflight;
+
+  const task = (async (): Promise<{ src: string; alt: string } | null> => {
+    try {
+      const params = new URLSearchParams({
+        action: "query",
+        generator: "search",
+        gsrnamespace: "6",
+        gsrsearch: `${clean} concert guitar`,
+        gsrlimit: "5",
+        prop: "imageinfo",
+        iiprop: "url|size|mime",
+        iiurlwidth: "720",
+        origin: "*",
+        format: "json",
+      });
+      const res = await fetch(`https://commons.wikimedia.org/w/api.php?${params.toString()}`);
+      if (!res.ok) return null;
+      const data = (await res.json()) as {
+        query?: {
+          pages?: Record<
+            string,
+            {
+              title?: string;
+              index?: number;
+              imageinfo?: Array<{
+                url?: string;
+                thumburl?: string;
+                mime?: string;
+                width?: number;
+                height?: number;
+              }>;
+            }
+          >;
+        };
+      };
+      const pages = Object.values(data.query?.pages ?? {}).sort(
+        (a, b) => (a.index ?? 99) - (b.index ?? 99),
+      );
+      for (const p of pages) {
+        const info = p.imageinfo?.[0];
+        if (!info) continue;
+        const t = (p.title ?? "").toLowerCase();
+        if (info.mime !== "image/jpeg" && info.mime !== "image/png") continue;
+        if (/(logo|icon|signature|autograph|album|cover|poster|ticket|svg)/.test(t)) continue;
+        if ((info.width ?? 0) < 400 || (info.height ?? 0) < 300) continue;
+        const src = info.thumburl || info.url;
+        if (src) {
+          const hit = { src, alt: clean };
+          const next = loadRemoteCache();
+          next[cacheKey] = hit;
+          saveRemoteCache(next);
+          return hit;
+        }
+      }
+      const next = loadRemoteCache();
+      next[cacheKey] = null;
+      saveRemoteCache(next);
+      return null;
+    } catch {
+      return null;
+    } finally {
+      inflightRemoteLookups.delete(cacheKey);
+    }
+  })();
+
+  inflightRemoteLookups.set(cacheKey, task);
+  return task;
 }
 
 export function setPendingSignatureBackdrop(backdrop: { src: string; alt: string } | null): void {
