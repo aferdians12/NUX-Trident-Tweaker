@@ -4,6 +4,7 @@ import { z } from "zod";
 import {
   BLOCK_CATALOG,
   formatGearDisplay,
+  formatParameterDisplayValue,
   getGearEntry,
   getModelParameters,
   type ParameterSpec,
@@ -674,7 +675,7 @@ export const CabSettingsDrawer: React.FC<CabSettingsDrawerProps> = ({
                 <div className="flex items-center justify-between text-xs">
                   <span className="font-medium text-slate-200">{spec.label}</span>
                   <span className="font-mono text-amber-300">
-                    {spec.enumValues?.[val] ?? `${val}${spec.unit ? ` ${spec.unit}` : ""}`}
+                    {formatParameterDisplayValue(spec, val)}
                   </span>
                 </div>
                 {spec.enumValues ? (

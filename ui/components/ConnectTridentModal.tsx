@@ -43,13 +43,13 @@ export const ConnectTridentModal: React.FC<ConnectTridentModalProps> = ({
       aria-modal="true"
       aria-label="Connect your NUX Trident"
       data-testid="connect-trident-modal"
-      className="fixed inset-0 z-50 flex items-center justify-center p-2.5 sm:p-4 bg-[#05070B]/88 backdrop-blur-md select-none"
+      className="fixed inset-0 z-50 flex items-center justify-center p-2.5 sm:p-4 bg-[#090B16]/90 backdrop-blur-md select-none"
     >
-      <div className="relative w-full max-w-xl max-h-[88dvh] flex flex-col overflow-hidden rounded-2xl border border-amber-500/20 bg-[#0B0E14] shadow-[0_36px_110px_rgba(0,0,0,0.92)]">
-        {/* Studio Dark Atmospheric Wallpaper + Warm Tube Glow & Cool Console Ambient Lights */}
+      <div className="relative w-full max-w-xl max-h-[88dvh] flex flex-col overflow-hidden rounded-2xl border border-rose-500/25 bg-[#0A0D19] shadow-[0_36px_110px_rgba(0,0,0,0.92)]">
+        {/* Studio Dark Atmospheric Wallpaper + Modern Red-on-Top & Blue Studio Glow */}
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-cover bg-center opacity-30 pointer-events-none scale-105"
+          className="absolute inset-0 bg-cover bg-center opacity-22 pointer-events-none scale-105"
           style={{ backgroundImage: "url('/studio-art/rock.webp')" }}
         />
         <div
@@ -57,7 +57,7 @@ export const ConnectTridentModal: React.FC<ConnectTridentModalProps> = ({
           className="absolute inset-0 pointer-events-none"
           style={{
             background:
-              "radial-gradient(circle at 22% 18%, rgba(245,158,11,0.22), transparent 52%), radial-gradient(circle at 82% 28%, rgba(56,189,248,0.16), transparent 50%), linear-gradient(180deg, rgba(10,13,20,0.72) 0%, rgba(11,14,20,0.93) 56%, rgba(8,10,15,0.98) 100%)",
+              "radial-gradient(circle at 50% 0%, rgba(225, 29, 72, 0.36), transparent 48%), radial-gradient(circle at 18% 28%, rgba(37, 99, 235, 0.32), transparent 52%), radial-gradient(circle at 84% 78%, rgba(225, 29, 72, 0.26), transparent 52%), linear-gradient(165deg, rgba(18,9,22,0.82) 0%, rgba(9,13,26,0.92) 52%, rgba(22,10,20,0.97) 100%)",
           }}
         />
         {/* Subtle studio grille texture */}
@@ -74,16 +74,16 @@ export const ConnectTridentModal: React.FC<ConnectTridentModalProps> = ({
         {/* Top Header */}
         <div className="relative z-10 px-6 pt-5 pb-3 flex items-start justify-between gap-3">
           <div className="flex items-center gap-3">
-            <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-amber-500/25 via-orange-500/15 to-transparent border border-amber-400/35 flex items-center justify-center shadow-[0_0_24px_rgba(245,158,11,0.25)]">
+            <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-rose-500/25 via-purple-500/15 to-blue-500/20 border border-rose-400/35 flex items-center justify-center shadow-[0_0_24px_rgba(225,29,72,0.28)]">
               <img
                 src="/trident-logo.png"
                 alt="Trident Tweaker"
-                className="w-7 h-7 object-contain drop-shadow-[0_0_10px_rgba(245,158,11,0.65)]"
+                className="w-7 h-7 object-contain drop-shadow-[0_0_10px_rgba(244,63,94,0.55)]"
               />
             </div>
             <div>
-              <div className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-amber-500/15 border border-amber-400/30 text-[10px] font-mono uppercase tracking-widest text-amber-300 mb-1">
-                <span className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" />
+              <div className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-rose-500/15 border border-rose-400/30 text-[10px] font-mono uppercase tracking-widest text-rose-200 mb-1">
+                <span className="w-1.5 h-1.5 rounded-full bg-rose-400 animate-pulse" />
                 Studio Hardware Link
               </div>
               <h2 className="text-lg font-bold tracking-tight text-[#F8FAFC]">

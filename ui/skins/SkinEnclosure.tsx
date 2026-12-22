@@ -162,8 +162,8 @@ export const SkinEnclosure: React.FC<SkinEnclosureProps> = ({
           </div>
         </div>
 
-        {/* Dedicated Cabinet Front Family (Speaker Layout + Interactive Draggable Mic Stage) */}
-        {blockId === "CAB" && (
+        {/* Dedicated Cabinet Front Family (Speaker Layout + Interactive Draggable Mic Stage; hidden for Custom/User IR modelId 29) */}
+        {blockId === "CAB" && modelId !== 29 && (
           <CabMicStage
             modelId={modelId}
             grilleStyle={getGrilleStyle(skin.materials.grillePattern) ?? undefined}
@@ -183,7 +183,9 @@ export const SkinEnclosure: React.FC<SkinEnclosureProps> = ({
 
         {/* Schema-Driven Controls Grid (100% bound to parameters.json) */}
         <div className="p-4 sm:p-5 flex flex-wrap items-start justify-center gap-4 sm:gap-5">
-          {specs.map((spec) => {
+          {specs
+            .filter((spec) => !(blockId === "CAB" && modelId === 29 && (spec.key === "knob1" || spec.key === "knob2")))
+            .map((spec) => {
             const val = values[spec.key] ?? spec.defaultValue;
             if (spec.kind === "toggle") {
               const isOn = val > spec.min;

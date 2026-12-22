@@ -132,6 +132,55 @@ export const SignalChain: React.FC = () => {
     }
   };
 
+  if (isPhoneLandscape) {
+    return (
+      <aside
+        aria-label="Vertical signal chain"
+        data-testid="landscape-vertical-signal-chain"
+        className="w-[78px] shrink-0 h-full overflow-y-auto overflow-x-hidden bg-[#0A0E1C]/80 backdrop-blur-sm border-r border-blue-500/15 py-1.5 px-1.5 flex flex-col gap-1.5 select-none"
+      >
+        {order.map((blockId, idx) => {
+          const meta = BLOCK_CATALOG[blockId];
+          const state = activePreset.blocks[blockId];
+          const isSelected = selectedBlock === blockId;
+          const labelShort = blockId === "NG" ? "NR" : blockId === "SR" ? "S/R" : meta.shortName;
+          return (
+            <div key={blockId} className="relative flex items-center">
+              <button
+                type="button"
+                aria-pressed={isSelected}
+                aria-label={`${meta.fullName} block, ${state.enabled ? "enabled" : "bypassed"}`}
+                onClick={() => selectBlock(blockId)}
+                onDoubleClick={() => toggleBlockEnabled(blockId)}
+                onKeyDown={(e) => handleKeyNav(e, idx, blockId)}
+                className={`w-full py-1.5 px-1.5 rounded-lg border flex items-center justify-between gap-1 text-left transition-all ${
+                  isSelected
+                    ? "bg-[#1E2A3A] border-[#38BDF8] shadow-[0_0_10px_rgba(56,189,248,0.28)]"
+                    : state.enabled
+                      ? "bg-[#171B23] border-white/[0.12] hover:border-white/[0.28]"
+                      : "bg-[#11141B]/75 border-white/[0.06] opacity-50 hover:opacity-80"
+                }`}
+              >
+                <span
+                  className={`text-[10.5px] font-bold tracking-wider truncate ${
+                    isSelected ? "text-[#38BDF8]" : state.enabled ? "text-[#F1F5F9]" : "text-[#64748B]"
+                  }`}
+                >
+                  {labelShort}
+                </span>
+                <span
+                  className={`w-2 h-2 rounded-full shrink-0 ${
+                    state.enabled ? "bg-emerald-400 shadow-[0_0_6px_rgba(52,211,153,0.75)]" : "bg-[#334155]"
+                  }`}
+                />
+              </button>
+            </div>
+          );
+        })}
+      </aside>
+    );
+  }
+
   return (
     <section
       aria-label="Pedalboard and amp rack signal chain"
@@ -141,7 +190,7 @@ export const SignalChain: React.FC = () => {
           : isPhonePortrait
             ? "px-2.5 pt-1.5 pb-2"
             : "px-5 pt-2.5 pb-3 overflow-x-auto"
-      } bg-[#101217] border-b border-black/70 shrink-0`}
+      } bg-[#0A0E1C]/75 backdrop-blur-sm border-b border-blue-500/15 shrink-0`}
     >
       {/* Official Centered Warm Amber Preset Title ("01A Glassy Twin") + Stage Mode Controls */}
       <div className={`text-center ${isPhoneLandscape ? "mb-1" : isPhonePortrait ? "mb-1.5" : "mb-2"} flex flex-wrap items-center justify-center gap-2`}>

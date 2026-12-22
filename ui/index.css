@@ -93,3 +93,106 @@
 ::-webkit-scrollbar-thumb:hover {
   background: #465166;
 }
+
+/* Smart Tone Siri-style AI thinking animation */
+@keyframes siriSpin {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.08);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}
+
+@keyframes siriPulse {
+  0%, 100% {
+    opacity: 0.55;
+    transform: scale(0.92);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes siriWave {
+  0%, 100% {
+    transform: scaleY(0.35);
+    opacity: 0.55;
+  }
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+.siri-orb-ring {
+  background: conic-gradient(
+    from 0deg,
+    #38bdf8,
+    #a855f7,
+    #ec4899,
+    #f59e0b,
+    #34d399,
+    #38bdf8
+  );
+  animation: siriSpin 2.4s linear infinite;
+}
+
+.siri-orb-glow {
+  background: radial-gradient(
+    circle,
+    rgba(168, 85, 247, 0.55) 0%,
+    rgba(56, 189, 248, 0.35) 45%,
+    rgba(245, 158, 11, 0) 75%
+  );
+  animation: siriPulse 1.6s ease-in-out infinite;
+}
+
+.siri-wave-bar {
+  animation: siriWave 0.9s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .siri-orb-ring,
+  .siri-orb-glow,
+  .siri-wave-bar {
+    animation: none;
+  }
+}
+
+/* Full-screen Voice Input Siri-style audio wave */
+@keyframes voiceWaveBar {
+  0%, 100% {
+    transform: scaleY(0.22);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+.voice-wave-bar {
+  animation: voiceWaveBar 0.85s ease-in-out infinite;
+  transform-origin: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .voice-wave-bar {
+    animation: none;
+    transform: scaleY(0.5);
+  }
+}
+
+/* Global Modern Studio Blue + Red Gradient Color Scheme */
+.studio-app-bg {
+  background:
+    radial-gradient(circle at 50% 0%, rgba(225, 29, 72, 0.30), transparent 46%),
+    radial-gradient(circle at 16% 24%, rgba(37, 99, 235, 0.28), transparent 52%),
+    radial-gradient(circle at 86% 78%, rgba(225, 29, 72, 0.24), transparent 52%),
+    linear-gradient(160deg, #120916 0%, #090d1a 46%, #160a14 100%);
+}

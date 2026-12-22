@@ -212,9 +212,9 @@ export const LibraryPanel: React.FC = () => {
   };
 
   return (
-    <main className="flex-1 min-h-0 w-full max-w-full overflow-y-auto overflow-x-hidden bg-[#111419]">
+    <main className="flex-1 min-h-0 w-full max-w-full overflow-y-auto overflow-x-hidden bg-transparent">
       {/* Sticky Top Tab Bar */}
-      <div className="sticky top-0 z-20 w-full bg-[#111419]/95 backdrop-blur-md border-b border-white/[0.08] px-3 sm:px-4 md:px-5 py-2.5">
+      <div className="sticky top-0 z-20 w-full bg-[#0B1020]/85 backdrop-blur-md border-b border-blue-500/20 px-3 sm:px-4 md:px-5 py-2.5">
         <div className="max-w-5xl w-full mx-auto flex items-center justify-center sm:justify-start">
           <div className="w-full sm:w-auto grid grid-cols-2 rounded-lg bg-[#161B23] border border-[#28303E] p-1 gap-1 min-w-0">
             <button

@@ -432,6 +432,36 @@ export function displayToRaw(spec: ParameterSpec, displayValue: number): number 
 }
 
 /**
+ * Formats a schema parameter's raw wire integer [min..max] into a human-readable
+ * physical display string matching the NUX Trident unit UI (e.g. CAB/IR Level
+ * in dB, Low Cut in Hz, High Cut in kHz).
+ */
+export function formatParameterDisplayValue(spec: ParameterSpec, value: number): string {
+  if (spec.enumValues) {
+    const idx = Math.round(value) - spec.min;
+    return spec.enumValues[idx] ?? String(value);
+  }
+  const u = spec.unit || "";
+  if (u.includes("-12..+12dB")) {
+    const db = (value / 100) * 24 - 12;
+    const rounded = Math.round(db * 10) / 10;
+    const sign = rounded > 0 ? "+" : "";
+    return `${sign}${rounded.toFixed(1)} dB`;
+  }
+  if (u.includes("20Hz..1kHz")) {
+    const hz = Math.round(20 * Math.pow(1000 / 20, Math.max(0, Math.min(100, value)) / 100));
+    return hz >= 1000 ? `${(hz / 1000).toFixed(2)} kHz` : `${hz} Hz`;
+  }
+  if (u.includes("5kHz..20kHz")) {
+    const hz = Math.round(5000 * Math.pow(20000 / 5000, Math.max(0, Math.min(100, value)) / 100));
+    return `${(hz / 1000).toFixed(1)} kHz`;
+  }
+  if (u === "bool") return value > spec.min ? "On" : "Off";
+  if (u === "ms/sync" || u === "dynamic" || u === "enum") return String(value);
+  return `${value}${u}`;
+}
+
+/**
  * Strict validation (no silent clamping) — rejects out-of-range values.
  * Used when validating external/LLM/imported payloads where invalid values must be rejected.
  */

@@ -85,7 +85,8 @@ export const BlockEditor: React.FC = () => {
       redo: s.redo,
     }))
   );
-  const { isTouchLayout, isPhone } = useViewportMode();
+  const { isTouchLayout, isPhone, mode } = useViewportMode();
+  const isPhonePortrait = mode === "phone-portrait";
   const isTouchDevice =
     isTouchLayout ||
     (typeof window !== "undefined" &&
@@ -417,8 +418,8 @@ export const BlockEditor: React.FC = () => {
     >
       <div className="relative min-h-full flex flex-col">
         {!simpleView && <StudioBackdropOverlay atmosphere={studioAtmosphere} />}
-      {/* Upper Studio Wall (desktop/tablet inline; on phone hidden until user taps a block or amp/cab) */}
-      {!isPhone && (
+      {/* Upper Studio Wall (desktop/tablet/landscape inline; on portrait phone hidden until user taps a block or amp/cab) */}
+      {!isPhonePortrait && (
       <div className="relative z-10 px-3 lg:px-5 pt-3 lg:pt-4 pb-4 lg:pb-5 max-w-5xl w-full mx-auto space-y-3 lg:space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-2.5 lg:gap-3">
           <div className="flex items-center gap-2.5 lg:gap-3 min-w-0">
@@ -564,7 +565,7 @@ export const BlockEditor: React.FC = () => {
         <div className="max-w-5xl mx-auto w-full space-y-2 lg:space-y-5">
           {/* Studio Floor Scene: Left POWER AMP Tube Unit + Right Amp/Cab/Mic Rig */}
           <div className="flex flex-col lg:flex-row flex-wrap items-center lg:items-end justify-between gap-2 lg:gap-6">
-            {!isPhone && (powerAmpParams.length > 0 || isAmpBlock) && (
+            {!isPhonePortrait && (powerAmpParams.length > 0 || isAmpBlock) && (
               <div className="flex flex-col gap-3 w-full lg:w-auto items-center lg:items-start">
                 <PowerAmpModule
                   key={`poweramp:${blockState.modelId}:${patchRevision}`}
@@ -616,8 +617,8 @@ export const BlockEditor: React.FC = () => {
       </div>
       </div>
 
-      {/* Mobile On-Demand Block Settings Popup (triggered by tapping any block, Amp, or Cab) */}
-      {isPhone && blockEditorOpen && (
+      {/* Mobile Portrait On-Demand Block Settings Popup (triggered by tapping any block, Amp, or Cab) */}
+      {isPhonePortrait && blockEditorOpen && (
         <div
           role="dialog"
           aria-modal="true"
@@ -751,7 +752,7 @@ export const BlockEditor: React.FC = () => {
         </div>
       )}
 
-      {isPhone && modelPickerNode}
+      {isPhonePortrait && modelPickerNode}
 
       {/* Phase 3: Cabinet Context Menu, Settings Drawer & Paste Diff Preview */}
       {selectedBlock === "CAB" && cabMenuPos && (

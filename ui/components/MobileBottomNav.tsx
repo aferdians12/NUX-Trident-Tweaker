@@ -1,11 +1,10 @@
 import React from "react";
 import {
-  AudioWaveform,
   Bookmark,
   GitBranch,
   ListMusic,
-  MessageSquare,
   Sliders,
+  Sparkles,
   Volume2,
 } from "lucide-react";
 import { useShallow } from "zustand/react/shallow";
@@ -33,7 +32,6 @@ export const MobileBottomNav: React.FC = () => {
     activePreset,
     setPatchLevel,
     setDlyRvbRouting,
-    lightExtrasEnabled,
   } = useEditorStore(
     useShallow((s) => ({
       activeView: s.activeView,
@@ -43,7 +41,6 @@ export const MobileBottomNav: React.FC = () => {
       activePreset: s.activePreset,
       setPatchLevel: s.setPatchLevel,
       setDlyRvbRouting: s.setDlyRvbRouting,
-      lightExtrasEnabled: s.lightExtrasEnabled,
     }))
   );
 
@@ -51,35 +48,14 @@ export const MobileBottomNav: React.FC = () => {
 
   const items: NavItem[] = [
     { id: "editor", shortLabel: "Editor", ariaLabel: "Editor", icon: Sliders },
-    ...(lightExtrasEnabled.matchTone
-      ? [
-          {
-            id: "tone-match" as ViewId,
-            shortLabel: "Match",
-            ariaLabel: "Tone Match (Beta)",
-            icon: AudioWaveform,
-            beta: true,
-          },
-        ]
-      : []),
-    ...(lightExtrasEnabled.toneTweaker
-      ? [
-          {
-            id: "chat" as ViewId,
-            shortLabel: "Search",
-            ariaLabel: "AI Search (Beta)",
-            icon: MessageSquare,
-            beta: true,
-          },
-        ]
-      : []),
+    { id: "chat", shortLabel: "Smart Tone", ariaLabel: "Smart Tone", icon: Sparkles },
     { id: "library", shortLabel: "Library", ariaLabel: "Library", icon: Bookmark },
   ];
 
   return (
     <div
       data-testid="mobile-bottom-nav"
-      className="shrink-0 bg-[#12161F]/95 backdrop-blur-md border-t border-white/[0.1] select-none"
+      className="shrink-0 bg-[#0D0D1B]/95 backdrop-blur-md border-t border-rose-500/20 select-none"
       style={{ paddingBottom: "env(safe-area-inset-bottom)" }}
     >
       {/* Compact Quick Mix strip (Patch Level + DLY/RVB routing) when editing */}

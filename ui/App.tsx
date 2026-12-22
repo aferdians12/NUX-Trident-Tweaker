@@ -20,6 +20,8 @@ import { ConnectTridentModal } from "./components/ConnectTridentModal";
 import { AppUpdateModal } from "./components/AppUpdateModal";
 import { initAuthDeepLinkListener } from "../src/lib/communityApi";
 import { checkForAppUpdate, type AppUpdateInfo } from "../src/lib/appUpdater";
+import { ensureToneKbStarted } from "../src/lib/smartToneEngine";
+import { useViewportMode } from "./hooks/useViewportMode";
 
 declare const __PLATFORM_TARGET__: "desktop" | "android";
 declare const __CORE_ONLY__: boolean;
@@ -36,10 +38,9 @@ const LazyClosedLoopPanel =
   __PLATFORM_TARGET__ !== "android"
     ? React.lazy(() => import("./components/ClosedLoopPanel").then((m) => ({ default: m.ClosedLoopPanel })))
     : null;
-const LazyChatTweakerPanel =
-  __PLATFORM_TARGET__ !== "android" && !__CORE_ONLY__ && __EXTRA_TONE_TWEAKER__
-    ? React.lazy(() => import("./components/ChatTweakerPanel").then((m) => ({ default: m.ChatTweakerPanel })))
-    : null;
+const LazySmartTonePanel = React.lazy(() =>
+  import("./components/SmartTonePanel").then((m) => ({ default: m.SmartTonePanel }))
+);
 const LazyLibraryPanel = React.lazy(() =>
   import("./components/LibraryPanel").then((m) => ({ default: m.LibraryPanel }))
 );
@@ -48,14 +49,6 @@ const LazyNamPanel =
     ? React.lazy(() => import("./components/NamPanel").then((m) => ({ default: m.NamPanel })))
     : null;
 
-const LazyLightToneTweakerPanel =
-  !__CORE_ONLY__ && __EXTRA_TONE_TWEAKER__
-    ? React.lazy(() =>
-        import("./components/light/LightToneTweakerPanel").then((m) => ({
-          default: m.LightToneTweakerPanel,
-        }))
-      )
-    : null;
 const LazyLightMatchTonePanel =
   !__CORE_ONLY__ && __EXTRA_MATCH_TONE__
     ? React.lazy(() =>
@@ -119,6 +112,8 @@ export const App: React.FC = () => {
   } = useEditorStore();
 
   const [cableUnpluggedAlert, setCableUnpluggedAlert] = useState(false);
+  const { mode: viewportMode } = useViewportMode();
+  const isPhoneLandscape = viewportMode === "phone-landscape";
   const [exitConfirmOpen, setExitConfirmOpen] = useState(false);
   const [availableUpdate, setAvailableUpdate] = useState<AppUpdateInfo | null>(null);
   const wasHardwareConnectedRef = useRef(false);
@@ -217,6 +212,7 @@ export const App: React.FC = () => {
       }
     };
     void boot();
+    ensureToneKbStarted();
     if (flags.off.fullDatabase) {
       bootstrapOfflineToneDb().catch(() => {
         // Non-blocking: falls back to bundled local KB if offline SQLite seed is unavailable
@@ -321,7 +317,7 @@ export const App: React.FC = () => {
   return (
     <div
       data-low-power={lowPowerMode ? "true" : undefined}
-      className="h-full w-full flex flex-col bg-[#121418] text-[#E8ECF2] overflow-hidden"
+      className="studio-app-bg h-full w-full flex flex-col text-[#E8ECF2] overflow-hidden"
     >
       {activeView !== "library" && <TopBar />}
 
@@ -368,7 +364,7 @@ export const App: React.FC = () => {
               {connectionErrorInfo?.title ??
                 (usbTridentDetected
                   ? `NUX Trident detected (${usbDetectedPortName ?? "USB MIDI"})`
-                  : "NUX Trident not connected — plug USB OTG")}
+                  : "NUX Trident not connected")}
             </div>
             {connectionErrorInfo?.hint && (
               <div className="text-[11px] text-amber-200/80 truncate">{connectionErrorInfo.hint}</div>
@@ -611,7 +607,7 @@ export const App: React.FC = () => {
         /* Official NUX Trident Editor Layout: Left Preset Browser + Right Signal Chain & Hardware Stage */
         <div className="flex-1 flex min-h-0 overflow-hidden">
           <PresetManager />
-          <div className="flex-1 min-w-0 flex flex-col overflow-hidden">
+          <div className={`flex-1 min-w-0 flex overflow-hidden ${isPhoneLandscape ? "flex-row" : "flex-col"}`}>
             <SignalChain />
             <BlockEditor />
           </div>
@@ -651,11 +647,7 @@ export const App: React.FC = () => {
             }
             if (activeView === "closed-loop") return LazyClosedLoopPanel ? <LazyClosedLoopPanel /> : null;
             if (activeView === "chat") {
-              if (!lightExtrasEnabled.toneTweaker) return null;
-              if (flags.target === "android" && LazyLightToneTweakerPanel) {
-                return <LazyLightToneTweakerPanel guitarGateEnabled={lightExtrasEnabled.guitarGate} />;
-              }
-              return LazyChatTweakerPanel ? <LazyChatTweakerPanel /> : null;
+              return <LazySmartTonePanel />;
             }
             if (activeView === "library") return <LazyLibraryPanel />;
             return LazyNamPanel ? <LazyNamPanel /> : null;

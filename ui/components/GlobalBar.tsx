@@ -1,5 +1,5 @@
-import React from "react";
-import { Volume2, GitBranch, ShieldCheck, Terminal } from "lucide-react";
+import React, { useRef, useState } from "react";
+import { Volume2, GitBranch, ShieldCheck, Terminal, Timer } from "lucide-react";
 import { getPlatformFlags } from "@config/platform.android";
 import { useViewportMode } from "@ui/hooks/useViewportMode";
 import { useEditorStore } from "@ui/store/useEditorStore";
@@ -15,15 +15,38 @@ export const GlobalBar: React.FC = () => {
     protocolLogOpen,
     setPatchLevel,
     setDlyRvbRouting,
+    setParameter,
     toggleProtocolLog,
   } = useEditorStore();
+
+  const tapTimesRef = useRef<number[]>([]);
+  const [tapBpm, setTapBpm] = useState<number | null>(null);
+
+  const handleTapTempo = () => {
+    const now = performance.now();
+    const prev = tapTimesRef.current;
+    const recent = prev.length > 0 && now - prev[prev.length - 1] > 2000 ? [] : prev.slice(-3);
+    recent.push(now);
+    tapTimesRef.current = recent;
+
+    if (recent.length >= 2) {
+      let sum = 0;
+      for (let i = 1; i < recent.length; i++) sum += recent[i] - recent[i - 1];
+      const avgMs = Math.max(80, Math.min(1500, sum / (recent.length - 1)));
+      const bpm = Math.round(60000 / avgMs);
+      setTapBpm(bpm);
+      // Map ~80..1200ms -> 0..100 for DLY knob2 (Time)
+      const norm = Math.max(0, Math.min(100, Math.round(((avgMs - 80) / (1200 - 80)) * 100)));
+      void setParameter("DLY", "knob2", norm);
+    }
+  };
 
   // On phone portrait, MobileBottomNav renders the non-clipped Quick Mix strip;
   // on phone landscape, hiding GlobalBar frees 40px of vertical height for knobs.
   if (isPhone) return null;
 
   return (
-    <footer className="h-10 px-4 bg-[#0F1218] border-t border-white/[0.07] flex items-center justify-between gap-4 text-xs shrink-0">
+    <footer className="h-10 px-4 bg-[#0B0F1E]/90 backdrop-blur-md border-t border-blue-500/20 flex items-center justify-between gap-4 text-xs shrink-0">
       <div className="flex items-center gap-4">
         {/* Patch Level */}
         <div className="flex items-center gap-2 shrink-0">
@@ -66,6 +89,18 @@ export const GlobalBar: React.FC = () => {
             ))}
           </div>
         </div>
+
+        {/* Tap Tempo -> DLY Time (CC row 89) */}
+        <button
+          type="button"
+          onClick={handleTapTempo}
+          data-testid="tap-tempo-btn"
+          title="Tap repeatedly to set Delay Time"
+          className="px-2 py-0.5 rounded-md bg-white/[0.05] hover:bg-amber-500/20 border border-white/[0.1] hover:border-amber-400/40 text-[10.5px] font-medium text-[#CBD5E1] hover:text-amber-200 flex items-center gap-1 shrink-0 transition-colors"
+        >
+          <Timer className="w-3 h-3" />
+          <span>{tapBpm ? `${tapBpm} BPM` : "Tap"}</span>
+        </button>
       </div>
 
       {/* Center One-Line Brand Disclaimer */}

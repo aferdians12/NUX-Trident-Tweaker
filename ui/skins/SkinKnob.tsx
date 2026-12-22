@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
-import { ParameterSpec, SkinBrief } from "@core/index";
+import { formatParameterDisplayValue, ParameterSpec, SkinBrief } from "@core/index";
 import { triggerHaptic } from "../utils/haptics";
 
 interface SkinKnobProps {
@@ -427,8 +427,7 @@ export const SkinKnob: React.FC<SkinKnobProps> = ({
               className="min-h-[28px] px-1.5 rounded hover:bg-white/[0.08] active:bg-white/[0.15] cursor-text"
               title="Tap to type exact value"
             >
-              {value}
-              {spec.unit}
+              {formatParameterDisplayValue(spec, value)}
             </button>
             <button
               type="button"

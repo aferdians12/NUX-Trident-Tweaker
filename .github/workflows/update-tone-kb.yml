@@ -1,0 +1,60 @@
+name: Update Smart Tone Knowledge Base
+
+on:
+  schedule:
+    - cron: "0 2 * * 0" # Every Sunday 02:00 UTC (09:00 WIB)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Preview upsert counts without writing to Supabase"
+        required: false
+        type: boolean
+        default: false
+
+jobs:
+  update-tone-kb:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install dependencies
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci --ignore-scripts
+          else
+            npm install --ignore-scripts
+          fi
+
+      - name: Run bulk tone KB harvester
+        run: node scripts/update-tone-kb/bulk-harvest.mjs
+
+      - name: Push Knowledge Base to Supabase
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          if [ -z "$SUPABASE_URL" ] || [ -z "$SUPABASE_SERVICE_ROLE_KEY" ]; then
+            echo "::warning::SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY not configured; running dry-run only."
+            node scripts/update-tone-kb/push-kb.mjs --dry-run
+          elif [ "${{ inputs.dry_run }}" = "true" ]; then
+            node scripts/update-tone-kb/push-kb.mjs --dry-run
+          else
+            node scripts/update-tone-kb/push-kb.mjs
+          fi
+
+      - name: Upload harvest report and seed JSON
+        uses: actions/upload-artifact@v4
+        with:
+          name: tone-kb-harvest-${{ github.run_number }}
+          path: |
+            scripts/update-tone-kb/output/harvest-report.md
+            scripts/update-tone-kb/output/kb-seed-full.json
+          retention-days: 14

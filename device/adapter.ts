@@ -82,6 +82,11 @@ export interface DeviceAdapter {
   setParameter(blockId: SignalBlockId, paramKey: string, value: number): Promise<number>;
   setBlockEnabled(blockId: SignalBlockId, enabled: boolean): Promise<boolean>;
   setBlockModel(blockId: SignalBlockId, modelId: number): Promise<Preset>;
+  setPatchLevel?(level: number): Promise<number>;
+  setDlyRvbRouting?(routing: "serial" | "parallel"): Promise<"serial" | "parallel">;
+  setExpVolume?(level: number): Promise<number>;
+  setBankMode?(mode: "factory" | "user"): Promise<"factory" | "user">;
+  pingDevice?(): Promise<boolean>;
   setSignalOrder?(order: SignalBlockId[]): Promise<SignalBlockId[]>;
 
   setExperimentalWrites?(enabled: boolean): void;

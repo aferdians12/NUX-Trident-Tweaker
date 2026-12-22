@@ -12,12 +12,16 @@ import android.media.midi.MidiOutputPort
 import android.media.midi.MidiReceiver
 import android.net.Uri
 import android.os.Build
+import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
 import android.os.VibrationAttributes
 import android.os.VibrationEffect
 import android.os.Vibrator
 import android.os.VibratorManager
+import android.speech.RecognitionListener
+import android.speech.RecognizerIntent
+import android.speech.SpeechRecognizer
 import android.provider.DocumentsContract
 import android.security.keystore.KeyGenParameterSpec
 import android.security.keystore.KeyProperties
@@ -63,6 +67,7 @@ class TridentAndroidBridge(
   private var isAppVisible = true
 
   private var pendingSafContent: String? = null
+  private var speechRecognizer: SpeechRecognizer? = null
 
   companion object {
     const val REQ_SAF_CREATE_BACKUP = 4101
@@ -626,5 +631,138 @@ class TridentAndroidBridge(
   fun getOrientationLock(): String {
     return activity.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
       .getString("orientation_lock", "portrait") ?: "portrait"
+  }
+
+  private fun emitSpeechEvent(type: String, text: String = "", error: String = "") {
+    val payload = JSONObject().apply {
+      put("type", type)
+      if (text.isNotEmpty()) put("text", text)
+      if (error.isNotEmpty()) put("error", error)
+    }.toString()
+    mainHandler.post {
+      webView.evaluateJavascript(
+        "window.__onAndroidSpeechEvent && window.__onAndroidSpeechEvent($payload)",
+        null
+      )
+    }
+  }
+
+  @JavascriptInterface
+  fun isVoiceInputAvailable(): Boolean {
+    return try {
+      SpeechRecognizer.isRecognitionAvailable(activity) ||
+        Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH)
+          .resolveActivity(activity.packageManager) != null
+    } catch (_: Exception) {
+      false
+    }
+  }
+
+  @JavascriptInterface
+  fun startVoiceInput(lang: String) {
+    val host = activity as? MainActivity
+    if (host == null) {
+      emitSpeechEvent("error", error = "Voice input unavailable.")
+      return
+    }
+    host.requestRecordAudioForSpeech { granted ->
+      if (!granted) {
+        emitSpeechEvent(
+          "error",
+          error = "Microphone permission denied. Allow mic access in device settings."
+        )
+        return@requestRecordAudioForSpeech
+      }
+      mainHandler.post {
+        try {
+          speechRecognizer?.destroy()
+          speechRecognizer = null
+
+          if (!SpeechRecognizer.isRecognitionAvailable(activity)) {
+            emitSpeechEvent(
+              "error",
+              error = "Speech recognition service not available on this device."
+            )
+            return@post
+          }
+
+          val sr = SpeechRecognizer.createSpeechRecognizer(activity)
+          speechRecognizer = sr
+          sr.setRecognitionListener(object : RecognitionListener {
+            override fun onReadyForSpeech(params: Bundle?) {
+              emitSpeechEvent("ready")
+            }
+
+            override fun onBeginningOfSpeech() {}
+            override fun onRmsChanged(rmsdB: Float) {}
+            override fun onBufferReceived(buffer: ByteArray?) {}
+            override fun onEndOfSpeech() {}
+
+            override fun onError(error: Int) {
+              val msg = when (error) {
+                SpeechRecognizer.ERROR_AUDIO -> "Audio recording error."
+                SpeechRecognizer.ERROR_INSUFFICIENT_PERMISSIONS ->
+                  "Microphone permission denied."
+                SpeechRecognizer.ERROR_NETWORK,
+                SpeechRecognizer.ERROR_NETWORK_TIMEOUT ->
+                  "Network error. Check internet or offline speech pack."
+                SpeechRecognizer.ERROR_NO_MATCH -> "No speech detected. Please try again."
+                SpeechRecognizer.ERROR_RECOGNIZER_BUSY -> "Speech recognizer is busy. Try again."
+                SpeechRecognizer.ERROR_SPEECH_TIMEOUT -> "No speech detected. Please try again."
+                SpeechRecognizer.ERROR_LANGUAGE_NOT_SUPPORTED ->
+                  "Selected language is not installed for speech recognition."
+                else -> "Voice input failed (code $error)."
+              }
+              emitSpeechEvent("error", error = msg)
+              emitSpeechEvent("end")
+            }
+
+            override fun onResults(results: Bundle?) {
+              val matches = results?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION)
+              val text = matches?.firstOrNull()?.trim() ?: ""
+              if (text.isNotEmpty()) {
+                emitSpeechEvent("final", text = text)
+              } else {
+                emitSpeechEvent("error", error = "No speech detected. Please try again.")
+              }
+              emitSpeechEvent("end")
+            }
+
+            override fun onPartialResults(partialResults: Bundle?) {
+              val matches = partialResults?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION)
+              val text = matches?.firstOrNull()?.trim() ?: ""
+              if (text.isNotEmpty()) {
+                emitSpeechEvent("partial", text = text)
+              }
+            }
+
+            override fun onEvent(eventType: Int, params: Bundle?) {}
+          })
+
+          val intent = Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH).apply {
+            putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
+            putExtra(RecognizerIntent.EXTRA_LANGUAGE, if (lang.isNotBlank()) lang else "en-US")
+            putExtra(RecognizerIntent.EXTRA_PARTIAL_RESULTS, true)
+            putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 1)
+          }
+          sr.startListening(intent)
+        } catch (e: Exception) {
+          emitSpeechEvent("error", error = e.message ?: "Failed to start voice recognition.")
+          emitSpeechEvent("end")
+        }
+      }
+    }
+  }
+
+  @JavascriptInterface
+  fun stopVoiceInput() {
+    mainHandler.post {
+      try {
+        // Only call stopListening() so SpeechRecognizer delivers final onResults() for Push-to-Talk
+        speechRecognizer?.stopListening()
+      } catch (_: Exception) {
+        // Ignore cleanup errors
+      }
+    }
   }
 }

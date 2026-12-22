@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "rateLimitMs": 1200,
+  "timeoutMs": 10000,
+  "maxRetries": 2,
+  "sources": [
+    {
+      "id": "nux-trident-official",
+      "label": "NUX Trident Product Page",
+      "url": "https://www.nuxaudio.com/trident.html",
+      "kind": "nux_official"
+    },
+    {
+      "id": "wiki-guitar-amp",
+      "label": "Wikipedia: Guitar Amplifier",
+      "url": "https://en.wikipedia.org/wiki/Guitar_amplifier",
+      "kind": "glossary"
+    },
+    {
+      "id": "wiki-distortion-music",
+      "label": "Wikipedia: Distortion (music)",
+      "url": "https://en.wikipedia.org/wiki/Distortion_(music)",
+      "kind": "glossary"
+    },
+    {
+      "id": "wiki-pedalboard",
+      "label": "Wikipedia: Effects Unit",
+      "url": "https://en.wikipedia.org/wiki/Effects_unit",
+      "kind": "glossary"
+    },
+    {
+      "id": "wiki-blues-rock",
+      "label": "Wikipedia: Blues Rock",
+      "url": "https://en.wikipedia.org/wiki/Blues_rock",
+      "kind": "genre_guide"
+    },
+    {
+      "id": "wiki-heavy-metal-guitar",
+      "label": "Wikipedia: Heavy Metal Music",
+      "url": "https://en.wikipedia.org/wiki/Heavy_metal_music",
+      "kind": "genre_guide"
+    },
+    {
+      "id": "wiki-shoegaze",
+      "label": "Wikipedia: Shoegaze",
+      "url": "https://en.wikipedia.org/wiki/Shoegaze",
+      "kind": "genre_guide"
+    },
+    {
+      "id": "wiki-funk-guitar",
+      "label": "Wikipedia: Funk",
+      "url": "https://en.wikipedia.org/wiki/Funk",
+      "kind": "genre_guide"
+    }
+  ]
+}

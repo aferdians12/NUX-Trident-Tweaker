@@ -10,17 +10,13 @@ import {
   Lock,
   Settings,
   Sliders,
-  AudioWaveform,
-  Activity,
-  MessageSquare,
+  Sparkles,
   Bookmark,
-  Cpu,
   Loader2,
   ListMusic,
 } from "lucide-react";
 import { useShallow } from "zustand/react/shallow";
 import { formatSlotLabel } from "@core/index";
-import { getPlatformFlags } from "@config/platform.android";
 import { useViewportMode } from "@ui/hooks/useViewportMode";
 import { useEditorStore } from "@ui/store/useEditorStore";
 import { SettingsModal } from "./SettingsModal";
@@ -34,11 +30,8 @@ const WORKSPACE_TABS: Array<{
   icon: React.ComponentType<{ className?: string }>;
 }> = [
   { id: "editor", label: "Editor", icon: Sliders },
-  { id: "tone-match", label: "Tone Match (Beta)", icon: AudioWaveform },
-  { id: "closed-loop", label: "Closed-Loop", icon: Activity },
-  { id: "chat", label: "AI Search (Beta)", icon: MessageSquare },
+  { id: "chat", label: "Smart Tone", icon: Sparkles },
   { id: "library", label: "Library", icon: Bookmark },
-  { id: "nam", label: "NAM", icon: Cpu },
 ];
 
 export const TopBar: React.FC = () => {
@@ -79,7 +72,6 @@ export const TopBar: React.FC = () => {
     mobilePresetsOpen,
     setMobilePresetsOpen,
     stageLocked,
-    lightExtrasEnabled,
     usbTridentDetected,
     setConnectModalOpen,
     language,
@@ -121,7 +113,6 @@ export const TopBar: React.FC = () => {
       mobilePresetsOpen: s.mobilePresetsOpen,
       setMobilePresetsOpen: s.setMobilePresetsOpen,
       stageLocked: s.stageLocked,
-      lightExtrasEnabled: s.lightExtrasEnabled,
       usbTridentDetected: s.usbTridentDetected,
       setConnectModalOpen: s.setConnectModalOpen,
       language: s.language,
@@ -131,19 +122,7 @@ export const TopBar: React.FC = () => {
   const { mode } = useViewportMode();
   const isPhonePortrait = mode === "phone-portrait";
   const isPhoneLandscape = mode === "phone-landscape";
-  const platformFlags = getPlatformFlags();
-  const visibleTabs = WORKSPACE_TABS.filter((tab) => {
-    if (tab.id === "chat" && (!platformFlags.light.toneTweaker || !lightExtrasEnabled.toneTweaker)) {
-      return false;
-    }
-    if (tab.id === "tone-match" && (!platformFlags.light.matchToneLite || !lightExtrasEnabled.matchTone)) {
-      return false;
-    }
-    if (platformFlags.target !== "android") return true;
-    if (tab.id === "closed-loop") return platformFlags.off.closedLoop;
-    if (tab.id === "nam") return platformFlags.off.namRuntime;
-    return true;
-  });
+  const visibleTabs = WORKSPACE_TABS;
   const displayPresetName = draftName ?? activePreset.name;
   const isDraftName = draftName !== null && draftName !== savedName;
   const [settingsOpen, setSettingsOpen] = useState(false);
@@ -184,7 +163,7 @@ export const TopBar: React.FC = () => {
 
   return (
     <>
-      <header className="bg-[#20252E] border-b border-black/80 shrink-0 select-none">
+      <header className="bg-[#0B1020]/90 backdrop-blur-md border-b border-blue-500/20 shrink-0 select-none">
         {/* Row 1: Official NUX Trident Editor Top Bar (Brand | Preset | PL | Save | Settings | USB) */}
         <div
           className={`${
@@ -395,7 +374,7 @@ export const TopBar: React.FC = () => {
                     }`}
                   >
                     <Icon className="w-3.5 h-3.5" />
-                    {active && <span>{tab.id === "tone-match" ? "Match" : tab.id === "chat" ? "Chat" : tab.label}</span>}
+                    {active && <span>{tab.id === "chat" ? "Smart Tone" : tab.label}</span>}
                   </button>
                 );
               })}

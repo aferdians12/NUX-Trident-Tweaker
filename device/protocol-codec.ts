@@ -617,7 +617,10 @@ export function decodeWirePresetBlobDetailed(
     const rawByte = wireBlob[offset];
     const enabled = (rawByte & 0x40) === 0;
     const rawModelId = rawByte & 0x3f;
-    const matched = BLOCK_CATALOG[blkId].models.find((m) => m.id === rawModelId);
+    const matched =
+      blkId === "CAB" && rawModelId >= 29
+        ? BLOCK_CATALOG.CAB.models.find((m) => m.id === 29)
+        : BLOCK_CATALOG[blkId].models.find((m) => m.id === rawModelId);
     const modelId = matched ? matched.id : BLOCK_CATALOG[blkId].models[0].id;
     const blkState = createDefaultBlockState(blkId, modelId, enabled);
 

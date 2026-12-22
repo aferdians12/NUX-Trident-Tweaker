@@ -521,6 +521,48 @@ export class TridentMidiAdapter implements DeviceAdapter {
       return;
     }
 
+    // Handle Patch Level CC (row 99, CONFIRMED)
+    if (rowIdx === 99) {
+      const level = Math.max(0, Math.min(100, Math.round(val)));
+      if (cached) {
+        cached.patchLevel = level;
+        this.emit("presetChanged", { slot: this.activeSlot, preset: clonePreset(cached), source: "device" });
+      }
+      return;
+    }
+
+    // Handle Dly/Rvb Routing CC (row 98, INFERRED: 0 = serial, 1 = parallel)
+    if (rowIdx === 98) {
+      const routing = val > 0 ? "parallel" : "serial";
+      if (cached) {
+        cached.dlyRvbRouting = routing;
+        this.emit("presetChanged", { slot: this.activeSlot, preset: clonePreset(cached), source: "device" });
+      }
+      return;
+    }
+
+    // Handle Exp Volume CC (row 100, INFERRED: 0..100)
+    if (rowIdx === 100) {
+      const exp = Math.max(0, Math.min(100, Math.round(val)));
+      this.recordProtocolNote(`Expression Pedal Volume = ${exp}%`, "INFERRED", []);
+      return;
+    }
+
+    // Handle User / Factory selector CC (row 103, INFERRED: 0 = Factory, 1 = User)
+    if (rowIdx === 103) {
+      const mode = val > 0 ? "user" : "factory";
+      this.recordProtocolNote(`Bank mode changed to ${mode.toUpperCase()}`, "INFERRED", []);
+      return;
+    }
+
+    // Handle Cab Type CC (row 48): rawModel >= 29 represents User / Custom IR slot
+    if (rowIdx === 48 && blockId === "CAB") {
+      const nextModelId = val >= 29 ? 29 : BLOCK_CATALOG.CAB.models.find((m) => m.id === val)?.id ?? 1;
+      if (cached) cached.blocks.CAB.modelId = nextModelId;
+      this.emit("blockModelChanged", { blockId: "CAB", modelId: nextModelId, source: "device" });
+      return;
+    }
+
     const knobMatch = paramMeta.parameter.match(/Knob\s+(\d+)/i);
     if (knobMatch) {
       const paramKey = `knob${knobMatch[1]}`;
@@ -1200,6 +1242,10 @@ export class TridentMidiAdapter implements DeviceAdapter {
     // 2. Re-send that block's schema-default parameters via CC
     const specs = getModelParameters(blockId, modelId);
     for (const spec of specs) {
+      // Custom/User IR (CAB modelId 29) has no Mic Type/Mic Position on hardware
+      if (blockId === "CAB" && modelId === 29 && (spec.key === "knob1" || spec.key === "knob2")) {
+        continue;
+      }
       const ccInfo = this.findCcRow(blockId, spec.key);
       if (!ccInfo) continue;
       if (ccInfo.confidence !== "CONFIRMED" && !this.experimentalWrites) continue;
@@ -1216,6 +1262,119 @@ export class TridentMidiAdapter implements DeviceAdapter {
     this.setSyncStatus("synced");
     this.emit("blockModelChanged", { blockId, modelId, source: "app" });
     return clonePreset(active);
+  }
+
+  async setPatchLevel(level: number): Promise<number> {
+    const rowIdx = 99; // PATCH: Patch Level (CONFIRMED in parameters.json)
+    const rowMeta = rawParameters.parameters[rowIdx];
+    const rowConf = (rowMeta?.confidence as ConfidenceLevel | undefined) ?? "CONFIRMED";
+    const experimental = this.assertWriteAllowed("setParameter", rowConf);
+
+    if (!this.ccTable || rowIdx >= this.ccTable.length) {
+      throw new CapabilityLockError(
+        "setPatchLevel",
+        "UNVERIFIED",
+        "0x0F Custom MIDI table not synced."
+      );
+    }
+
+    const clamped = Math.max(0, Math.min(100, Math.round(level)));
+    await this.ensureSessionBackup(
+      this.activeSlot,
+      `Auto-backup before Patch Level change (slot ${this.activeSlot})`
+    );
+
+    const cc = this.ccTable[rowIdx];
+    this.setSyncStatus("sending");
+    this.markOutboundEcho(`cc:${cc}:${clamped}`, clamped);
+    await this.sendFrame(TridentWriteRequests.controlChange(cc, clamped), experimental);
+
+    const active = this.presetCache.get(this.activeSlot);
+    if (active) active.patchLevel = clamped;
+
+    this.setSyncStatus("synced");
+    return clamped;
+  }
+
+  async setDlyRvbRouting(routing: "serial" | "parallel"): Promise<"serial" | "parallel"> {
+    const rowIdx = 98; // ROUTING: Dly / Rvb Routing (INFERRED in parameters.json)
+    const rowMeta = rawParameters.parameters[rowIdx];
+    const rowConf = (rowMeta?.confidence as ConfidenceLevel | undefined) ?? "INFERRED";
+    const experimental = this.assertWriteAllowed("setParameter", rowConf);
+
+    if (!this.ccTable || rowIdx >= this.ccTable.length) {
+      throw new CapabilityLockError(
+        "setDlyRvbRouting",
+        "UNVERIFIED",
+        "0x0F Custom MIDI table not synced."
+      );
+    }
+
+    const val = routing === "parallel" ? 1 : 0;
+    await this.ensureSessionBackup(
+      this.activeSlot,
+      `Auto-backup before Dly/Rvb routing change (slot ${this.activeSlot})`
+    );
+
+    const cc = this.ccTable[rowIdx];
+    this.setSyncStatus("sending");
+    this.markOutboundEcho(`cc:${cc}:${val}`, val);
+    await this.sendFrame(TridentWriteRequests.controlChange(cc, val), experimental);
+
+    const active = this.presetCache.get(this.activeSlot);
+    if (active) active.dlyRvbRouting = routing;
+
+    this.setSyncStatus("synced");
+    return routing;
+  }
+
+  async setExpVolume(level: number): Promise<number> {
+    const rowIdx = 100; // EXP: Exp Volume (INFERRED in parameters.json)
+    const rowMeta = rawParameters.parameters[rowIdx];
+    const rowConf = (rowMeta?.confidence as ConfidenceLevel | undefined) ?? "INFERRED";
+    const experimental = this.assertWriteAllowed("setParameter", rowConf);
+
+    if (!this.ccTable || rowIdx >= this.ccTable.length) {
+      throw new CapabilityLockError("setExpVolume", "UNVERIFIED", "0x0F Custom MIDI table not synced.");
+    }
+
+    const clamped = Math.max(0, Math.min(100, Math.round(level)));
+    const cc = this.ccTable[rowIdx];
+    this.markOutboundEcho(`cc:${cc}:${clamped}`, clamped);
+    await this.sendFrame(TridentWriteRequests.controlChange(cc, clamped), experimental);
+    return clamped;
+  }
+
+  async setBankMode(mode: "factory" | "user"): Promise<"factory" | "user"> {
+    const rowIdx = 103; // SYSTEM: User / Factory (INFERRED in parameters.json)
+    const rowMeta = rawParameters.parameters[rowIdx];
+    const rowConf = (rowMeta?.confidence as ConfidenceLevel | undefined) ?? "INFERRED";
+    const experimental = this.assertWriteAllowed("setParameter", rowConf);
+
+    if (!this.ccTable || rowIdx >= this.ccTable.length) {
+      throw new CapabilityLockError("setBankMode", "UNVERIFIED", "0x0F Custom MIDI table not synced.");
+    }
+
+    const val = mode === "user" ? 1 : 0;
+    const cc = this.ccTable[rowIdx];
+    this.markOutboundEcho(`cc:${cc}:${val}`, val);
+    await this.sendFrame(TridentWriteRequests.controlChange(cc, val), experimental);
+    return mode;
+  }
+
+  async pingDevice(): Promise<boolean> {
+    if (!this.isConnected()) return false;
+    try {
+      const reply = await this.sendAndWait(
+        TridentReadRequests.ping(),
+        (m) => m[4] === SYSEX_CMD.PING && m[5] === SYSEX_OP.REPLY,
+        "Ping / Keepalive (0x7C)",
+        true,
+      );
+      return Boolean(reply);
+    } catch {
+      return false;
+    }
   }
 
   async setSignalOrder(order: SignalBlockId[]): Promise<SignalBlockId[]> {

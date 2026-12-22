@@ -1324,6 +1324,14 @@ export function createEditorStore(initialAdapter?: DeviceAdapter) {
         activePreset: { ...state.activePreset, patchLevel: level },
         dirty: true,
       });
+      if (state.connected && !state.reconnecting && !state.adapter.readOnly && state.adapter.setPatchLevel) {
+        void state.adapter.setPatchLevel(level).catch((err) => {
+          set({
+            lastError: err instanceof Error ? err.message : String(err),
+            statusMessage: "Patch Level update failed",
+          });
+        });
+      }
     },
 
     setDlyRvbRouting: (routing) => {
@@ -1340,6 +1348,14 @@ export function createEditorStore(initialAdapter?: DeviceAdapter) {
         activePreset: { ...state.activePreset, dlyRvbRouting: routing },
         dirty: true,
       });
+      if (state.connected && !state.reconnecting && !state.adapter.readOnly && state.adapter.setDlyRvbRouting) {
+        void state.adapter.setDlyRvbRouting(routing).catch((err) => {
+          set({
+            lastError: err instanceof Error ? err.message : String(err),
+            statusMessage: "Dly/Rvb routing update skipped",
+          });
+        });
+      }
     },
 
     renamePreset: (newName) => {
