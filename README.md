@@ -27,7 +27,7 @@ Editing a NUX Trident normally needs a computer. Trident Tweaker lets guitarists
 - **Community Presets**: responsive Grid/List browser with search, sort, genre filter, pagination, custom IR sharing (`.wav` auto-trimmed & deduplicated), Google OAuth / Email sign-in, ratings, reactions, threaded comments, and reporting.
 - Automatic backup before every write, plus manual backup and restore.
 - Reconnect handling: unplug the cable and a popup tells you; unsaved edits are kept as a local draft and never written to the device until you press Save.
-- Touch-first studio UI: red-on-top + deep blue studio theme, vertical signal chain in landscape mode, large knobs, fine-adjust by long press, cross-device Android haptic feedback.
+- Touch-first studio UI: Vertical signal chain in landscape mode, large knobs, fine-adjust by long press, cross-device Android haptic feedback.
 
 ## Screenshots
 
