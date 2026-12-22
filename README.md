@@ -23,7 +23,7 @@ Editing a NUX Trident normally needs a computer. Trident Tweaker lets guitarists
 - Live two-way sync over USB: turn a knob in the app and the unit changes, and the other way round.
 - Full block and model editing: NR, BST, FX, S/R, AMP, CAB (including Custom IR `Level`, `Low Cut`, `High Cut`), EQ, MOD, DLY, RVB.
 - Global controls synced over MIDI CC: Patch Level (`PL`), Expression Volume, Bank Mode, Tap Tempo, and hardware ping.
-- **Smart Tone (Beta)**: natural-language tone generator (English & Indonesian prompts, English output) with 162-entry Knowledge Base, Push-to-Talk voice input on Android, KB auto-correction, and artist backdrops.
+- **Smart Tone (Beta)**: natural-language tone generator.
 - **Community Presets**: responsive Grid/List browser with search, sort, genre filter, pagination, custom IR sharing (`.wav` auto-trimmed & deduplicated), Google OAuth / Email sign-in, ratings, reactions, threaded comments, and reporting.
 - Automatic backup before every write, plus manual backup and restore.
 - Reconnect handling: unplug the cable and a popup tells you; unsaved edits are kept as a local draft and never written to the device until you press Save.
