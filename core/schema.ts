@@ -221,8 +221,34 @@ function controlKindFromElementType(elementType: number, min: number, max: numbe
   return "knob";
 }
 
-function buildCabParameters(): ParameterSpec[] {
-  // Derived directly from docs/protocol/parameters.json rows 49..53 (confirmed Trident.exe 0x447311 & 0x46b44e)
+function buildCabParameters(modelId = 1): ParameterSpec[] {
+  // Custom / User IR (modelId >= 29): hardware exposes 3 IR controls on rows 49..51 (blob[0x51..0x53])
+  if (modelId >= 29) {
+    const irRows = [49, 50, 51];
+    const irLabels = ["Level", "Low (Low Cut)", "High (High Cut)"];
+    const irUnits = ["dB (-12..+12dB)", "Hz (20Hz..1kHz)", "Hz (5kHz..20kHz)"];
+    const irDefaults = [50, 15, 75];
+    return irRows.map((rowIdx, i) => {
+      const r = RAW_PARAM_BY_ROW.get(rowIdx)!;
+      return {
+        key: `knob${i + 1}`,
+        label: irLabels[i],
+        knobIndex: i + 1,
+        ccTableRow: rowIdx,
+        defaultMidiCC: r.address.defaultMidiCC,
+        kind: "knob" as ControlKind,
+        min: 0,
+        max: 100,
+        step: 1,
+        unit: irUnits[i],
+        defaultValue: irDefaults[i],
+        confidence: "INFERRED" as ConfidenceLevel,
+        evidence: "Custom/User IR (modelId >= 29) 3-knob layout (Level, Low Cut, High Cut) on rows 49..51",
+      };
+    });
+  }
+
+  // Stock Cabs (1..28): derived directly from docs/protocol/parameters.json rows 49..53
   const rows = [49, 50, 51, 52, 53];
   const labels = ["Mic Type", "Mic Position", "Level", "Low (Low Cut)", "High (High Cut)"];
   const kinds: ControlKind[] = ["select", "select", "knob", "knob", "knob"];
@@ -329,7 +355,7 @@ const MODEL_CONFIGS = rawParameters.modelConfigs as RawModelConfigMap;
  * derived directly from docs/protocol/parameters.json and docs/protocol/models.json.
  */
 export function getModelParameters(blockId: SignalBlockId, modelId: number): ParameterSpec[] {
-  if (blockId === "CAB") return buildCabParameters();
+  if (blockId === "CAB") return buildCabParameters(modelId);
   if (blockId === "SR") return buildSrParameters();
 
   const blockMeta = BLOCK_CATALOG[blockId];

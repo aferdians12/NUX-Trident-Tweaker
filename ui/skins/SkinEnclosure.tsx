@@ -183,9 +183,7 @@ export const SkinEnclosure: React.FC<SkinEnclosureProps> = ({
 
         {/* Schema-Driven Controls Grid (100% bound to parameters.json) */}
         <div className="p-4 sm:p-5 flex flex-wrap items-start justify-center gap-4 sm:gap-5">
-          {specs
-            .filter((spec) => !(blockId === "CAB" && modelId === 29 && (spec.key === "knob1" || spec.key === "knob2")))
-            .map((spec) => {
+          {specs.map((spec) => {
             const val = values[spec.key] ?? spec.defaultValue;
             if (spec.kind === "toggle") {
               const isOn = val > spec.min;

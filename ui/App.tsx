@@ -21,6 +21,11 @@ import { AppUpdateModal } from "./components/AppUpdateModal";
 import { initAuthDeepLinkListener } from "../src/lib/communityApi";
 import { checkForAppUpdate, type AppUpdateInfo } from "../src/lib/appUpdater";
 import { ensureToneKbStarted } from "../src/lib/smartToneEngine";
+import {
+  consumePendingSignatureBackdrop,
+  findArtistBackdrop,
+  saveSlotSignatureBackdrop,
+} from "../src/data/artistBackdrops";
 import { useViewportMode } from "./hooks/useViewportMode";
 
 declare const __PLATFORM_TARGET__: "desktop" | "android";
@@ -693,42 +698,76 @@ export const App: React.FC = () => {
           </div>
         );
       })()}
-      {pendingExternalPreset && (
-        <div
-          className="fixed inset-0 z-[75] flex items-center justify-center bg-black/75 p-4"
-          onClick={cancelExternalPresetApply}
-        >
+      {pendingExternalPreset && (() => {
+        const slotCode = `${String(Math.floor(activeSlot / 3) + 1).padStart(2, "0")}${["A", "B", "C"][activeSlot % 3]}`;
+        return (
           <div
-            className="w-full max-w-sm rounded-xl bg-[#161B23] border border-[#2B3342] p-5 space-y-3.5 shadow-2xl"
-            onClick={(e) => e.stopPropagation()}
+            className="fixed inset-0 z-[75] flex items-center justify-center bg-black/75 p-4"
+            onClick={() => {
+              consumePendingSignatureBackdrop();
+              cancelExternalPresetApply();
+            }}
           >
-            <h3 className="text-sm font-semibold text-[#F1F5F9]">
-              {language === "id" ? "Ganti Patch Saat Ini?" : "Replace Current Patch?"}
-            </h3>
-            <p className="text-xs text-[#94A3B8] leading-relaxed">
-              {language === "id"
-                ? `Memuat "${pendingExternalPreset.preset.name}" dari ${pendingExternalPreset.sourceLabel} akan mengganti patch yang sedang dipilih (${String(Math.floor(activeSlot / 3) + 1).padStart(2, "0")}${["A", "B", "C"][activeSlot % 3]} ${activePreset.name}).`
-                : `Loading "${pendingExternalPreset.preset.name}" from ${pendingExternalPreset.sourceLabel} will replace your currently selected patch (${String(Math.floor(activeSlot / 3) + 1).padStart(2, "0")}${["A", "B", "C"][activeSlot % 3]} ${activePreset.name}).`}
-            </p>
-            <div className="flex items-center gap-2 pt-1">
-              <button
-                type="button"
-                onClick={cancelExternalPresetApply}
-                className="flex-1 py-2 rounded-lg bg-[#1F2633] hover:bg-[#283142] border border-[#323C4D] text-xs font-medium text-[#E2E8F0]"
-              >
-                {language === "id" ? "Batal" : "Cancel"}
-              </button>
-              <button
-                type="button"
-                onClick={() => void confirmExternalPresetApply()}
-                className="flex-1 py-2 rounded-lg bg-[#3B82F6] hover:bg-[#2563EB] text-xs font-semibold text-white"
-              >
-                {language === "id" ? "Ganti & Buka Editor" : "Replace & Open Editor"}
-              </button>
+            <div
+              className="w-full max-w-sm rounded-xl bg-[#161B23] border border-[#2B3342] p-5 space-y-3.5 shadow-2xl"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <h3 className="text-sm font-semibold text-[#F1F5F9]">
+                {language === "id"
+                  ? `Ganti Patch di Slot ${slotCode}?`
+                  : `Replace Patch in Slot ${slotCode}?`}
+              </h3>
+              <div className="rounded-lg bg-[#0F131A] border border-white/[0.08] p-3 space-y-2 text-xs">
+                <div className="flex items-center justify-between gap-2 min-w-0">
+                  <span className="text-[10.5px] uppercase tracking-wider text-rose-300/90 font-semibold shrink-0">
+                    {language === "id" ? "Preset Saat Ini" : "Current Preset"}
+                  </span>
+                  <span className="font-mono text-[11px] text-amber-300/90 shrink-0">{slotCode}</span>
+                </div>
+                <div className="text-sm font-bold text-rose-200 truncate">
+                  {activePreset.name || "(Untitled)"}
+                </div>
+                <div className="border-t border-white/[0.08] pt-2 flex items-center justify-between gap-2">
+                  <span className="text-[10.5px] uppercase tracking-wider text-sky-300/90 font-semibold">
+                    {language === "id" ? "Diganti Dengan" : "New Preset"}
+                  </span>
+                  <span className="text-[10.5px] text-[#94A3B8] truncate">
+                    {pendingExternalPreset.sourceLabel}
+                  </span>
+                </div>
+                <div className="text-sm font-bold text-sky-100 truncate">
+                  {pendingExternalPreset.preset.name || "(Untitled)"}
+                </div>
+              </div>
+              <div className="flex items-center gap-2 pt-1">
+                <button
+                  type="button"
+                  onClick={() => {
+                    consumePendingSignatureBackdrop();
+                    cancelExternalPresetApply();
+                  }}
+                  className="flex-1 py-2 rounded-lg bg-[#1F2633] hover:bg-[#283142] border border-[#323C4D] text-xs font-medium text-[#E2E8F0]"
+                >
+                  {language === "id" ? "Batal" : "Cancel"}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    const sigBg =
+                      consumePendingSignatureBackdrop() ??
+                      findArtistBackdrop(pendingExternalPreset.preset.name);
+                    saveSlotSignatureBackdrop(activeSlot, sigBg);
+                    void confirmExternalPresetApply();
+                  }}
+                  className="flex-1 py-2 rounded-lg bg-[#3B82F6] hover:bg-[#2563EB] text-xs font-semibold text-white"
+                >
+                  {language === "id" ? "Ganti & Buka Editor" : "Replace & Open Editor"}
+                </button>
+              </div>
             </div>
           </div>
-        </div>
-      )}
+        );
+      })()}
       {exitConfirmOpen && (
         <div
           className="fixed inset-0 z-[80] flex items-center justify-center bg-black/75 p-4"

@@ -4,16 +4,14 @@
 
 **Edit your NUX Trident (NME-5) from an Android phone or tablet. No PC needed.**
 
-[![Download APK](https://img.shields.io/badge/Download-Android%20APK-3DDC84?logo=android&logoColor=white)](../../releases/latest)
-![Status](https://img.shields.io/badge/status-beta-F59E0B)
+[![Download APK](https://img.shields.io/badge/Download-Android%20APK%20v1.0.0-3DDC84?logo=android&logoColor=white)](../../releases/latest)
+![Version](https://img.shields.io/badge/version-1.0.0-3B82F6)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
 <img src="docs/screenshots/00-hero-trident-phone.webp" alt="NUX Trident connected to Trident Tweaker on Android phone" width="860">
 
 </div>
 
-> **BETA.** Expect rough edges. Back up your presets before saving to the device.
->
 > **Not affiliated with NUX.** This is an independent, open-source community project. It is not made, endorsed or sponsored by NUX or Cherub Technology Co., Ltd. See the [disclaimer](#disclaimer).
 
 ## Why this exists
@@ -23,28 +21,28 @@ Editing a NUX Trident normally needs a computer. Trident Tweaker lets guitarists
 ## Features
 
 - Live two-way sync over USB: turn a knob in the app and the unit changes, and the other way round.
-- Full block and model editing: NR, BST, FX, S/R, AMP, CAB, EQ, MOD, DLY, RVB.
-- Preset list and switching, rename, save to slot, undo/redo, "Unsaved changes" state.
+- Full block and model editing: NR, BST, FX, S/R, AMP, CAB (including Custom IR `Level`, `Low Cut`, `High Cut`), EQ, MOD, DLY, RVB.
+- Global controls synced over MIDI CC: Patch Level (`PL`), Expression Volume, Bank Mode, Tap Tempo, and hardware ping.
+- **Smart Tone (Beta)**: natural-language tone generator (English & Indonesian prompts, English output) with 162-entry Knowledge Base, Push-to-Talk voice input on Android, KB auto-correction, and artist backdrops.
+- **Community Presets**: responsive Grid/List browser with search, sort, genre filter, pagination, custom IR sharing (`.wav` auto-trimmed & deduplicated), Google OAuth / Email sign-in, ratings, reactions, threaded comments, and reporting.
 - Automatic backup before every write, plus manual backup and restore.
 - Reconnect handling: unplug the cable and a popup tells you; unsaved edits are kept as a local draft and never written to the device until you press Save.
-- Touch-first UI: large knobs, fine-adjust by long press, tap a value to type it, haptic tick per step, stage mode, English & Bahasa Indonesia UI.
-- **Community Presets (Beta)**: share & load community presets and custom IRs (`.wav` auto-trimmed & deduplicated), Google OAuth / Email sign-in, 1–5 star ratings, emoji reactions, threaded comment replies, and custom IR copyright agreement/reporting.
-- Beta extras (off by default, toggleable in Settings): AI Search (offline keyword mode or cloud) and Tone Match with guitar-aware compensation.
+- Touch-first studio UI: red-on-top + deep blue studio theme, vertical signal chain in landscape mode, large knobs, fine-adjust by long press, cross-device Android haptic feedback.
 
 ## Screenshots
 
 | Connect | Model picker |
 |---|---|
-| <img src="docs/screenshots/01-connect.png" width="300"> | <img src="docs/screenshots/03-model-picker.png" width="300"> | <img 
+| <img src="docs/screenshots/01-connect.png" width="300"> | <img src="docs/screenshots/03-model-picker.png" width="300"> |
 
-| Phone portrait | Community Presets (Beta) | Phone landscape |
-|---|---|---|
-| <img src="docs/screenshots/05-editor-phone.png" width="200"> | <img src="docs/screenshots/08-community-phone.png" width="200"> | <img src="docs/screenshots/07-editor-phone-landscape.png" width="320"> |
+| Phone portrait | Smart Tone (Artist Backdrop) | Community Presets | Phone landscape |
+|---|---|---|---|
+| <img src="docs/screenshots/05-editor-phone.png" width="200"> | <img src="docs/screenshots/09-smart-tone-phone.png" width="200"> | <img src="docs/screenshots/08-community-phone.png" width="200"> | <img src="docs/screenshots/07-editor-phone-landscape.png" width="300"> |
 
 ## Install (Android)
 
 1. Download the APK from the [latest release](../../releases/latest):
-   - **Universal (Recommended for most users):** [`TridentTweaker-0.1.3-beta-universal.apk`](../../releases/latest/download/TridentTweaker-0.1.3-beta-universal.apk)
+   - **Universal (Recommended for most users):** [`TridentTweaker-1.0.0-universal.apk`](../../releases/latest/download/TridentTweaker-1.0.0-universal.apk)
    - **Slim ABI-specific builds:** `arm64-v8a` (most modern phones), `armeabi-v7a`, `x86`, `x86_64`
 2. Open it on your device and allow "Install unknown apps" for your browser or file manager when asked.
 3. Plug the Trident into your phone or tablet with a USB-C OTG cable, power the unit on, and open the app.

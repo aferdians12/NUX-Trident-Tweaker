@@ -1242,10 +1242,6 @@ export class TridentMidiAdapter implements DeviceAdapter {
     // 2. Re-send that block's schema-default parameters via CC
     const specs = getModelParameters(blockId, modelId);
     for (const spec of specs) {
-      // Custom/User IR (CAB modelId 29) has no Mic Type/Mic Position on hardware
-      if (blockId === "CAB" && modelId === 29 && (spec.key === "knob1" || spec.key === "knob2")) {
-        continue;
-      }
       const ccInfo = this.findCcRow(blockId, spec.key);
       if (!ccInfo) continue;
       if (ccInfo.confidence !== "CONFIRMED" && !this.experimentalWrites) continue;

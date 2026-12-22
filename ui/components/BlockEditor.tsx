@@ -32,6 +32,7 @@ import {
   validateCabClipboard,
 } from "./CabContextMenu";
 import { useEditorStore } from "@ui/store/useEditorStore";
+import { findArtistBackdrop, getSlotSignatureBackdrop } from "../../src/data/artistBackdrops";
 
 const LazyCabIrModal = React.lazy(() =>
   import("./CabIrModal").then((m) => ({ default: m.CabIrModal })),
@@ -39,6 +40,7 @@ const LazyCabIrModal = React.lazy(() =>
 
 export const BlockEditor: React.FC = () => {
   const {
+    activeSlot,
     activePreset,
     unitIrSlots,
     patchRevision,
@@ -62,6 +64,7 @@ export const BlockEditor: React.FC = () => {
     redo,
   } = useEditorStore(
     useShallow((s) => ({
+      activeSlot: s.activeSlot,
       activePreset: s.activePreset,
       unitIrSlots: s.unitIrSlots,
       patchRevision: s.patchRevision,
@@ -410,6 +413,9 @@ export const BlockEditor: React.FC = () => {
     </div>
   ) : null;
 
+  const signatureBackdrop =
+    findArtistBackdrop(activePreset.name) ?? getSlotSignatureBackdrop(activeSlot);
+
   return (
     <section
       aria-label={`${meta.fullName} editor`}
@@ -417,7 +423,37 @@ export const BlockEditor: React.FC = () => {
       style={{ background: simpleView ? "#12151C" : studioAtmosphere.wallBg }}
     >
       <div className="relative min-h-full flex flex-col">
-        {!simpleView && <StudioBackdropOverlay atmosphere={studioAtmosphere} />}
+        {!simpleView && (
+          signatureBackdrop ? (
+            <div
+              data-testid="editor-signature-backdrop"
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0 z-0 overflow-hidden"
+            >
+              <img
+                src={signatureBackdrop.src}
+                alt={signatureBackdrop.alt}
+                className="w-full h-full object-cover object-[50%_18%] opacity-35 scale-[1.02]"
+              />
+              <div
+                className="absolute inset-0"
+                style={{
+                  background:
+                    "linear-gradient(180deg, rgba(10,15,29,0.58) 0%, rgba(10,15,29,0.38) 32%, rgba(10,15,29,0.80) 75%, rgba(10,15,29,0.96) 100%)",
+                }}
+              />
+              <div
+                className="absolute inset-0"
+                style={{
+                  background:
+                    "radial-gradient(ellipse at 50% 25%, rgba(10,15,29,0.08) 0%, rgba(10,15,29,0.65) 68%, rgba(10,15,29,0.94) 100%)",
+                }}
+              />
+            </div>
+          ) : (
+            <StudioBackdropOverlay atmosphere={studioAtmosphere} />
+          )
+        )}
       {/* Upper Studio Wall (desktop/tablet/landscape inline; on portrait phone hidden until user taps a block or amp/cab) */}
       {!isPhonePortrait && (
       <div className="relative z-10 px-3 lg:px-5 pt-3 lg:pt-4 pb-4 lg:pb-5 max-w-5xl w-full mx-auto space-y-3 lg:space-y-4">

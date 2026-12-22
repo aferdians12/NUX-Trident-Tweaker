@@ -28,23 +28,23 @@ describe("tridentHardwareAdapter", () => {
 
   it("clamps out-of-range block params and normalizes Custom IR model IDs", () => {
     const clamped = clampBlockParams("CAB", 32, {
-      knob3: 150,
-      knob4: -10,
-      knob5: 80,
+      knob1: 150,
+      knob2: -10,
+      knob3: 80,
     });
-    expect(clamped.knob3).toBe(100);
-    expect(clamped.knob4).toBe(0);
-    expect(clamped.knob5).toBe(80);
+    expect(clamped.knob1).toBe(100);
+    expect(clamped.knob2).toBe(0);
+    expect(clamped.knob3).toBe(80);
   });
 
   it("formats Custom IR physical units accurately (dB / Hz / kHz)", () => {
-    expect(rawToDisplayValue("CAB", 29, "knob3", 0)?.formatted).toBe("-12.0 dB");
-    expect(rawToDisplayValue("CAB", 29, "knob3", 50)?.formatted).toBe("0.0 dB");
-    expect(rawToDisplayValue("CAB", 29, "knob3", 100)?.formatted).toBe("+12.0 dB");
-    expect(rawToDisplayValue("CAB", 29, "knob4", 0)?.formatted).toBe("20 Hz");
-    expect(rawToDisplayValue("CAB", 29, "knob5", 0)?.formatted).toBe("5.0 kHz");
-    expect(rawToDisplayValue("CAB", 29, "knob5", 100)?.formatted).toBe("20.0 kHz");
-    expect(displayToRawValue("CAB", 29, "knob3", 75)).toBe(75);
+    expect(rawToDisplayValue("CAB", 29, "knob1", 0)?.formatted).toBe("-12.0 dB");
+    expect(rawToDisplayValue("CAB", 29, "knob1", 50)?.formatted).toBe("0.0 dB");
+    expect(rawToDisplayValue("CAB", 29, "knob1", 100)?.formatted).toBe("+12.0 dB");
+    expect(rawToDisplayValue("CAB", 29, "knob2", 0)?.formatted).toBe("20 Hz");
+    expect(rawToDisplayValue("CAB", 29, "knob3", 0)?.formatted).toBe("5.0 kHz");
+    expect(rawToDisplayValue("CAB", 29, "knob3", 100)?.formatted).toBe("20.0 kHz");
+    expect(displayToRawValue("CAB", 29, "knob1", 75)).toBe(75);
   });
 
   it("validates presets and sanitizes invalid patchLevel & duplicate blocks", () => {

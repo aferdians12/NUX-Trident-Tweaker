@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { Download, Loader2, Sparkles, X } from "lucide-react";
 import { openUrl } from "@tauri-apps/plugin-opener";
-import { useEditorStore } from "@ui/store/useEditorStore";
 import { skipUpdateVersion, type AppUpdateInfo } from "../../src/lib/appUpdater";
 
 interface AppUpdateModalProps {
@@ -9,8 +8,96 @@ interface AppUpdateModalProps {
   onClose: () => void;
 }
 
+function renderInlineBold(text: string): React.ReactNode {
+  const parts = text.split(/(\*\*[^*]+\*\*|`[^`]+`)/g);
+  return parts.map((part, idx) => {
+    if (part.startsWith("**") && part.endsWith("**")) {
+      return (
+        <strong key={idx} className="font-semibold text-[#F1F5F9]">
+          {part.slice(2, -2)}
+        </strong>
+      );
+    }
+    if (part.startsWith("`") && part.endsWith("`")) {
+      return (
+        <code
+          key={idx}
+          className="px-1 py-0.5 rounded bg-white/[0.06] text-[#93C5FD] text-[11px] font-mono"
+        >
+          {part.slice(1, -1)}
+        </code>
+      );
+    }
+    return <React.Fragment key={idx}>{part}</React.Fragment>;
+  });
+}
+
+function renderFormattedChangelog(raw: string): React.ReactNode {
+  const lines = raw.split(/\r?\n/);
+  const nodes: React.ReactNode[] = [];
+  let bullets: string[] = [];
+
+  const flushBullets = (keyPrefix: string) => {
+    if (bullets.length === 0) return;
+    nodes.push(
+      <ul key={`${keyPrefix}-ul`} className="space-y-1 pl-3.5 list-disc marker:text-amber-400/80">
+        {bullets.map((item, i) => (
+          <li key={i} className="text-[11.5px] text-[#CBD5E1] leading-snug">
+            {renderInlineBold(item)}
+          </li>
+        ))}
+      </ul>,
+    );
+    bullets = [];
+  };
+
+  lines.forEach((rawLine, idx) => {
+    const line = rawLine.trim();
+    if (!line) {
+      flushBullets(`empty-${idx}`);
+      return;
+    }
+    if (line === "---") {
+      flushBullets(`hr-${idx}`);
+      nodes.push(<hr key={`hr-${idx}`} className="border-white/[0.08] my-2" />);
+      return;
+    }
+    if (/^#{1,3}\s+/.test(line)) {
+      flushBullets(`h-${idx}`);
+      const title = line.replace(/^#{1,3}\s+/, "");
+      const isTop = line.startsWith("# ");
+      nodes.push(
+        <div
+          key={`h-${idx}`}
+          className={
+            isTop
+              ? "text-xs font-bold text-[#F8FAFC] pt-0.5 pb-0.5"
+              : "text-[10.5px] font-bold uppercase tracking-wider text-amber-300/90 pt-2 first:pt-0"
+          }
+        >
+          {renderInlineBold(title)}
+        </div>,
+      );
+      return;
+    }
+    if (/^[-*•]\s+/.test(line)) {
+      bullets.push(line.replace(/^[-*•]\s+/, ""));
+      return;
+    }
+    flushBullets(`p-${idx}`);
+    nodes.push(
+      <p key={`p-${idx}`} className="text-[11.5px] text-[#94A3B8] leading-snug">
+        {renderInlineBold(line)}
+      </p>,
+    );
+  });
+
+  flushBullets("end");
+  return <div className="space-y-1.5">{nodes}</div>;
+}
+
 export const AppUpdateModal: React.FC<AppUpdateModalProps> = ({ updateInfo, onClose }) => {
-  const isId = useEditorStore((s) => s.language === "id");
+  const isId = false;
   const [downloading, setDownloading] = useState(false);
   const [progress, setProgress] = useState<number>(0);
   const [statusText, setStatusText] = useState<string | null>(null);
@@ -115,8 +202,8 @@ export const AppUpdateModal: React.FC<AppUpdateModalProps> = ({ updateInfo, onCl
         </div>
 
         {updateInfo.releaseNotes && (
-          <div className="max-h-36 overflow-y-auto rounded-lg bg-[#0F1319] border border-[#252D3D] p-3 text-xs text-[#CBD5E1] whitespace-pre-wrap leading-relaxed">
-            {updateInfo.releaseNotes}
+          <div className="max-h-48 overflow-y-auto rounded-xl bg-[#0F1319] border border-[#252D3D] p-3.5">
+            {renderFormattedChangelog(updateInfo.releaseNotes)}
           </div>
         )}
 

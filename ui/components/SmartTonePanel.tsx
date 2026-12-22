@@ -13,39 +13,7 @@ import { describeSignalChain } from "../../src/lib/tridentHardwareAdapter";
 import { GuitarGateBar } from "./GuitarGateBar";
 import { useGuitarStore } from "../state/guitarStore";
 import { useEditorStore } from "@ui/store/useEditorStore";
-
-const ARTIST_BACKDROPS: Array<{ test: RegExp; src: string; alt: string }> = [
-  {
-    test: /\b(bon[\s-]?jovi|richie\s+sambora|sambora|livin['’]?\s+on\s+a\s+prayer|it['’]?s\s+my\s+life|wanted\s+dead\s+or\s+alive|always\s+bon\s+jovi|bed\s+of\s+roses)\b/i,
-    src: "/artist-bg/bon-jovi.webp",
-    alt: "Bon Jovi / Richie Sambora live concert photo",
-  },
-  {
-    test: /\b(green[\s-]?day|billie\s+joe|american\s+idiot|dookie|basket\s+case|boulevard\s+of\s+broken\s+dreams|when\s+i\s+come\s+around)\b/i,
-    src: "/artist-bg/green-day.webp",
-    alt: "Green Day / Billie Joe Armstrong live concert photo",
-  },
-  {
-    test: /\b(slash|guns\s*n['’]?\s*roses|gnr|sweet\s+child\s+o['’]?\s*mine|november\s+rain|welcome\s+to\s+the\s+jungle|paradise\s+city|velvet\s+revolver)\b/i,
-    src: "/artist-bg/slash.webp",
-    alt: "Slash live concert photo",
-  },
-  {
-    test: /\b(john[\s-]?mayer|slow\s+dancing|gravity|neon\s+mayer|continuum|sob\s+rock|silver\s+sky)\b/i,
-    src: "/artist-bg/john-mayer.webp",
-    alt: "John Mayer live concert photo",
-  },
-  {
-    test: /\b(david[\s-]?gilmour|gilmour|pink[\s-]?floyd|comfortably\s+numb|shine\s+on\s+you\s+crazy|wish\s+you\s+were\s+here|time\s+solo)\b/i,
-    src: "/artist-bg/david-gilmour.webp",
-    alt: "David Gilmour live concert photo",
-  },
-  {
-    test: /\b(metallica|james[\s-]?hetfield|hetfield|kirk[\s-]?hammett|master\s+of\s+puppets|enter\s+sandman|nothing\s+else\s+matters|fade\s+to\s+black|seek\s+and\s+destroy)\b/i,
-    src: "/artist-bg/metallica.webp",
-    alt: "James Hetfield / Metallica live concert photo",
-  },
-];
+import { ARTIST_BACKDROPS, setPendingSignatureBackdrop } from "../../src/data/artistBackdrops";
 
 function resolveArtistBackdrop(result: SmartToneResult | null, prompt: string) {
   if (!result || result.variations.length === 0) return null;
@@ -569,6 +537,12 @@ export const SmartTonePanel: React.FC = () => {
                         if (result) {
                           saveLastSession({ prompt: prompt.trim(), result });
                         }
+                        const cardHaystack = `${prompt} ${v.id} ${v.title} ${v.genre}`;
+                        const matchedBg =
+                          ARTIST_BACKDROPS.find((e) => e.test.test(cardHaystack)) ?? activeBackdrop;
+                        setPendingSignatureBackdrop(
+                          matchedBg ? { src: matchedBg.src, alt: matchedBg.alt } : null,
+                        );
                         requestExternalPresetApply({
                           preset: v.preset_data,
                           sourceLabel: "Smart Tone",
