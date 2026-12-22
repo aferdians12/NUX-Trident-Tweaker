@@ -35,7 +35,7 @@ Editing a NUX Trident normally needs a computer. Trident Tweaker lets guitarists
 |---|---|
 | <img src="docs/screenshots/01-connect.png" width="240"> | <img src="docs/screenshots/03-model-picker.png" width="240"> |
 
-| Phone portrait | Smart Tone (Artist Backdrop) | Community Presets |
+| Phone portrait | Smart Tone | Community Presets |
 |---|---|---|
 | <img src="docs/screenshots/05-editor-phone.png" width="220"> | <img src="docs/screenshots/09-smart-tone-phone.png" width="220"> | <img src="docs/screenshots/08-community-phone.png" width="220"> |
 
