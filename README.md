@@ -92,7 +92,7 @@ The APK is written to `src-tauri/gen/android/app/build/outputs/apk/universal/deb
 - Writes to the device only happen when you press Save, after a backup.
 - Parameter values are clamped to the schema ranges.
 - Device facts come from `docs/protocol/`. Anything not verified on hardware is marked as such.
-- API keys are never stored in client code and are never committed.
+
 
 ## Contributing
 
