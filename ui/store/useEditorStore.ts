@@ -893,6 +893,14 @@ export function createEditorStore(initialAdapter?: DeviceAdapter) {
         activePreset: { ...state.activePreset, signalOrder: order },
         dirty: true,
       });
+      if (state.connected && !state.reconnecting && !state.adapter.readOnly && state.adapter.setSignalOrder) {
+        void state.adapter.setSignalOrder(order).catch((err) => {
+          set({
+            lastError: err instanceof Error ? err.message : String(err),
+            statusMessage: "Signal order update skipped",
+          });
+        });
+      }
     },
 
     loadPatchIntoEditor: (patch, options) => {

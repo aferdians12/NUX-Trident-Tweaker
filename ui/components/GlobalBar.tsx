@@ -9,12 +9,14 @@ export const GlobalBar: React.FC = () => {
   const { isPhone } = useViewportMode();
   const {
     activePreset,
+    selectedBlock,
     statusMessage,
     backups,
     protocolLogs,
     protocolLogOpen,
     setPatchLevel,
     setDlyRvbRouting,
+    reorderSignalBlock,
     setParameter,
     toggleProtocolLog,
   } = useEditorStore();
@@ -69,26 +71,55 @@ export const GlobalBar: React.FC = () => {
         </div>
 
         {/* Delay / Reverb Routing */}
-        <div className="flex items-center gap-2">
-          <GitBranch className="w-3.5 h-3.5 text-[#7D8798]" />
-          <span className="text-[11px] text-[#8A94A6]">DLY/RVB</span>
-          <div className="flex rounded-md border border-white/[0.08] overflow-hidden bg-[#141821]">
-            {(["serial", "parallel"] as const).map((mode) => (
-              <button
-                key={mode}
-                type="button"
-                onClick={() => setDlyRvbRouting(mode)}
-                className={`px-2 py-0.5 text-[10px] capitalize transition-colors ${
-                  activePreset.dlyRvbRouting === mode
-                    ? "bg-sky-500/20 text-sky-300 font-medium"
-                    : "text-[#64748B] hover:text-[#CBD5E1]"
-                }`}
-              >
-                {mode}
-              </button>
-            ))}
-          </div>
-        </div>
+        {(() => {
+          const routingActive = selectedBlock === "SR" || selectedBlock === "DLY" || selectedBlock === "RVB";
+          return (
+            <div
+              className={`flex items-center gap-2 transition-opacity ${
+                routingActive ? "" : "opacity-35 pointer-events-none"
+              }`}
+              title={routingActive ? "Delay / Reverb routing" : "Available on S/R, DLY, and RVB blocks"}
+            >
+              <GitBranch className="w-3.5 h-3.5 text-[#7D8798]" />
+              <span className="text-[11px] text-[#8A94A6]">DLY/RVB</span>
+              <div className="flex rounded-md border border-white/[0.08] overflow-hidden bg-[#141821]">
+                {(["serial", "parallel"] as const).map((mode) => (
+                  <button
+                    key={mode}
+                    type="button"
+                    disabled={!routingActive}
+                    onClick={() => setDlyRvbRouting(mode)}
+                    className={`px-2 py-0.5 text-[10px] capitalize transition-colors ${
+                      activePreset.dlyRvbRouting === mode
+                        ? "bg-sky-500/20 text-sky-300 font-medium"
+                        : "text-[#64748B] hover:text-[#CBD5E1]"
+                    }`}
+                  >
+                    {mode}
+                  </button>
+                ))}
+              </div>
+              {activePreset.dlyRvbRouting === "serial" && (() => {
+                const dlyIdx = activePreset.signalOrder.indexOf("DLY");
+                const rvbIdx = activePreset.signalOrder.indexOf("RVB");
+                const dlyFirst = dlyIdx !== -1 && rvbIdx !== -1 && dlyIdx < rvbIdx;
+                return (
+                  <button
+                    type="button"
+                    disabled={!routingActive}
+                    title="Swap Delay / Reverb serial order"
+                    onClick={() => {
+                      if (dlyIdx !== -1 && rvbIdx !== -1) reorderSignalBlock(dlyIdx, rvbIdx);
+                    }}
+                    className="px-2 py-0.5 rounded-md border border-white/[0.08] bg-[#141821] text-[10px] font-mono text-[#CBD5E1] hover:border-sky-400/40"
+                  >
+                    {dlyFirst ? "DLY→RVB" : "RVB→DLY"}
+                  </button>
+                );
+              })()}
+            </div>
+          );
+        })()}
 
         {/* Tap Tempo -> DLY Time (CC row 89) */}
         <button

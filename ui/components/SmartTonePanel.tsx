@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
-import { Sparkles, Check, AlertTriangle, Download, BookmarkPlus, Mic, MicOff, X, Guitar, Music2, History } from "lucide-react";
+import { AudioWaveform, Check, AlertTriangle, Download, BookmarkPlus, Mic, MicOff, X, Disc3, History } from "lucide-react";
+import { PickupIcon } from "./PickupIcon";
 import { useSpeechToText } from "../../src/hooks/useSpeechToText";
 import {
   autoCorrectTonePrompt,
@@ -100,6 +101,8 @@ export const SmartTonePanel: React.FC = () => {
   const initialSession = useRef<SavedSmartToneSession | null>(loadLastSession());
   const [prompt, setPrompt] = useState(() => initialSession.current?.prompt ?? "");
   const [result, setResult] = useState<SmartToneResult | null>(() => initialSession.current?.result ?? null);
+  const [generatedPrompt, setGeneratedPrompt] = useState<string | null>(null);
+  const [hasGenerated, setHasGenerated] = useState(false);
   const [recentSearches, setRecentSearches] = useState<string[]>(() => loadRecentSearches());
   const [isGenerating, setIsGenerating] = useState(false);
   const [thinkingStepIdx, setThinkingStepIdx] = useState(0);
@@ -128,20 +131,22 @@ export const SmartTonePanel: React.FC = () => {
   };
 
   const closeVoicePopup = () => {
-    speech.stop();
+    speech.cancel();
     setVoiceModalOpen(false);
   };
 
+  const pttActiveRef = useRef(false);
+
   const handlePttStart = () => {
-    if (!speech.isListening) {
-      speech.start();
-    }
+    if (pttActiveRef.current) return;
+    pttActiveRef.current = true;
+    speech.start();
   };
 
   const handlePttEnd = () => {
-    if (speech.isListening) {
-      speech.stop();
-    }
+    if (!pttActiveRef.current) return;
+    pttActiveRef.current = false;
+    speech.stop();
   };
 
   useEffect(() => {
@@ -161,6 +166,8 @@ export const SmartTonePanel: React.FC = () => {
 
     setPrompt(clean);
     setResult(null);
+    setGeneratedPrompt(null);
+    setHasGenerated(false);
     setIsGenerating(true);
     setThinkingStepIdx(0);
 
@@ -195,7 +202,11 @@ export const SmartTonePanel: React.FC = () => {
         enabled: applyCompensation,
       });
       setResult(res);
-      saveLastSession({ prompt: clean, result: res });
+      setGeneratedPrompt(res.variations.length > 0 ? clean : null);
+      setHasGenerated(res.variations.length > 0);
+      if (res.variations.length > 0) {
+        saveLastSession({ prompt: clean, result: res });
+      }
       setIsGenerating(false);
       genTimerRef.current = null;
     }, 1200);
@@ -221,11 +232,14 @@ export const SmartTonePanel: React.FC = () => {
     }
   };
 
-  const localBackdrop = resolveArtistBackdrop(result, prompt);
+  const localBackdrop =
+    !isGenerating && hasGenerated && generatedPrompt
+      ? resolveArtistBackdrop(result, generatedPrompt)
+      : null;
   const [remoteBackdrop, setRemoteBackdrop] = useState<{ src: string; alt: string } | null>(null);
 
   useEffect(() => {
-    if (localBackdrop || !result || result.variations.length === 0) {
+    if (localBackdrop || isGenerating || !hasGenerated || !generatedPrompt || !result || result.variations.length === 0) {
       setRemoteBackdrop(null);
       return;
     }
@@ -235,7 +249,7 @@ export const SmartTonePanel: React.FC = () => {
       setRemoteBackdrop(null);
       return;
     }
-    const query = prompt.trim() || firstArtist.title;
+    const query = generatedPrompt.trim() || firstArtist.title;
     let cancelled = false;
     void fetchOnlineArtistBackdrop(query).then((hit) => {
       if (!cancelled) setRemoteBackdrop(hit);
@@ -243,7 +257,7 @@ export const SmartTonePanel: React.FC = () => {
     return () => {
       cancelled = true;
     };
-  }, [localBackdrop, result, prompt]);
+  }, [localBackdrop, isGenerating, hasGenerated, generatedPrompt, result]);
 
   const activeBackdrop = localBackdrop ?? remoteBackdrop;
 
@@ -285,14 +299,11 @@ export const SmartTonePanel: React.FC = () => {
       <div className="relative z-10 w-full max-w-4xl mx-auto min-h-full px-3 sm:px-5 py-6 flex flex-col justify-center items-center gap-4">
         {/* Centered Header */}
         <div className="flex flex-col items-center justify-center text-center gap-2">
-          <div className="w-10 h-10 rounded-xl bg-amber-500/15 border border-amber-400/35 flex items-center justify-center shrink-0">
-            <Sparkles className="w-5 h-5 text-amber-300" />
+          <div className="w-10 h-10 rounded-lg bg-[#1C1F26] border border-white/[0.08] flex items-center justify-center shrink-0">
+            <AudioWaveform className="w-5 h-5 text-[#F59E0B]" strokeWidth={1.65} />
           </div>
-          <h1 className="text-base sm:text-lg font-bold text-[#F8FAFC] flex items-center gap-1.5">
+          <h1 className="text-base sm:text-lg font-semibold text-[#F3F4F6] flex items-center gap-2">
             <span>Smart Tone</span>
-            <span className="text-[11px] font-semibold px-1.5 py-0.5 rounded bg-amber-500/15 border border-amber-400/35 text-amber-300 uppercase tracking-wider">
-              Beta
-            </span>
           </h1>
         </div>
 
@@ -302,7 +313,7 @@ export const SmartTonePanel: React.FC = () => {
             e.preventDefault();
             runGenerate(prompt);
           }}
-          className="w-full max-w-xl rounded-xl bg-[#101526]/75 backdrop-blur-md border border-blue-400/20 p-3.5 space-y-3 shadow-[0_8px_32px_rgba(0,0,0,0.35)]"
+          className="w-full max-w-xl rounded-xl bg-[#14161A]/90 border border-white/[0.08] p-4 space-y-3"
         >
           <div className="relative">
             <textarea
@@ -341,6 +352,9 @@ export const SmartTonePanel: React.FC = () => {
                 aria-label="Clear search"
                 onClick={() => {
                   setPrompt("");
+                  setResult(null);
+                  setGeneratedPrompt(null);
+                  setHasGenerated(false);
                   if (speech.error) speech.clearError();
                 }}
                 title="Clear search"
@@ -387,9 +401,9 @@ export const SmartTonePanel: React.FC = () => {
             <button
               type="submit"
               disabled={!prompt.trim() || isGenerating}
-              className="px-6 py-2.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-[#0F1218] text-xs font-bold flex items-center justify-center gap-1.5 shrink-0 disabled:opacity-40 transition-colors"
+              className="px-6 py-2.5 rounded-lg bg-[#F59E0B] hover:bg-[#FBBF24] text-[#0E1013] text-xs font-semibold flex items-center justify-center gap-1.5 shrink-0 disabled:bg-[#23272F] disabled:text-[#6B7280] transition-colors"
             >
-              <Sparkles className={`w-3.5 h-3.5 ${isGenerating ? "animate-pulse" : ""}`} />
+              <AudioWaveform className="w-4 h-4" strokeWidth={1.75} />
               <span>Generate Tone</span>
             </button>
           </div>
@@ -425,41 +439,34 @@ export const SmartTonePanel: React.FC = () => {
           </div>
         )}
 
-        {/* Siri-style AI Thinking Animation */}
+        {/* Quiet Amber Signal Analyzer Loading Card */}
         {isGenerating && (
           <div
             data-testid="smart-tone-thinking"
             role="status"
             aria-live="polite"
-            className="w-full max-w-xl rounded-2xl bg-[#131722] border border-white/[0.1] px-5 py-8 flex flex-col items-center justify-center gap-4 text-center relative overflow-hidden"
+            className="w-full max-w-xl rounded-xl bg-[#14161A] border border-white/[0.08] px-5 py-8 flex flex-col items-center justify-center gap-4 text-center"
           >
-            <div className="siri-orb-glow absolute w-44 h-44 rounded-full blur-2xl pointer-events-none" />
-            <div className="relative w-16 h-16 flex items-center justify-center">
-              <div className="siri-orb-ring absolute inset-0 rounded-full p-[3px] opacity-95">
-                <div className="w-full h-full rounded-full bg-[#131722]" />
+            <div className="relative w-12 h-12 flex items-center justify-center">
+              <div className="siri-orb-ring absolute inset-0 rounded-full p-[2px]">
+                <div className="w-full h-full rounded-full bg-[#14161A]" />
               </div>
-              <div className="relative z-10 flex items-center justify-center gap-[3px] h-7">
-                {[
-                  { color: "#38BDF8", delay: "0ms" },
-                  { color: "#A855F7", delay: "120ms" },
-                  { color: "#EC4899", delay: "240ms" },
-                  { color: "#F59E0B", delay: "360ms" },
-                  { color: "#34D399", delay: "180ms" },
-                ].map((bar, idx) => (
+              <div className="relative z-10 flex items-center justify-center gap-[3px] h-5">
+                {["0ms", "120ms", "240ms", "180ms", "80ms"].map((delay, idx) => (
                   <span
                     key={idx}
-                    className="siri-wave-bar w-[3.5px] h-full rounded-full origin-center"
-                    style={{ backgroundColor: bar.color, animationDelay: bar.delay }}
+                    className="siri-wave-bar w-[2.5px] h-full rounded-full origin-center bg-[#F59E0B]"
+                    style={{ animationDelay: delay }}
                   />
                 ))}
               </div>
             </div>
-            <div className="relative z-10 space-y-1">
-              <div className="text-xs sm:text-sm font-semibold text-[#F8FAFC] tracking-wide">
+            <div className="space-y-1">
+              <div className="text-xs sm:text-sm font-medium text-[#F3F4F6]">
                 {THINKING_STEPS[thinkingStepIdx]}
               </div>
-              <div className="text-[11px] text-[#94A3B8]">
-                AI is crafting your NUX Trident signal chain
+              <div className="text-[11px] text-[#8C93A0]">
+                Building signal chain
               </div>
             </div>
           </div>
@@ -469,14 +476,35 @@ export const SmartTonePanel: React.FC = () => {
         {!isGenerating && result && result.variations.length === 0 && (
           <div
             data-testid="smart-tone-empty"
-            className="w-full max-w-xl rounded-2xl bg-[#101526]/75 backdrop-blur-md border border-blue-400/20 px-5 py-6 text-center space-y-2"
+            className="w-full max-w-xl rounded-2xl bg-[#101526]/75 backdrop-blur-md border border-blue-400/20 px-5 py-6 text-center space-y-3"
           >
-            <div className="text-sm font-semibold text-[#F8FAFC]">
-              No matching tone found
+            <div className="space-y-1.5">
+              <div className="text-sm font-semibold text-[#F8FAFC]">
+                No matching tone found (0 results)
+              </div>
+              <p className="text-xs text-[#94A3B8] leading-relaxed">
+                Smart Tone couldn&apos;t find a reliable match for &ldquo;{prompt.trim()}&rdquo;. Try a genre, vibe, amp style, effect, or artist.
+              </p>
             </div>
-            <p className="text-xs text-[#94A3B8] leading-relaxed">
-              Smart Tone couldn&apos;t recognize enough tone cues from &ldquo;{prompt.trim()}&rdquo;. Try mentioning a genre, vibe, amp style, effect, or artist (for example: &ldquo;warm blues&rdquo;, &ldquo;tight metal no noise&rdquo;, &ldquo;ambient worship&rdquo;, or &ldquo;John Mayer&rdquo;).
-            </p>
+            {result.suggestions && result.suggestions.length > 0 && (
+              <div className="space-y-2 pt-1">
+                <div className="text-[11px] font-medium uppercase tracking-wider text-amber-300/90">
+                  Suggestions
+                </div>
+                <div className="flex flex-wrap items-center justify-center gap-1.5">
+                  {result.suggestions.map((suggestion) => (
+                    <button
+                      key={suggestion}
+                      type="button"
+                      onClick={() => runGenerate(suggestion)}
+                      className="px-2.5 py-1 rounded-full bg-[#1A2233] hover:bg-[#243047] border border-amber-400/35 text-[11px] font-medium text-amber-100 transition-colors"
+                    >
+                      {suggestion}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
           </div>
         )}
 
@@ -521,18 +549,18 @@ export const SmartTonePanel: React.FC = () => {
                   </p>
 
                   {/* Tone Details: Guitar, Pickup & Song References */}
-                  <div className="rounded-lg bg-[#0D121E]/80 border border-white/[0.07] px-2.5 py-2 space-y-1 text-[10.5px]">
-                    <div className="flex items-start gap-1.5 text-[#E2E8F0]">
-                      <Guitar className="w-3.5 h-3.5 text-sky-300 shrink-0 mt-0.5" />
+                  <div className="rounded-lg bg-[#111317]/80 border border-white/[0.07] px-2.5 py-2 space-y-1.5 text-[10.5px]">
+                    <div className="flex items-start gap-2 text-[#E2E8F0]">
+                      <PickupIcon className="w-3.5 h-3.5 text-[#9CA3AF] shrink-0 mt-0.5" />
                       <div className="min-w-0">
-                        <span className="font-semibold text-sky-200">{v.meta.guitar}</span>
-                        <span className="text-[#94A3B8]"> · {v.meta.pickup}</span>
+                        <span className="font-medium text-[#F3F4F6]">{v.meta.guitar}</span>
+                        <span className="text-[#9CA3AF]"> · {v.meta.pickup}</span>
                       </div>
                     </div>
-                    <div className="flex items-start gap-1.5 text-[#CBD5E1]">
-                      <Music2 className="w-3.5 h-3.5 text-rose-300 shrink-0 mt-0.5" />
+                    <div className="flex items-start gap-2 text-[#CBD5E1]">
+                      <Disc3 className="w-3.5 h-3.5 text-[#9CA3AF] shrink-0 mt-0.5" strokeWidth={1.6} />
                       <span className="min-w-0 break-words">
-                        <span className="text-[#94A3B8]">Songs: </span>
+                        <span className="text-[#9CA3AF]">Songs: </span>
                         {v.meta.songs.join(", ")}
                       </span>
                     </div>
@@ -604,22 +632,15 @@ export const SmartTonePanel: React.FC = () => {
         </p>
       </div>
 
-      {/* Modern Studio Voice Input Popup */}
+      {/* Studio Voice Input Popup (Oxblood & Deep Teal) */}
       {voiceModalOpen && (
         <div
           role="dialog"
           aria-modal="true"
           aria-label="Voice input"
           data-testid="smart-tone-voice-modal"
-          className="fixed inset-0 z-[80] flex flex-col items-center justify-between p-6 text-center overflow-hidden select-none"
-          style={{
-            background:
-              "radial-gradient(circle at 50% 0%, rgba(225, 29, 72, 0.36), transparent 46%), radial-gradient(circle at 18% 28%, rgba(37, 99, 235, 0.38), transparent 54%), radial-gradient(circle at 82% 76%, rgba(225, 29, 72, 0.32), transparent 54%), linear-gradient(160deg, #120916 0%, #090D1A 48%, #160A14 100%)",
-          }}
+          className="fixed inset-0 z-[80] flex flex-col items-center justify-between p-6 text-center overflow-hidden select-none studio-app-bg"
         >
-          {/* Ambient studio glow blobs */}
-          <div className="pointer-events-none absolute -top-24 -left-24 w-72 h-72 rounded-full bg-blue-500/25 blur-3xl" />
-          <div className="pointer-events-none absolute -bottom-24 -right-24 w-72 h-72 rounded-full bg-rose-500/25 blur-3xl" />
 
           {/* Top bar */}
           <div className="relative z-10 w-full max-w-md flex items-center justify-between">
@@ -636,89 +657,54 @@ export const SmartTonePanel: React.FC = () => {
             </button>
           </div>
 
-          {/* Center: Guitarist Illustration + Siri-style Audio Wave */}
+          {/* Center: Studio Guitarist Photograph + Live Audio Meter */}
           <div className="relative z-10 flex flex-col items-center gap-6 w-full max-w-sm">
-            {/* Stylized Studio Guitarist SVG */}
-            <div className="relative w-44 h-44 flex items-center justify-center">
-              <div className="absolute inset-0 rounded-full bg-gradient-to-tr from-blue-500/30 via-purple-500/20 to-rose-500/30 blur-xl" />
-              <svg
-                viewBox="0 0 200 200"
-                className="relative w-40 h-40 drop-shadow-[0_12px_28px_rgba(37,99,235,0.35)]"
+            <div className="relative w-48 h-48 rounded-full overflow-hidden border border-white/[0.14] bg-[#0B0F14] shadow-[0_20px_50px_rgba(0,0,0,0.65)]">
+              <img
+                src="/studio-art/voice-studio.webp"
+                alt="Guitarist beside a glowing tube amp and studio condenser microphone"
+                className="w-full h-full object-cover object-center"
+              />
+              <div
                 aria-hidden="true"
-              >
-                <defs>
-                  <linearGradient id="gtrGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stopColor="#60A5FA" />
-                    <stop offset="50%" stopColor="#C084FC" />
-                    <stop offset="100%" stopColor="#FB7185" />
-                  </linearGradient>
-                  <linearGradient id="studioBg" x1="0%" y1="0%" x2="0%" y2="100%">
-                    <stop offset="0%" stopColor="#1E293B" stopOpacity="0.85" />
-                    <stop offset="100%" stopColor="#0F172A" stopOpacity="0.95" />
-                  </linearGradient>
-                </defs>
-                {/* Studio circle frame */}
-                <circle cx="100" cy="100" r="88" fill="url(#studioBg)" stroke="url(#gtrGrad)" strokeWidth="2.5" />
-                {/* Subtle studio acoustic foam lines */}
-                <path d="M35 128 H165 M42 142 H158" stroke="#334155" strokeWidth="1.5" strokeLinecap="round" opacity="0.55" />
-                {/* Guitarist silhouette */}
-                <circle cx="96" cy="60" r="16" fill="url(#gtrGrad)" opacity="0.95" />
-                <path
-                  d="M68 118 C68 92, 78 82, 96 82 C114 82, 124 92, 126 118 L120 156 L74 156 Z"
-                  fill="#0B1120"
-                  stroke="url(#gtrGrad)"
-                  strokeWidth="2"
-                />
-                {/* Electric guitar body & neck */}
-                <g transform="rotate(-24 100 116)">
-                  <rect x="64" y="113" width="90" height="7" rx="3.5" fill="url(#gtrGrad)" />
-                  <circle cx="156" cy="116.5" r="7" fill="#0B1120" stroke="url(#gtrGrad)" strokeWidth="2" />
-                  <path
-                    d="M52 104 C44 100, 38 106, 40 116 C38 126, 44 134, 54 130 C62 128, 66 135, 76 132 C84 128, 86 118, 82 110 C78 102, 70 100, 62 104 Z"
-                    fill="#111827"
-                    stroke="url(#gtrGrad)"
-                    strokeWidth="2.5"
-                  />
-                  <circle cx="62" cy="116.5" r="4" fill="#38BDF8" opacity="0.9" />
-                  <circle cx="72" cy="116.5" r="2.5" fill="#FB7185" opacity="0.9" />
-                </g>
-              </svg>
+                className="pointer-events-none absolute inset-0 rounded-full ring-1 ring-inset ring-amber-400/20"
+              />
             </div>
 
-            {/* Siri-like Multi-Bar Audio Wave */}
-            <div className="h-14 flex items-center justify-center gap-1.5" aria-hidden="true">
-              {[
-                { h: 24, color: "#3B82F6", delay: "0ms" },
-                { h: 38, color: "#38BDF8", delay: "120ms" },
-                { h: 48, color: "#60A5FA", delay: "240ms" },
-                { h: 56, color: "#A855F7", delay: "80ms" },
-                { h: 44, color: "#EC4899", delay: "300ms" },
-                { h: 52, color: "#F43F5E", delay: "160ms" },
-                { h: 36, color: "#FB7185", delay: "220ms" },
-                { h: 46, color: "#38BDF8", delay: "40ms" },
-                { h: 30, color: "#3B82F6", delay: "190ms" },
-              ].map((bar, i) => (
-                <span
-                  key={i}
-                  className={speech.isListening ? "voice-wave-bar w-1.5 rounded-full" : "w-1.5 rounded-full opacity-40"}
-                  style={{
-                    height: `${bar.h}px`,
-                    backgroundColor: bar.color,
-                    boxShadow: speech.isListening ? `0 0 12px ${bar.color}` : "none",
-                    animationDelay: bar.delay,
-                  }}
-                />
-              ))}
+            {/* Live Audio Meter Bars (reacts to Android mic RMS level) */}
+            <div className="h-16 flex items-center justify-center gap-1.5" aria-hidden="true">
+              {[0.42, 0.68, 0.88, 1.0, 0.82, 0.94, 0.68, 0.86, 0.52].map((weight, i) => {
+                const liveLevel = speech.isListening ? Math.max(0.16, speech.audioLevel) : 0.12;
+                const jitter = 0.8 + ((i * 37) % 10) * 0.035;
+                const heightPx = Math.round(8 + 48 * weight * liveLevel * jitter);
+                const activeBar = speech.isListening && speech.audioLevel > 0.12;
+                return (
+                  <span
+                    key={i}
+                    className={`w-1.5 rounded-full transition-[height,opacity,background-color] duration-75 ${
+                      speech.isListening ? "opacity-100" : speech.isProcessing ? "animate-pulse opacity-75" : "opacity-35"
+                    }`}
+                    style={{
+                      height: `${heightPx}px`,
+                      backgroundColor: activeBar ? "#F59E0B" : "#4B5563",
+                    }}
+                  />
+                );
+              })}
             </div>
 
             {/* Status & Live Transcript */}
             <div className="space-y-2 px-2">
               <p className="text-sm font-semibold text-white">
                 {speech.isListening
-                  ? "Listening... Release when done"
-                  : speech.error
-                    ? "Microphone issue"
-                    : "Hold mic to talk"}
+                  ? speech.audioLevel > 0.15
+                    ? "Hearing your voice..."
+                    : "Listening... Speak now"
+                  : speech.isProcessing
+                    ? "Processing speech..."
+                    : speech.error
+                      ? "Microphone issue"
+                      : "Hold mic to talk"}
               </p>
               <p className="text-sm text-blue-100/90 min-h-[2.5rem] leading-relaxed break-words">
                 {speech.transcript
@@ -739,27 +725,48 @@ export const SmartTonePanel: React.FC = () => {
             >
               Cancel
             </button>
-            <button
-              type="button"
-              onPointerDown={(e) => {
-                e.preventDefault();
-                handlePttStart();
-              }}
-              onPointerUp={(e) => {
-                e.preventDefault();
-                handlePttEnd();
-              }}
-              onPointerCancel={handlePttEnd}
-              onPointerLeave={handlePttEnd}
-              className={`w-16 h-16 rounded-full bg-gradient-to-tr from-blue-500 via-purple-500 to-rose-500 flex items-center justify-center text-white transition-transform touch-none select-none ${
-                speech.isListening
-                  ? "scale-110 shadow-[0_0_36px_rgba(244,63,94,0.85)]"
-                  : "shadow-[0_0_24px_rgba(244,63,94,0.45)]"
-              }`}
-              aria-label={speech.isListening ? "Release to finish speaking" : "Hold to talk"}
-            >
-              {speech.isListening ? <MicOff className="w-7 h-7" /> : <Mic className="w-7 h-7" />}
-            </button>
+            <div className="relative flex items-center justify-center">
+              {speech.isListening && (
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 rounded-full border border-[#F59E0B]/50 transition-transform duration-75"
+                  style={{ transform: `scale(${(1.12 + speech.audioLevel * 0.45).toFixed(2)})` }}
+                />
+              )}
+              <button
+                type="button"
+                onContextMenu={(e) => e.preventDefault()}
+                onPointerDown={(e) => {
+                  e.preventDefault();
+                  try {
+                    e.currentTarget.setPointerCapture(e.pointerId);
+                  } catch {
+                    // Ignore capture errors
+                  }
+                  handlePttStart();
+                }}
+                onPointerUp={(e) => {
+                  e.preventDefault();
+                  try {
+                    if (e.currentTarget.hasPointerCapture(e.pointerId)) {
+                      e.currentTarget.releasePointerCapture(e.pointerId);
+                    }
+                  } catch {
+                    // Ignore capture errors
+                  }
+                  handlePttEnd();
+                }}
+                onPointerCancel={handlePttEnd}
+                className={`relative z-10 w-16 h-16 rounded-full flex items-center justify-center transition-colors touch-none select-none ${
+                  speech.isListening
+                    ? "bg-[#F59E0B] text-[#0E1013]"
+                    : "bg-[#1C1F26] border border-white/[0.14] text-[#F3F4F6] hover:bg-[#252932]"
+                }`}
+                aria-label={speech.isListening ? "Release to finish speaking" : "Hold to talk"}
+              >
+                <Mic className="w-6 h-6" strokeWidth={1.75} />
+              </button>
+            </div>
           </div>
         </div>
       )}

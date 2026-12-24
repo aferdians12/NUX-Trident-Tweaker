@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from "react";
-import { Guitar, ChevronDown, ChevronUp, Check, HelpCircle } from "lucide-react";
+import { ChevronDown, ChevronUp, Check, HelpCircle } from "lucide-react";
+import { PickupIcon } from "./PickupIcon";
 import ownerProfile from "../../data/seed/owner-guitars.profile.json";
 import {
   resolveGuitar,
@@ -120,44 +121,60 @@ export const GuitarGateBar: React.FC<GuitarGateBarProps> = ({ contextLabel, comp
   };
 
   return (
-    <div className="rounded-lg border border-amber-500/30 bg-zinc-900/90 p-2.5 text-xs text-zinc-200">
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        <div className="flex items-center gap-2 min-w-0">
-          <Guitar className="h-4 w-4 text-amber-400 shrink-0" />
-          <div className="truncate">
-            <span className="text-zinc-400">
-              {contextLabel ? `${contextLabel} • ` : ""}Which guitar are you using?{" "}
-            </span>
-            <span className="font-semibold text-amber-300">{activeGuitar.profile.label}</span>
-            <span className="ml-1.5 text-[11px] text-zinc-400">
-              ({activeGuitar.profile.selectedPosition ?? "bridge"} • {activeGuitar.profile.tuning ?? "E Standard"})
-            </span>
+    <div className="rounded-xl border border-white/[0.1] bg-[#0D161E]/80 backdrop-blur-md text-xs text-zinc-200 overflow-hidden">
+      {/* Row 1: Active guitar summary + Change button */}
+      <div className="flex items-start justify-between gap-2.5 px-3 py-2.5">
+        <div className="flex items-start gap-2.5 min-w-0 flex-1">
+          <div className="w-8 h-8 rounded-lg bg-[#1C1F26] border border-white/[0.1] flex items-center justify-center shrink-0 mt-0.5 text-[#F59E0B]">
+            <PickupIcon className="h-4 w-4" />
+          </div>
+          <div className="min-w-0 flex-1">
+            <div className="text-[10.5px] text-zinc-400 leading-tight">
+              {contextLabel ? `${contextLabel} · Your guitar` : "Your guitar"}
+            </div>
+            <div className="text-[12.5px] font-semibold text-[#F3F4F6] leading-snug break-words mt-0.5">
+              {activeGuitar.profile.label}
+            </div>
+            <div className="text-[10.5px] text-zinc-400 leading-tight mt-0.5 capitalize">
+              {activeGuitar.profile.selectedPosition ?? "bridge"} · {activeGuitar.profile.tuning ?? "E Standard"}
+            </div>
           </div>
         </div>
 
-        <div className="flex items-center gap-2">
-          <label className="flex items-center gap-1 text-[11px] text-zinc-300 cursor-pointer">
-            <input
-              type="checkbox"
-              checked={applyCompensation}
-              onChange={(e) => setApplyCompensation(e.target.checked)}
-              className="rounded border-zinc-600 bg-zinc-800 accent-amber-500"
-            />
-            Compensate (heuristic)
-          </label>
-          <button
-            type="button"
-            onClick={() => setExpanded((v) => !v)}
-            className="inline-flex items-center gap-1 rounded border border-zinc-700 bg-zinc-800 px-2 py-1 text-[11px] font-medium text-zinc-200 hover:border-amber-500/50"
-          >
-            Change guitar
-            {expanded ? <ChevronUp className="h-3 w-3" /> : <ChevronDown className="h-3 w-3" />}
-          </button>
-        </div>
+        <button
+          type="button"
+          onClick={() => setExpanded((v) => !v)}
+          className="inline-flex items-center gap-1 rounded-lg border border-white/[0.12] bg-white/[0.05] hover:bg-white/[0.1] px-2.5 py-1.5 text-[11px] font-medium text-[#E5E7EB] shrink-0 transition-colors"
+        >
+          <span>{expanded ? "Done" : "Change"}</span>
+          {expanded ? <ChevronUp className="h-3.5 w-3.5 text-zinc-400" /> : <ChevronDown className="h-3.5 w-3.5 text-zinc-400" />}
+        </button>
+      </div>
+
+      {/* Row 2: Clean pickup compensation toggle */}
+      <div className="flex items-center justify-between gap-2 px-3 py-2 border-t border-white/[0.07] bg-black/20">
+        <span className="text-[11px] text-zinc-300">
+          Match tone to pickup
+        </span>
+        <button
+          type="button"
+          role="switch"
+          aria-checked={applyCompensation}
+          onClick={() => setApplyCompensation(!applyCompensation)}
+          className={`relative inline-flex h-5 w-9 shrink-0 items-center rounded-full transition-colors ${
+            applyCompensation ? "bg-[#F59E0B]" : "bg-white/[0.14]"
+          }`}
+        >
+          <span
+            className={`inline-block h-3.5 w-3.5 rounded-full bg-white shadow transition-transform ${
+              applyCompensation ? "translate-x-[18px]" : "translate-x-[3px]"
+            }`}
+          />
+        </button>
       </div>
 
       {!compact && (
-        <div className="mt-1.5 flex flex-wrap items-center gap-1.5 text-[11px]">
+        <div className="px-3 py-2 border-t border-white/[0.07] flex flex-wrap items-center gap-1.5 text-[11px]">
           <span className="text-zinc-500">My guitars:</span>
           {ownerProfile.ownerGuitars.map((og) => {
             const isActive = activeGuitar.profile.label === og.name;

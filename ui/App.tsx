@@ -92,8 +92,6 @@ export const App: React.FC = () => {
     savePreset,
     lastError,
     clearError,
-    setExperimentalWrites,
-    experimentalWrites,
     pendingDeviceConflict,
     resolveDeviceConflict,
     pendingSwitchSlot,
@@ -119,7 +117,12 @@ export const App: React.FC = () => {
   const [cableUnpluggedAlert, setCableUnpluggedAlert] = useState(false);
   const { mode: viewportMode } = useViewportMode();
   const isPhoneLandscape = viewportMode === "phone-landscape";
+  const [backExitToast, setBackExitToast] = useState(false);
   const [exitConfirmOpen, setExitConfirmOpen] = useState(false);
+  const exitConfirmOpenRef = useRef(false);
+  exitConfirmOpenRef.current = exitConfirmOpen;
+  const lastBackPressRef = useRef<number>(0);
+  const backExitTimerRef = useRef<number | null>(null);
   const [availableUpdate, setAvailableUpdate] = useState<AppUpdateInfo | null>(null);
   const wasHardwareConnectedRef = useRef(false);
   const viewHistoryRef = useRef<Array<typeof activeView>>([]);
@@ -145,52 +148,94 @@ export const App: React.FC = () => {
       __TRIDENT_ANDROID__?: { exitApp?: () => void };
     };
     win.__handleAndroidBack = () => {
-      if (exitConfirmOpen) {
+      if (exitConfirmOpenRef.current) {
         setExitConfirmOpen(false);
         return;
       }
       const ev = new CustomEvent("trident-android-back", { cancelable: true });
       window.dispatchEvent(ev);
-      if (ev.defaultPrevented) return;
+      if (ev.defaultPrevented) {
+        lastBackPressRef.current = 0;
+        setBackExitToast(false);
+        return;
+      }
 
       const s = useEditorStore.getState();
       if (s.pendingExternalPreset) {
         s.cancelExternalPresetApply();
+        lastBackPressRef.current = 0;
+        setBackExitToast(false);
         return;
       }
       if (s.communityLoginNotice) {
         s.setCommunityLoginNotice(null);
+        lastBackPressRef.current = 0;
+        setBackExitToast(false);
         return;
       }
       if (s.connectModalOpen) {
         s.setConnectModalOpen(false);
+        lastBackPressRef.current = 0;
+        setBackExitToast(false);
         return;
       }
       if (s.mobilePresetsOpen) {
         s.setMobilePresetsOpen(false);
+        lastBackPressRef.current = 0;
+        setBackExitToast(false);
         return;
       }
       if (s.blockEditorOpen) {
         s.setBlockEditorOpen(false);
+        lastBackPressRef.current = 0;
+        setBackExitToast(false);
         return;
       }
       const prev = viewHistoryRef.current.pop();
       if (prev && prev !== s.activeView) {
         poppingBackRef.current = true;
         setActiveView(prev);
+        lastBackPressRef.current = 0;
+        setBackExitToast(false);
         return;
       }
       if (s.activeView !== "editor") {
         poppingBackRef.current = true;
         setActiveView("editor");
+        lastBackPressRef.current = 0;
+        setBackExitToast(false);
         return;
       }
-      setExitConfirmOpen(true);
+
+      // Double-press Back within 2 seconds to show exit confirmation dialog
+      const now = Date.now();
+      if (now - lastBackPressRef.current < 2000) {
+        if (backExitTimerRef.current !== null) {
+          window.clearTimeout(backExitTimerRef.current);
+          backExitTimerRef.current = null;
+        }
+        setBackExitToast(false);
+        lastBackPressRef.current = 0;
+        setExitConfirmOpen(true);
+        return;
+      }
+
+      lastBackPressRef.current = now;
+      setBackExitToast(true);
+      if (backExitTimerRef.current !== null) window.clearTimeout(backExitTimerRef.current);
+      backExitTimerRef.current = window.setTimeout(() => {
+        setBackExitToast(false);
+        backExitTimerRef.current = null;
+      }, 2000);
     };
     return () => {
       delete win.__handleAndroidBack;
+      if (backExitTimerRef.current !== null) {
+        window.clearTimeout(backExitTimerRef.current);
+        backExitTimerRef.current = null;
+      }
     };
-  }, [exitConfirmOpen, setActiveView]);
+  }, [setActiveView]);
 
   useEffect(() => {
     if (connected && deviceMode === "hardware") {
@@ -585,18 +630,6 @@ export const App: React.FC = () => {
         >
           <span>{lastError}</span>
           <div className="flex items-center gap-3 shrink-0">
-            {/Experimental writes/i.test(lastError) && !experimentalWrites && (
-              <button
-                type="button"
-                onClick={() => {
-                  setExperimentalWrites(true);
-                  clearError();
-                }}
-                className="px-2.5 py-0.5 rounded bg-amber-500/25 hover:bg-amber-500/35 border border-amber-400/50 text-amber-100 font-medium"
-              >
-                Enable Experimental Writes
-              </button>
-            )}
             <button
               type="button"
               onClick={clearError}
@@ -768,9 +801,19 @@ export const App: React.FC = () => {
           </div>
         );
       })()}
+      {backExitToast && (
+        <div
+          role="status"
+          aria-live="polite"
+          data-testid="back-exit-toast"
+          className="fixed bottom-20 left-1/2 -translate-x-1/2 z-[90] px-4 py-2 rounded-full bg-[#161B23]/95 border border-white/[0.15] text-xs font-medium text-[#F1F5F9] shadow-xl pointer-events-none whitespace-nowrap"
+        >
+          Press back again to exit
+        </div>
+      )}
       {exitConfirmOpen && (
         <div
-          className="fixed inset-0 z-[80] flex items-center justify-center bg-black/75 p-4"
+          className="fixed inset-0 z-[95] flex items-center justify-center bg-black/75 p-4"
           onClick={() => setExitConfirmOpen(false)}
         >
           <div
@@ -778,12 +821,10 @@ export const App: React.FC = () => {
             onClick={(e) => e.stopPropagation()}
           >
             <h3 className="text-sm font-semibold text-[#F1F5F9]">
-              {language === "id" ? "Keluar dari Aplikasi?" : "Exit App?"}
+              Exit App?
             </h3>
             <p className="text-xs text-[#94A3B8]">
-              {language === "id"
-                ? "Apakah Anda yakin ingin menutup TRIDENT TWEAKER?"
-                : "Are you sure you want to close TRIDENT TWEAKER?"}
+              Are you sure you want to close TRIDENT TWEAKER?
             </p>
             <div className="flex items-center gap-2">
               <button
@@ -791,7 +832,7 @@ export const App: React.FC = () => {
                 onClick={() => setExitConfirmOpen(false)}
                 className="flex-1 py-2 rounded-lg bg-[#1F2633] hover:bg-[#283142] border border-[#323C4D] text-xs font-medium text-[#E2E8F0]"
               >
-                {language === "id" ? "Batal" : "Cancel"}
+                Cancel
               </button>
               <button
                 type="button"
@@ -804,7 +845,7 @@ export const App: React.FC = () => {
                 }}
                 className="flex-1 py-2 rounded-lg bg-rose-600 hover:bg-rose-500 text-xs font-semibold text-white"
               >
-                {language === "id" ? "Keluar" : "Exit"}
+                Exit
               </button>
             </div>
           </div>

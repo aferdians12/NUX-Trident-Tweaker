@@ -323,7 +323,7 @@ export const CabContextMenu: React.FC<CabContextMenuProps> = ({
               title={
                 irUploadVerified
                   ? "Upload .wav IR to device"
-                  : "Hardware upload unverified — opens Prepare & Export"
+                  : "Opens Prepare & Export for the official NUX editor"
               }
               onClick={() => {
                 if (onOpenLoadIr) {

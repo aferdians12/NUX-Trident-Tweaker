@@ -1,5 +1,5 @@
 import React from "react";
-import { Cable, CheckCircle2, Loader2, PlugZap, Power, RefreshCw, Sparkles, X } from "lucide-react";
+import { Cable, CheckCircle2, Loader2, PlugZap, Power, RefreshCw, X } from "lucide-react";
 import { ClassifiedConnectionError } from "@device/index";
 import { useEditorStore } from "@ui/store/useEditorStore";
 
@@ -43,50 +43,24 @@ export const ConnectTridentModal: React.FC<ConnectTridentModalProps> = ({
       aria-modal="true"
       aria-label="Connect your NUX Trident"
       data-testid="connect-trident-modal"
-      className="fixed inset-0 z-50 flex items-center justify-center p-2.5 sm:p-4 bg-[#090B16]/90 backdrop-blur-md select-none"
+      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-black/75 backdrop-blur-sm select-none"
     >
-      <div className="relative w-full max-w-xl max-h-[88dvh] flex flex-col overflow-hidden rounded-2xl border border-rose-500/25 bg-[#0A0D19] shadow-[0_36px_110px_rgba(0,0,0,0.92)]">
-        {/* Studio Dark Atmospheric Wallpaper + Modern Red-on-Top & Blue Studio Glow */}
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 bg-cover bg-center opacity-22 pointer-events-none scale-105"
-          style={{ backgroundImage: "url('/studio-art/rock.webp')" }}
-        />
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 pointer-events-none"
-          style={{
-            background:
-              "radial-gradient(circle at 50% 0%, rgba(225, 29, 72, 0.36), transparent 48%), radial-gradient(circle at 18% 28%, rgba(37, 99, 235, 0.32), transparent 52%), radial-gradient(circle at 84% 78%, rgba(225, 29, 72, 0.26), transparent 52%), linear-gradient(165deg, rgba(18,9,22,0.82) 0%, rgba(9,13,26,0.92) 52%, rgba(22,10,20,0.97) 100%)",
-          }}
-        />
-        {/* Subtle studio grille texture */}
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 opacity-[0.06] pointer-events-none"
-          style={{
-            backgroundImage:
-              "radial-gradient(rgba(255,255,255,0.7) 1px, transparent 1px)",
-            backgroundSize: "14px 14px",
-          }}
-        />
-
+      <div className="relative w-full max-w-xl max-h-[88dvh] flex flex-col overflow-hidden rounded-2xl border border-white/[0.1] bg-[#14161A] shadow-2xl">
         {/* Top Header */}
-        <div className="relative z-10 px-6 pt-5 pb-3 flex items-start justify-between gap-3">
-          <div className="flex items-center gap-3">
-            <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-rose-500/25 via-purple-500/15 to-blue-500/20 border border-rose-400/35 flex items-center justify-center shadow-[0_0_24px_rgba(225,29,72,0.28)]">
+        <div className="relative z-10 px-4 sm:px-6 pt-4 pb-2 flex items-start justify-between gap-2.5">
+          <div className="flex items-start gap-2.5 min-w-0">
+            <div className="w-9 h-9 rounded-lg bg-[#1C1F26] border border-white/[0.08] flex items-center justify-center shrink-0 mt-0.5">
               <img
                 src="/trident-logo.png"
                 alt="Trident Tweaker"
-                className="w-7 h-7 object-contain drop-shadow-[0_0_10px_rgba(244,63,94,0.55)]"
+                className="w-5 h-5 object-contain"
               />
             </div>
-            <div>
-              <div className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-rose-500/15 border border-rose-400/30 text-[10px] font-mono uppercase tracking-widest text-rose-200 mb-1">
-                <span className="w-1.5 h-1.5 rounded-full bg-rose-400 animate-pulse" />
-                Studio Hardware Link
+            <div className="min-w-0">
+              <div className="text-[10.5px] font-medium text-[#9CA3AF]">
+                Hardware link
               </div>
-              <h2 className="text-lg font-bold tracking-tight text-[#F8FAFC]">
+              <h2 className="text-base sm:text-lg font-semibold tracking-tight text-[#F3F4F6] leading-tight">
                 {wasDisconnected && !usbDetected
                   ? isId
                     ? "Kabel USB Terputus"
@@ -333,88 +307,82 @@ export const ConnectTridentModal: React.FC<ConnectTridentModalProps> = ({
         </div>
 
         {/* Checklist, Error Hint & Actions */}
-        <div className="relative z-10 px-6 pb-5 pt-2 space-y-3.5 text-xs">
+        <div className="relative z-10 px-4 sm:px-6 pb-3 pt-1.5 space-y-2 text-xs">
           {errorInfo && (
-            <div className="p-3 rounded-xl bg-rose-500/15 border border-rose-500/35 text-rose-200 space-y-0.5">
+            <div className="p-2.5 rounded-lg bg-rose-500/15 border border-rose-500/35 text-rose-200 space-y-0.5">
               <div className="font-semibold">{errorInfo.title}</div>
               <div className="text-[11px] text-rose-200/85">{errorInfo.hint}</div>
             </div>
           )}
 
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-[11px]">
-            <div className="p-3 rounded-xl bg-white/[0.035] border border-white/[0.08] space-y-1">
-              <div className="font-semibold text-amber-300 flex items-center gap-1.5">
-                <Power className="w-3.5 h-3.5" />
-                <span>1. Power On Unit</span>
-              </div>
-              <div className="text-[#94A3B8] leading-relaxed">
-                Switch on your NUX Trident and wait until the main screen finishes booting.
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-1.5 sm:gap-2.5 text-[11px]">
+            <div className="px-3 py-2 rounded-lg bg-white/[0.03] border border-white/[0.08] flex sm:flex-col items-start gap-2 sm:gap-1">
+              <Power className="w-3.5 h-3.5 text-[#F59E0B] shrink-0 mt-0.5 sm:mt-0" strokeWidth={1.7} />
+              <div className="min-w-0">
+                <div className="font-medium text-[#F3F4F6] leading-tight">1. Power on unit</div>
+                <div className="text-[#9CA3AF] leading-snug text-[10.5px]">Wait for main screen to boot.</div>
               </div>
             </div>
-            <div className="p-3 rounded-xl bg-white/[0.035] border border-white/[0.08] space-y-1">
-              <div className="font-semibold text-sky-300 flex items-center gap-1.5">
-                <Cable className="w-3.5 h-3.5" />
-                <span>2. Plug USB / OTG</span>
-              </div>
-              <div className="text-[#94A3B8] leading-relaxed">
-                Connect the USB-C cable directly (or via OTG adapter on mobile/tablet).
+            <div className="px-3 py-2 rounded-lg bg-white/[0.03] border border-white/[0.08] flex sm:flex-col items-start gap-2 sm:gap-1">
+              <Cable className="w-3.5 h-3.5 text-[#9CA3AF] shrink-0 mt-0.5 sm:mt-0" strokeWidth={1.7} />
+              <div className="min-w-0">
+                <div className="font-medium text-[#F3F4F6] leading-tight">2. Plug USB / OTG</div>
+                <div className="text-[#9CA3AF] leading-snug text-[10.5px]">Connect USB-C directly or via OTG.</div>
               </div>
             </div>
-            <div className="p-3 rounded-xl bg-white/[0.035] border border-white/[0.08] space-y-1">
-              <div className="font-semibold text-emerald-300 flex items-center gap-1.5">
-                <PlugZap className="w-3.5 h-3.5" />
-                <span>3. Connect &amp; Sync</span>
-              </div>
-              <div className="text-[#94A3B8] leading-relaxed">
-                Click Connect below to load your live active preset, 96 slots, and User IRs.
+            <div className="px-3 py-2 rounded-lg bg-white/[0.03] border border-white/[0.08] flex sm:flex-col items-start gap-2 sm:gap-1">
+              <PlugZap className="w-3.5 h-3.5 text-[#9CA3AF] shrink-0 mt-0.5 sm:mt-0" strokeWidth={1.7} />
+              <div className="min-w-0">
+                <div className="font-medium text-[#F3F4F6] leading-tight">3. Connect &amp; sync</div>
+                <div className="text-[#9CA3AF] leading-snug text-[10.5px]">Loads active preset, 96 slots &amp; IRs.</div>
               </div>
             </div>
           </div>
         </div>
         </div>
 
-        <div className="relative z-10 shrink-0 px-4 sm:px-6 py-3 border-t border-white/[0.08] bg-[#090C12]/95 flex flex-wrap items-center justify-between gap-2 text-xs">
+        <div className="relative z-10 shrink-0 px-4 sm:px-6 py-3 border-t border-white/[0.08] bg-[#101216] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-xs">
+          <button
+            type="button"
+            data-testid="connect-modal-primary-btn"
+            onClick={onConnect}
+            disabled={isBusy}
+            className="w-full sm:w-auto sm:order-3 min-h-[42px] px-4 rounded-lg bg-[#F59E0B] hover:bg-[#FBBF24] text-[#0E1013] font-semibold flex items-center justify-center gap-1.5 whitespace-nowrap transition-colors disabled:opacity-50"
+          >
+            <PlugZap className="w-4 h-4" strokeWidth={1.75} />
+            <span>
+              {usbDetected
+                ? isId
+                  ? "Hubungkan & Sync"
+                  : "Connect & Sync"
+                : isId
+                  ? "Hubungkan Perangkat"
+                  : "Connect Device"}
+            </span>
+          </button>
+
+          <div className="grid grid-cols-2 sm:flex items-center gap-2 sm:order-1 sm:flex-1 sm:justify-between">
             <button
               type="button"
               data-testid="connect-modal-dismiss-btn"
               onClick={onDismiss}
-              className="min-h-[42px] px-3.5 rounded-xl bg-white/[0.05] hover:bg-white/[0.1] border border-white/[0.1] text-[#CBD5E1] font-medium transition-colors"
+              className="min-h-[40px] px-3 rounded-lg bg-white/[0.04] hover:bg-white/[0.09] border border-white/[0.1] text-[#CBD5E1] font-medium whitespace-nowrap transition-colors"
             >
               {isId ? "Mode Offline" : "Explore Offline"}
             </button>
 
-            <div className="flex items-center gap-2">
-              <button
-                type="button"
-                data-testid="connect-modal-scan-btn"
-                onClick={onRescan}
-                disabled={isBusy}
-                className="min-h-[42px] px-3.5 rounded-xl bg-[#171D28] hover:bg-[#212938] border border-white/[0.12] text-[#E2E8F0] font-medium flex items-center gap-1.5 transition-colors disabled:opacity-50"
-              >
-                <RefreshCw className={`w-3.5 h-3.5 ${isBusy ? "animate-spin" : ""}`} />
-                <span>Scan USB</span>
-              </button>
-
-              <button
-                type="button"
-                data-testid="connect-modal-primary-btn"
-                onClick={onConnect}
-                disabled={isBusy}
-                className="min-h-[42px] px-4 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-[#0B0E14] font-bold flex items-center gap-1.5 shadow-[0_8px_24px_rgba(245,158,11,0.28)] transition-all disabled:opacity-50"
-              >
-                {usbDetected ? <PlugZap className="w-4 h-4" /> : <Sparkles className="w-4 h-4" />}
-                <span>
-                  {usbDetected
-                    ? isId
-                      ? "Hubungkan & Sync"
-                      : "Connect & Sync"
-                    : isId
-                      ? "Hubungkan Perangkat"
-                      : "Connect Device"}
-                </span>
-              </button>
-            </div>
+            <button
+              type="button"
+              data-testid="connect-modal-scan-btn"
+              onClick={onRescan}
+              disabled={isBusy}
+              className="min-h-[40px] px-3 rounded-lg bg-[#1C1F26] hover:bg-[#252932] border border-white/[0.1] text-[#E5E7EB] font-medium flex items-center justify-center gap-1.5 whitespace-nowrap transition-colors disabled:opacity-50"
+            >
+              <RefreshCw className={`w-3.5 h-3.5 ${isBusy ? "animate-spin" : ""}`} />
+              <span>Scan USB</span>
+            </button>
           </div>
+        </div>
       </div>
     </div>
   );

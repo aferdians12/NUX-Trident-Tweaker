@@ -598,15 +598,13 @@ export function decodeWirePresetBlobDetailed(
   const decodedName = decodePresetName(wireBlob, clampedSlot, 0x9f, 16);
   const name = decodedName.name.slice(0, 16);
 
-  // Signal order: prefer explicit 0x0D reply, else try blob +0x04..0x0D if valid permutation
+  // Signal order: prefer per-preset blob +0x04..+0x0D when valid, else fall back to 0x0D reply
   let signalOrder: SignalBlockId[] = [...SIGNAL_CHAIN_BLOCKS];
-  if (options?.signalOrder && options.signalOrder.length === 10) {
+  const rawOrder = Array.from(wireBlob.slice(0x04, 0x0e));
+  if (rawOrder.every((b) => b >= 0 && b < 10) && new Set(rawOrder).size === 10) {
+    signalOrder = rawOrder.map((i) => SIGNAL_CHAIN_BLOCKS[i]);
+  } else if (options?.signalOrder && options.signalOrder.length === 10) {
     signalOrder = [...options.signalOrder];
-  } else {
-    const rawOrder = Array.from(wireBlob.slice(0x04, 0x0e));
-    if (rawOrder.every((b) => b >= 0 && b < 10) && new Set(rawOrder).size === 10) {
-      signalOrder = rawOrder.map((i) => SIGNAL_CHAIN_BLOCKS[i]);
-    }
   }
 
   // Decode block type + bypass flag (bit 6 = 0x40 means BYPASSED) using 0x448a20 offset table

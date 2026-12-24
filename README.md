@@ -4,8 +4,8 @@
 
 **Edit your NUX Trident (NME-5) from an Android phone or tablet. No PC needed.**
 
-[![Download APK](https://img.shields.io/badge/Download-Android%20APK%20v1.0.0-3DDC84?logo=android&logoColor=white)](../../releases/latest)
-![Version](https://img.shields.io/badge/version-1.0.0-3B82F6)
+[![Download APK](https://img.shields.io/badge/Download-Android%20APK%20v1.0.1-3DDC84?logo=android&logoColor=white)](../../releases/latest)
+![Version](https://img.shields.io/badge/version-1.0.1-3B82F6)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
 <img src="docs/screenshots/00-hero-trident-phone.webp" alt="NUX Trident connected to Trident Tweaker on Android phone" width="860">
@@ -42,7 +42,7 @@ Editing a NUX Trident normally needs a computer. Trident Tweaker lets guitarists
 ## Install (Android)
 
 1. Download the APK from the [latest release](../../releases/latest):
-   - **Universal (Recommended for most users):** [`TridentTweaker-1.0.0-universal.apk`](../../releases/latest/download/TridentTweaker-1.0.0-universal.apk)
+   - **Universal (Recommended for most users):** [`TridentTweaker-1.0.1-universal.apk`](../../releases/latest/download/TridentTweaker-1.0.1-universal.apk)
    - **Slim ABI-specific builds:** `arm64-v8a` (most modern phones), `armeabi-v7a`, `x86`, `x86_64`
 2. Open it on your device and allow "Install unknown apps" for your browser or file manager when asked.
 3. Plug the Trident into your phone or tablet with a USB-C OTG cable, power the unit on, and open the app.

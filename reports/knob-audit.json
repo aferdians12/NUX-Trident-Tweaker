@@ -1,8 +1,8 @@
 {
   "summary": {
-    "generatedAt": "2026-12-18T03:47:48.325Z",
-    "totalParametersAudited": 488,
-    "okCount": 488,
+    "generatedAt": "2026-12-24T06:44:44.987Z",
+    "totalParametersAudited": 486,
+    "okCount": 486,
     "mismatchCount": 0,
     "unknownBlobOffsetCount": 0
   },
@@ -13761,65 +13761,8 @@
       "modelId": 29,
       "modelName": "USER",
       "parameter": "knob1",
-      "label": "Mic Type",
-      "confidence": "CONFIRMED",
-      "unit": "enum",
-      "kind": "select",
-      "blobMapped": true,
-      "status": "OK",
-      "expectedValues": [
-        0,
-        2,
-        3,
-        1
-      ],
-      "observedValues": [
-        0,
-        2,
-        3,
-        1
-      ],
-      "expectedAngles": [
-        -135,
-        45,
-        135,
-        -45
-      ]
-    },
-    {
-      "block": "CAB",
-      "modelId": 29,
-      "modelName": "USER",
-      "parameter": "knob2",
-      "label": "Mic Position",
-      "confidence": "CONFIRMED",
-      "unit": "enum",
-      "kind": "select",
-      "blobMapped": true,
-      "status": "OK",
-      "expectedValues": [
-        0,
-        1,
-        2
-      ],
-      "observedValues": [
-        0,
-        1,
-        2
-      ],
-      "expectedAngles": [
-        -135,
-        0,
-        135
-      ]
-    },
-    {
-      "block": "CAB",
-      "modelId": 29,
-      "modelName": "USER",
-      "parameter": "knob3",
       "label": "Level",
-      "confidence": "CONFIRMED",
+      "confidence": "INFERRED",
       "unit": "dB (-12..+12dB)",
       "kind": "knob",
       "blobMapped": true,
@@ -13853,9 +13796,9 @@
       "block": "CAB",
       "modelId": 29,
       "modelName": "USER",
-      "parameter": "knob4",
+      "parameter": "knob2",
       "label": "Low (Low Cut)",
-      "confidence": "CONFIRMED",
+      "confidence": "INFERRED",
       "unit": "Hz (20Hz..1kHz)",
       "kind": "knob",
       "blobMapped": true,
@@ -13889,9 +13832,9 @@
       "block": "CAB",
       "modelId": 29,
       "modelName": "USER",
-      "parameter": "knob5",
+      "parameter": "knob3",
       "label": "High (High Cut)",
-      "confidence": "CONFIRMED",
+      "confidence": "INFERRED",
       "unit": "Hz (5kHz..20kHz)",
       "kind": "knob",
       "blobMapped": true,

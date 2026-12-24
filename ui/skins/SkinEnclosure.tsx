@@ -182,7 +182,13 @@ export const SkinEnclosure: React.FC<SkinEnclosureProps> = ({
         )}
 
         {/* Schema-Driven Controls Grid (100% bound to parameters.json) */}
-        <div className="p-4 sm:p-5 flex flex-wrap items-start justify-center gap-4 sm:gap-5">
+        <div
+          className={
+            specs.some((p) => p.kind === "fader")
+              ? "px-3.5 py-2.5 flex flex-col gap-1.5 w-full"
+              : "p-4 sm:p-5 flex flex-wrap items-start justify-center gap-4 sm:gap-5"
+          }
+        >
           {specs.map((spec) => {
             const val = values[spec.key] ?? spec.defaultValue;
             if (spec.kind === "toggle") {
@@ -274,28 +280,26 @@ export const SkinEnclosure: React.FC<SkinEnclosureProps> = ({
               return (
                 <div
                   key={spec.key}
-                  className="flex flex-col items-center gap-1.5 min-w-[54px]"
+                  className="grid grid-cols-[56px_minmax(0,1fr)_32px] items-center gap-2.5 w-full"
                 >
                   <span
-                    className="text-[10px] font-semibold tracking-wide"
+                    className="text-[11px] font-semibold tracking-wide truncate"
                     style={{ color: skin.palette.labelText }}
                   >
                     {spec.label}
                   </span>
-                  <div className="h-24 flex items-center justify-center">
-                    <input
-                      type="range"
-                      aria-label={spec.label}
-                      min={spec.min}
-                      max={spec.max}
-                      step={spec.step}
-                      value={val}
-                      onChange={(e) => onChangeParam(spec.key, Number(e.target.value))}
-                      className="w-20 -rotate-90 accent-amber-400 cursor-pointer"
-                    />
-                  </div>
+                  <input
+                    type="range"
+                    aria-label={spec.label}
+                    min={spec.min}
+                    max={spec.max}
+                    step={spec.step}
+                    value={val}
+                    onChange={(e) => onChangeParam(spec.key, Number(e.target.value))}
+                    className="w-full h-6 accent-amber-400 cursor-pointer touch-none"
+                  />
                   <span
-                    className="text-[10px] font-mono tabular-nums opacity-85"
+                    className="text-[11px] font-mono tabular-nums text-right opacity-90"
                     style={{ color: skin.palette.labelText }}
                   >
                     {val}

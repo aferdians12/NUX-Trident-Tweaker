@@ -3,7 +3,6 @@ import { applyGuitarCompensation } from "../../matching/guitar/compensate";
 import { getGuitarCatalog, type CompensationResult } from "../../matching/guitar/catalog";
 import { buildGuitarProfileFromResolution, resolveGuitar } from "../../matching/guitar/resolveGuitar";
 import type { GuitarProfileInput } from "../../matching/guitar/traits";
-import defaultKbJson from "../data/defaultToneKB.json";
 import { supabase } from "./supabase";
 import { applyToneDelta, sanitizePreset, type ToneDelta } from "./tridentHardwareAdapter";
 
@@ -22,9 +21,9 @@ export interface ToneKbEntry {
   keywords: string[];
   delta: ToneDelta;
   workaround_note_en: string | null;
-  workaround_note_id: string | null;
+  workaround_note_id?: string | null;
   explanation_en: string | null;
-  explanation_id: string | null;
+  explanation_id?: string | null;
   updated_at?: string;
 }
 
@@ -57,6 +56,7 @@ export interface SmartToneResult {
   kbSource: "supabase" | "cache" | "offline";
   matchedIds: string[];
   unrecognized?: boolean;
+  suggestions?: string[];
   variations: SmartToneVariation[];
 }
 
@@ -68,10 +68,30 @@ interface CachedKbPayload {
   entries: ToneKbEntry[];
 }
 
-let memoryKb: ToneKbEntry[] = (defaultKbJson.entries ?? []) as ToneKbEntry[];
-let memoryVersion: string = defaultKbJson.version || "1.0";
+let memoryKb: ToneKbEntry[] = [];
+let memoryVersion = "1.0";
 let memorySource: "supabase" | "cache" | "offline" = "offline";
 let fetchStarted = false;
+let bundledKbPromise: Promise<void> | null = null;
+
+async function ensureBundledKbLoaded(): Promise<void> {
+  if (memoryKb.length > 0) return;
+  if (!bundledKbPromise) {
+    bundledKbPromise = import("../data/defaultToneKB.json")
+      .then((mod) => {
+        if (memoryKb.length === 0) {
+          const data = mod.default ?? mod;
+          memoryKb = (data.entries ?? []) as ToneKbEntry[];
+          memoryVersion = data.version || "1.0";
+          memorySource = "offline";
+        }
+      })
+      .catch(() => {
+        // Ignore if bundled JSON chunk fails to load
+      });
+  }
+  await bundledKbPromise;
+}
 
 function readCachedKb(): CachedKbPayload | null {
   try {
@@ -127,6 +147,8 @@ export async function refreshToneKbInBackground(): Promise<{
       memoryKb = cached.entries;
       memoryVersion = cached.version;
       memorySource = "cache";
+    } else {
+      await ensureBundledKbLoaded();
     }
   }
 
@@ -139,7 +161,7 @@ export async function refreshToneKbInBackground(): Promise<{
       const { data, error } = await supabase
         .from("tone_knowledge_base")
         .select(
-          "id,version,category,keywords,delta,workaround_note_en,workaround_note_id,explanation_en,explanation_id,updated_at",
+          "id,version,category,keywords,delta,workaround_note_en,explanation_en,updated_at",
         )
         .order("updated_at", { ascending: false })
         .range(from, from + pageSize - 1);
@@ -439,7 +461,7 @@ export function autoCorrectTonePrompt(rawInput: string): string {
     text = text.replace(pattern, replacement);
   }
 
-  const kb = memoryKb.length > 0 ? memoryKb : ((defaultKbJson.entries ?? []) as ToneKbEntry[]);
+  const kb = memoryKb;
   const normalizedRaw = normalizeText(text);
 
   // Protect any word that is part of an exact multi-word phrase or single-word keyword in the KB
@@ -534,6 +556,84 @@ function compensateVariationPreset(
   return { preset: res.preset, compensation: res.compensation };
 }
 
+function prettifyEntryLabel(entry: ToneKbEntry): string {
+  const cleanedId = entry.id
+    .replace(/^(artist|arch|mod|wa)-/, "")
+    .replace(/-\d+$/, "");
+  const fallback = cleanedId
+    .split("-")
+    .filter(Boolean)
+    .map((w) => w[0].toUpperCase() + w.slice(1))
+    .join(" ");
+  if (entry.category === "artist_ref" && fallback) return fallback;
+  return fallback || (entry.keywords[0] ?? entry.id);
+}
+
+function findToneSuggestions(
+  normalized: string,
+  tokens: string[],
+  kb: ToneKbEntry[],
+  fuzzyMatchedArtists: ToneKbEntry[],
+  limit = 6,
+): string[] {
+  const scored: Array<{ label: string; score: number }> = [];
+  const seen = new Set<string>();
+  const meaningfulTokens = tokens.filter((t) => t.length >= 3);
+
+  // Any fuzzy-matched artist is a high-priority suggestion
+  for (const a of fuzzyMatchedArtists) {
+    const label = prettifyEntryLabel(a);
+    const key = label.toLowerCase();
+    if (!seen.has(key)) {
+      seen.add(key);
+      scored.push({ label, score: 100 });
+    }
+  }
+
+  for (const entry of kb) {
+    if (entry.category === "negation" || entry.category === "intensity") continue;
+    let bestScore = 0;
+
+    for (const kwRaw of entry.keywords) {
+      const kw = normalizeText(kwRaw);
+      if (!kw || kw.length < 3) continue;
+      if (normalized.length >= 3 && (kw.includes(normalized) || normalized.includes(kw))) {
+        bestScore = Math.max(bestScore, 80);
+      }
+      const kwTokens = kw.split(" ");
+      for (const t of meaningfulTokens) {
+        for (const kt of kwTokens) {
+          if (kt.length < 3) continue;
+          if (kt.startsWith(t) || t.startsWith(kt)) {
+            bestScore = Math.max(bestScore, 65);
+          } else {
+            const dist = levenshtein(t, kt);
+            if (dist === 1 && Math.min(t.length, kt.length) >= 4) {
+              bestScore = Math.max(bestScore, 55);
+            } else if (dist === 2 && Math.min(t.length, kt.length) >= 6) {
+              bestScore = Math.max(bestScore, 40);
+            }
+          }
+        }
+      }
+    }
+
+    if (bestScore > 0) {
+      const label = prettifyEntryLabel(entry);
+      const key = label.toLowerCase();
+      if (!seen.has(key)) {
+        seen.add(key);
+        scored.push({ label, score: bestScore });
+      }
+    }
+  }
+
+  return scored
+    .sort((a, b) => b.score - a.score)
+    .slice(0, limit)
+    .map((s) => s.label);
+}
+
 export function generateSmartToneVariations(
   prompt: string,
   baseSlot = 0,
@@ -541,7 +641,7 @@ export function generateSmartToneVariations(
 ): SmartToneResult {
   ensureToneKbStarted();
 
-  const kb = memoryKb.length > 0 ? memoryKb : ((defaultKbJson.entries ?? []) as ToneKbEntry[]);
+  const kb = memoryKb;
   const normalizedRaw = normalizeText(prompt);
   // If raw input already has an exact artist_ref match, keep it untouched so autocorrect
   // cannot corrupt valid multi-word band names (e.g. "Dream Theater" -> "dreamy theater").
@@ -564,7 +664,7 @@ export function generateSmartToneVariations(
 
   const matchedArchetypes: ToneKbEntry[] = [];
   const exactMatchedArtists: ToneKbEntry[] = [];
-  const fuzzyMatchedArtists: ToneKbEntry[] = [];
+  const fuzzyMatchedEntries: ToneKbEntry[] = [];
   const matchedModifiers: ToneKbEntry[] = [];
   const matchedWorkarounds: ToneKbEntry[] = [];
 
@@ -574,32 +674,36 @@ export function generateSmartToneVariations(
     const fuzzyMatch = !exactMatch && entry.keywords.some((kw) => keywordMatches(normalized, tokens, kw));
     if (!exactMatch && !fuzzyMatch) continue;
 
-    if (entry.category === "artist_ref") {
-      if (exactMatch) exactMatchedArtists.push(entry);
-      else fuzzyMatchedArtists.push(entry);
-    } else if (entry.category === "base_archetype") matchedArchetypes.push(entry);
+    if (!exactMatch) {
+      fuzzyMatchedEntries.push(entry);
+      continue;
+    }
+
+    if (entry.category === "artist_ref") exactMatchedArtists.push(entry);
+    else if (entry.category === "base_archetype") matchedArchetypes.push(entry);
     else if (entry.category === "workaround_rule") matchedWorkarounds.push(entry);
     else if (entry.category === "modifier") matchedModifiers.push(entry);
   }
 
-  // Only fall back to fuzzy Levenshtein artist matches when there is NO exact artist hit.
-  // Prevents false collisions like "creed" -> Radiohead's "creep" (distance 1).
-  const matchedArtists =
-    exactMatchedArtists.length > 0 ? exactMatchedArtists : fuzzyMatchedArtists;
+  // Only use exact KB matches as generated presets — never force fuzzy guesses as results.
+  const matchedArtists = exactMatchedArtists;
 
-  // Do NOT force fake results when the KB did not recognize any artist, archetype, modifier, or workaround
+  // Do NOT force fake results when the KB did not recognize any artist, archetype, modifier, or workaround.
+  // Return 0 results and surface close keyword suggestions instead.
   if (
     matchedArtists.length === 0 &&
     matchedArchetypes.length === 0 &&
     matchedModifiers.length === 0 &&
     matchedWorkarounds.length === 0
   ) {
+    const suggestions = findToneSuggestions(normalized, tokens, kb, fuzzyMatchedEntries);
     return {
       language,
       kbVersion: memoryVersion,
       kbSource: memorySource,
       matchedIds: [],
       unrecognized: true,
+      suggestions,
       variations: [],
     };
   }

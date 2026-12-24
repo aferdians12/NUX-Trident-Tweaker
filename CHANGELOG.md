@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1
+- **UI enhancement**
+- **Minor fix**
+- **Signal chain order bug fix**
+- **Security & performance:** Android WebView/updater hardening, Supabase RLS tightening, lazy-loaded Tone KB (`-448 kB` startup bundle), Community pagination, and IR orphan cleanup.
+
 ## 1.0.0
 ### Highlights
 - **Smart Tone (Beta)**: Built-in tone assistant powered by a 162-entry English & Indonesian Knowledge Base (auto-refreshed in the background), Push-to-Talk voice input on Android, KB auto-correction, Siri-style animated loading, and artist backdrop visuals.

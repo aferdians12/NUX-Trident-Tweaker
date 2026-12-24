@@ -68,6 +68,10 @@ class TridentAndroidBridge(
 
   private var pendingSafContent: String? = null
   private var speechRecognizer: SpeechRecognizer? = null
+  private var speechReady = false
+  private var speechStopRequested = false
+  private var lastPartialText = ""
+  private var lastRmsEmitAt = 0L
 
   companion object {
     const val REQ_SAF_CREATE_BACKUP = 4101
@@ -164,6 +168,11 @@ class TridentAndroidBridge(
 
   @JavascriptInterface
   fun downloadAndInstallUpdate(apkUrl: String, fileName: String) {
+    val allowedHosts = setOf(
+      "github.com",
+      "objects.githubusercontent.com",
+      "release-assets.githubusercontent.com"
+    )
     ioExecutor.execute {
       try {
         val safeName = fileName.replace(Regex("[^a-zA-Z0-9._-]"), "_")
@@ -171,7 +180,11 @@ class TridentAndroidBridge(
         var currentUrl = apkUrl
         var conn: HttpURLConnection? = null
         for (redirect in 0..5) {
-          val c = URL(currentUrl).openConnection() as HttpURLConnection
+          val parsed = URL(currentUrl)
+          if (!parsed.protocol.equals("https", ignoreCase = true) || parsed.host.lowercase() !in allowedHosts) {
+            throw Exception("Blocked untrusted update URL")
+          }
+          val c = parsed.openConnection() as HttpURLConnection
           c.instanceFollowRedirects = false
           c.connectTimeout = 15000
           c.readTimeout = 30000
@@ -633,11 +646,17 @@ class TridentAndroidBridge(
       .getString("orientation_lock", "portrait") ?: "portrait"
   }
 
-  private fun emitSpeechEvent(type: String, text: String = "", error: String = "") {
+  private fun emitSpeechEvent(
+    type: String,
+    text: String = "",
+    error: String = "",
+    level: Float? = null
+  ) {
     val payload = JSONObject().apply {
       put("type", type)
       if (text.isNotEmpty()) put("text", text)
       if (error.isNotEmpty()) put("error", error)
+      if (level != null) put("level", level.toDouble())
     }.toString()
     mainHandler.post {
       webView.evaluateJavascript(
@@ -665,16 +684,23 @@ class TridentAndroidBridge(
       emitSpeechEvent("error", error = "Voice input unavailable.")
       return
     }
+    speechReady = false
+    speechStopRequested = false
+    lastPartialText = ""
+    lastRmsEmitAt = 0L
+
     host.requestRecordAudioForSpeech { granted ->
       if (!granted) {
         emitSpeechEvent(
           "error",
           error = "Microphone permission denied. Allow mic access in device settings."
         )
+        emitSpeechEvent("end")
         return@requestRecordAudioForSpeech
       }
       mainHandler.post {
         try {
+          speechRecognizer?.cancel()
           speechRecognizer?.destroy()
           speechRecognizer = null
 
@@ -683,6 +709,7 @@ class TridentAndroidBridge(
               "error",
               error = "Speech recognition service not available on this device."
             )
+            emitSpeechEvent("end")
             return@post
           }
 
@@ -690,15 +717,44 @@ class TridentAndroidBridge(
           speechRecognizer = sr
           sr.setRecognitionListener(object : RecognitionListener {
             override fun onReadyForSpeech(params: Bundle?) {
+              speechReady = true
               emitSpeechEvent("ready")
+              if (speechStopRequested) {
+                try {
+                  sr.stopListening()
+                } catch (_: Exception) {}
+              }
             }
 
             override fun onBeginningOfSpeech() {}
-            override fun onRmsChanged(rmsdB: Float) {}
+
+            override fun onRmsChanged(rmsdB: Float) {
+              val now = System.currentTimeMillis()
+              if (now - lastRmsEmitAt < 55L) return
+              lastRmsEmitAt = now
+              val normalized = ((rmsdB + 2f) / 11f).coerceIn(0f, 1f)
+              emitSpeechEvent("rms", level = normalized)
+            }
+
             override fun onBufferReceived(buffer: ByteArray?) {}
-            override fun onEndOfSpeech() {}
+
+            override fun onEndOfSpeech() {
+              emitSpeechEvent("processing")
+            }
 
             override fun onError(error: Int) {
+              speechReady = false
+              speechStopRequested = false
+              // If user spoke words and final result timed out/missed, deliver the partial transcript!
+              if (
+                lastPartialText.isNotEmpty() &&
+                (error == SpeechRecognizer.ERROR_NO_MATCH || error == SpeechRecognizer.ERROR_SPEECH_TIMEOUT)
+              ) {
+                emitSpeechEvent("final", text = lastPartialText)
+                lastPartialText = ""
+                emitSpeechEvent("end")
+                return
+              }
               val msg = when (error) {
                 SpeechRecognizer.ERROR_AUDIO -> "Audio recording error."
                 SpeechRecognizer.ERROR_INSUFFICIENT_PERMISSIONS ->
@@ -706,9 +762,9 @@ class TridentAndroidBridge(
                 SpeechRecognizer.ERROR_NETWORK,
                 SpeechRecognizer.ERROR_NETWORK_TIMEOUT ->
                   "Network error. Check internet or offline speech pack."
-                SpeechRecognizer.ERROR_NO_MATCH -> "No speech detected. Please try again."
+                SpeechRecognizer.ERROR_NO_MATCH -> "No speech detected. Hold mic and speak clearly."
                 SpeechRecognizer.ERROR_RECOGNIZER_BUSY -> "Speech recognizer is busy. Try again."
-                SpeechRecognizer.ERROR_SPEECH_TIMEOUT -> "No speech detected. Please try again."
+                SpeechRecognizer.ERROR_SPEECH_TIMEOUT -> "No speech detected. Hold mic and speak clearly."
                 SpeechRecognizer.ERROR_LANGUAGE_NOT_SUPPORTED ->
                   "Selected language is not installed for speech recognition."
                 else -> "Voice input failed (code $error)."
@@ -718,12 +774,15 @@ class TridentAndroidBridge(
             }
 
             override fun onResults(results: Bundle?) {
+              speechReady = false
+              speechStopRequested = false
               val matches = results?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION)
-              val text = matches?.firstOrNull()?.trim() ?: ""
+              val text = matches?.firstOrNull()?.trim().orEmpty().ifEmpty { lastPartialText }
+              lastPartialText = ""
               if (text.isNotEmpty()) {
                 emitSpeechEvent("final", text = text)
               } else {
-                emitSpeechEvent("error", error = "No speech detected. Please try again.")
+                emitSpeechEvent("error", error = "No speech detected. Hold mic and speak clearly.")
               }
               emitSpeechEvent("end")
             }
@@ -732,6 +791,7 @@ class TridentAndroidBridge(
               val matches = partialResults?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION)
               val text = matches?.firstOrNull()?.trim() ?: ""
               if (text.isNotEmpty()) {
+                lastPartialText = text
                 emitSpeechEvent("partial", text = text)
               }
             }
@@ -747,6 +807,8 @@ class TridentAndroidBridge(
           }
           sr.startListening(intent)
         } catch (e: Exception) {
+          speechReady = false
+          speechStopRequested = false
           emitSpeechEvent("error", error = e.message ?: "Failed to start voice recognition.")
           emitSpeechEvent("end")
         }
@@ -758,8 +820,28 @@ class TridentAndroidBridge(
   fun stopVoiceInput() {
     mainHandler.post {
       try {
-        // Only call stopListening() so SpeechRecognizer delivers final onResults() for Push-to-Talk
-        speechRecognizer?.stopListening()
+        speechStopRequested = true
+        if (speechReady) {
+          emitSpeechEvent("processing")
+          // Only call stopListening() so SpeechRecognizer delivers final onResults() for Push-to-Talk
+          speechRecognizer?.stopListening()
+        }
+      } catch (_: Exception) {
+        // Ignore cleanup errors
+      }
+    }
+  }
+
+  @JavascriptInterface
+  fun cancelVoiceInput() {
+    mainHandler.post {
+      try {
+        speechReady = false
+        speechStopRequested = false
+        lastPartialText = ""
+        speechRecognizer?.cancel()
+        speechRecognizer?.destroy()
+        speechRecognizer = null
       } catch (_: Exception) {
         // Ignore cleanup errors
       }

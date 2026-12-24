@@ -7,6 +7,76 @@ export interface ArtistBackdropEntry {
 
 export const ARTIST_BACKDROPS: ArtistBackdropEntry[] = [
   {
+    test: /\b(marmozets|sam\s+macintyre|jack\s+bottomley|captivate\s+you|move\s+shake\s+hide|major\s+system\s+error)\b/i,
+    src: "/artist-bg/marmozets.webp",
+    alt: "Marmozets live",
+  },
+  {
+    test: /\b(billy[\s-]?talent|ian\s+d'?sa|red\s+flag|fallen\s+leaves|try\s+honesty|devil\s+in\s+a\s+midnight\s+mass|saint\s+veronika|reckless\s+paradise)\b/i,
+    src: "/artist-bg/billy-talent.webp",
+    alt: "Billy Talent live",
+  },
+  {
+    test: /\b(my\s+bloody\s+valentine|mbv|kevin\s+shields|loveless|only\s+shallow|when\s+you\s+sleep|glide\s+guitar)\b/i,
+    src: "/artist-bg/my-bloody-valentine.webp",
+    alt: "My Bloody Valentine live",
+  },
+  {
+    test: /\b(the\s+cure|robert\s+smith|a\s+forest|pictures\s+of\s+you|just\s+like\s+heaven|fascination\s+street)\b/i,
+    src: "/artist-bg/the-cure.webp",
+    alt: "The Cure live",
+  },
+  {
+    test: /\b(cocteau\s+twins|robin\s+guthrie|heaven\s+or\s+las\s+vegas)\b/i,
+    src: "/artist-bg/cocteau-twins.webp",
+    alt: "Cocteau Twins live",
+  },
+  {
+    test: /\b(the\s+smiths|johnny\s+marr|this\s+charming\s+man|how\s+soon\s+is\s+now)\b/i,
+    src: "/artist-bg/the-smiths.webp",
+    alt: "The Smiths / Johnny Marr live",
+  },
+  {
+    test: /\b(mars\s+volta|omar\s+rodriguez|inertiatic\s+esp|roulette\s+dares)\b/i,
+    src: "/artist-bg/mars-volta.webp",
+    alt: "The Mars Volta live",
+  },
+  {
+    test: /\b(limp\s+bizkit|wes\s+borland|break\s+stuff|nookie|rollin')\b/i,
+    src: "/artist-bg/limp-bizkit.webp",
+    alt: "Limp Bizkit live",
+  },
+  {
+    test: /\b(korn|munky|freak\s+on\s+a\s+leash|falling\s+away\s+from\s+me|blind\s+korn)\b/i,
+    src: "/artist-bg/korn.webp",
+    alt: "Korn live",
+  },
+  {
+    test: /\b(covet|yvette\s+young|shibuya\s+covet|falkor)\b/i,
+    src: "/artist-bg/covet.webp",
+    alt: "Yvette Young / Covet live",
+  },
+  {
+    test: /\b(black\s+keys|dan\s+auerbach|lonely\s+boy|gold\s+on\s+the\s+ceiling|tighten\s+up)\b/i,
+    src: "/artist-bg/the-black-keys.webp",
+    alt: "The Black Keys live",
+  },
+  {
+    test: /\b(dinosaur\s+jr|j\s+mascis|feel\s+the\s+pain|freak\s+scene|start\s+choppin)\b/i,
+    src: "/artist-bg/dinosaur-jr.webp",
+    alt: "Dinosaur Jr. live",
+  },
+  {
+    test: /\b(periphery|mark\s+holcomb|misha\s+mansoor|marigold\s+periphery|scarlet\s+periphery)\b/i,
+    src: "/artist-bg/periphery.webp",
+    alt: "Periphery live",
+  },
+  {
+    test: /\b(blur|graham\s+coxon|song\s+2|beetlebum|coffee\s+and\s+tv)\b/i,
+    src: "/artist-bg/blur.webp",
+    alt: "Blur / Graham Coxon live",
+  },
+  {
     test: /\b(bon[\s-]?jovi|richie\s+sambora|sambora|livin['’]?\s+on\s+a\s+prayer|it['’]?s\s+my\s+life|wanted\s+dead\s+or\s+alive|always\s+bon\s+jovi|bed\s+of\s+roses)\b/i,
     src: "/artist-bg/bon-jovi.webp",
     alt: "Bon Jovi / Richie Sambora live",

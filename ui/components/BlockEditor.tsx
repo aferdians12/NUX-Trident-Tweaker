@@ -1,6 +1,6 @@
-import React, { Suspense, useEffect, useMemo, useState } from "react";
+import React, { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { useShallow } from "zustand/react/shallow";
-import { Power, Info, Search, ChevronDown, Users, BookOpen, X, Lightbulb, Settings } from "lucide-react";
+import { Power, Info, Search, ChevronDown, Users, X, Lightbulb, Settings } from "lucide-react";
 import {
   BLOCK_CATALOG,
   formatGearDisplay,
@@ -226,10 +226,21 @@ export const BlockEditor: React.FC = () => {
     ? getModelParameters(detailEntry.blockId, detailEntry.modelId)
     : allParams;
 
+  const detailsCardRef = useRef<HTMLDivElement | null>(null);
   const studioAtmosphere = useMemo(() => getStudioAtmosphere(ampEntry), [ampEntry]);
+
+  useEffect(() => {
+    if (detailsExpanded || inspectedEntry) {
+      const id = window.requestAnimationFrame(() => {
+        detailsCardRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+      return () => window.cancelAnimationFrame(id);
+    }
+  }, [detailsExpanded, inspectedEntry]);
 
   const detailsCard = detailEntry ? (
     <div
+      ref={detailsCardRef}
       data-testid="model-details-panel"
       className="rounded-xl bg-[#12151C]/90 backdrop-blur-md border border-white/[0.09] text-xs overflow-hidden"
     >
@@ -242,8 +253,8 @@ export const BlockEditor: React.FC = () => {
           className="flex-1 min-w-0 flex items-center justify-between gap-2 text-left"
         >
           <div className="flex items-center gap-2 min-w-0">
-            <BookOpen className="w-3.5 h-3.5 text-amber-400 shrink-0" />
-            <span className="font-semibold text-[#F1F5F9] truncate">
+            <Info className="w-3.5 h-3.5 text-[#9CA3AF] shrink-0" strokeWidth={1.7} />
+            <span className="font-medium text-[#F3F4F6] truncate">
               Model Details: {detailDisplay.primaryName}
             </span>
           </div>
@@ -419,10 +430,14 @@ export const BlockEditor: React.FC = () => {
   return (
     <section
       aria-label={`${meta.fullName} editor`}
-      className="flex-1 min-w-0 overflow-y-auto transition-colors duration-300 motion-reduce:transition-none"
+      className={`flex-1 min-w-0 min-h-0 transition-colors duration-300 motion-reduce:transition-none ${
+        isPhonePortrait && !detailsExpanded && !inspectedEntry
+          ? "overflow-hidden"
+          : "overflow-y-auto"
+      }`}
       style={{ background: simpleView ? "#12151C" : studioAtmosphere.wallBg }}
     >
-      <div className="relative min-h-full flex flex-col">
+      <div className="relative h-full min-h-full flex flex-col">
         {!simpleView && (
           signatureBackdrop ? (
             <div
@@ -621,9 +636,9 @@ export const BlockEditor: React.FC = () => {
             )}
 
             {(!simpleView || isPhone) && (
-              <div className={isPhone ? "w-full flex flex-col items-center gap-1" : ""}>
+              <div className={isPhone ? "w-full flex flex-col items-center gap-0.5 scale-[0.92] origin-top -mb-4" : ""}>
                 {isPhone && (
-                  <div className="text-[10.5px] text-[#CBD5E1]/90 bg-black/45 px-2.5 py-0.5 rounded-full border border-white/[0.1]">
+                  <div className="text-[10px] text-[#CBD5E1]/85 bg-black/45 px-2.5 py-0.5 rounded-full border border-white/[0.1]">
                     Tap Amp, Cab, or any block above to edit
                   </div>
                 )}

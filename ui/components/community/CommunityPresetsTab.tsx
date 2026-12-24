@@ -315,7 +315,7 @@ export const CommunityPresetsTab: React.FC<CommunityPresetsTabProps> = ({
             type="text"
             value={search}
             onChange={(e) => setSearch(e.target.value)}
-            placeholder={isId ? "Cari preset community..." : "Search community presets..."}
+            placeholder="Search community presets..."
             className="w-full rounded-lg bg-[#161B23] border border-[#2B3342] pl-8 pr-3 py-1.5 text-xs text-[#F1F5F9] placeholder-[#64748B] focus:outline-none focus:border-[#3B82F6]"
           />
         </div>

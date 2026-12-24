@@ -102,7 +102,9 @@ class MainActivity : TauriActivity() {
     // Clamp WebView textZoom so enlarged Android system fonts stay readable without breaking tight layouts
     val clampedTextZoom = (resources.configuration.fontScale * 100f).toInt().coerceIn(85, 115)
     webView.settings.textZoom = clampedTextZoom
-    WebView.setWebContentsDebuggingEnabled(true)
+    if (BuildConfig.DEBUG) {
+      WebView.setWebContentsDebuggingEnabled(true)
+    }
     val b = TridentAndroidBridge(this, webView)
     bridge = b
     webView.addJavascriptInterface(b, "__TRIDENT_ANDROID__")

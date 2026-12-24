@@ -6,6 +6,7 @@ import {
   FolderOpen,
   Globe,
   History,
+  Library,
   Plus,
   Search,
   Share2,
@@ -240,9 +241,6 @@ export const LibraryPanel: React.FC = () => {
             >
               <Globe className="w-3.5 h-3.5 shrink-0" />
               <span className="break-words">Community</span>
-              <span className="px-1 py-0.2 rounded bg-amber-500/20 border border-amber-400/40 text-[9px] font-bold tracking-wider text-amber-200 shrink-0">
-                BETA
-              </span>
             </button>
           </div>
         </div>
@@ -262,9 +260,9 @@ export const LibraryPanel: React.FC = () => {
         {/* Header */}
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="min-w-0">
-            <h1 className="text-lg font-semibold text-[#F1F5F9] flex items-center gap-2 flex-wrap">
-              <Bookmark className="w-5 h-5 text-amber-400 shrink-0" />
-              <span className="break-words">{isId ? "Daftar Preset & Riwayat Versi" : "Preset Library & Version History"}</span>
+            <h1 className="text-base sm:text-lg font-semibold text-[#F3F4F6] flex items-center gap-2 min-w-0">
+              <Library className="w-[18px] h-[18px] text-[#F59E0B] shrink-0" strokeWidth={1.65} />
+              <span className="leading-snug min-w-0 break-words">{isId ? "Daftar Preset & Riwayat Versi" : "Preset Library & Version History"}</span>
             </h1>
             <p className="text-xs text-[#94A3B8] mt-0.5 break-words">
               {isId

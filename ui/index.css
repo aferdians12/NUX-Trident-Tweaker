@@ -72,10 +72,9 @@
     );
 }
 
-/* Glowing cyan signal cable line mirroring the NUX Trident Editor signal chain */
+/* Restrained hardware signal cable line */
 .signal-cable-line {
-  background: linear-gradient(90deg, rgba(56, 189, 248, 0.15) 0%, rgba(56, 189, 248, 0.75) 50%, rgba(56, 189, 248, 0.15) 100%);
-  box-shadow: 0 0 10px rgba(56, 189, 248, 0.55);
+  background: linear-gradient(90deg, rgba(245, 158, 11, 0.12) 0%, rgba(245, 158, 11, 0.55) 50%, rgba(245, 158, 11, 0.12) 100%);
 }
 
 /* Slim dark scrollbar */
@@ -132,24 +131,20 @@
 .siri-orb-ring {
   background: conic-gradient(
     from 0deg,
-    #38bdf8,
-    #a855f7,
-    #ec4899,
-    #f59e0b,
-    #34d399,
-    #38bdf8
+    rgba(245, 158, 11, 0.85),
+    rgba(245, 158, 11, 0.12),
+    rgba(245, 158, 11, 0.12),
+    rgba(245, 158, 11, 0.85)
   );
-  animation: siriSpin 2.4s linear infinite;
+  animation: siriSpin 1.8s linear infinite;
 }
 
 .siri-orb-glow {
   background: radial-gradient(
     circle,
-    rgba(168, 85, 247, 0.55) 0%,
-    rgba(56, 189, 248, 0.35) 45%,
-    rgba(245, 158, 11, 0) 75%
+    rgba(245, 158, 11, 0.12) 0%,
+    rgba(245, 158, 11, 0) 70%
   );
-  animation: siriPulse 1.6s ease-in-out infinite;
 }
 
 .siri-wave-bar {
@@ -188,11 +183,11 @@
   }
 }
 
-/* Global Modern Studio Blue + Red Gradient Color Scheme */
+/* Oxblood Burgundy & Deep Slate-Teal Studio Gradient */
 .studio-app-bg {
   background:
-    radial-gradient(circle at 50% 0%, rgba(225, 29, 72, 0.30), transparent 46%),
-    radial-gradient(circle at 16% 24%, rgba(37, 99, 235, 0.28), transparent 52%),
-    radial-gradient(circle at 86% 78%, rgba(225, 29, 72, 0.24), transparent 52%),
-    linear-gradient(160deg, #120916 0%, #090d1a 46%, #160a14 100%);
+    radial-gradient(ellipse 85% 44% at 50% 0%, rgba(136, 28, 54, 0.34), transparent 62%),
+    radial-gradient(circle at 18% 36%, rgba(15, 76, 92, 0.24), transparent 55%),
+    radial-gradient(circle at 84% 78%, rgba(136, 28, 54, 0.20), transparent 54%),
+    linear-gradient(165deg, #240c14 0%, #0c1b24 50%, #080e14 100%);
 }

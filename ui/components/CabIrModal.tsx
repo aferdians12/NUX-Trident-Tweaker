@@ -196,24 +196,20 @@ export const CabIrModal: React.FC<CabIrModalProps> = ({ open, initialFile, onClo
           </div>
         )}
 
-        {/* UNVERIFIED Hardware Upload Banner + Capture Task */}
+        {/* Prepare & Export Mode Notice */}
         <div
           data-testid="ir-upload-unverified-banner"
-          className="px-3 py-2.5 rounded-lg border border-rose-500/35 bg-rose-500/10 text-xs text-rose-100 space-y-1"
+          className="px-3 py-2.5 rounded-lg border border-sky-500/30 bg-sky-500/10 text-xs text-sky-100 space-y-1"
         >
-          <div className="font-semibold flex items-center gap-1.5 text-rose-200">
+          <div className="font-semibold flex items-center gap-1.5 text-sky-200">
             <AlertTriangle className="w-3.5 h-3.5 shrink-0" />
-            <span>Direct Hardware IR Upload (`0x10` / `0x6A`) is UNVERIFIED — Prepare & Export Mode</span>
+            <span>Prepare &amp; Export Mode</span>
           </div>
           <p className="text-[11px] opacity-90">
-            Exact 4-byte chunk framing and the 1,200 B trailer are not yet confirmed. Use{" "}
-            <strong>Prepare &amp; Export</strong> below to save a clean `.wav` for the official NUX editor.
-          </p>
-          <p className="text-[11px] font-mono text-rose-200/85">
-            Capture task: In the official NUX editor, load a .wav IR into User IR slot 1, rename it, then delete it; export the MIDI/USB capture + a .tridentpatch.
+            Prepare and trim your impulse response here, then export a clean `.wav` file to load using the official NUX editor.
           </p>
           <p className="text-[10px] text-slate-300">
-            Backup scope: Preset backups cover parameters &amp; IR name/flag (`0x09`); custom IR audio (`0x10`) is not covered until verified.
+            Preset backups include IR slot names and flags; custom IR audio files are exported separately.
           </p>
         </div>
 

@@ -80,7 +80,8 @@ create index if not exists idx_reactions_preset_id on public.reactions (preset_i
 create index if not exists idx_notifications_recipient_created on public.notifications (recipient_id, created_at desc);
 
 -- 3. Stats View
-create or replace view public.presets_with_stats as
+create or replace view public.presets_with_stats
+with (security_invoker = true) as
 select
   p.*,
   coalesce(round(avg(r.score)::numeric, 1), 0)::numeric(3, 1) as avg_rating,
@@ -203,7 +204,11 @@ drop policy if exists "notifications_actor_insert" on public.notifications;
 create policy "notifications_actor_insert"
   on public.notifications for insert
   to authenticated
-  with check (auth.uid() = actor_id);
+  with check (
+    auth.uid() = actor_id
+    and recipient_id <> auth.uid()
+    and exists (select 1 from public.presets p where p.id = preset_id)
+  );
 
 drop policy if exists "notifications_recipient_update" on public.notifications;
 create policy "notifications_recipient_update"
@@ -250,3 +255,9 @@ create policy "ir_files_auth_insert"
   on storage.objects for insert
   to authenticated
   with check (bucket_id = 'ir-files');
+
+drop policy if exists "ir_files_owner_delete" on storage.objects;
+create policy "ir_files_owner_delete"
+  on storage.objects for delete
+  to authenticated
+  using (bucket_id = 'ir-files' and auth.uid() = owner);

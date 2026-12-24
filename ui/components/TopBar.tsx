@@ -9,9 +9,9 @@ import {
   PlugZap,
   Lock,
   Settings,
-  Sliders,
-  Sparkles,
-  Bookmark,
+  SlidersHorizontal,
+  AudioWaveform,
+  Library,
   Loader2,
   ListMusic,
 } from "lucide-react";
@@ -29,9 +29,9 @@ const WORKSPACE_TABS: Array<{
   label: string;
   icon: React.ComponentType<{ className?: string }>;
 }> = [
-  { id: "editor", label: "Editor", icon: Sliders },
-  { id: "chat", label: "Smart Tone", icon: Sparkles },
-  { id: "library", label: "Library", icon: Bookmark },
+  { id: "editor", label: "Editor", icon: SlidersHorizontal },
+  { id: "chat", label: "Smart Tone", icon: AudioWaveform },
+  { id: "library", label: "Library", icon: Library },
 ];
 
 export const TopBar: React.FC = () => {
@@ -42,7 +42,6 @@ export const TopBar: React.FC = () => {
     deviceName,
     readOnly,
     syncStatus,
-    experimentalWrites,
     activeSlot,
     activePreset,
     syncingDevice,
@@ -83,7 +82,6 @@ export const TopBar: React.FC = () => {
       deviceName: s.deviceName,
       readOnly: s.readOnly,
       syncStatus: s.syncStatus,
-      experimentalWrites: s.experimentalWrites,
       activeSlot: s.activeSlot,
       activePreset: s.activePreset,
       syncingDevice: s.syncingDevice,
@@ -467,14 +465,9 @@ export const TopBar: React.FC = () => {
             <span
               data-testid="sync-status-badge"
               className={`${isPhoneLandscape ? "hidden sm:hidden md:inline-flex" : "inline-flex"} items-center gap-1 px-2 py-0.5 rounded text-[10px] font-medium border ${syncBadgeClass}`}
-              title={
-                experimentalWrites
-                  ? `Sync status: ${syncBadgeLabel} (Experimental writes ON)`
-                  : `Sync status: ${syncBadgeLabel}`
-              }
+              title={`Sync status: ${syncBadgeLabel}`}
             >
               <span>{syncBadgeLabel}</span>
-              {experimentalWrites && <span className="text-amber-300">· EXP</span>}
             </span>
 
             <button
@@ -488,38 +481,41 @@ export const TopBar: React.FC = () => {
               <RefreshCw className="w-3.5 h-3.5" />
             </button>
 
-            {/* USB Connection Indicator */}
-            <button
-              type="button"
-              onClick={() =>
-                connected && deviceMode === "hardware"
-                  ? void disconnectDevice()
-                  : setConnectModalOpen(true)
-              }
-              className="p-1.5 rounded bg-[#1B1F26] hover:bg-white/[0.1] border border-white/[0.1] transition-colors"
-              title={connected && deviceMode === "hardware" ? "Disconnect Device" : "Connect NUX Trident"}
-              aria-label={connected && deviceMode === "hardware" ? "Disconnect Device" : "Connect NUX Trident"}
-            >
-              {connected && deviceMode === "hardware" ? (
-                <PlugZap className="w-3.5 h-3.5 text-emerald-400" />
-              ) : (
-                <Plug className="w-3.5 h-3.5 text-slate-400" />
-              )}
-            </button>
+            {/* Right utility group: Connect + Notifications + Settings kept tightly aligned */}
+            <div className="flex items-center gap-1.5 shrink-0 ml-auto">
+              {/* USB Connection Indicator */}
+              <button
+                type="button"
+                onClick={() =>
+                  connected && deviceMode === "hardware"
+                    ? void disconnectDevice()
+                    : setConnectModalOpen(true)
+                }
+                className="p-1.5 rounded bg-[#1B1F26] hover:bg-white/[0.1] border border-white/[0.1] transition-colors"
+                title={connected && deviceMode === "hardware" ? "Disconnect Device" : "Connect NUX Trident"}
+                aria-label={connected && deviceMode === "hardware" ? "Disconnect Device" : "Connect NUX Trident"}
+              >
+                {connected && deviceMode === "hardware" ? (
+                  <PlugZap className="w-3.5 h-3.5 text-emerald-400" />
+                ) : (
+                  <Plug className="w-3.5 h-3.5 text-slate-400" />
+                )}
+              </button>
 
-            <NotificationsBell compact />
+              <NotificationsBell compact />
 
-            {/* Settings Gear (far right, opens official-style Settings Modal) */}
-            <button
-              type="button"
-              aria-expanded={settingsOpen}
-              aria-label="Settings"
-              title="Settings"
-              onClick={() => setSettingsOpen(true)}
-              className="p-1.5 rounded bg-[#1B1F26] hover:bg-white/[0.1] border border-white/[0.1] text-[#CBD5E1] hover:text-white transition-colors"
-            >
-              <Settings className="w-3.5 h-3.5" />
-            </button>
+              {/* Settings Gear (far right, opens official-style Settings Modal) */}
+              <button
+                type="button"
+                aria-expanded={settingsOpen}
+                aria-label="Settings"
+                title="Settings"
+                onClick={() => setSettingsOpen(true)}
+                className="p-1.5 rounded bg-[#1B1F26] hover:bg-white/[0.1] border border-white/[0.1] text-[#CBD5E1] hover:text-white transition-colors"
+              >
+                <Settings className="w-3.5 h-3.5" />
+              </button>
+            </div>
           </div>
         </div>
 

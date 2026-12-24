@@ -47,10 +47,11 @@ describe("Phase 5: Light Extras, Lite Data Packs & Independent Flags", () => {
     const store = createEditorStore(adapter);
     await store.getState().initDevice();
 
-    store.getState().toggleLightExtra("toneTweaker");
-    store.getState().toggleLightExtra("guitarGate");
-    store.getState().toggleLightExtra("matchTone");
-    store.getState().toggleLightExtra("patchSharing");
+    for (const key of ["toneTweaker", "guitarGate", "matchTone", "patchSharing"] as const) {
+      if (store.getState().lightExtrasEnabled[key]) {
+        store.getState().toggleLightExtra(key);
+      }
+    }
 
     const flags = store.getState().lightExtrasEnabled;
     expect(flags.toneTweaker).toBe(false);

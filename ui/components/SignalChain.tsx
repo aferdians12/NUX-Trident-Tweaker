@@ -139,7 +139,7 @@ export const SignalChain: React.FC = () => {
         data-testid="landscape-vertical-signal-chain"
         className="w-[78px] shrink-0 h-full overflow-y-auto overflow-x-hidden bg-[#0A0E1C]/80 backdrop-blur-sm border-r border-blue-500/15 py-1.5 px-1.5 flex flex-col gap-1.5 select-none"
       >
-        {order.map((blockId, idx) => {
+        {order.map((blockId, idx) => ({ blockId, idx })).reverse().map(({ blockId, idx }) => {
           const meta = BLOCK_CATALOG[blockId];
           const state = activePreset.blocks[blockId];
           const isSelected = selectedBlock === blockId;
@@ -274,7 +274,7 @@ export const SignalChain: React.FC = () => {
               : "flex items-center justify-between gap-2"
           }`}
         >
-          {order.map((blockId, idx) => {
+          {order.map((blockId, idx) => ({ blockId, idx })).reverse().map(({ blockId, idx }) => {
             const meta = BLOCK_CATALOG[blockId];
             const state = activePreset.blocks[blockId];
             const model = meta.models.find((m) => m.id === state.modelId) ?? meta.models[0];

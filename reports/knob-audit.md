@@ -1,8 +1,8 @@
 # NUX Trident Knob Audit Report
 
-- Generated: 2026-12-18T03:47:48.325Z
-- Total Parameters Audited: **488**
-- OK (Store + Mock + Blob Codec): **488**
+- Generated: 2026-12-24T06:44:44.987Z
+- Total Parameters Audited: **486**
+- OK (Store + Mock + Blob Codec): **486**
 - Unknown Hardware Blob Offsets (flagged explicitly in UI): **0**
 - Mismatches: **0**
 

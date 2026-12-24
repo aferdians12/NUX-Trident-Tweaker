@@ -184,6 +184,8 @@ export async function fetchPresets(params: {
   search?: string;
   genre?: string;
   sort?: PresetSortOrder;
+  limit?: number;
+  offset?: number;
 }): Promise<CommunityPreset[]> {
   assertSupabaseConfigured();
   let query = supabase.from("presets_with_stats").select("*");
@@ -192,8 +194,10 @@ export async function fetchPresets(params: {
     query = query.eq("genre", params.genre);
   }
   if (params.search?.trim()) {
-    const q = params.search.trim().replace(/[%_]/g, "");
-    query = query.or(`title.ilike.%${q}%,author_name.ilike.%${q}%,description.ilike.%${q}%`);
+    const q = params.search.trim().replace(/[%_,()\\]/g, " ").trim();
+    if (q) {
+      query = query.or(`title.ilike.%${q}%,author_name.ilike.%${q}%,description.ilike.%${q}%`);
+    }
   }
   if (params.sort === "highest_rated") {
     query = query.order("avg_rating", { ascending: false }).order("rating_count", { ascending: false });
@@ -201,7 +205,9 @@ export async function fetchPresets(params: {
     query = query.order("created_at", { ascending: false });
   }
 
-  const { data, error } = await query.limit(60);
+  const limit = Math.max(1, Math.min(500, params.limit ?? 200));
+  const offset = Math.max(0, params.offset ?? 0);
+  const { data, error } = await query.range(offset, offset + limit - 1);
   if (error) throw error;
   return (data ?? []) as CommunityPreset[];
 }
@@ -245,6 +251,15 @@ export async function uploadIrToSupabase(buffer: ArrayBuffer, hash: string): Pro
   }
   const { data } = supabase.storage.from("ir-files").getPublicUrl(path);
   return data.publicUrl;
+}
+
+export async function removeUploadedIr(hash: string): Promise<void> {
+  if (!isSupabaseConfigured || !hash) return;
+  try {
+    await supabase.storage.from("ir-files").remove([`${hash}.wav`]);
+  } catch {
+    // Best-effort cleanup only
+  }
 }
 
 export async function createPreset(payload: {

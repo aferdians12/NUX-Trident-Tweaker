@@ -620,9 +620,9 @@
       "confidence": "INFERRED",
       "evidence": "Trident.exe:NuxMidiSettingPanel@0x4ab060 (row 35/104); UserData::getCustomMidiTable@0x449b30 (SysEx 0x0F)",
       "enumValues": [
-        "Mode 1",
-        "Mode 2",
-        "Mode 3"
+        "Serial",
+        "Parallel",
+        "Branch"
       ]
     },
     {

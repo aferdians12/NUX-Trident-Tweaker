@@ -18,6 +18,7 @@ import {
 import { useEditorStore } from "@ui/store/useEditorStore";
 import { getPlatformFlags } from "@config/platform.android";
 import { getExtraCostReports } from "@ui/store/perfMetrics";
+import { CURRENT_APP_VERSION } from "../../src/lib/appUpdater";
 
 interface SettingsModalProps {
   open: boolean;
@@ -48,8 +49,6 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
     toggleProtocolLog,
     llmConfig,
     setLlmConfig,
-    trainingOptIn,
-    toggleTrainingOptIn,
     connected,
     deviceMode,
     readOnly,
@@ -749,29 +748,6 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
               </div>
             )}
 
-            {!isAndroidTarget && (
-              <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] text-[#94A3B8]">
-                <label className="flex items-center gap-1.5 cursor-pointer">
-                  <input
-                    type="checkbox"
-                    checked={llmConfig.experimentalUnverified}
-                    onChange={(e) => {
-                      setLlmConfig({ experimentalUnverified: e.target.checked });
-                      useEditorStore.getState().setExperimentalWrites(e.target.checked);
-                    }}
-                  />
-                  <span>Allow UNVERIFIED parameters (Experimental)</span>
-                </label>
-                <label className="flex items-center gap-1.5 cursor-pointer">
-                  <input
-                    type="checkbox"
-                    checked={trainingOptIn}
-                    onChange={toggleTrainingOptIn}
-                  />
-                  <span>Opt-in: log accepted diffs for local LoRA dataset</span>
-                </label>
-              </div>
-            )}
           </section>
 
           {/* 4. Utility Row: MIDI List, Reset, Language, Version/Firmware */}
@@ -800,7 +776,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
                 </button>
               </div>
               <div className="text-[#64748B] font-mono">
-                Version: TRIDENT TWEAKER 0.1.3-beta (Beta) · Protocol: NUX NME-5 v2.0.1
+                Version: TRIDENT TWEAKER v{CURRENT_APP_VERSION} · Protocol: NUX NME-5 v2.0.1
               </div>
             </div>
 
@@ -829,10 +805,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
           <section data-testid="about-section" className="p-3.5 rounded-xl bg-[#13161C] border border-white/[0.08] space-y-2 text-[11px] leading-relaxed text-[#94A3B8]">
             <div className="flex items-center gap-2">
               <h3 className="text-xs font-semibold text-[#F8FAFC]">About TRIDENT TWEAKER</h3>
-              <span className="px-1.5 py-0.5 rounded bg-amber-500/20 border border-amber-400/40 text-[9px] font-bold tracking-wider text-amber-200">
-                BETA
-              </span>
-              <span className="font-mono text-[#64748B]">v0.1.3-beta</span>
+              <span className="font-mono text-[#64748B]">v{CURRENT_APP_VERSION}</span>
             </div>
             <p>
               <strong className="text-[#CBD5E1]">Why this app exists:</strong> so guitarists can edit presets, amps, cabinets and effects on their NUX Trident straight from a phone or tablet over USB OTG, with no PC needed at home, at rehearsal or on stage.
@@ -859,7 +832,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
             <p>
               <strong className="text-[#CBD5E1]">Brand disclaimer:</strong> all product, amplifier, cabinet, effect and brand names are trademarks of their respective owners. They are used only to identify the hardware models emulated by the unit.
             </p>
-            <p className="text-[#64748B]">This is beta software. Back up your presets before saving to the device.</p>
+            <p className="text-[#64748B]">Back up your presets before saving to the device.</p>
           </section>
           <p className="text-[10px] text-[#64748B]">
             Names identify the hardware each model is based on. Not affiliated with or endorsed by any brand.

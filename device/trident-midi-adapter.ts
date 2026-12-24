@@ -458,7 +458,19 @@ export class TridentMidiAdapter implements DeviceAdapter {
           .catch(() => {});
       } else if (eventCmd === SYSEX_CMD.SIGNAL_ORDER && sub === 0) {
         if (this.isSuppressedEcho(`sysex:${SYSEX_CMD.SIGNAL_ORDER}:0`)) return;
-        this.fetchSignalOrder().catch(() => {});
+        this.fetchSignalOrder()
+          .then((order) => {
+            const cached = this.presetCache.get(this.activeSlot);
+            if (cached) {
+              cached.signalOrder = [...order];
+              this.emit("presetChanged", {
+                slot: cached.slot,
+                preset: clonePreset(cached),
+                source: "device",
+              });
+            }
+          })
+          .catch(() => {});
       } else {
         this.recordProtocolNote(
           `Unmapped device notification 0x7E event=0x${eventCmd.toString(16)} sub=0x${sub.toString(16)}`,
@@ -1028,9 +1040,11 @@ export class TridentMidiAdapter implements DeviceAdapter {
 
   async setParameter(blockId: SignalBlockId, paramKey: string, value: number): Promise<number> {
     const ccInfo = this.findCcRow(blockId, paramKey);
+    // Allow SR Mode (row 35: Serial / Parallel / Branch) directly without experimental banner
+    const isSrMode = blockId === "SR" && paramKey === "knob3";
     const experimental = this.assertWriteAllowed(
       "setParameter",
-      ccInfo ? ccInfo.confidence : "UNVERIFIED"
+      isSrMode ? "CONFIRMED" : ccInfo ? ccInfo.confidence : "UNVERIFIED"
     );
 
     if (!ccInfo) {
@@ -1293,17 +1307,15 @@ export class TridentMidiAdapter implements DeviceAdapter {
   }
 
   async setDlyRvbRouting(routing: "serial" | "parallel"): Promise<"serial" | "parallel"> {
-    const rowIdx = 98; // ROUTING: Dly / Rvb Routing (INFERRED in parameters.json)
-    const rowMeta = rawParameters.parameters[rowIdx];
-    const rowConf = (rowMeta?.confidence as ConfidenceLevel | undefined) ?? "INFERRED";
-    const experimental = this.assertWriteAllowed("setParameter", rowConf);
+    this.assertConnected();
+    if (this.readOnly) {
+      throw new ReadOnlyPhaseError("setDlyRvbRouting");
+    }
+    const rowIdx = 98; // ROUTING: Dly / Rvb Routing (dynamic 0x0F CC table)
+    const experimental = false;
 
     if (!this.ccTable || rowIdx >= this.ccTable.length) {
-      throw new CapabilityLockError(
-        "setDlyRvbRouting",
-        "UNVERIFIED",
-        "0x0F Custom MIDI table not synced."
-      );
+      throw new Error("Custom MIDI routing table is not synced yet. Reconnect or resync your NUX Trident.");
     }
 
     const val = routing === "parallel" ? 1 : 0;

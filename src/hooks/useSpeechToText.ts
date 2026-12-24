@@ -44,12 +44,14 @@ type AndroidSpeechBridge = {
   isVoiceInputAvailable?: () => boolean;
   startVoiceInput?: (lang: string) => void;
   stopVoiceInput?: () => void;
+  cancelVoiceInput?: () => void;
 };
 
 type AndroidSpeechEvent = {
-  type: "ready" | "partial" | "final" | "error" | "end";
+  type: "ready" | "rms" | "processing" | "partial" | "final" | "error" | "end";
   text?: string;
   error?: string;
+  level?: number;
 };
 
 function getAndroidSpeechBridge(): AndroidSpeechBridge | null {
@@ -97,12 +99,15 @@ export interface UseSpeechToTextOptions {
 export interface UseSpeechToTextResult {
   isSupported: boolean;
   isListening: boolean;
+  isProcessing: boolean;
+  audioLevel: number;
   transcript: string;
   error: string | null;
   lang: SpeechLang;
   setLang: (next: SpeechLang) => void;
   start: () => void;
   stop: () => void;
+  cancel: () => void;
   clearError: () => void;
 }
 
@@ -112,6 +117,8 @@ export function useSpeechToText(
   const { initialLang = "en-US", onFinalTranscript } = options;
   const [lang, setLang] = useState<SpeechLang>(initialLang);
   const [isListening, setIsListening] = useState(false);
+  const [isProcessing, setIsProcessing] = useState(false);
+  const [audioLevel, setAudioLevel] = useState(0);
   const [transcript, setTranscript] = useState("");
   const [error, setError] = useState<string | null>(null);
 
@@ -134,7 +141,18 @@ export function useSpeechToText(
       if (!ev) return;
       if (ev.type === "ready") {
         setIsListening(true);
+        setIsProcessing(false);
         setError(null);
+      } else if (ev.type === "rms") {
+        const nextLevel =
+          typeof ev.level === "number" && Number.isFinite(ev.level)
+            ? Math.max(0, Math.min(1, ev.level))
+            : 0;
+        setAudioLevel(nextLevel);
+      } else if (ev.type === "processing") {
+        setIsListening(false);
+        setIsProcessing(true);
+        setAudioLevel(0);
       } else if (ev.type === "partial") {
         if (ev.text) setTranscript(ev.text);
       } else if (ev.type === "final") {
@@ -143,11 +161,17 @@ export function useSpeechToText(
           onFinalRef.current?.(ev.text);
         }
         setIsListening(false);
+        setIsProcessing(false);
+        setAudioLevel(0);
       } else if (ev.type === "error") {
         setError(ev.error || "Voice input failed. Please try again.");
         setIsListening(false);
+        setIsProcessing(false);
+        setAudioLevel(0);
       } else if (ev.type === "end") {
         setIsListening(false);
+        setIsProcessing(false);
+        setAudioLevel(0);
       }
     };
     return () => {
@@ -159,11 +183,14 @@ export function useSpeechToText(
     const bridge = getAndroidSpeechBridge();
     if (bridge?.stopVoiceInput) {
       try {
+        setIsProcessing(true);
+        setIsListening(false);
+        setAudioLevel(0);
         bridge.stopVoiceInput();
       } catch {
-        // Ignore
+        setIsListening(false);
+        setIsProcessing(false);
       }
-      setIsListening(false);
       return;
     }
 
@@ -176,11 +203,43 @@ export function useSpeechToText(
       }
     }
     setIsListening(false);
+    setIsProcessing(false);
+    setAudioLevel(0);
+  }, []);
+
+  const cancel = useCallback(() => {
+    const bridge = getAndroidSpeechBridge();
+    if (bridge?.cancelVoiceInput) {
+      try {
+        bridge.cancelVoiceInput();
+      } catch {
+        // Ignore
+      }
+    } else if (bridge?.stopVoiceInput) {
+      try {
+        bridge.stopVoiceInput();
+      } catch {
+        // Ignore
+      }
+    }
+    if (recognitionRef.current) {
+      try {
+        recognitionRef.current.abort();
+      } catch {
+        // Ignore
+      }
+      recognitionRef.current = null;
+    }
+    setIsListening(false);
+    setIsProcessing(false);
+    setAudioLevel(0);
   }, []);
 
   const start = useCallback(() => {
     setError(null);
     setTranscript("");
+    setAudioLevel(0);
+    setIsProcessing(false);
 
     const bridge = getAndroidSpeechBridge();
     if (bridge?.startVoiceInput) {
@@ -278,12 +337,15 @@ export function useSpeechToText(
   return {
     isSupported,
     isListening,
+    isProcessing,
+    audioLevel,
     transcript,
     error,
     lang,
     setLang,
     start,
     stop,
+    cancel,
     clearError,
   };
 }

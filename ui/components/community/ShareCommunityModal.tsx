@@ -3,7 +3,7 @@ import { AlertTriangle, Disc, Loader2, Upload, X } from "lucide-react";
 import type { Preset } from "@core/index";
 import { base64ToUint8, loadLocalIrLibrary } from "@data/irLibrary";
 import { useEditorStore } from "@ui/store/useEditorStore";
-import { checkIrExists, createPreset, uploadIrToSupabase } from "../../../src/lib/communityApi";
+import { checkIrExists, createPreset, removeUploadedIr, uploadIrToSupabase } from "../../../src/lib/communityApi";
 import { processIrWavFile, type ProcessedIrResult } from "../../../src/lib/irProcessor";
 
 export const COMMUNITY_GENRES = [
@@ -136,6 +136,7 @@ export const ShareCommunityModal: React.FC<ShareCommunityModalProps> = ({
   const executePublish = async () => {
     setErrorMsg(null);
     setPublishing(true);
+    let uploadedIrHash: string | null = null;
     try {
       let irUrl: string | null = null;
       let irHash: string | null = null;
@@ -145,7 +146,12 @@ export const ShareCommunityModal: React.FC<ShareCommunityModalProps> = ({
         irHash = processedIr.hash;
         irSizeBytes = processedIr.sizeBytes;
         const existingUrl = await checkIrExists(processedIr.hash);
-        irUrl = existingUrl ?? (await uploadIrToSupabase(processedIr.buffer, processedIr.hash));
+        if (existingUrl) {
+          irUrl = existingUrl;
+        } else {
+          irUrl = await uploadIrToSupabase(processedIr.buffer, processedIr.hash);
+          uploadedIrHash = processedIr.hash;
+        }
       }
 
       await createPreset({
@@ -164,6 +170,9 @@ export const ShareCommunityModal: React.FC<ShareCommunityModalProps> = ({
       onPublished();
       onClose();
     } catch (err) {
+      if (uploadedIrHash) {
+        void removeUploadedIr(uploadedIrHash);
+      }
       setErrorMsg(err instanceof Error ? err.message : String(err));
     } finally {
       setPublishing(false);
